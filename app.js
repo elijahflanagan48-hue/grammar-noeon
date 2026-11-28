@@ -1395,6 +1395,13 @@ function blankCue(item, index) {
   const words = blank.supplied_words?.length ? blank.supplied_words : parts.length > 1 ? parts.slice(0,-1).map(w=>w.trim()).filter(Boolean) : [];
   const rawVerb=blank.base_adjective || blank.base_verb || parts.at(-1) || "Ответ";
   const verb = ["passive","reported"].includes(exerciseSection(item)) ? rawVerb.trim() : rawVerb.replace(/^to\s+/, "").trim();
+  // Some banks already store the supplied words inside base_verb ("can / not / to catch"); do not print them twice.
+  const segs = verb.split("/").map(w=>w.trim()).filter(Boolean), lowered = segs.map(w=>w.toLowerCase());
+  const supplied = words.map(w=>String(w).trim().toLowerCase());
+  if (supplied.length && supplied.every(w=>lowered.includes(w))) {
+    const rest = segs.filter(w=>!supplied.includes(w.toLowerCase()));
+    return { verb: rest.length ? rest.join(" / ") : segs.join(" / "), words, display: segs.join(" / ") };
+  }
   return { verb, words, display: [...words, verb].join(" / ") };
 }
 function blankControl(item, index, inline = false) {
