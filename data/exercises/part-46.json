@@ -1638,44 +1638,42 @@
   {
     "id": "ext-20261030-future-perfect-cl-018",
     "type": "context_cloze",
-    "title": "The excavation. Раскройте скобки в тексте.",
-    "prompt": "The dig ends next month. By then archaeologists {{1:uncover}} the entire villa. Right now a conservator {{2:catalogue}} the pottery found yesterday.",
+    "title": "Restoring the Cottage. Раскройте скобки в тексте.",
+    "prompt": "The repair project ends next month. By then, local builders {{1:replace}} the entire roof. Right now, a carpenter {{2:measure}} the wooden frames for the new windows.",
     "answer": [
-      "will have uncovered",
-      "will have catalogued"
+      "will have replaced",
+      "is measuring"
     ],
-    "answer_text": "The dig ends next month. By then archaeologists will have uncovered the entire villa. Right now a conservator is cataloguing the pottery found yesterday.",
+    "answer_text": "The repair project ends next month. By then, local builders will have replaced the entire roof. Right now, a carpenter is measuring the wooden frames for the new windows.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-cl-018-b1",
-        "base_verb": "uncover",
-        "answer": "will have uncovered",
+        "base_verb": "replace",
+        "answer": "will have replaced",
         "accepted_answers": [
-          "will have uncovered",
-          "will uncover"
+          "will have replaced"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have uncovered. Также принимается: will uncover."
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have replaced."
       },
       {
         "id": "ext-20261030-future-perfect-cl-018-b2",
-        "base_verb": "catalogue",
-        "answer": "is cataloguing",
+        "base_verb": "measure",
+        "answer": "is measuring",
         "accepted_answers": [
-          "is cataloguing",
-          "is cataloging"
+          "is measuring"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is cataloguing. Также принимается: is cataloging."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is measuring."
       }
     ],
-    "explanation_ru": "1) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have uncovered. Также принимается: will uncover. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is cataloguing. Также принимается: is cataloging.",
+    "explanation_ru": "1) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have replaced. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is measuring.",
     "cefr_estimate": "C2",
     "tags": [
       "future_perfect",
@@ -1689,7 +1687,7 @@
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2762,25 +2760,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-029",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "I started revising at ten this morning and plan to stop at midnight tonight. By midnight tonight, I (to revise) for fourteen hours. That will be enough for one day!",
-    "answer_text": "I started revising at ten this morning and plan to stop at midnight tonight. By midnight tonight, I will have been revising for fourteen hours. That will be enough for one day!",
+    "prompt": "By nine tonight, Sam (to clean) the kitchen for three hours.",
+    "answer_text": "By nine tonight, Sam will have been cleaning the kitchen for three hours.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-029-b1",
-        "base_verb": "revise",
-        "answer": "will have been revising",
+        "base_verb": "clean",
+        "answer": "will have been cleaning",
         "accepted_answers": [
-          "will have been revising",
-          "will have revised"
+          "will have been cleaning"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By midnight tonight». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been revising. Также принимается: will have revised."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cleaning."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By midnight tonight». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been revising. Также принимается: will have revised.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cleaning.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -2791,7 +2788,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3332,25 +3329,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-044",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the time the dictionary is published, lexicographers (to compile) it for decades.",
-    "answer_text": "By the time the dictionary is published, lexicographers will have been compiling it for decades.",
+    "prompt": "By the time the local cookbook appears in shops, Nora (to test) family recipes for three years.",
+    "answer_text": "By the time the local cookbook appears in shops, Nora will have been testing family recipes for three years.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-044-b1",
-        "base_verb": "compile",
-        "answer": "will have been compiling",
+        "base_verb": "test",
+        "answer": "will have been testing",
         "accepted_answers": [
-          "will have been compiling",
-          "will have compiled"
+          "will have been testing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for decades», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been compiling. Также принимается: will have compiled."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been testing."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for decades», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been compiling. Также принимается: will have compiled.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been testing.",
     "cefr_estimate": "C2",
     "tags": [
       "future_perfect_continuous"
@@ -3361,7 +3357,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3910,39 +3906,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-057",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Tomorrow we'll leave the kids and the dog at home with a babysitter from eight until six. By six tomorrow evening, the house will be a mess: the kids (to play) inside all day and the dog (to chew) the cushions whenever the babysitter looks away.",
-    "answer_text": "Tomorrow we'll leave the kids and the dog at home with a babysitter from eight until six. By six tomorrow evening, the house will be a mess: the kids will have been playing inside all day and the dog will have been chewing the cushions whenever the babysitter looks away.",
+    "prompt": "By six tomorrow evening, our living room will be crowded. Kids (to build) block towers all afternoon, and parents (to chat) nearby.",
+    "answer_text": "By six tomorrow evening, our living room will be crowded. Kids will have been building block towers all afternoon, and parents will have been chatting nearby.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-057-b1",
-        "base_verb": "play",
-        "answer": "will have been playing",
+        "base_verb": "build",
+        "answer": "will have been building",
         "accepted_answers": [
-          "will have been playing",
-          "will have played"
+          "will have been building"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been playing. Также принимается: will have played."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been building."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-057-b2",
-        "base_verb": "chew",
-        "answer": "will have been chewing",
+        "base_verb": "chat",
+        "answer": "will have been chatting",
         "accepted_answers": [
-          "will have been chewing",
-          "will have chewed"
+          "will have been chatting"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been chewing. Также принимается: will have chewed."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been chatting."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been playing. Также принимается: will have played. 2) Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been chewing. Также принимается: will have chewed.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been building. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been chatting.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3953,7 +3947,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

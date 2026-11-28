@@ -76,43 +76,42 @@
   {
     "id": "ext-20261030-present-continuous-cl-018",
     "type": "context_cloze",
-    "title": "At the summit. Раскройте скобки в тексте.",
-    "prompt": "The leaders {{1:pose}} for photographs at the summit right now. Their aides {{2:already finalise}} the communiqué, so it is ready to publish.",
+    "title": "Signing the Agreement. Раскройте скобки в тексте.",
+    "prompt": "The two mayors {{1:shake}} hands outside the town hall right now. Their teams {{2:already sign}} the partnership agreement, so the new bus route begins next month.",
     "answer": [
-      "are posing",
-      "are finalising"
+      "are shaking",
+      "have already signed"
     ],
-    "answer_text": "The leaders are posing for photographs at the summit right now. Their aides have already finalised the communiqué, so it is ready to publish.",
+    "answer_text": "The two mayors are shaking hands outside the town hall right now. Their teams have already signed the partnership agreement, so the new bus route begins next month.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-cl-018-b1",
-        "base_verb": "pose",
-        "answer": "are posing",
+        "base_verb": "shake",
+        "answer": "are shaking",
         "accepted_answers": [
-          "are posing"
+          "are shaking"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are posing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are shaking."
       },
       {
         "id": "ext-20261030-present-continuous-cl-018-b2",
-        "base_verb": "already finalise",
-        "answer": "have already finalised",
+        "base_verb": "already sign",
+        "answer": "have already signed",
         "accepted_answers": [
-          "have already finalised",
-          "have already finalized"
+          "have already signed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already finalised. Также принимается: have already finalized."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already signed."
       }
     ],
-    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are posing. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already finalised. Также принимается: have already finalized.",
+    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are shaking. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already signed.",
     "cefr_estimate": "C2",
     "tags": [
       "present_continuous",
@@ -126,7 +125,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -286,24 +285,24 @@
     "id": "ext-20261030-present-perfect-ob-005",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "The plumber (not to come) yet, so we still have no hot water.",
-    "answer_text": "The plumber has not come yet, so we still have no hot water.",
+    "prompt": "Dinner is still cold because the oven (not to heat) up yet.",
+    "answer_text": "Dinner is still cold because the oven has not heated up yet.",
     "blanks": [
       {
         "id": "ext-20261030-present-perfect-ob-005-b1",
-        "base_verb": "not come",
-        "answer": "has not come",
+        "base_verb": "not heat",
+        "answer": "has not heated",
         "accepted_answers": [
-          "has not come"
+          "has not heated"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Действие завершено без указания законченного времени, и его результат важен сейчас. Подсказка в контексте: «yet». Форма: have/has + V3. Основной ответ: has not come."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has not heated."
       }
     ],
-    "explanation_ru": "1) Действие завершено без указания законченного времени, и его результат важен сейчас. Подсказка в контексте: «yet». Форма: have/has + V3. Основной ответ: has not come.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has not heated.",
     "cefr_estimate": "B1",
     "tags": [
       "present_perfect"
@@ -314,7 +313,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -323,24 +322,24 @@
     "id": "ext-20261030-present-perfect-ob-006",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "(you / ever / to eat) octopus?",
-    "answer_text": "Have you ever eaten octopus?",
+    "prompt": "\"(you / ever / to try) sweet lemon tea with fresh honey?\"",
+    "answer_text": "\"Have you ever tried sweet lemon tea with fresh honey?\"",
     "blanks": [
       {
         "id": "ext-20261030-present-perfect-ob-006-b1",
-        "base_verb": "eat",
-        "answer": "Have you ever eaten",
+        "base_verb": "try",
+        "answer": "Have you ever tried",
         "accepted_answers": [
-          "Have you ever eaten"
+          "Have you ever tried"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Речь об опыте за всю жизнь до настоящего момента, без указания, когда именно. Подсказка в контексте: «ever». Форма: have/has + V3. В вопросе вспомогательный глагол стоит перед подлежащим. Наречие ever можно повторить или опустить. Основной ответ: Have you ever eaten."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: Have you ever tried."
       }
     ],
-    "explanation_ru": "1) Речь об опыте за всю жизнь до настоящего момента, без указания, когда именно. Подсказка в контексте: «ever». Форма: have/has + V3. В вопросе вспомогательный глагол стоит перед подлежащим. Наречие ever можно повторить или опустить. Основной ответ: Have you ever eaten.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: Have you ever tried.",
     "cefr_estimate": "B1",
     "tags": [
       "present_perfect"
@@ -351,7 +350,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3276,17 +3275,17 @@
     "id": "ext-20261030-present-perfect-mc-018",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "To date, few climbers ___ ever reached the summit without oxygen.",
+    "prompt": "So far, very few visitors ___ climbed to the top of this hill.",
     "options": [
-      "had",
-      "are",
       "have",
-      "did"
+      "did",
+      "will",
+      "are"
     ],
-    "correct_option_index": 2,
-    "answer": "To date, few climbers have ever reached the summit without oxygen.",
-    "summary": "To date, few climbers have ever reached the summit without oxygen.",
-    "explanation_ru": "Правильный вариант: have. Речь об опыте за всю жизнь до настоящего момента, без указания, когда именно. Форма: have/has + V3. Остальные варианты неверны по форме или не подходят к контексту.",
+    "correct_option_index": 0,
+    "answer": "So far, very few visitors have climbed to the top of this hill.",
+    "summary": "So far, very few visitors have climbed to the top of this hill.",
+    "explanation_ru": "Правильный вариант: have. Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего.",
     "cefr_estimate": "C1",
     "tags": [
       "present_perfect"
@@ -3297,7 +3296,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.9",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },

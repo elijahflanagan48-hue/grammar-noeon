@@ -1153,62 +1153,46 @@
   {
     "id": "ext-20261030-future-simple-cl-006",
     "type": "context_cloze",
-    "title": "A new year's resolution. Раскройте скобки в тексте.",
-    "prompt": "Next year I {{1:eat}} more vegetables, I promise myself. At the moment I {{2:rely}} on takeaway meals because my kitchen is being repaired. The builders {{3:remove}} the cooker yesterday.",
+    "title": "A New Kitchen. Раскройте скобки в тексте.",
+    "prompt": "Next year I {{1:cook}} fresh meals every day. At the moment we {{2:buy}} cold food because our cooker is broken.",
     "answer": [
-      "will eat",
-      "will go",
-      "will spend"
+      "will cook",
+      "are buying"
     ],
-    "answer_text": "Next year I will eat more vegetables, I promise myself. At the moment I am relying on takeaway meals because my kitchen is being repaired. The builders removed the cooker yesterday.",
+    "answer_text": "Next year I will cook fresh meals every day. At the moment we are buying cold food because our cooker is broken.",
     "blanks": [
       {
         "id": "ext-20261030-future-simple-cl-006-b1",
-        "base_verb": "eat",
-        "answer": "will eat",
+        "base_verb": "cook",
+        "answer": "will cook",
         "accepted_answers": [
-          "will eat",
-          "am going to eat"
+          "will cook"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will eat. Также принимается: am going to eat."
+        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will cook."
       },
       {
         "id": "ext-20261030-future-simple-cl-006-b2",
-        "base_verb": "rely",
-        "answer": "am relying",
+        "base_verb": "buy",
+        "answer": "are buying",
         "accepted_answers": [
-          "am relying"
+          "are buying"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am relying."
-      },
-      {
-        "id": "ext-20261030-future-simple-cl-006-b3",
-        "base_verb": "remove",
-        "answer": "removed",
-        "accepted_answers": [
-          "removed"
-        ],
-        "tense_or_construction": "past_simple",
-        "rule_refs": [
-          "content/tenses/03-past.md#past-simple"
-        ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: removed."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are buying."
       }
     ],
-    "explanation_ru": "1) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will eat. Также принимается: am going to eat. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am relying. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: removed.",
+    "explanation_ru": "1) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will cook. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are buying.",
     "cefr_estimate": "B1",
     "tags": [
       "future_simple",
-      "present_continuous",
-      "past_simple"
+      "present_continuous"
     ],
     "practice_tenses": [
       "future_simple",
@@ -1217,10 +1201,9 @@
     ],
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1",
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/03-past.md#past-simple"
+      "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1285,57 +1268,56 @@
   {
     "id": "ext-20261030-future-simple-cl-008",
     "type": "context_cloze",
-    "title": "The exam. Раскройте скобки в тексте.",
-    "prompt": "If you revise daily, you {{1:remember}} more, I'm sure. Last year my brother {{2:revise}} for one evening and failed. This month he {{3:prepare}} for a resit; his books are spread across the table right now.",
+    "title": "A Better Study Plan. Раскройте скобки в тексте.",
+    "prompt": "If you practise every day, you {{1:improve}} steadily, I am sure. Last term, Sam {{2:skip}} his lessons and failed. This week, he {{3:review}} all his notes at his desk right now.",
     "answer": [
-      "will remember",
-      "will feel",
-      "will do"
+      "will improve",
+      "skipped",
+      "is reviewing"
     ],
-    "answer_text": "If you revise daily, you will remember more, I'm sure. Last year my brother revised for one evening and failed. This month he is preparing for a resit; his books are spread across the table right now.",
+    "answer_text": "If you practise every day, you will improve steadily, I am sure. Last term, Sam skipped his lessons and failed. This week, he is reviewing all his notes at his desk right now.",
     "blanks": [
       {
         "id": "ext-20261030-future-simple-cl-008-b1",
-        "base_verb": "remember",
-        "answer": "will remember",
+        "base_verb": "improve",
+        "answer": "will improve",
         "accepted_answers": [
-          "will remember",
-          "are going to remember"
+          "will improve"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will remember. Также принимается: are going to remember."
+        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will improve."
       },
       {
         "id": "ext-20261030-future-simple-cl-008-b2",
-        "base_verb": "revise",
-        "answer": "revised",
+        "base_verb": "skip",
+        "answer": "skipped",
         "accepted_answers": [
-          "revised"
+          "skipped"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: revised."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: skipped."
       },
       {
         "id": "ext-20261030-future-simple-cl-008-b3",
-        "base_verb": "prepare",
-        "answer": "is preparing",
+        "base_verb": "review",
+        "answer": "is reviewing",
         "accepted_answers": [
-          "is preparing"
+          "is reviewing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is preparing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is reviewing."
       }
     ],
-    "explanation_ru": "1) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will remember. Также принимается: are going to remember. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: revised. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is preparing.",
+    "explanation_ru": "1) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will improve. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: skipped. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is reviewing.",
     "cefr_estimate": "B1",
     "tags": [
       "future_simple",
@@ -1352,7 +1334,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2264,25 +2246,24 @@
     "id": "ext-20261030-future-continuous-ob-005",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "(you / to go) past the chemist's? Could you get me some plasters?",
-    "answer_text": "Will you be going past the chemist's? Could you get me some plasters?",
+    "prompt": "\"(you / to pass) the post office later?\" Could you post this letter?",
+    "answer_text": "\"Will you be passing the post office later?\" Could you post this letter?",
     "blanks": [
       {
         "id": "ext-20261030-future-continuous-ob-005-b1",
-        "base_verb": "go",
-        "answer": "Will you be going",
+        "base_verb": "pass",
+        "answer": "Will you be passing",
         "accepted_answers": [
-          "Will you be going",
-          "Will you go"
+          "Will you be passing"
         ],
         "tense_or_construction": "future_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "Действие произойдёт само собой, в обычном ходе событий; Will you be …ing? — вежливый вопрос о планах. Форма: will be + V-ing. В вопросе вспомогательный глагол стоит перед подлежащим. Основной ответ: Will you be going. Также принимается: Will you go."
+        "explanation_ru": "Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Основной ответ: Will you be passing."
       }
     ],
-    "explanation_ru": "1) Действие произойдёт само собой, в обычном ходе событий; Will you be …ing? — вежливый вопрос о планах. Форма: will be + V-ing. В вопросе вспомогательный глагол стоит перед подлежащим. Основной ответ: Will you be going. Также принимается: Will you go.",
+    "explanation_ru": "1) Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Основной ответ: Will you be passing.",
     "cefr_estimate": "B1+",
     "tags": [
       "future_continuous"
@@ -2293,7 +2274,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2872,25 +2853,24 @@
     "id": "ext-20261030-future-continuous-ob-021",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "We (to land) in about twenty minutes, so please fasten your seatbelts.",
-    "answer_text": "We will be landing in about twenty minutes, so please fasten your seatbelts.",
+    "prompt": "Our train (to reach) the central station in ten minutes, so please gather your luggage.",
+    "answer_text": "Our train will be reaching the central station in ten minutes, so please gather your luggage.",
     "blanks": [
       {
         "id": "ext-20261030-future-continuous-ob-021-b1",
-        "base_verb": "land",
-        "answer": "will be landing",
+        "base_verb": "reach",
+        "answer": "will be reaching",
         "accepted_answers": [
-          "will be landing",
-          "will land"
+          "will be reaching"
         ],
         "tense_or_construction": "future_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "Действие произойдёт само собой, в обычном ходе событий; Will you be …ing? — вежливый вопрос о планах. Форма: will be + V-ing. Основной ответ: will be landing. Также принимается: will land."
+        "explanation_ru": "Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Основной ответ: will be reaching."
       }
     ],
-    "explanation_ru": "1) Действие произойдёт само собой, в обычном ходе событий; Will you be …ing? — вежливый вопрос о планах. Форма: will be + V-ing. Основной ответ: will be landing. Также принимается: will land.",
+    "explanation_ru": "1) Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Основной ответ: will be reaching.",
     "cefr_estimate": "B2",
     "tags": [
       "future_continuous"
@@ -2901,7 +2881,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

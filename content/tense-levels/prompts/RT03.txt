@@ -1,0 +1,9 @@
+BATCH RT03: 5 tasks, kind=mc, level=basic. Output exactly 5 JSON lines in this order, then '# check:'.
+BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+src-u03-051 | future_continuous | vocabulary, flashcards, quiz | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: I will be reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.
+adv-choice-012 | future_perfect | observatory, renovation | style=bare | By the time the observatory closes for renovation, Dr Shah ___ there for exactly thirty years. | answer: will have worked
+adv-choice-011 | present_perfect | nadia, archive | style=bare | Nadia is not here; she has ___ to the archive and will be back after lunch. | answer: gone
+ext-20261030-present-perfect-continuous-mc-025 | present_perfect_continuous | hoarse | style=bare | His voice is hoarse. He ___ speeches since seven this morning. | answer: has been giving
+adv-transform-011 | present_perfect | invoice | style=sentence | instruction: Говорящий сообщает о только что отправленном счёте. Выберите грамматически корректное предложение. | correct: I have just sent the invoice.

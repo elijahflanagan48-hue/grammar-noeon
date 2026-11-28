@@ -1,0 +1,26 @@
+BATCH TL06: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+src-u02-100 | present_continuous | cheerfully | Look! The cat (to play) with your cap again — it has knocked it right off the shelf and is batting it cheerfully across the floor.  => 1) is playing
+src-u05-001 | present_perfect, present_simple | hairstyle, stylish | She (to change) her hairstyle completely and it really suits her. Now she (to look) so much more confident and stylish.  => 1) has changed ; 2) looks
+ext-20261030-present-perfect-continuous-ob-040 | present_perfect_continuous | trembling | His hands are trembling; he (to drink) far too much coffee.  => 1) has been drinking
+ext-20261030-present-simple-ob-009 | present_simple | nectar | Bees (to make) honey from the nectar of flowers.  => 1) make
+src-u06-063 | past_simple | - | Jane (to come) to visit us last month and we had a truly wonderful time catching up over a long dinner.  => 1) came
+src-u05-044 | present_continuous, present_continuous | thirtieth | The Browns (to have) a lovely garden party right now. They (to celebrate) John's thirtieth birthday in style.  => 1) are having ; 2) are celebrating
+src-u06-093 | present_perfect | redecorated, inspiring | I (to redecorate) my home office completely. Now it looks so much more professional, inspiring and organised.  => 1) have redecorated
+src-u03-057 | present_perfect_continuous, present_perfect_continuous, present_perfect | noticeably | We (to study) coding together for several months now. We (to learn) Python functions this week. We (already / to master) 20 functions and the exercises are getting noticeably easier.  => 1) have been studying ; 2) have been learning ; 3) have already mastered
+ext-20261030-present-simple-ob-011 | present_simple | weekdays | The swimming pool (to close) at nine on weekdays.  => 1) closes
+src-u07-039 | past_simple, past_simple, past_continuous, past_perfect | - | Yesterday afternoon Sharon (to go) to the airport to pick up Paul. When she (to get) there, Paul (already / to wait) for her. His flight (to arrive) early.  => 1) went ; 2) got ; 3) was already waiting ; 4) had arrived
+src-u06-062 | present_continuous, present_perfect_continuous | jed, café, impatient | Hurry up! Jed (to wait) for us outside the café. He (to wait) for us already for twenty minutes and is probably getting quite impatient.  => 1) is waiting ; 2) has been waiting
+src-u07-079 | present_perfect | smartwatch | I (to buy) a brilliant new smartwatch with all the latest features. Would you like to have a look at it?  => 1) have bought
+src-u03-066 | present_perfect_continuous, future_perfect, future_simple | - | She (to write) a very carefully worded message to her manager already for an hour, trying to choose exactly the right tone. She (to finish) it by ten. Then she (to send) it and finally be able to relax.  => 1) has been writing ; 2) will have finished ; 3) will send
+ext-20261030-present-simple-ob-032 | present_simple | yoghurt | This yoghurt (to contain) no added sugar.  => 1) contains
+src-u08-034 | past_simple | courier, parcel | The courier (to bring) a parcel yesterday that I had completely forgotten I ordered.  => 1) brought
+src-u08-052 | present_continuous | browser, tab, translation | Don't close that browser tab. I (still / to use) it to finish the translation.  => 1) am still using
+src-u07-085 | present_perfect, present_continuous | webinar, participants | The webinar (just / to begin). The speaker (to explain) the very first key concept to the participants right now.  => 1) has just begun ; 2) is explaining
+src-u02-012 | present_simple, present_continuous, future_simple, future_perfect | vocabulary | The students (to take) short vocabulary tests every Saturday morning without fail. Right now they (to do) an online test on the class platform. They (to finish) it in about ten minutes. The teacher (to check) all the results carefully by Monday.  => 1) take ; 2) are doing ; 3) will finish ; 4) will have checked
+src-u10-044 | past_simple | provoking, compelling | Who (to write) this thought-provoking and well-researched article? It's very compelling.  => 1) wrote
+src-u08-059 | present_continuous | herbal, chilly | Have some herbal tea. It (to get) quite chilly this evening.  => 1) is getting
+src-u08-024 | present_perfect | insightful | They (to publish) a lot of insightful articles over the past twelve months.  => 1) have published
+src-u02-050 | present_simple, present_continuous, present_perfect_continuous, future_perfect | upcoming, afterwards | Bill (to be) at the university library right now. He (to study) hard for his upcoming final exams. He (to work) for three hours already. He (to finish) by 5 and will come straight home afterwards.  => 1) is ; 2) is studying ; 3) has been working ; 4) will have finished

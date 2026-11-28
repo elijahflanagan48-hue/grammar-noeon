@@ -1,0 +1,5 @@
+BATCH RT02: 1 tasks, kind=cl, level=advanced. Output exactly 1 JSON lines in this order, then '# check:'.
+ADVANCED: B1-B2 words; at most 4 gaps (cloze texts: keep the number of gaps of the OLD task); every sentence max 27 words; whole text max 60 words (cloze: max 80); at most one rare word, no specialised jargon.
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+ext-20261030-past-simple-cl-018 | past_simple, past_continuous, present_perfect | excavation, sand, examining, conservators, catalogued | During last month's excavation the team {{1:clear}} the sand. While they {{2:examine}} the chamber, their photographer took pictures. Conservators {{3:already catalogue}} every object, so the inventory is ready now.  => 1) cleared ; 2) were examining ; 3) have already catalogued

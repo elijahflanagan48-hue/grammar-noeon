@@ -1,0 +1,11 @@
+BATCH TL16: 7 tasks, kind=mc, level=basic. Output exactly 7 JSON lines in this order, then '# check:'.
+BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+ext-20261030-present-perfect-continuous-mc-025 | present_perfect_continuous | hoarse | style=bare | His voice is hoarse. He ___ speeches since seven this morning. | answer: has been giving
+src-u03-070 | future_continuous | o'clock, preparation | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: At 7 o'clock tomorrow Sam and Leo will be solving practice problems together in an online study session in preparation for their exam.
+ext-20261030-past-simple-mc-014 | past_simple | snowman | style=bare | The children ___ a snowman yesterday afternoon. | answer: built
+adv-transform-011 | present_perfect | invoice | style=sentence | instruction: Говорящий сообщает о только что отправленном счёте. Выберите грамматически корректное предложение. | correct: I have just sent the invoice.
+src-u07-026 | future_continuous | - | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: At this time tomorrow I will be sitting my final written exam and I am honestly quite nervous about it.
+new-choice-003 | past_simple | invoice | style=bare | I ___ the invoice yesterday. | answer: paid
+ext-20261030-present-perfect-mc-018 | present_perfect | climbers, summit, oxygen | style=bare | To date, few climbers ___ ever reached the summit without oxygen. | answer: have

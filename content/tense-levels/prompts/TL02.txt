@@ -1,0 +1,26 @@
+BATCH TL02: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+bal-20261030-present-perfect-continuous-078 | present_perfect_continuous | sunburnt | Why are you so sunburnt? — I (to lie) on the beach all day.  => 1) have been lying
+bal-20261030-present-simple-046 | present_simple | takeaway | Ben hardly ever (to cook); he orders a takeaway most nights.  => 1) cooks
+bal-20261030-future-continuous-144 | future_continuous | finalising | I am finalising the guest list for next month. (you / to bring) your partner to the Christmas party?  => 1) Will you be bringing
+bal-20261030-future-perfect-192 | future_perfect | analysed | By next month, the scientists (to analyse) all the samples.  => 1) will have analysed
+bal-20261030-future-simple-120 | future_simple | resign, spokesman | Despite the pressure, the minister (not to resign), according to her spokesman.  => 1) will not resign
+bal-20261030-past-continuous-139 | past_continuous | rumours, circulating, resign | Rumours (to circulate) that the director was about to resign.  => 1) were circulating
+bal-20261030-past-perfect-190 | past_perfect | convinced, tampered, brakes | He was convinced that someone (to tamper) with his brakes.  => 1) had tampered
+ext-20261030-past-simple-ob-003 | past_simple | paella | My dad (to cook) paella for my birthday last year.  => 1) cooked
+bal-20261030-present-continuous-056 | present_continuous | mopping, corridor | Be careful — the floor is wet. The cleaner (to mop) the corridor.  => 1) is mopping
+ext-20261030-present-perfect-ob-006 | present_perfect | octopus | (you / ever / to eat) octopus?  => 1) Have you ever eaten
+bal-20261030-present-perfect-continuous-081 | present_perfect_continuous | bonfire | Your clothes smell of smoke. (you / to sit) by a bonfire?  => 1) Have you been sitting
+bal-20261030-present-simple-049 | present_simple | postman | The postman (not to come) on Sundays.  => 1) does not come
+bal-20261030-future-continuous-167 | future_continuous | fortnight | We (to review) all applications over the next fortnight.  => 1) will be reviewing
+bal-20261030-future-perfect-211 | future_perfect | decorators | By next Thursday, the decorators (to paint) the hall.  => 1) will have painted
+bal-20261030-future-simple-144 | future_simple | analysts, anticipate, merger | Analysts anticipate that the merger (to create) thousands of new jobs.  => 1) will create
+bal-20261030-past-continuous-167 | past_continuous | swallowed, toothpaste | I (to brush) my teeth when I swallowed some toothpaste.  => 1) was brushing
+bal-20261030-past-perfect-219 | past_perfect | villagers, furious, consulting | The villagers were furious that the council (to approve) the plans without consulting them.  => 1) had approved
+ext-20261030-past-simple-ob-033 | past_simple | cassette | In the 1980s, people (to use) cassette tapes to listen to music.  => 1) used
+bal-20261030-present-continuous-096 | present_continuous | firefighters, blaze | Right now, the firefighters (to try) to bring the blaze under control.  => 1) are trying
+src-u02-009 | present_perfect | genuinely | Oh no, I (to lose) my AirPods again somewhere in the flat — this is genuinely the third time this month!  => 1) have lost
+bal-20261030-present-perfect-continuous-087 | present_perfect_continuous | unchanged, negotiating, supplier | The situation is unchanged now: we (to negotiate) with the supplier for weeks without reaching an agreement.  => 1) have been negotiating
+bal-20261030-present-simple-054 | present_simple | recycle, permanent, household, routine | We (to recycle) all our glass, paper and plastic as part of our permanent household routine.  => 1) recycle

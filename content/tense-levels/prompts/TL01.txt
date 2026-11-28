@@ -1,0 +1,26 @@
+BATCH TL01: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
+
+TASKS (id | tenses in gap order | hard words to replace | OLD):
+bal-20261030-future-continuous-127 | future_continuous | attendant, seatbelts | A flight attendant (to come) round shortly to check your seatbelts.  => 1) will be coming
+bal-20261030-future-perfect-015 | future_perfect, future_perfect | plumber, boiler | "(the plumber / to fix) the boiler by tonight?" "I hope so. By then he (to be) here all day."  => 1) Will the plumber have fixed ; 2) will have been
+bal-20261030-future-perfect-continuous-145 | future_perfect_continuous | revising | I start revising at nine tomorrow morning and plan to finish at nine tomorrow night. By nine tomorrow night, I (to revise) for twelve hours. I will need a break!  => 1) will have been revising
+bal-20261030-future-simple-081 | future_simple | hundredth | Next year, our school (to celebrate) its hundredth anniversary.  => 1) will celebrate
+bal-20261030-past-continuous-002 | past_continuous, past_continuous | o'clock | At nine o'clock last night, I (to read) a book, and my sister (to listen) to music.  => 1) was reading ; 2) was listening
+bal-20261030-past-perfect-168 | past_perfect | lunchtime | By lunchtime yesterday, I (to answer) over fifty emails.  => 1) had answered
+bal-20261030-past-perfect-continuous-015 | past_perfect_continuous, past_perfect_continuous | - | By the time the concert ended last night, the fans (to sing) for hours, and the band (to play) non-stop.  => 1) had been singing ; 2) had been playing
+bal-20261030-past-simple-007 | past_simple | sandcastle | The children (to build) an enormous sandcastle last Sunday.  => 1) built
+bal-20261030-present-continuous-029 | present_continuous | shh | Shh! The baby (to sleep) in the next room.  => 1) is sleeping
+bal-20261030-present-perfect-006 | present_perfect, present_perfect | laid, lasagne | "Is dinner ready?" "Almost. I (to lay) the table, and my dad (just / to take) the lasagne out of the oven."  => 1) have laid ; 2) has just taken
+bal-20261030-present-perfect-continuous-056 | present_perfect_continuous | o'clock | My legs hurt — we (to walk) since nine o'clock.  => 1) have been walking
+bal-20261030-present-simple-007 | present_simple | weekday | Anna (to catch) the 7.45 bus to work every weekday.  => 1) catches
+bal-20261030-future-continuous-129 | future_continuous | resurfacing | The council (to resurface) the high street throughout next January.  => 1) will be resurfacing
+bal-20261030-future-perfect-094 | future_perfect | lunchtime | By lunchtime tomorrow, I (to answer) all my emails.  => 1) will have answered
+ext-20261030-future-perfect-continuous-ob-029 | future_perfect_continuous | revising, fourteen | I started revising at ten this morning and plan to stop at midnight tonight. By midnight tonight, I (to revise) for fourteen hours. That will be enough for one day!  => 1) will have been revising
+bal-20261030-future-simple-100 | future_simple | kneeling, engagement | He is kneeling with an engagement ring in his hand. "(you / to marry) me?"  => 1) Will you marry
+bal-20261030-past-continuous-044 | past_continuous, past_continuous | doorbell, rang | We (to have) dinner when the doorbell rang, and the dog (to go) crazy.  => 1) were having ; 2) was going
+bal-20261030-past-perfect-189 | past_perfect | burglars | It was obvious that the burglars (to know) exactly where to look.  => 1) had known
+bal-20261030-past-perfect-continuous-218 | past_perfect_continuous | adjourned | By the time the chair adjourned the meeting last night, the board (to discuss) the issue for hours without reaching a decision.  => 1) had been discussing
+bal-20261030-past-simple-032 | past_simple | firefighters, barn | The firefighters (not to manage) to save the old barn last night.  => 1) did not manage
+bal-20261030-present-continuous-045 | present_continuous | barking, postman | Listen! The dog (to bark) at the postman again.  => 1) is barking
+ext-20261030-present-perfect-ob-005 | present_perfect | plumber | The plumber (not to come) yet, so we still have no hot water.  => 1) has not come

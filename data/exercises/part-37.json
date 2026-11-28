@@ -93,15 +93,15 @@
   {
     "id": "ext-20261030-present-simple-cl-018",
     "type": "context_cloze",
-    "title": "The archive. Раскройте скобки в тексте.",
-    "prompt": "Every morning the archivist {{1:unlock}} the vault. Yesterday she {{2:notice}} a leak while a researcher {{3:examine}} a map. Conservators {{4:already move}} the documents, so they are safe now.",
+    "title": "Morning at the Library. Раскройте скобки в тексте.",
+    "prompt": "Every morning, Nora {{1:unlock}} the reading room at eight. Yesterday, she {{2:spot}} a water stain while a student {{3:read}} near the window. Workers {{4:already repair}} the pipe, so the room is dry now.",
     "answer": [
       "unlocks",
-      "checks",
-      "logs",
-      "leaves"
+      "spotted",
+      "was reading",
+      "have already repaired"
     ],
-    "answer_text": "Every morning the archivist unlocks the vault. Yesterday she noticed a leak while a researcher was examining a map. Conservators have already moved the documents, so they are safe now.",
+    "answer_text": "Every morning, Nora unlocks the reading room at eight. Yesterday, she spotted a water stain while a student was reading near the window. Workers have already repaired the pipe, so the room is dry now.",
     "blanks": [
       {
         "id": "ext-20261030-present-simple-cl-018-b1",
@@ -118,45 +118,45 @@
       },
       {
         "id": "ext-20261030-present-simple-cl-018-b2",
-        "base_verb": "notice",
-        "answer": "noticed",
+        "base_verb": "spot",
+        "answer": "spotted",
         "accepted_answers": [
-          "noticed"
+          "spotted"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: noticed."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: spotted."
       },
       {
         "id": "ext-20261030-present-simple-cl-018-b3",
-        "base_verb": "examine",
-        "answer": "was examining",
+        "base_verb": "read",
+        "answer": "was reading",
         "accepted_answers": [
-          "was examining"
+          "was reading"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was examining."
+        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was reading."
       },
       {
         "id": "ext-20261030-present-simple-cl-018-b4",
-        "base_verb": "already move",
-        "answer": "have already moved",
+        "base_verb": "already repair",
+        "answer": "have already repaired",
         "accepted_answers": [
-          "have already moved"
+          "have already repaired"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already moved."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already repaired."
       }
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: unlocks. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: noticed. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was examining. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already moved.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: unlocks. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: spotted. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was reading. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already repaired.",
     "cefr_estimate": "C2",
     "tags": [
       "present_simple",
@@ -176,7 +176,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -667,24 +667,24 @@
     "id": "ext-20261030-present-continuous-ob-014",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Hold on, I (to check) the timetable for you.",
-    "answer_text": "Hold on, I am checking the timetable for you.",
+    "prompt": "Wait a second, I (to look) for my blue pen right now.",
+    "answer_text": "Wait a second, I am looking for my blue pen right now.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-ob-014-b1",
-        "base_verb": "check",
-        "answer": "am checking",
+        "base_verb": "look",
+        "answer": "am looking",
         "accepted_answers": [
-          "am checking"
+          "am looking"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Основной ответ: am checking."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: am looking."
       }
     ],
-    "explanation_ru": "1) Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Основной ответ: am checking.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: am looking.",
     "cefr_estimate": "B1",
     "tags": [
       "present_continuous"
@@ -695,7 +695,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1003,24 +1003,24 @@
     "id": "ext-20261030-present-continuous-ob-023",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Ssh! The film (to start).",
-    "answer_text": "Ssh! The film is starting.",
+    "prompt": "Quiet please! The school concert (to begin) on the main stage now.",
+    "answer_text": "Quiet please! The school concert is beginning on the main stage now.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-ob-023-b1",
-        "base_verb": "start",
-        "answer": "is starting",
+        "base_verb": "begin",
+        "answer": "is beginning",
         "accepted_answers": [
-          "is starting"
+          "is beginning"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Основной ответ: is starting."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is beginning."
       }
     ],
-    "explanation_ru": "1) Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Основной ответ: is starting.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is beginning.",
     "cefr_estimate": "B1",
     "tags": [
       "present_continuous"
@@ -1031,7 +1031,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1040,24 +1040,24 @@
     "id": "ext-20261030-present-continuous-ob-024",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "The summer job has already begun. She (to work) as a lifeguard for the summer.",
-    "answer_text": "The summer job has already begun. She is working as a lifeguard for the summer.",
+    "prompt": "School is closed this month, so Sara (to help) at her aunt's shop.",
+    "answer_text": "School is closed this month, so Sara is helping at her aunt's shop.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-ob-024-b1",
-        "base_verb": "work",
-        "answer": "is working",
+        "base_verb": "help",
+        "answer": "is helping",
         "accepted_answers": [
-          "is working"
+          "is helping"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Временная опора в тексте: «has already begun». Ситуация временная: она длится в нынешний период, но не постоянно. Форма: am/is/are + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: is working."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is helping."
       }
     ],
-    "explanation_ru": "1) Временная опора в тексте: «has already begun». Ситуация временная: она длится в нынешний период, но не постоянно. Форма: am/is/are + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: is working.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is helping.",
     "cefr_estimate": "B1",
     "tags": [
       "present_continuous"
@@ -1068,7 +1068,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.2",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1114,24 +1114,24 @@
     "id": "ext-20261030-present-continuous-ob-026",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "I think the bath (to overflow)! Turn the tap off!",
-    "answer_text": "I think the bath is overflowing! Turn the tap off!",
+    "prompt": "Hurry up! The milk (to boil) over on the kitchen cooker right now.",
+    "answer_text": "Hurry up! The milk is boiling over on the kitchen cooker right now.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-ob-026-b1",
-        "base_verb": "overflow",
-        "answer": "is overflowing",
+        "base_verb": "boil",
+        "answer": "is boiling",
         "accepted_answers": [
-          "is overflowing"
+          "is boiling"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Подсказка в контексте: «I think». Форма: am/is/are + V-ing. Основной ответ: is overflowing."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is boiling."
       }
     ],
-    "explanation_ru": "1) Действие происходит в момент речи и ещё не закончилось. Подсказка в контексте: «I think». Форма: am/is/are + V-ing. Основной ответ: is overflowing.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is boiling.",
     "cefr_estimate": "B1",
     "tags": [
       "present_continuous"
@@ -1142,7 +1142,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1451,24 +1451,24 @@
     "id": "ext-20261030-present-continuous-ob-035",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "The paramedics (to treat) two people at the scene right now.",
-    "answer_text": "The paramedics are treating two people at the scene right now.",
+    "prompt": "Look outside! Two doctors (to help) an old man near the gate.",
+    "answer_text": "Look outside! Two doctors are helping an old man near the gate.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-ob-035-b1",
-        "base_verb": "treat",
-        "answer": "are treating",
+        "base_verb": "help",
+        "answer": "are helping",
         "accepted_answers": [
-          "are treating"
+          "are helping"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Подсказка в контексте: «right now». Форма: am/is/are + V-ing. Основной ответ: are treating."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are helping."
       }
     ],
-    "explanation_ru": "1) Действие происходит в момент речи и ещё не закончилось. Подсказка в контексте: «right now». Форма: am/is/are + V-ing. Основной ответ: are treating.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are helping.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous"
@@ -1479,7 +1479,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3213,17 +3213,17 @@
     "id": "ext-20261030-present-continuous-mc-015",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "Shh! The baby ___ to get to sleep.",
+    "prompt": "Quiet please! My little sister ___ to finish her drawing right now.",
     "options": [
-      "tries",
-      "is trying",
       "tried",
+      "is trying",
+      "will try",
       "has tried"
     ],
     "correct_option_index": 1,
-    "answer": "Shh! The baby is trying to get to sleep.",
-    "summary": "Shh! The baby is trying to get to sleep.",
-    "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
+    "answer": "Quiet please! My little sister is trying to finish her drawing right now.",
+    "summary": "Quiet please! My little sister is trying to finish her drawing right now.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous"
@@ -3234,7 +3234,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.8",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3242,17 +3242,17 @@
     "id": "ext-20261030-present-continuous-mc-016",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "Rescuers ___ through the rubble in search of survivors at this very moment.",
+    "prompt": "Look outside! Two volunteers ___ fallen branches off the main park path right now.",
     "options": [
-      "dig",
-      "dug",
-      "have dug",
-      "are digging"
+      "cleared",
+      "are clearing",
+      "have cleared",
+      "will clear"
     ],
-    "correct_option_index": 3,
-    "answer": "Rescuers are digging through the rubble in search of survivors at this very moment.",
-    "summary": "Rescuers are digging through the rubble in search of survivors at this very moment.",
-    "explanation_ru": "Действие происходит в момент речи и ещё не закончилось. Форма: am/is/are + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
+    "correct_option_index": 1,
+    "answer": "Look outside! Two volunteers are clearing fallen branches off the main park path right now.",
+    "summary": "Look outside! Two volunteers are clearing fallen branches off the main park path right now.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "cefr_estimate": "C1",
     "tags": [
       "present_continuous"
@@ -3263,7 +3263,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.8",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3522,61 +3522,46 @@
   {
     "id": "ext-20261030-present-continuous-cl-004",
     "type": "context_cloze",
-    "title": "At the park. Раскройте скобки в тексте.",
-    "prompt": "Children {{1:play}} on the swings right now. The old man beside the pond {{2:come}} here every morning. Last Sunday we {{3:see}} a heron here.",
+    "title": "Morning in the Park. Раскройте скобки в тексте.",
+    "prompt": "Small birds {{1:sing}} in the tall trees right now. Every morning, an old man {{2:bring}} fresh bread for them.",
     "answer": [
-      "are playing",
-      "is feeding",
-      "are chasing"
+      "are singing",
+      "brings"
     ],
-    "answer_text": "Children are playing on the swings right now. The old man beside the pond comes here every morning. Last Sunday we saw a heron here.",
+    "answer_text": "Small birds are singing in the tall trees right now. Every morning, an old man brings fresh bread for them.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-cl-004-b1",
-        "base_verb": "play",
-        "answer": "are playing",
+        "base_verb": "sing",
+        "answer": "are singing",
         "accepted_answers": [
-          "are playing"
+          "are singing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are playing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are singing."
       },
       {
         "id": "ext-20261030-present-continuous-cl-004-b2",
-        "base_verb": "come",
-        "answer": "comes",
+        "base_verb": "bring",
+        "answer": "brings",
         "accepted_answers": [
-          "comes"
+          "brings"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: comes."
-      },
-      {
-        "id": "ext-20261030-present-continuous-cl-004-b3",
-        "base_verb": "see",
-        "answer": "saw",
-        "accepted_answers": [
-          "saw"
-        ],
-        "tense_or_construction": "past_simple",
-        "rule_refs": [
-          "content/tenses/03-past.md#past-simple"
-        ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: saw."
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: brings."
       }
     ],
-    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are playing. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: comes. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: saw.",
+    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are singing. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: brings.",
     "cefr_estimate": "A2",
     "tags": [
       "present_continuous",
-      "present_simple",
-      "past_simple"
+      "present_simple"
     ],
     "practice_tenses": [
       "present_continuous",
@@ -3585,10 +3570,9 @@
     ],
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/03-past.md#past-simple"
+      "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4043,61 +4027,46 @@
   {
     "id": "ext-20261030-present-continuous-cl-011",
     "type": "context_cloze",
-    "title": "The job market. Раскройте скобки в тексте.",
-    "prompt": "The job market {{1:change}} these days. My employer usually {{2:recruit}} graduates in June. Last year it {{3:hire}} twenty programmers.",
+    "title": "Our Growing Club. Раскройте скобки в тексте.",
+    "prompt": "Our local sports club {{1:grow}} fast this year. Last month, thirty new members {{2:join}} our weekly swimming group.",
     "answer": [
-      "is changing",
-      "are looking",
-      "are working"
+      "is growing",
+      "joined"
     ],
-    "answer_text": "The job market is changing these days. My employer usually recruits graduates in June. Last year it hired twenty programmers.",
+    "answer_text": "Our local sports club is growing fast this year. Last month, thirty new members joined our weekly swimming group.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-cl-011-b1",
-        "base_verb": "change",
-        "answer": "is changing",
+        "base_verb": "grow",
+        "answer": "is growing",
         "accepted_answers": [
-          "is changing"
+          "is growing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is changing."
-      },
-      {
-        "id": "ext-20261030-present-continuous-cl-011-b2",
-        "base_verb": "recruit",
-        "answer": "recruits",
-        "accepted_answers": [
-          "recruits"
-        ],
-        "tense_or_construction": "present_simple",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: recruits."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is growing."
       },
       {
         "id": "ext-20261030-present-continuous-cl-011-b3",
-        "base_verb": "hire",
-        "answer": "hired",
+        "base_verb": "join",
+        "answer": "joined",
         "accepted_answers": [
-          "hired"
+          "joined"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: hired."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: joined."
       }
     ],
-    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is changing. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: recruits. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: hired.",
+    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is growing. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: joined.",
     "cefr_estimate": "B2",
     "tags": [
-      "present_continuous",
-      "present_simple",
-      "past_simple"
+      "past_simple",
+      "present_continuous"
     ],
     "practice_tenses": [
       "present_continuous",
@@ -4105,11 +4074,10 @@
       "past_simple"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/03-past.md#past-simple"
+      "content/tenses/03-past.md#past-simple",
+      "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

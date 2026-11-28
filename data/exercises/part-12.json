@@ -399,141 +399,78 @@
   {
     "id": "adv-cloze-003",
     "type": "context_cloze",
-    "prompt": "I {{1:search}} the archive for weeks when I found the register yesterday. Someone {{2:remove}} several pages before depositing it there. The archivist {{3:notice}} a second volume at noon. While I {{4:examine}} it, she brought a magnifying glass. Since then we {{5:identify}} all the missing entries, so the record is complete now. This archive {{6:hold}} records dating back to 1500. At noon tomorrow I {{7:photograph}} the register; my booking runs from ten until two. By two I {{8:copy}} every page.",
+    "prompt": "Maya {{1:search}} the attic for days when she found Grandpa's diary yesterday. Someone {{2:tear}} out two pages earlier. At noon tomorrow, she {{3:scan}} the pages; by two, she {{4:save}} every image.",
     "answer": [
       "had been searching",
-      "had removed",
-      "jumped",
-      "noticed",
-      "had catalogued",
-      "opened",
-      "did",
-      "had been looking"
+      "had torn",
+      "will be scanning",
+      "will have saved"
     ],
-    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: had searched. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had removed. Также принимается: removed. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: noticed. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was examining. 5) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have identified. 6) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: holds. 7) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be photographing. 8) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have copied. Также принимается: will copy.",
+    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had torn. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be scanning. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have saved.",
     "rule_refs": [
-      "content/tenses/03-past.md#past-perfect-continuous",
-      "content/tenses/03-past.md#past-perfect-simple",
-      "content/tenses/03-past.md#past-simple",
-      "content/tenses/03-past.md#past-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/04-future.md#future-continuous-will-be-v-ing",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
+      "content/tenses/03-past.md#past-perfect-simple",
+      "content/tenses/03-past.md#past-perfect-continuous"
     ],
     "cefr_estimate": "C2",
-    "title": "The archival discovery",
+    "title": "The Missing Diary",
     "blanks": [
       {
         "id": "adv-cloze-003-b1",
         "answer": "had been searching",
         "accepted_answers": [
-          "had been searching",
-          "had searched"
+          "had been searching"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: had searched.",
+        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching.",
         "tense_or_construction": "past_perfect_continuous",
         "base_verb": "search"
       },
       {
         "id": "adv-cloze-003-b2",
-        "answer": "had removed",
+        "answer": "had torn",
         "accepted_answers": [
-          "had removed",
-          "removed"
+          "had torn"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had removed. Также принимается: removed.",
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had torn.",
         "tense_or_construction": "past_perfect",
-        "base_verb": "remove"
-      },
-      {
-        "id": "adv-cloze-003-b3",
-        "answer": "noticed",
-        "accepted_answers": [
-          "noticed"
-        ],
-        "rule_refs": [
-          "content/tenses/03-past.md#past-simple"
-        ],
-        "tense_or_construction": "past_simple",
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: noticed.",
-        "base_verb": "notice"
-      },
-      {
-        "id": "adv-cloze-003-b4",
-        "answer": "was examining",
-        "accepted_answers": [
-          "was examining"
-        ],
-        "rule_refs": [
-          "content/tenses/03-past.md#past-continuous"
-        ],
-        "tense_or_construction": "past_continuous",
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was examining.",
-        "base_verb": "examine"
-      },
-      {
-        "id": "adv-cloze-003-b5",
-        "answer": "have identified",
-        "accepted_answers": [
-          "have identified"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have identified.",
-        "tense_or_construction": "present_perfect",
-        "base_verb": "identify"
-      },
-      {
-        "id": "adv-cloze-003-b6",
-        "answer": "holds",
-        "accepted_answers": [
-          "holds"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "tense_or_construction": "present_simple",
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: holds.",
-        "base_verb": "hold"
+        "base_verb": "tear"
       },
       {
         "id": "adv-cloze-003-b7",
-        "answer": "will be photographing",
+        "answer": "will be scanning",
         "accepted_answers": [
-          "will be photographing"
+          "will be scanning"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
         "tense_or_construction": "future_continuous",
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be photographing.",
-        "base_verb": "photograph"
+        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be scanning.",
+        "base_verb": "scan"
       },
       {
         "id": "adv-cloze-003-b8",
-        "answer": "will have copied",
+        "answer": "will have saved",
         "accepted_answers": [
-          "will have copied",
-          "will copy"
+          "will have saved"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have copied. Также принимается: will copy.",
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have saved.",
         "tense_or_construction": "future_perfect",
-        "base_verb": "copy"
+        "base_verb": "save"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "I had been searching the archive for weeks when I found the register yesterday. Someone had removed several pages before depositing it there. The archivist noticed a second volume at noon. While I was examining it, she brought a magnifying glass. Since then we have identified all the missing entries, so the record is complete now. This archive holds records dating back to 1500. At noon tomorrow I will be photographing the register; my booking runs from ten until two. By two I will have copied every page.",
+    "content_version": "tenses-2026-11-28.1",
+    "answer_text": "Maya had been searching the attic for days when she found Grandpa's diary yesterday. Someone had torn out two pages earlier. At noon tomorrow, she will be scanning the pages; by two, she will have saved every image.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -548,96 +485,44 @@
       "future_perfect"
     ],
     "tags": [
-      "past_perfect_continuous",
-      "past_perfect",
-      "past_simple",
-      "past_continuous",
-      "present_perfect",
-      "present_simple",
       "future_continuous",
-      "future_perfect"
+      "future_perfect",
+      "past_perfect",
+      "past_perfect_continuous"
     ]
   },
   {
     "id": "adv-cloze-004",
     "type": "context_cloze",
-    "prompt": "The documentary {{1:begin}} with a misleading claim. Right now our tutor {{2:show}} us its opening sequence. We {{3:analyse}} this film since Monday and the discussion is still continuing. So far we {{4:find}} four unsupported claims. Yesterday a researcher {{5:send}} us the raw data. Before contacting her, we {{6:never see}} those figures. At noon tomorrow we {{7:compare}} them with the film's graphs; our workshop runs from eleven until one. By one we {{8:review}} every graph.",
+    "prompt": "We {{1:review}} this traffic report since Monday and still have pages left. Yesterday, an engineer {{2:send}} us fresh figures that we {{3:never see}} before. By four tomorrow, we {{4:check}} every single chart.",
     "answer": [
-      "begins",
-      "presents",
-      "have been working",
-      "has repeated",
-      "has not provided",
-      "opens",
-      "shows",
-      "have omitted"
+      "have been reviewing",
+      "sent",
+      "had never seen",
+      "will have checked"
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: begins. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is showing. 3) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been analysing. Также принимается: have been analyzing. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have found. 5) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: sent. 6) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never seen. 7) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be comparing. 8) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have reviewed. Также принимается: will review.",
+    "explanation_ru": "1) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been reviewing. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: sent. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never seen. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have checked.",
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/03-past.md#past-simple",
+      "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/03-past.md#past-perfect-simple",
-      "content/tenses/04-future.md#future-continuous-will-be-v-ing",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/03-past.md#past-simple",
+      "content/tenses/02-present.md#present-perfect-continuous"
     ],
     "cefr_estimate": "C2",
-    "title": "A critical review",
+    "title": "Checking the Report",
     "blanks": [
       {
-        "id": "adv-cloze-004-b1",
-        "answer": "begins",
-        "accepted_answers": [
-          "begins"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "tense_or_construction": "present_simple",
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: begins.",
-        "base_verb": "begin"
-      },
-      {
-        "id": "adv-cloze-004-b2",
-        "answer": "is showing",
-        "accepted_answers": [
-          "is showing"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "tense_or_construction": "present_continuous",
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is showing.",
-        "base_verb": "show"
-      },
-      {
         "id": "adv-cloze-004-b3",
-        "answer": "have been analysing",
+        "answer": "have been reviewing",
         "accepted_answers": [
-          "have been analysing",
-          "have been analyzing"
+          "have been reviewing"
         ],
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been analysing. Также принимается: have been analyzing.",
+        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been reviewing.",
         "tense_or_construction": "present_perfect_continuous",
-        "base_verb": "analyse"
-      },
-      {
-        "id": "adv-cloze-004-b4",
-        "answer": "have found",
-        "accepted_answers": [
-          "have found"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have found.",
-        "tense_or_construction": "present_perfect",
-        "base_verb": "find"
+        "base_verb": "review"
       },
       {
         "id": "adv-cloze-004-b5",
@@ -666,35 +551,21 @@
         "base_verb": "never see"
       },
       {
-        "id": "adv-cloze-004-b7",
-        "answer": "will be comparing",
-        "accepted_answers": [
-          "will be comparing"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-continuous-will-be-v-ing"
-        ],
-        "tense_or_construction": "future_continuous",
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be comparing.",
-        "base_verb": "compare"
-      },
-      {
         "id": "adv-cloze-004-b8",
-        "answer": "will have reviewed",
+        "answer": "will have checked",
         "accepted_answers": [
-          "will have reviewed",
-          "will review"
+          "will have checked"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have reviewed. Также принимается: will review.",
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have checked.",
         "tense_or_construction": "future_perfect",
-        "base_verb": "review"
+        "base_verb": "check"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "The documentary begins with a misleading claim. Right now our tutor is showing us its opening sequence. We have been analysing this film since Monday and the discussion is still continuing. So far we have found four unsupported claims. Yesterday a researcher sent us the raw data. Before contacting her, we had never seen those figures. At noon tomorrow we will be comparing them with the film's graphs; our workshop runs from eleven until one. By one we will have reviewed every graph.",
+    "content_version": "tenses-2026-11-28.1",
+    "answer_text": "We have been reviewing this traffic report since Monday and still have pages left. Yesterday, an engineer sent us fresh figures that we had never seen before. By four tomorrow, we will have checked every single chart.",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -709,14 +580,10 @@
       "future_perfect"
     ],
     "tags": [
-      "present_simple",
-      "present_continuous",
-      "present_perfect_continuous",
-      "present_perfect",
-      "past_simple",
+      "future_perfect",
       "past_perfect",
-      "future_continuous",
-      "future_perfect"
+      "past_simple",
+      "present_perfect_continuous"
     ]
   },
   {

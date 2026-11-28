@@ -365,25 +365,24 @@
   {
     "id": "src-u02-009",
     "type": "open_brackets",
-    "prompt": "Oh no, I (to lose) my AirPods again somewhere in the flat — this is genuinely the third time this month!",
-    "answer_text": "Oh no, I have lost my AirPods again somewhere in the flat — this is genuinely the third time this month!",
+    "prompt": "Oh no, I (to drop) my house keys again — twice this week already!",
+    "answer_text": "Oh no, I have dropped my house keys again — twice this week already!",
     "blanks": [
       {
         "id": "src-u02-009-b1",
-        "base_verb": "lose",
-        "answer": "have lost",
+        "base_verb": "drop",
+        "answer": "have dropped",
         "accepted_answers": [
-          "have lost",
-          "lost"
+          "have dropped"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have lost. Также принимается: lost."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have dropped."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have lost. Также принимается: lost.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have dropped.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -392,29 +391,28 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "src-u02-010",
     "type": "open_brackets",
-    "prompt": "I (to look) for my glasses all evening yesterday and was getting quite frantic about it. I finally (to find) them sitting right on my desk next to the laptop.",
-    "answer_text": "I was looking for my glasses all evening yesterday and was getting quite frantic about it. I finally found them sitting right on my desk next to the laptop.",
+    "prompt": "Yesterday afternoon, Leo (to search) for his watch and finally (to find) it.",
+    "answer_text": "Yesterday afternoon, Leo was searching for his watch and finally found it.",
     "blanks": [
       {
         "id": "src-u02-010-b1",
-        "base_verb": "look",
-        "answer": "was looking",
+        "base_verb": "search",
+        "answer": "was searching",
         "accepted_answers": [
-          "was looking",
-          "looked"
+          "was searching"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Past Continuous показывает процесс в конкретный прошлый момент или фон для другого события. Основной ответ: was looking. Также принимается: looked."
+        "explanation_ru": "Past Continuous показывает процесс, который шёл в указанный прошлый момент или служил фоном для другого события. Форма: was/were + V-ing. Основной ответ: was searching."
       },
       {
         "id": "src-u02-010-b2",
@@ -430,7 +428,7 @@
         "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: found."
       }
     ],
-    "explanation_ru": "1) Past Continuous показывает процесс в конкретный прошлый момент или фон для другого события. Основной ответ: was looking. Также принимается: looked. 2) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: found.",
+    "explanation_ru": "1) Past Continuous показывает процесс, который шёл в указанный прошлый момент или служил фоном для другого события. Форма: was/were + V-ing. Основной ответ: was searching. 2) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: found.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -441,7 +439,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -788,96 +786,48 @@
   {
     "id": "src-u02-018",
     "type": "open_brackets",
-    "prompt": "He is very busy right now. He (to redecorate) his entire room in a fresh minimalist style. He (to work) on it since 12 o'clock. He (to paint) it steadily for an hour. He (to finish) the painting in an hour. He (to complete) the whole project by 2.",
-    "answer_text": "He is very busy right now. He is redecorating his entire room in a fresh minimalist style. He has been working on it since 12 o'clock. He has been painting it steadily for an hour. He will finish the painting in an hour. He will have completed the whole project by 2.",
+    "prompt": "Tom (to repair) his bike right now, and he (to test) the brakes in ten minutes.",
+    "answer_text": "Tom is repairing his bike right now, and he will test the brakes in ten minutes.",
     "blanks": [
       {
         "id": "src-u02-018-b1",
-        "base_verb": "redecorate",
-        "answer": "is redecorating",
+        "base_verb": "repair",
+        "answer": "is repairing",
         "accepted_answers": [
-          "is redecorating",
-          "has been redecorating"
+          "is repairing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is redecorating. Также принимается: has been redecorating."
-      },
-      {
-        "id": "src-u02-018-b2",
-        "base_verb": "work",
-        "answer": "has been working",
-        "accepted_answers": [
-          "has been working",
-          "has worked"
-        ],
-        "tense_or_construction": "present_perfect_continuous",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-continuous"
-        ],
-        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been working. Также принимается: has worked."
-      },
-      {
-        "id": "src-u02-018-b3",
-        "base_verb": "paint",
-        "answer": "has been painting",
-        "accepted_answers": [
-          "has been painting",
-          "has painted"
-        ],
-        "tense_or_construction": "present_perfect_continuous",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-continuous"
-        ],
-        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been painting. Также принимается: has painted."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is repairing."
       },
       {
         "id": "src-u02-018-b4",
-        "base_verb": "finish",
-        "answer": "will finish",
+        "base_verb": "test",
+        "answer": "will test",
         "accepted_answers": [
-          "will finish",
-          "is going to finish"
+          "will test"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will finish. Также принимается: is going to finish."
-      },
-      {
-        "id": "src-u02-018-b5",
-        "base_verb": "complete",
-        "answer": "will have completed",
-        "accepted_answers": [
-          "will have completed",
-          "will complete"
-        ],
-        "tense_or_construction": "future_perfect",
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
-        ],
-        "explanation_ru": "Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have completed. Также принимается: will complete."
+        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will test."
       }
     ],
-    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is redecorating. Также принимается: has been redecorating. 2) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been working. Также принимается: has worked. 3) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been painting. Также принимается: has painted. 4) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will finish. Также принимается: is going to finish. 5) Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have completed. Также принимается: will complete.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is repairing. 2) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will test.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B2",
     "tags": [
-      "future_perfect",
       "future_simple",
-      "present_continuous",
-      "present_perfect_continuous"
+      "present_continuous"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-continuous",
       "content/tenses/04-future.md#future-simple-will-v1",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -1071,25 +1021,24 @@
   {
     "id": "src-u02-024",
     "type": "open_brackets",
-    "prompt": "Scientists (to develop) many genuinely groundbreaking new technologies this century, particularly in the fields of artificial intelligence, biotech and renewable energy.",
-    "answer_text": "Scientists have developed many genuinely groundbreaking new technologies this century, particularly in the fields of artificial intelligence, biotech and renewable energy.",
+    "prompt": "Over the past decade, local engineers (to design) several remarkable solar-powered ferries for coastal towns across the region.",
+    "answer_text": "Over the past decade, local engineers have designed several remarkable solar-powered ferries for coastal towns across the region.",
     "blanks": [
       {
         "id": "src-u02-024-b1",
-        "base_verb": "develop",
-        "answer": "have developed",
+        "base_verb": "design",
+        "answer": "have designed",
         "accepted_answers": [
-          "have developed",
-          "developed"
+          "have designed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have developed. Также принимается: developed."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have designed."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have developed. Также принимается: developed.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have designed.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -1098,7 +1047,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -1139,25 +1088,24 @@
   {
     "id": "src-u02-026",
     "type": "open_brackets",
-    "prompt": "Jed (to travel) to Spain last May for a well-deserved short break and came back looking completely recharged.",
-    "answer_text": "Jed travelled to Spain last May for a well-deserved short break and came back looking completely recharged.",
+    "prompt": "Last autumn, Liam (to cycle) across southern France for three weeks and returned home feeling completely refreshed.",
+    "answer_text": "Last autumn, Liam cycled across southern France for three weeks and returned home feeling completely refreshed.",
     "blanks": [
       {
         "id": "src-u02-026-b1",
-        "base_verb": "travel",
-        "answer": "travelled",
+        "base_verb": "cycle",
+        "answer": "cycled",
         "accepted_answers": [
-          "travelled",
-          "traveled"
+          "cycled"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: travelled. Также принимается: traveled."
+        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: cycled."
       }
     ],
-    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: travelled. Также принимается: traveled.",
+    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: cycled.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -1166,31 +1114,31 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
   {
     "id": "src-u02-027",
     "type": "open_brackets",
-    "prompt": "Jed and Fred (to visit) many countries last year while working remotely as digital nomads — they made the whole lifestyle look effortless.",
-    "answer_text": "Jed and Fred visited many countries last year while working remotely as digital nomads — they made the whole lifestyle look effortless.",
+    "prompt": "Last summer, Clara and Owen (to explore) several coastal villages in Greece while working online and taking afternoon boat trips.",
+    "answer_text": "Last summer, Clara and Owen explored several coastal villages in Greece while working online and taking afternoon boat trips.",
     "blanks": [
       {
         "id": "src-u02-027-b1",
-        "base_verb": "visit",
-        "answer": "visited",
+        "base_verb": "explore",
+        "answer": "explored",
         "accepted_answers": [
-          "visited"
+          "explored"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: visited."
+        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: explored."
       }
     ],
-    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: visited.",
+    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: explored.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -1199,7 +1147,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -2238,25 +2186,24 @@
   {
     "id": "src-u02-053",
     "type": "open_brackets",
-    "prompt": "I (to make) a lot of important work-related phone calls lately — it has been an incredibly busy and intense period.",
-    "answer_text": "I have made a lot of important work-related phone calls lately — it has been an incredibly busy and intense period.",
+    "prompt": "Recently, our class (to collect) over two hundred books for the village library.",
+    "answer_text": "Recently, our class has collected over two hundred books for the village library.",
     "blanks": [
       {
         "id": "src-u02-053-b1",
-        "base_verb": "make",
-        "answer": "have made",
+        "base_verb": "collect",
+        "answer": "has collected",
         "accepted_answers": [
-          "have made",
-          "have been making"
+          "has collected"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have made. Также принимается: have been making."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has collected."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have made. Также принимается: have been making.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has collected.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -2265,7 +2212,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2373,25 +2320,24 @@
   {
     "id": "src-u02-057",
     "type": "open_brackets",
-    "prompt": "He (to send) you a message very soon with all the details and the meeting link you need — just be patient.",
-    "answer_text": "He will send you a message very soon with all the details and the meeting link you need — just be patient.",
+    "prompt": "Don't worry, Alex (to text) you the address in a few minutes.",
+    "answer_text": "Don't worry, Alex will text you the address in a few minutes.",
     "blanks": [
       {
         "id": "src-u02-057-b1",
-        "base_verb": "send",
-        "answer": "will send",
+        "base_verb": "text",
+        "answer": "will text",
         "accepted_answers": [
-          "will send",
-          "is going to send"
+          "will text"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will send. Также принимается: is going to send."
+        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will text."
       }
     ],
-    "explanation_ru": "1) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will send. Также принимается: is going to send.",
+    "explanation_ru": "1) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will text.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -2400,7 +2346,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2628,24 +2574,24 @@
   {
     "id": "src-u02-064",
     "type": "open_brackets",
-    "prompt": "I (to get) a really excellent mark for my presentation yesterday — it was actually the best result in the whole group!",
-    "answer_text": "I got a really excellent mark for my presentation yesterday — it was actually the best result in the whole group!",
+    "prompt": "Yesterday evening, Ann (to receive) a lovely letter from her cousin in London.",
+    "answer_text": "Yesterday evening, Ann received a lovely letter from her cousin in London.",
     "blanks": [
       {
         "id": "src-u02-064-b1",
-        "base_verb": "get",
-        "answer": "got",
+        "base_verb": "receive",
+        "answer": "received",
         "accepted_answers": [
-          "got"
+          "received"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: got."
+        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: received."
       }
     ],
-    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: got.",
+    "explanation_ru": "1) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: received.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -2654,15 +2600,15 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "src-u02-065",
     "type": "open_brackets",
-    "prompt": "I (just / to buy) some fresh apples, avocados and a bag of granola at the little shop around the corner.",
-    "answer_text": "I have just bought some fresh apples, avocados and a bag of granola at the little shop around the corner.",
+    "prompt": "Look at the kitchen table! I (just / to buy) fresh peaches, crusty bread and honey from the corner shop.",
+    "answer_text": "Look at the kitchen table! I have just bought fresh peaches, crusty bread and honey from the corner shop.",
     "blanks": [
       {
         "id": "src-u02-065-b1",
@@ -2690,7 +2636,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -2863,25 +2809,24 @@
   {
     "id": "src-u02-071",
     "type": "open_brackets",
-    "prompt": "Tomorrow she (to work) from 9 to 5 and is planning to join us for dinner at the new restaurant in the evening.",
-    "answer_text": "Tomorrow she will work from 9 to 5 and is planning to join us for dinner at the new restaurant in the evening.",
+    "prompt": "Tomorrow evening, our family (to celebrate) Grandad's birthday at a quiet cafe.",
+    "answer_text": "Tomorrow evening, our family will celebrate Grandad's birthday at a quiet cafe.",
     "blanks": [
       {
         "id": "src-u02-071-b1",
-        "base_verb": "work",
-        "answer": "will work",
+        "base_verb": "celebrate",
+        "answer": "will celebrate",
         "accepted_answers": [
-          "will work",
-          "is going to work"
+          "will celebrate"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will work. Также принимается: is going to work."
+        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will celebrate."
       }
     ],
-    "explanation_ru": "1) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will work. Также принимается: is going to work.",
+    "explanation_ru": "1) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will celebrate.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -2890,7 +2835,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3336,25 +3281,24 @@
   {
     "id": "src-u02-083",
     "type": "open_brackets",
-    "prompt": "Her boyfriend (to give) her a gorgeous bouquet of flowers as a lovely surprise. She wants to put them in the big vase on the windowsill.",
-    "answer_text": "Her boyfriend has given her a gorgeous bouquet of flowers as a lovely surprise. She wants to put them in the big vase on the windowsill.",
+    "prompt": "Look at this! My cousin (to send) us a lovely photo album from her trip to Rome.",
+    "answer_text": "Look at this! My cousin has sent us a lovely photo album from her trip to Rome.",
     "blanks": [
       {
         "id": "src-u02-083-b1",
-        "base_verb": "give",
-        "answer": "has given",
+        "base_verb": "send",
+        "answer": "has sent",
         "accepted_answers": [
-          "has given",
-          "gave"
+          "has sent"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Также принимается gave: факт завершённого события можно сообщить в Past Simple. Такой выбор особенно распространён в AmE; Present Perfect в образце выделяет нынешний результат. Это не разрешает Past Simple для продолжающихся состояний с since/for. Основной ответ: has given. Также принимается: gave."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has sent."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Также принимается gave: факт завершённого события можно сообщить в Past Simple. Такой выбор особенно распространён в AmE; Present Perfect в образце выделяет нынешний результат. Это не разрешает Past Simple для продолжающихся состояний с since/for. Основной ответ: has given. Также принимается: gave.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has sent.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -3363,7 +3307,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3670,25 +3614,24 @@
   {
     "id": "src-u02-091",
     "type": "open_brackets",
-    "prompt": "I (to fix) your microwave — it took a while to figure out the problem, but it is working perfectly again now. You can use it.",
-    "answer_text": "I have fixed your microwave — it took a while to figure out the problem, but it is working perfectly again now. You can use it.",
+    "prompt": "Look, Tom (to fix) your bike, so you can ride it home now.",
+    "answer_text": "Look, Tom has fixed your bike, so you can ride it home now.",
     "blanks": [
       {
         "id": "src-u02-091-b1",
         "base_verb": "fix",
-        "answer": "have fixed",
+        "answer": "has fixed",
         "accepted_answers": [
-          "have fixed",
-          "fixed"
+          "has fixed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have fixed. Также принимается: fixed."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has fixed."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have fixed. Также принимается: fixed.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: has fixed.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -3697,7 +3640,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3854,38 +3797,37 @@
   {
     "id": "src-u02-096",
     "type": "open_brackets",
-    "prompt": "The girls (to get) ready for the party in their room — there is music playing and lots of excitement in the air. It (to start) in less than an hour.",
-    "answer_text": "The girls are getting ready for the party in their room — there is music playing and lots of excitement in the air. It starts in less than an hour.",
+    "prompt": "Our guests (to put) on their coats now because the show (to begin) soon.",
+    "answer_text": "Our guests are putting on their coats now because the show begins soon.",
     "blanks": [
       {
         "id": "src-u02-096-b1",
-        "base_verb": "get",
-        "answer": "are getting",
+        "base_verb": "put",
+        "answer": "are putting",
         "accepted_answers": [
-          "are getting"
+          "are putting"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are getting."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are putting."
       },
       {
         "id": "src-u02-096-b2",
-        "base_verb": "start",
-        "answer": "starts",
+        "base_verb": "begin",
+        "answer": "begins",
         "accepted_answers": [
-          "starts",
-          "is starting"
+          "begins"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: starts. Также принимается: is starting."
+        "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: begins."
       }
     ],
-    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are getting. 2) Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: starts. Также принимается: is starting.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are putting. 2) Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: begins.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -3896,7 +3838,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -4037,24 +3979,24 @@
   {
     "id": "src-u02-100",
     "type": "open_brackets",
-    "prompt": "Look! The cat (to play) with your cap again — it has knocked it right off the shelf and is batting it cheerfully across the floor.",
-    "answer_text": "Look! The cat is playing with your cap again — it has knocked it right off the shelf and is batting it cheerfully across the floor.",
+    "prompt": "Look over there! Our cat (to chase) a yellow ball across the floor.",
+    "answer_text": "Look over there! Our cat is chasing a yellow ball across the floor.",
     "blanks": [
       {
         "id": "src-u02-100-b1",
-        "base_verb": "play",
-        "answer": "is playing",
+        "base_verb": "chase",
+        "answer": "is chasing",
         "accepted_answers": [
-          "is playing"
+          "is chasing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is playing."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is chasing."
       }
     ],
-    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is playing.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is chasing.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "A2",
     "tags": [
@@ -4063,7 +4005,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.1",
     "response_contract": "bounded-v1",
     "level": "basic"
   }
