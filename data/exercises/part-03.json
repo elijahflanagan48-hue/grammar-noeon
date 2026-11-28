@@ -197,7 +197,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -413,7 +413,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -839,7 +839,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -1003,7 +1003,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -1926,7 +1926,7 @@
     "id": "src-u03-051",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "explanation_ru": "Правильный вариант: I will be reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.. Future Continuous показывает действие в процессе в конкретный будущий момент. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "explanation_ru": "Правильный вариант: I will be reading my notes all evening tomorrow.. Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
     "cefr_estimate": "B1+",
     "tags": [
       "future_continuous"
@@ -1934,17 +1934,17 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "options": [
-      "I will be reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.",
-      "I was reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.",
-      "I have been reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.",
-      "I had been reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday."
+      "I will reading my notes all evening tomorrow.",
+      "I will been reading my notes all evening tomorrow.",
+      "I will be reading my notes all evening tomorrow.",
+      "I will be read my notes all evening tomorrow."
     ],
-    "correct_option_index": 0,
-    "answer": "I will be reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.",
-    "summary": "I will be reviewing my vocabulary flashcards all evening long tomorrow to prepare for the quiz on Friday.",
+    "correct_option_index": 2,
+    "answer": "I will be reading my notes all evening tomorrow.",
+    "summary": "I will be reading my notes all evening tomorrow.",
     "level": "basic"
   },
   {
@@ -2164,7 +2164,7 @@
       "content/tenses/02-present.md#present-perfect-simple",
       "content/tenses/02-present.md#present-perfect-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2380,7 +2380,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2462,72 +2462,55 @@
       "content/tenses/02-present.md#present-perfect-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "src-u03-066",
     "type": "open_brackets",
-    "prompt": "She (to write) a very carefully worded message to her manager already for an hour, trying to choose exactly the right tone. She (to finish) it by ten. Then she (to send) it and finally be able to relax.",
-    "answer_text": "She has been writing a very carefully worded message to her manager already for an hour, trying to choose exactly the right tone. She will have finished it by ten. Then she will send it and finally be able to relax.",
+    "prompt": "Ann (to cook) soup for an hour now. She (to finish) it by two.",
+    "answer_text": "Ann has been cooking soup for an hour now. She will have finished it by two.",
     "blanks": [
       {
         "id": "src-u03-066-b1",
-        "base_verb": "write",
-        "answer": "has been writing",
+        "base_verb": "cook",
+        "answer": "has been cooking",
         "accepted_answers": [
-          "has been writing"
+          "has been cooking"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been writing."
+        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been cooking."
       },
       {
         "id": "src-u03-066-b2",
         "base_verb": "finish",
         "answer": "will have finished",
         "accepted_answers": [
-          "will have finished",
-          "will finish"
+          "will have finished"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have finished. Также принимается: will finish."
-      },
-      {
-        "id": "src-u03-066-b3",
-        "base_verb": "send",
-        "answer": "will send",
-        "accepted_answers": [
-          "will send",
-          "is going to send"
-        ],
-        "tense_or_construction": "future_simple",
-        "rule_refs": [
-          "content/tenses/04-future.md#future-simple-will-v1"
-        ],
-        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will send. Также принимается: is going to send."
+        "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Основной ответ: will have finished."
       }
     ],
-    "explanation_ru": "1) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been writing. 2) Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have finished. Также принимается: will finish. 3) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will send. Также принимается: is going to send.",
+    "explanation_ru": "1) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been cooking. 2) Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Основной ответ: will have finished.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect",
-      "future_simple",
       "present_perfect_continuous"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-perfect-continuous",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
-      "content/tenses/04-future.md#future-simple-will-v1"
+      "content/tenses/02-present.md#present-perfect-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2662,7 +2645,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "options": [
       "At eight tomorrow evening, Tom and Sam will be painting the fence together.",
@@ -2746,38 +2729,37 @@
   {
     "id": "src-u03-073",
     "type": "open_brackets",
-    "prompt": "It's my new hoodie — do you like it? I (to design) it myself using a graphic design tool online. I (to make) it last week.",
-    "answer_text": "It's my new hoodie — do you like it? I have designed it myself using a graphic design tool online. I made it last week.",
+    "prompt": "Look at my new cake! I (to make) it myself. I (to start) at nine this morning.",
+    "answer_text": "Look at my new cake! I have made it myself. I started at nine this morning.",
     "blanks": [
       {
         "id": "src-u03-073-b1",
-        "base_verb": "design",
-        "answer": "have designed",
+        "base_verb": "make",
+        "answer": "have made",
         "accepted_answers": [
-          "have designed",
-          "designed"
+          "have made"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Также принимается designed: факт завершённого события можно сообщить в Past Simple. Такой выбор особенно распространён в AmE; Present Perfect в образце выделяет нынешний результат. Это не разрешает Past Simple для продолжающихся состояний с since/for. Основной ответ: have designed. Также принимается: designed."
+        "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have made."
       },
       {
         "id": "src-u03-073-b2",
-        "base_verb": "make",
-        "answer": "made",
+        "base_verb": "start",
+        "answer": "started",
         "accepted_answers": [
-          "made"
+          "started"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: made."
+        "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: started."
       }
     ],
-    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Также принимается designed: факт завершённого события можно сообщить в Past Simple. Такой выбор особенно распространён в AmE; Present Perfect в образце выделяет нынешний результат. Это не разрешает Past Simple для продолжающихся состояний с since/for. Основной ответ: have designed. Также принимается: designed. 2) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: made.",
+    "explanation_ru": "1) Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Основной ответ: have made. 2) Past Simple помещает завершённое событие в законченный период прошлого. Основной ответ: started.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B1",
     "tags": [
@@ -2788,7 +2770,7 @@
       "content/tenses/02-present.md#present-perfect-simple",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2868,7 +2850,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2987,7 +2969,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3035,7 +3017,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3182,7 +3164,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3215,7 +3197,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },

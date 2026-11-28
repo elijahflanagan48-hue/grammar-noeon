@@ -553,7 +553,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -889,7 +889,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1000,7 +1000,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2344,7 +2344,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2998,30 +2998,14 @@
   {
     "id": "ext-20261030-past-simple-cl-004",
     "type": "context_cloze",
-    "title": "A rainy weekend. Раскройте скобки в тексте.",
-    "prompt": "It {{1:rain}} all last weekend. Mum {{2:bake}} biscuits when the power went off. We {{3:eat}} only two before the lights went out; the rest were still on the tray. I {{4:prefer}} them warm, so I was disappointed.",
+    "title": "Baking in the Dark. Раскройте скобки в тексте.",
+    "prompt": "Mum {{1:bake}} cakes when the lights went out. By then, we {{2:eat}} only one cake.",
     "answer": [
-      "rained",
-      "stayed",
-      "watched",
-      "baked"
+      "was baking",
+      "had eaten"
     ],
-    "answer_text": "It rained all last weekend. Mum was baking biscuits when the power went off. We had eaten only two before the lights went out; the rest were still on the tray. I prefer them warm, so I was disappointed.",
+    "answer_text": "Mum was baking cakes when the lights went out. By then, we had eaten only one cake.",
     "blanks": [
-      {
-        "id": "ext-20261030-past-simple-cl-004-b1",
-        "base_verb": "rain",
-        "answer": "rained",
-        "accepted_answers": [
-          "rained",
-          "was raining"
-        ],
-        "tense_or_construction": "past_simple",
-        "rule_refs": [
-          "content/tenses/03-past.md#past-simple"
-        ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: rained. Также принимается: was raining."
-      },
       {
         "id": "ext-20261030-past-simple-cl-004-b2",
         "base_verb": "bake",
@@ -3047,28 +3031,13 @@
           "content/tenses/03-past.md#past-perfect-simple"
         ],
         "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had eaten."
-      },
-      {
-        "id": "ext-20261030-past-simple-cl-004-b4",
-        "base_verb": "prefer",
-        "answer": "prefer",
-        "accepted_answers": [
-          "prefer"
-        ],
-        "tense_or_construction": "present_simple",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: prefer."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: rained. Также принимается: was raining. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was baking. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had eaten. 4) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: prefer.",
+    "explanation_ru": "1) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was baking. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had eaten.",
     "cefr_estimate": "A2",
     "tags": [
-      "past_simple",
       "past_continuous",
-      "past_perfect",
-      "present_simple"
+      "past_perfect"
     ],
     "practice_tenses": [
       "past_simple",
@@ -3077,12 +3046,10 @@
       "present_simple"
     ],
     "rule_refs": [
-      "content/tenses/03-past.md#past-simple",
       "content/tenses/03-past.md#past-continuous",
-      "content/tenses/03-past.md#past-perfect-simple",
-      "content/tenses/02-present.md#present-simple"
+      "content/tenses/03-past.md#past-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3809,61 +3776,46 @@
   {
     "id": "ext-20261030-past-simple-cl-014",
     "type": "context_cloze",
-    "title": "The expedition. Раскройте скобки в тексте.",
-    "prompt": "In 1911 Amundsen's team {{1:reach}} the South Pole. Modern polar researchers {{2:use}} motor vehicles as well as skis. This month a Norwegian team {{3:retrace}} part of his route; the expedition is still underway.",
+    "title": "Crossing the Snow. Раскройте скобки в тексте.",
+    "prompt": "Long ago, people {{1:walk}} across this cold land. Now many people {{2:drive}} across it every winter.",
     "answer": [
-      "reached",
-      "relied",
-      "returned"
+      "walked",
+      "drive"
     ],
-    "answer_text": "In 1911 Amundsen's team reached the South Pole. Modern polar researchers use motor vehicles as well as skis. This month a Norwegian team is retracing part of his route; the expedition is still underway.",
+    "answer_text": "Long ago, people walked across this cold land. Now many people drive across it every winter.",
     "blanks": [
       {
         "id": "ext-20261030-past-simple-cl-014-b1",
-        "base_verb": "reach",
-        "answer": "reached",
+        "base_verb": "walk",
+        "answer": "walked",
         "accepted_answers": [
-          "reached"
+          "walked"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: reached."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: walked."
       },
       {
         "id": "ext-20261030-past-simple-cl-014-b2",
-        "base_verb": "use",
-        "answer": "use",
+        "base_verb": "drive",
+        "answer": "drive",
         "accepted_answers": [
-          "use"
+          "drive"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: use."
-      },
-      {
-        "id": "ext-20261030-past-simple-cl-014-b3",
-        "base_verb": "retrace",
-        "answer": "is retracing",
-        "accepted_answers": [
-          "is retracing"
-        ],
-        "tense_or_construction": "present_continuous",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is retracing."
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: drive."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: reached. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: use. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is retracing.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: walked. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: drive.",
     "cefr_estimate": "C1",
     "tags": [
       "past_simple",
-      "present_simple",
-      "present_continuous"
+      "present_simple"
     ],
     "practice_tenses": [
       "past_simple",
@@ -3872,10 +3824,9 @@
     ],
     "rule_refs": [
       "content/tenses/03-past.md#past-simple",
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/02-present.md#present-continuous"
+      "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4105,57 +4056,56 @@
   {
     "id": "ext-20261030-past-simple-cl-018",
     "type": "context_cloze",
-    "title": "The discovery. Раскройте скобки в тексте.",
-    "prompt": "During last month's excavation the team {{1:clear}} the sand. While they {{2:examine}} the chamber, their photographer took pictures. Conservators {{3:already catalogue}} every object, so the inventory is ready now.",
+    "title": "Digging in the Garden. Раскройте скобки в тексте.",
+    "prompt": "Last month the team {{1:dig}} in the garden of an old castle. While they {{2:work}} in one room, a photographer took pictures. They {{3:already list}} every object, so the list is ready now.",
     "answer": [
-      "cleared",
-      "lifted",
-      "gazed"
+      "dug",
+      "were working",
+      "have already listed"
     ],
-    "answer_text": "During last month's excavation the team cleared the sand. While they were examining the chamber, their photographer took pictures. Conservators have already catalogued every object, so the inventory is ready now.",
+    "answer_text": "Last month the team dug in the garden of an old castle. While they were working in one room, a photographer took pictures. They have already listed every object, so the list is ready now.",
     "blanks": [
       {
         "id": "ext-20261030-past-simple-cl-018-b1",
-        "base_verb": "clear",
-        "answer": "cleared",
+        "base_verb": "dig",
+        "answer": "dug",
         "accepted_answers": [
-          "cleared"
+          "dug"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: cleared."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: dug."
       },
       {
         "id": "ext-20261030-past-simple-cl-018-b2",
-        "base_verb": "examine",
-        "answer": "were examining",
+        "base_verb": "work",
+        "answer": "were working",
         "accepted_answers": [
-          "were examining"
+          "were working"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were examining."
+        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were working."
       },
       {
         "id": "ext-20261030-past-simple-cl-018-b3",
-        "base_verb": "already catalogue",
-        "answer": "have already catalogued",
+        "base_verb": "already list",
+        "answer": "have already listed",
         "accepted_answers": [
-          "have already catalogued",
-          "have already cataloged"
+          "have already listed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already catalogued. Также принимается: have already cataloged."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already listed."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: cleared. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were examining. 3) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already catalogued. Также принимается: have already cataloged.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: dug. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were working. 3) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already listed.",
     "cefr_estimate": "C2",
     "tags": [
       "past_simple",
@@ -4172,7 +4122,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

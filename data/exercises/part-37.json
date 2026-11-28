@@ -176,7 +176,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -695,7 +695,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1031,7 +1031,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1068,7 +1068,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1142,7 +1142,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1479,7 +1479,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3234,7 +3234,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3263,7 +3263,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3572,7 +3572,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4077,7 +4077,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4381,41 +4381,26 @@
   {
     "id": "ext-20261030-present-continuous-cl-016",
     "type": "context_cloze",
-    "title": "The project. Раскройте скобки в тексте.",
-    "prompt": "The app is almost ready. Right now we {{1:test}} it. Our designers {{2:already improve}} all the menus, so that work is finished. Yesterday the developers {{3:fix}} the login bug.",
+    "title": "The New Game. Раскройте скобки в тексте.",
+    "prompt": "Our new game is nearly ready. Right now we {{1:play}} it to check it. Yesterday Ben {{2:fix}} the last problem.",
     "answer": [
-      "are currently testing",
-      "are improving",
-      "are fixing"
+      "are playing",
+      "fixed"
     ],
-    "answer_text": "The app is almost ready. Right now we are currently testing it. Our designers have already improved all the menus, so that work is finished. Yesterday the developers fixed the login bug.",
+    "answer_text": "Our new game is nearly ready. Right now we are playing it to check it. Yesterday Ben fixed the last problem.",
     "blanks": [
       {
         "id": "ext-20261030-present-continuous-cl-016-b1",
-        "base_verb": "test",
-        "answer": "are currently testing",
+        "base_verb": "play",
+        "answer": "are playing",
         "accepted_answers": [
-          "are currently testing",
-          "are testing"
+          "are playing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are currently testing. Также принимается: are testing."
-      },
-      {
-        "id": "ext-20261030-present-continuous-cl-016-b2",
-        "base_verb": "already improve",
-        "answer": "have already improved",
-        "accepted_answers": [
-          "have already improved"
-        ],
-        "tense_or_construction": "present_perfect",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already improved."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are playing."
       },
       {
         "id": "ext-20261030-present-continuous-cl-016-b3",
@@ -4431,12 +4416,11 @@
         "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: fixed."
       }
     ],
-    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are currently testing. Также принимается: are testing. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already improved. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: fixed.",
+    "explanation_ru": "1) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are playing. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: fixed.",
     "cefr_estimate": "C1",
     "tags": [
-      "present_continuous",
-      "present_perfect",
-      "past_simple"
+      "past_simple",
+      "present_continuous"
     ],
     "practice_tenses": [
       "present_continuous",
@@ -4444,11 +4428,10 @@
       "past_simple"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/03-past.md#past-simple"
+      "content/tenses/03-past.md#past-simple",
+      "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

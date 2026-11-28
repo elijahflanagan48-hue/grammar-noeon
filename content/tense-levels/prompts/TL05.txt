@@ -2,25 +2,25 @@ BATCH TL05: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this
 BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).
 
 TASKS (id | tenses in gap order | hard words to replace | OLD):
-src-u04-069 | past_simple | liz, retake | Liz (to fail) her driving test and was very disappointed. She'll have to retake it next month.  => 1) failed
-ext-20261030-present-continuous-ob-026 | present_continuous | overflowing, tap | I think the bath (to overflow)! Turn the tap off!  => 1) is overflowing
+src-u04-069 | past_simple | liz, retake | Last month, Amy (to lose) her keys and could not enter her flat.  => 1) lost
+ext-20261030-present-continuous-ob-026 | present_continuous | overflowing, tap | Hurry up! The milk (to boil) over on the kitchen cooker right now.  => 1) is boiling
 src-u03-073 | present_perfect, past_simple | hoodie, graphic | It's my new hoodie — do you like it? I (to design) it myself using a graphic design tool online. I (to make) it last week.  => 1) have designed ; 2) made
-bal-20261030-present-perfect-continuous-145 | present_perfect_continuous | knuckles, bruised | His knuckles are bruised. (he / to fight) again?  => 1) Has he been fighting
-bal-20261030-present-simple-099 | present_simple | lorries | The bridge (not to carry) heavy lorries any more.  => 1) does not carry
+bal-20261030-present-perfect-continuous-145 | present_perfect_continuous | knuckles, bruised | Your knees are dirty. "(you / to dig) in the vegetable garden?"  => 1) Have you been digging
+bal-20261030-present-simple-099 | present_simple | lorries | This old wooden bridge (not to carry) cars or buses any more.  => 1) does not carry
 src-u04-010 | future_continuous, future_perfect | o'clock | Tomorrow at this time I (to take) my driving theory test. I (to pass) it by 12 o'clock, I hope.  => 1) will be taking ; 2) will have passed
-src-u05-019 | past_simple | margaret, unwell | Margaret didn't go into the office yesterday. She (to feel) unwell and decided to work from home instead.  => 1) felt
-ext-20261030-present-continuous-ob-035 | present_continuous | paramedics | The paramedics (to treat) two people at the scene right now.  => 1) are treating
-src-u03-075 | present_perfect | vanessa, recharge, yoga, scenery | Vanessa is away on holiday this week. She (to go) to Bali to recharge, do yoga and enjoy the scenery.  => 1) has gone
-bal-20261030-present-perfect-continuous-147 | present_perfect_continuous | hoarse, lecturing | You sound hoarse. (you / to lecture) all day?  => 1) Have you been lecturing
-bal-20261030-present-simple-101 | present_simple | appendices | This contract (to consist) of twelve pages and two appendices.  => 1) consists
-src-u05-033 | past_simple | brunch | I am not hungry at all, thank you. I (to have) a huge brunch just an hour ago.  => 1) had
-src-u01-006 | present_continuous, future_simple | vaping | — Where is Tom? — He (to vape) outside in the car park. He (to come) back inside in ten minutes.  => 1) is vaping ; 2) will come
-src-u04-008 | present_perfect | charger, hallway | I (to find) a phone charger in the hallway. I wonder whose it is.  => 1) have found
-bal-20261030-present-perfect-continuous-148 | present_perfect_continuous | shortage, worsening | The housing shortage (to worsen) for years now; finding a home is still getting harder.  => 1) has been worsening
-bal-20261030-present-simple-107 | present_simple | timetable | Under the new timetable, the express (no longer / to call) at Reading.  => 1) no longer calls
-src-u05-054 | past_simple, past_simple | exceptionally, swam, outdoor | Last summer the weather (to be) exceptionally hot and sunny. We (to swim) in the outdoor pool almost every single afternoon.  => 1) was ; 2) swam
-src-u02-096 | present_continuous, present_simple | excitement | The girls (to get) ready for the party in their room — there is music playing and lots of excitement in the air. It (to start) in less than an hour.  => 1) are getting ; 2) starts
-src-u04-094 | present_perfect, present_simple | o'clock, grab | Look! It's 11 o'clock already. We (to miss) the train. The next one (to leave) two hours from now — let's grab a coffee.  => 1) have missed ; 2) leaves
-bal-20261030-present-perfect-continuous-172 | present_perfect_continuous | snowman | You're covered in snow! (you / to build) a snowman?  => 1) Have you been building
-ext-20261030-present-simple-ob-005 | present_simple | grandad, smartphone | Grandad (not to use) a smartphone; he still writes letters.  => 1) does not use
-src-u06-011 | past_simple | radiant | Steve (to meet) Miranda at the co-working space for the first time. She looked absolutely radiant that day.  => 1) met
+src-u05-019 | past_simple | margaret, unwell | Sam missed school yesterday because he (to catch) a bad cold.  => 1) caught
+ext-20261030-present-continuous-ob-035 | present_continuous | paramedics | Look outside! Two doctors (to help) an old man near the gate.  => 1) are helping
+src-u03-075 | present_perfect | vanessa, recharge, yoga, scenery | Nina is not at home this week. She (to travel) to Spain.  => 1) has travelled
+bal-20261030-present-perfect-continuous-147 | present_perfect_continuous | hoarse, lecturing | Your voice sounds weak. "(you / to shout) at the football match?"  => 1) Have you been shouting
+bal-20261030-present-simple-101 | present_simple | appendices | Every English book in this box (to contain) twenty short stories.  => 1) contains
+src-u05-033 | past_simple | brunch | No soup for me, thanks. I (to drink) tea an hour ago.  => 1) drank
+src-u01-006 | present_continuous, future_simple | vaping | Max (to water) the flowers outside now, and he (to return) soon.  => 1) is watering ; 2) will return
+src-u04-008 | present_perfect | charger, hallway | Look, someone (to drop) a silver ring on the floor near the door.  => 1) has dropped
+bal-20261030-present-perfect-continuous-148 | present_perfect_continuous | shortage, worsening | The weather (to grow) colder every week since the start of October.  => 1) has been growing
+bal-20261030-present-simple-107 | present_simple | timetable | This winter, the evening bus (no longer / to stop) at the lake.  => 1) no longer stops
+src-u05-054 | past_simple, past_simple | exceptionally, swam, outdoor | Last July, the days (to stay) warm, so we (to camp) outside.  => 1) stayed ; 2) camped
+src-u02-096 | present_continuous, present_simple | excitement | Our guests (to put) on their coats now because the show (to begin) soon.  => 1) are putting ; 2) begins
+src-u04-094 | present_perfect, present_simple | o'clock, grab | Oh no, we (to miss) the bus, and the next one (to leave) later.  => 1) have missed ; 2) leaves
+bal-20261030-present-perfect-continuous-172 | present_perfect_continuous | snowman | Your shirt is wet! "(you / to wash) the dog in the yard?"  => 1) Have you been washing
+ext-20261030-present-simple-ob-005 | present_simple | grandad, smartphone | My grandfather (not to own) a computer; he still reads paper newspapers.  => 1) does not own
+src-u06-011 | past_simple | radiant | Ben (to join) our local chess club last year and made new friends.  => 1) joined

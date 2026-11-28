@@ -391,7 +391,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -439,7 +439,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -525,80 +525,48 @@
   {
     "id": "src-u02-012",
     "type": "open_brackets",
-    "prompt": "The students (to take) short vocabulary tests every Saturday morning without fail. Right now they (to do) an online test on the class platform. They (to finish) it in about ten minutes. The teacher (to check) all the results carefully by Monday.",
-    "answer_text": "The students take short vocabulary tests every Saturday morning without fail. Right now they are doing an online test on the class platform. They will finish it in about ten minutes. The teacher will have checked all the results carefully by Monday.",
+    "prompt": "Every Friday we (to clean) our room. Right now Mia (to wash) the windows.",
+    "answer_text": "Every Friday we clean our room. Right now Mia is washing the windows.",
     "blanks": [
       {
         "id": "src-u02-012-b1",
-        "base_verb": "take",
-        "answer": "take",
+        "base_verb": "clean",
+        "answer": "clean",
         "accepted_answers": [
-          "take"
+          "clean"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: take."
+        "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: clean."
       },
       {
         "id": "src-u02-012-b2",
-        "base_verb": "do",
-        "answer": "are doing",
+        "base_verb": "wash",
+        "answer": "is washing",
         "accepted_answers": [
-          "are doing"
+          "is washing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are doing."
-      },
-      {
-        "id": "src-u02-012-b3",
-        "base_verb": "finish",
-        "answer": "will finish",
-        "accepted_answers": [
-          "will finish",
-          "are going to finish"
-        ],
-        "tense_or_construction": "future_simple",
-        "rule_refs": [
-          "content/tenses/04-future.md#future-simple-will-v1"
-        ],
-        "explanation_ru": "Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will finish. Также принимается: are going to finish."
-      },
-      {
-        "id": "src-u02-012-b4",
-        "base_verb": "check",
-        "answer": "will have checked",
-        "accepted_answers": [
-          "will have checked",
-          "will check"
-        ],
-        "tense_or_construction": "future_perfect",
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
-        ],
-        "explanation_ru": "Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have checked. Также принимается: will check."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is washing."
       }
     ],
-    "explanation_ru": "1) Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: take. 2) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: are doing. 3) Future Simple выражает прогноз, обещание, решение или нейтральный факт о будущем. Основной ответ: will finish. Также принимается: are going to finish. 4) Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have checked. Также принимается: will check.",
+    "explanation_ru": "1) Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: clean. 2) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is washing.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B2",
     "tags": [
-      "future_perfect",
-      "future_simple",
       "present_continuous",
       "present_simple"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/02-present.md#present-continuous",
-      "content/tenses/04-future.md#future-simple-will-v1",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -827,7 +795,7 @@
       "content/tenses/04-future.md#future-simple-will-v1",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -1047,7 +1015,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -1114,7 +1082,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -1147,7 +1115,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -2019,83 +1987,51 @@
   {
     "id": "src-u02-050",
     "type": "open_brackets",
-    "prompt": "Bill (to be) at the university library right now. He (to study) hard for his upcoming final exams. He (to work) for three hours already. He (to finish) by 5 and will come straight home afterwards.",
-    "answer_text": "Bill is at the university library right now. He is studying hard for his upcoming final exams. He has been working for three hours already. He will have finished by 5 and will come straight home afterwards.",
+    "prompt": "Tom (to sit) at his desk now. He (to draw) since eight this morning.",
+    "answer_text": "Tom is sitting at his desk now. He has been drawing since eight this morning.",
     "blanks": [
       {
-        "id": "src-u02-050-b1",
-        "base_verb": "be",
-        "answer": "is",
-        "accepted_answers": [
-          "is"
-        ],
-        "tense_or_construction": "present_simple",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: is."
-      },
-      {
         "id": "src-u02-050-b2",
-        "base_verb": "study",
-        "answer": "is studying",
+        "base_verb": "sit",
+        "answer": "is sitting",
         "accepted_answers": [
-          "is studying"
+          "is sitting"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is studying."
+        "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is sitting."
       },
       {
         "id": "src-u02-050-b3",
-        "base_verb": "work",
-        "answer": "has been working",
+        "base_verb": "draw",
+        "answer": "has been drawing",
         "accepted_answers": [
-          "has been working",
-          "has already been working"
+          "has been drawing"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been working. Также принимается: has already been working.",
+        "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been drawing.",
         "supplied_words": [
           "already"
         ]
-      },
-      {
-        "id": "src-u02-050-b4",
-        "base_verb": "finish",
-        "answer": "will have finished",
-        "accepted_answers": [
-          "will have finished",
-          "will finish"
-        ],
-        "tense_or_construction": "future_perfect",
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
-        ],
-        "explanation_ru": "Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have finished. Также принимается: will finish."
       }
     ],
-    "explanation_ru": "1) Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Основной ответ: is. 2) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is studying. 3) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been working. Также принимается: has already been working. 4) Future Perfect показывает результат, который будет достигнут к будущему сроку. Основной ответ: will have finished. Также принимается: will finish.",
+    "explanation_ru": "1) Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Основной ответ: is sitting. 2) Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Основной ответ: has been drawing.",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
     "cefr_estimate": "B2",
     "tags": [
-      "future_perfect",
       "present_continuous",
-      "present_perfect_continuous",
-      "present_simple"
+      "present_perfect_continuous"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-continuous",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/02-present.md#present-perfect-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2212,7 +2148,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2346,7 +2282,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2600,7 +2536,7 @@
     "rule_refs": [
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -2636,7 +2572,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "advanced"
   },
@@ -2835,7 +2771,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3307,7 +3243,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium"
   },
@@ -3640,7 +3576,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -3838,7 +3774,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -4005,7 +3941,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic"
   }

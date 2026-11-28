@@ -180,7 +180,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -329,7 +329,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -403,7 +403,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1183,7 +1183,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1702,7 +1702,7 @@
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3311,7 +3311,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3410,15 +3410,13 @@
   {
     "id": "ext-20261030-present-simple-cl-004",
     "type": "context_cloze",
-    "title": "School timetable. Раскройте скобки в тексте.",
-    "prompt": "Lessons {{1:start}} at 8.45 every day. Today the pupils {{2:rehearse}} a play right now. Yesterday lunch {{3:last}} an hour because the school {{4:invite}} a visiting theatre company before arranging the timetable.",
+    "title": "School Day. Раскройте скобки в тексте.",
+    "prompt": "Lessons {{1:start}} at nine every day. Right now the children {{2:sing}} a song in class.",
     "answer": [
       "start",
-      "begins",
-      "lasts",
-      "finishes"
+      "are singing"
     ],
-    "answer_text": "Lessons start at 8.45 every day. Today the pupils are rehearsing a play right now. Yesterday lunch lasted an hour because the school had invited a visiting theatre company before arranging the timetable.",
+    "answer_text": "Lessons start at nine every day. Right now the children are singing a song in class.",
     "blanks": [
       {
         "id": "ext-20261030-present-simple-cl-004-b1",
@@ -3435,52 +3433,23 @@
       },
       {
         "id": "ext-20261030-present-simple-cl-004-b2",
-        "base_verb": "rehearse",
-        "answer": "are rehearsing",
+        "base_verb": "sing",
+        "answer": "are singing",
         "accepted_answers": [
-          "are rehearsing"
+          "are singing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are rehearsing."
-      },
-      {
-        "id": "ext-20261030-present-simple-cl-004-b3",
-        "base_verb": "last",
-        "answer": "lasted",
-        "accepted_answers": [
-          "lasted"
-        ],
-        "tense_or_construction": "past_simple",
-        "rule_refs": [
-          "content/tenses/03-past.md#past-simple"
-        ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: lasted."
-      },
-      {
-        "id": "ext-20261030-present-simple-cl-004-b4",
-        "base_verb": "invite",
-        "answer": "had invited",
-        "accepted_answers": [
-          "had invited",
-          "invited"
-        ],
-        "tense_or_construction": "past_perfect",
-        "rule_refs": [
-          "content/tenses/03-past.md#past-perfect-simple"
-        ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had invited. Также принимается: invited."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are singing."
       }
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: start. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are rehearsing. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: lasted. 4) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had invited. Также принимается: invited.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: start. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are singing.",
     "cefr_estimate": "A2",
     "tags": [
-      "present_simple",
       "present_continuous",
-      "past_simple",
-      "past_perfect"
+      "present_simple"
     ],
     "practice_tenses": [
       "present_simple",
@@ -3489,12 +3458,10 @@
       "past_perfect"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/02-present.md#present-continuous",
-      "content/tenses/03-past.md#past-simple",
-      "content/tenses/03-past.md#past-perfect-simple"
+      "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3718,7 +3685,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3800,15 +3767,13 @@
   {
     "id": "ext-20261030-present-simple-cl-009",
     "type": "context_cloze",
-    "title": "My best friend. Раскройте скобки в тексте.",
-    "prompt": "Ava {{1:speak}} Spanish and English. Yesterday she {{2:visit}} an airfield. Right now she {{3:write}} about it; she {{4:already take}} twenty photographs for the article, so she has plenty to choose from.",
+    "title": "A Day on the Farm. Раскройте скобки в тексте.",
+    "prompt": "Mia {{1:speak}} Spanish and English. Yesterday she {{2:visit}} a farm.",
     "answer": [
       "speaks",
-      "wants",
-      "knows",
-      "hates"
+      "visited"
     ],
-    "answer_text": "Ava speaks Spanish and English. Yesterday she visited an airfield. Right now she is writing about it; she has already taken twenty photographs for the article, so she has plenty to choose from.",
+    "answer_text": "Mia speaks Spanish and English. Yesterday she visited a farm.",
     "blanks": [
       {
         "id": "ext-20261030-present-simple-cl-009-b1",
@@ -3835,41 +3800,13 @@
           "content/tenses/03-past.md#past-simple"
         ],
         "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: visited."
-      },
-      {
-        "id": "ext-20261030-present-simple-cl-009-b3",
-        "base_verb": "write",
-        "answer": "is writing",
-        "accepted_answers": [
-          "is writing"
-        ],
-        "tense_or_construction": "present_continuous",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is writing."
-      },
-      {
-        "id": "ext-20261030-present-simple-cl-009-b4",
-        "base_verb": "already take",
-        "answer": "has already taken",
-        "accepted_answers": [
-          "has already taken"
-        ],
-        "tense_or_construction": "present_perfect",
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already taken."
       }
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: speaks. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: visited. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is writing. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already taken.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: speaks. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: visited.",
     "cefr_estimate": "B1",
     "tags": [
-      "present_simple",
       "past_simple",
-      "present_continuous",
-      "present_perfect"
+      "present_simple"
     ],
     "practice_tenses": [
       "present_simple",
@@ -3878,12 +3815,10 @@
       "present_perfect"
     ],
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/03-past.md#past-simple",
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-simple"
+      "content/tenses/02-present.md#present-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4107,7 +4042,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-11-28.1",
+    "content_version": "tenses-2026-11-28.2",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
