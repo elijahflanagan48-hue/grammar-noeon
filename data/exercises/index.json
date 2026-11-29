@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-09.1",
   "editorial_language": "British English",
-  "total_items": 17805,
-  "answer_slots": 23729,
+  "total_items": 17984,
+  "answer_slots": 23908,
   "excluded_non_publishable": 62,
   "levels": {
     "A1": 51,
@@ -13,25 +13,25 @@
     "B2": 1701,
     "C1": 784,
     "C2": 311,
-    "unrated": 12426
+    "unrated": 12605
   },
   "types": {
-    "open_brackets": 11147,
-    "multiple_choice": 2895,
-    "context_cloze": 557,
-    "translation_ru_en": 267,
     "active_to_passive": 100,
-    "modal_gap": 700,
-    "modal_fix": 50,
-    "modal_meaning": 50,
-    "direct_to_reported": 837,
-    "error_fix": 854,
-    "sort": 27,
-    "match": 19,
-    "transformation": 240,
-    "word_order": 24,
     "bank": 15,
-    "hunt": 23
+    "context_cloze": 557,
+    "direct_to_reported": 837,
+    "error_fix": 943,
+    "hunt": 23,
+    "match": 19,
+    "modal_fix": 50,
+    "modal_gap": 700,
+    "modal_meaning": 50,
+    "multiple_choice": 2895,
+    "open_brackets": 11147,
+    "sort": 27,
+    "transformation": 300,
+    "translation_ru_en": 297,
+    "word_order": 24
   },
   "parts": [
     {
@@ -1846,179 +1846,6 @@
       }
     },
     {
-      "file": "data/exercises/part-102.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
-      },
-      "levels3": {
-        "advanced": 23,
-        "basic": 32,
-        "medium": 45
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-103.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 30,
-        "open_brackets": 70
-      },
-      "levels3": {
-        "advanced": 25,
-        "basic": 28,
-        "medium": 47
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-104.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 28,
-        "open_brackets": 72
-      },
-      "levels3": {
-        "advanced": 25,
-        "basic": 30,
-        "medium": 45
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-105.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
-      },
-      "levels3": {
-        "advanced": 23,
-        "basic": 33,
-        "medium": 44
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-106.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 21,
-        "open_brackets": 79
-      },
-      "levels3": {
-        "advanced": 22,
-        "basic": 32,
-        "medium": 46
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-107.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 30,
-        "open_brackets": 70
-      },
-      "levels3": {
-        "advanced": 1,
-        "basic": 24,
-        "medium": 75
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-108.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 30,
-        "open_brackets": 70
-      },
-      "levels3": {
-        "advanced": 59,
-        "basic": 19,
-        "medium": 22
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-109.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "context_cloze": 40,
-        "multiple_choice": 20,
-        "open_brackets": 20,
-        "translation_ru_en": 20
-      },
-      "levels3": {
-        "advanced": 20,
-        "basic": 44,
-        "medium": 36
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-110.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
-      },
-      "levels3": {
-        "advanced": 26,
-        "basic": 23,
-        "medium": 51
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-111.json",
-      "count": 100,
-      "section": "infinitive",
-      "types": {
-        "context_cloze": 30,
-        "multiple_choice": 27,
-        "open_brackets": 43
-      },
-      "levels3": {
-        "advanced": 30,
-        "basic": 27,
-        "medium": 43
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
       "file": "data/exercises/part-112.json",
       "section": "passive",
       "count": 100,
@@ -3379,6 +3206,213 @@
       "levels": {
         "unrated": 80
       }
+    },
+    {
+      "file": "data/exercises/part-102.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 27,
+        "open_brackets": 73
+      },
+      "levels3": {
+        "advanced": 23,
+        "basic": 32,
+        "medium": 45
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-103.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 30,
+        "open_brackets": 70
+      },
+      "levels3": {
+        "advanced": 25,
+        "basic": 28,
+        "medium": 47
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-104.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 28,
+        "open_brackets": 72
+      },
+      "levels3": {
+        "advanced": 25,
+        "basic": 30,
+        "medium": 45
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-105.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 27,
+        "open_brackets": 73
+      },
+      "levels3": {
+        "advanced": 23,
+        "basic": 33,
+        "medium": 44
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-106.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 21,
+        "open_brackets": 79
+      },
+      "levels3": {
+        "advanced": 22,
+        "basic": 32,
+        "medium": 46
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-107.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 30,
+        "open_brackets": 70
+      },
+      "levels3": {
+        "advanced": 1,
+        "basic": 24,
+        "medium": 75
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-108.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 30,
+        "open_brackets": 70
+      },
+      "levels3": {
+        "advanced": 59,
+        "basic": 19,
+        "medium": 22
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-109.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "context_cloze": 40,
+        "multiple_choice": 20,
+        "open_brackets": 20,
+        "translation_ru_en": 20
+      },
+      "levels3": {
+        "advanced": 20,
+        "basic": 44,
+        "medium": 36
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-110.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "multiple_choice": 27,
+        "open_brackets": 73
+      },
+      "levels3": {
+        "advanced": 26,
+        "basic": 23,
+        "medium": 51
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-111.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "context_cloze": 30,
+        "multiple_choice": 27,
+        "open_brackets": 43
+      },
+      "levels3": {
+        "advanced": 30,
+        "basic": 27,
+        "medium": 43
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-183.json",
+      "count": 100,
+      "section": "infinitive",
+      "types": {
+        "error_fix": 89,
+        "transformation": 11
+      },
+      "levels3": {
+        "advanced": 32,
+        "basic": 32,
+        "medium": 36
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-184.json",
+      "count": 79,
+      "section": "infinitive",
+      "types": {
+        "transformation": 49,
+        "translation_ru_en": 30
+      },
+      "levels3": {
+        "advanced": 24,
+        "basic": 24,
+        "medium": 31
+      },
+      "levels": {
+        "unrated": 79
+      }
     }
   ],
   "sections": {
@@ -3389,7 +3423,7 @@
     "reported": 2000,
     "nouns": 2000,
     "speaking": 1500,
-    "infinitive": 1000,
+    "infinitive": 1179,
     "conditionals": 1006
   },
   "content_versions": {
@@ -3400,32 +3434,38 @@
     "reported": "reported-2026-11-23.1",
     "nouns": "nouns-2026-11-23.1",
     "speaking": "speaking-2026-11-25.1",
-    "infinitive": "infinitive-2026-11-13.1",
+    "infinitive": "infinitive-2026-11-29.1",
     "conditionals": "conditionals-2026-11-23.3"
   },
   "levels3": {
-    "advanced": 4285,
-    "medium": 7727,
-    "basic": 5793
+    "advanced": 4341,
+    "basic": 5849,
+    "medium": 7794
   },
   "section_types": {
     "comparison": {
-      "open_brackets": 589,
-      "multiple_choice": 207,
-      "error_fix": 131,
-      "transformation": 73
+      "context_cloze": 4,
+      "multiple_choice": 16,
+      "open_brackets": 980
     },
     "tenses": {
-      "context_cloze": 182,
-      "multiple_choice": 289,
-      "open_brackets": 3908
+      "bank": 15,
+      "context_cloze": 296,
+      "error_fix": 249,
+      "hunt": 23,
+      "match": 19,
+      "multiple_choice": 836,
+      "open_brackets": 4725,
+      "sort": 27,
+      "transformation": 171,
+      "word_order": 24
     },
     "passive": {
-      "open_brackets": 731,
-      "translation_ru_en": 50,
-      "active_to_passive": 50,
-      "error_fix": 101,
-      "multiple_choice": 258
+      "active_to_passive": 100,
+      "error_fix": 181,
+      "multiple_choice": 460,
+      "open_brackets": 2039,
+      "translation_ru_en": 100
     },
     "modals": {
       "context_cloze": 40,
@@ -3435,28 +3475,35 @@
       "multiple_choice": 200
     },
     "reported": {
-      "open_brackets": 587,
-      "multiple_choice": 225,
+      "direct_to_reported": 837,
       "error_fix": 133,
-      "direct_to_reported": 55
+      "multiple_choice": 225,
+      "open_brackets": 705,
+      "translation_ru_en": 100
     },
     "nouns": {
-      "open_brackets": 595,
-      "multiple_choice": 226,
+      "context_cloze": 107,
       "error_fix": 137,
-      "transformation": 42
+      "multiple_choice": 476,
+      "open_brackets": 1211,
+      "transformation": 42,
+      "translation_ru_en": 27
     },
     "speaking": {
-      "open_brackets": 554,
-      "multiple_choice": 265,
+      "context_cloze": 40,
       "error_fix": 154,
-      "transformation": 27
+      "multiple_choice": 415,
+      "open_brackets": 844,
+      "transformation": 27,
+      "translation_ru_en": 20
     },
     "infinitive": {
       "context_cloze": 70,
+      "error_fix": 89,
       "multiple_choice": 267,
       "open_brackets": 643,
-      "translation_ru_en": 20
+      "transformation": 60,
+      "translation_ru_en": 50
     },
     "conditionals": {
       "bank": 15,

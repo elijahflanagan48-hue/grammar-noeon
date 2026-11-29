@@ -1,0 +1,25 @@
+BATCH IG24: 22 tasks, kind=ob, level=MEDIUM. Output exactly 22 JSON lines in this order, then '# check:'.
+LEVEL MEDIUM: common B1 words, every sentence at most 17 words.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0330 | KEY: have | timetable | I'll have my assistant (send) you the updated timetable this afternoon. => send
+ig-0337 | KEY: would sooner | hostel, noisy | I'd sooner (camp) in the rain than stay in that noisy hostel again. => camp
+ig-0341 | KEY: help | audiobooks | Listening to audiobooks helps me (fall) asleep on long flights. => fall / to fall
+ig-0346 | KEY: make | nostalgic | Sad music always makes my sister (feel) nostalgic. => feel
+ig-0358 | KEY: forbid from | - | Her strict parents forbade her (go) to the festival on her own. => to go / from going
+ig-0368 | KEY: warn not | hikers | We warned the hikers not (leave) the marked path in the fog. => to leave
+ig-0376 | KEY: forbid | headteacher | The headteacher forbade (use) mobile phones anywhere on school grounds. => using
+ig-0379 | KEY: advise | dizzy | If you feel dizzy, I'd advise you (sit) down and drink some water. => to sit
+ig-0383 | KEY: forbid from | - | The coach forbade the players (eat) fast food before the final match. => to eat / from eating
+ig-0389 | KEY: for | goggles, workshop | It's essential for everyone (wear) safety goggles in the workshop. => to wear
+ig-0403 | KEY: advise | expiry, passport | The travel agent advised (check) passport expiry dates before booking. => checking
+ig-0405 | KEY: force | candlelight | The sudden power cut forced us (finish) our dinner by candlelight. => to finish
+ig-0407 | KEY: warn not | dive, lifeguard, shallow | The lifeguard warned the children not (dive) into the shallow end. => to dive
+ig-0412 | KEY: get | leaking, plumber, tap | Did you get the plumber (fix) the leaking tap in the bathroom? => to fix
+ig-0419 | KEY: forbid from | - | The museum director forbade staff (discuss) the new exhibition before the press launch. => to discuss / from discussing
+ig-0430 | KEY: too for | lift, rack, suitcase | The suitcase was too heavy for my grandmother (lift) into the overhead rack. => to lift
+ig-0432 | KEY: enough | pond, skaters | Is the ice on the pond thick enough (support) skaters safely? => to support
+ig-0442 | KEY: somewhere | hostel | Because the hostel was full, we needed somewhere (stay) for the night. => to stay
+ig-0453 | KEY: - | exhausting, unfamiliar | (Drive) in thick fog on an unfamiliar road can be exhausting. => Driving / driving
+ig-0457 | KEY: relieved | hiker | We were relieved (hear) that the lost hiker had been found safe and well. => to hear
+ig-0466 | KEY: one | o'clock | There's no one (talk) to in the office after six o'clock. => to talk
+ig-0500 | KEY: forget | snowy | She'll never forget (find) her lost dog outside the library that snowy night. => finding / having found

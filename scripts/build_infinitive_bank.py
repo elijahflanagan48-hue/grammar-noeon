@@ -27,7 +27,7 @@ def build():
     rows = SB.load(src)
     errs, _ = SB.check(rows)
     assert not errs, errs[:5]
-    assert len(rows) == 1000 and len({r['id'] for r in rows}) == 1000
+    assert len(rows) == 1179 and len({r["id"] for r in rows}) == 1179
     converted = [SB.site_item(r) for r in sorted(rows, key=lambda r: r['id'])]
     dest = ROOT / 'data/exercises'
     mpath = dest / 'index.json'
@@ -35,11 +35,13 @@ def build():
     existing = [p for p in manifest['parts'] if p.get('section') != SECTION]
     old = [i for p in existing for i in json.loads((ROOT / p['file']).read_text())]
     assert all(section(i) != SECTION for i in old)
+    prev = [p['file'] for p in manifest['parts'] if p.get('section') == SECTION]
     first = max(int(Path(p['file']).stem.split('-')[1]) for p in existing) + 1
     parts = []
     for off in range(0, len(converted), 100):
         chunk = converted[off:off + 100]
-        file = f'data/exercises/part-{first + off // 100:02d}.json'
+        k = off // 100
+        file = prev[k] if k < len(prev) else f'data/exercises/part-{first + k - len(prev):02d}.json'
         path = ROOT / file
         if path.exists():
             assert all(i.get('topic') == SECTION for i in json.loads(path.read_text())), file

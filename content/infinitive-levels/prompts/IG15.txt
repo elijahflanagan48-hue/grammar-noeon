@@ -1,0 +1,5 @@
+BATCH IG15: 2 tasks, kind=mc, level=MEDIUM. Output exactly 2 JSON lines in this order, then '# check:'.
+LEVEL MEDIUM: common B1 words, every sentence at most 17 words.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0965 | KEY: enough wide | bending, footbridge, tractor | Is this footbridge ___ a small tractor without bending? || options: enough wide to carry ; wide enough carrying ; too wide to carry ; wide enough to carry || correct: 3
+ig-0966 | KEY: discourage from | headteacher | The headteacher discouraged sixth-formers from ___ part-time jobs during exam month. || options: to take ; taking ; take ; taken || correct: 1

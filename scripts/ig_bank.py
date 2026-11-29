@@ -15,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSION = 'infinitive-2026-11-13.1'
+VERSION = 'infinitive-2026-11-29.1'
 TARGETS = {
     # цель: (план, разрешённые якоря правила)
     'ig_verb_to': (90, {'ig-verb-to', 'ig-want', 'ig-decide', 'ig-manage', 'ig-seem', 'ig-wh'}),
@@ -31,7 +31,8 @@ TARGETS = {
 }
 ANCHORS = set().union(*(a for _, a in TARGETS.values() if a)) | {'ig-map', 'ig-after', 'ig-finder', 'ig-traps'}
 LEVELS = ('basic', 'medium', 'advanced')
-TYPES = ('open_brackets', 'multiple_choice', 'context_cloze', 'translation_ru_en')
+TYPES = ('open_brackets', 'multiple_choice', 'context_cloze', 'translation_ru_en', 'error_fix', 'transformation')
+ARROW = ' → '
 SENTENCE_MC = 'Which sentence is correct?'
 RULE_FILE = 'content/infinitive/11-infinitive-gerund-rule.html'
 CYR = re.compile('[А-Яа-яЁё]')
@@ -184,7 +185,7 @@ def check(items):
             continue
         w = '%s %s' % (it['_src'], it.get('id'))
         if not re.fullmatch(r'ig-(\d{4}|ex\d\d)', str(it.get('id'))):
-            errs.append('%s: id должен быть ig-0001…ig-1000' % w)
+            errs.append('%s: id должен быть ig-0001…ig-1230' % w)
         if ids[it.get('id')] > 1:
             errs.append('%s: повтор id' % w)
         t, tp = it.get('target'), it.get('type')
@@ -241,6 +242,38 @@ def check(items):
                 kinds.add((classify(bl.get('answer', ''), v) or '?').split('-')[0])
             if len(kinds - {'?'}) < 2:
                 errs.append('%s: в тексте нужны минимум две разные формы (to do / doing / do)' % w)
+        elif tp == 'error_fix':
+            a, acc = it.get('answer'), it.get('accept') or []
+            he = it.get('has_error')
+            if not isinstance(he, bool):
+                errs.append('%s: has_error должен быть true или false' % w)
+            if not isinstance(a, str) or not a.strip() or a not in acc or CYR.search(a):
+                errs.append('%s: answer — исправленное английское предложение, accept содержит answer' % w)
+            elif he is True and norm(a) == norm(p):
+                errs.append('%s: has_error=true, но answer совпадает с prompt' % w)
+            elif he is False and (a != p or acc != [p]):
+                errs.append('%s: без ошибки answer = prompt, accept = [prompt]' % w)
+            if not p.rstrip().endswith(('.', '?', '!')):
+                errs.append('%s: предложение без конечной точки' % w)
+            if not it.get('why_ru') or not CYR.search(it['why_ru']) or len(it['why_ru']) > 170:
+                errs.append('%s: нужен why_ru по-русски, до 170 знаков' % w)
+            check_ref(errs, w, t, it.get('ref'))
+        elif tp == 'transformation':
+            a, acc = it.get('answer'), it.get('accept') or []
+            m = re.fullmatch(r'(.+?[.?!]["’”\']?)' + re.escape(ARROW) + r'(.+?)…', p)
+            if not m:
+                errs.append('%s: prompt «Исходное предложение. → Начало …» (стрелка и многоточие)' % w)
+            else:
+                beg = m.group(2).strip().rstrip(',').lower()
+                if not isinstance(a, str) or a not in acc or CYR.search(a) or not 1 <= len(acc) <= 5:
+                    errs.append('%s: answer английский, accept содержит answer (1–5 вариантов)' % w)
+                elif any(not x.lower().startswith(beg) for x in acc):
+                    errs.append('%s: каждый вариант начинается с заданного начала «%s»' % (w, m.group(2)))
+                elif norm(a) == norm(m.group(1)):
+                    errs.append('%s: answer совпадает с исходным предложением' % w)
+            if not it.get('why_ru') or not CYR.search(it['why_ru']) or len(it['why_ru']) > 170:
+                errs.append('%s: нужен why_ru по-русски, до 170 знаков' % w)
+            check_ref(errs, w, t, it.get('ref'))
         elif tp == 'translation_ru_en':
             if not CYR.search(p):
                 errs.append('%s: prompt перевода — по-русски' % w)
@@ -353,6 +386,15 @@ def site_item(i):
                 'blanks': [{'id': '%s-b%d' % (i['id'], k), 'base_verb': b['verb'], 'answer': b['answer'], 'accepted_answers': b['accept'],
                             'rule_refs': [ref(b['ref'])], 'explanation_ru': b['why_ru'], 'tense_or_construction': i['target']} for k, b in enumerate(i['blanks'], 1)],
                 'answer_text': txt, 'explanation_ru': ' '.join(b['why_ru'] for b in i['blanks']), **tags}
+    if i['type'] == 'error_fix':
+        return {**base, 'prompt': i['prompt'], 'instruction_ru': 'Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.',
+                'rule_refs': [ref(i['ref'])], 'answer': i['answer'], 'accepted_answers': i['accept'], 'answer_text': i['answer'],
+                'has_error': i['has_error'], 'explanation_ru': i['why_ru'], 'practice_group': 'error_fix', **tags}
+    if i['type'] == 'transformation':
+        return {**base, 'prompt': i['prompt'], 'instruction_ru': 'Перепишите целое предложение с заданным началом.', 'rule_refs': [ref(i['ref'])],
+                'blanks': [{'id': i['id'] + '-b1', 'answer': i['answer'], 'accepted_answers': i['accept'], 'rule_refs': [ref(i['ref'])],
+                            'tense_or_construction': i['target']}],
+                'answer_text': i['answer'], 'explanation_ru': i['why_ru'], **tags}
     note = ' Один из возможных переводов. Итоговую оценку выставляет преподаватель.'
     return {**base, 'response_contract': 'manual-review-v1', 'prompt': i['prompt'], 'instruction_ru': 'Переведите на английский язык.',
             'rule_refs': [ref(i['ref'])],

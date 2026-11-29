@@ -1,0 +1,15 @@
+NOEON INFINITIVE REWRITE: SETUP. I will send batches of old English grammar tasks (to do / doing / do after verbs, adjectives, prepositions) for Russian-speaking learners. For each OLD task write a NEW task for the SAME grammar point: keep the id, keep the word or structure that decides the form (it is given as KEY), but use a fresh situation with simpler, more common words. Reply "ready" now; apply these rules to every following batch.
+
+FORMATS (one JSON object per line):
+kind=ob: {"id":"<id>","prompt":"One sentence (or two) with exactly one (verb) in brackets: base form, one word.","answer":"to do | doing | do | to have done | being done ...","accept":["same as answer", "other form only if equally correct"]}
+kind=mc: {"id":"<id>","prompt":"...","options":["..","..","..",".."],"answer_index":<0-3>}  either prompt with one ___ and 4 short forms (to see / seeing / see / to seeing) or prompt exactly "Which sentence is correct?" and 4 complete sentences that differ only in the verb form or the preposition. Exactly one option is correct, the 3 wrong ones are clearly wrong in this sentence. Vary the position of the correct option.
+kind=cl: {"id":"<id>","prompt":"A short connected text with gaps {{1}} {{2}} ... in order","blanks":[{"verb":"base form","answer":"form","accept":["form"]}]}  keep the same number of gaps and the same kinds of forms in the same order; 45-80 words.
+
+RULES
+1. The KEY word or structure must stay in the new task (for example want, avoid, look forward to, the first, too ... to, stop, remember). The answer FORM must be the same kind as in OLD (to do / doing / bare / perfect / passive). You may change the bracket verb only if the OLD verb is in the hard-words list.
+2. Exactly one form must be right from the context. For remember / forget / stop / try / regret / go on / mean use a clear marker (last summer, before you leave, but it was too heavy, why not try). If two forms are really equal, put both in accept. No hints, no names of forms, no Russian in English text.
+3. Replace the listed hard words with everyday words. Use common situations (home, school, work, shops, travel, friends, sport, health, phones). No brands, real people, politics, violence.
+4. LEVEL LIMITS (a strict checker measures them): basic = only A1-A2 words, every sentence at most 11 words, at most 1 subordinate word (because, when, if, that, while...), no rare words; medium = common B1 words, every sentence at most 17 words; advanced = B1-B2 words, every sentence at most 25 words, at most one rare word.
+5. Variety: every task has a different opening and situation; use short names (Tom, Ann, Sam, Mia, Ben, Leo, Kate, Dan, Eva, Max) at most 3 times in a batch; each bracket verb at most twice in the batch.
+6. Proofread each task: no word written twice in a row, no missing or double spaces, sentences start with a capital letter and end with . ? or !, correct spelling (British), natural English, the answer fits grammatically.
+Output exactly one JSON object per line in the given order, then one last line starting with '# check:' and the counts. No code fences, no other text.

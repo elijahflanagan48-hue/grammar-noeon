@@ -1,0 +1,37 @@
+BATCH N06: 30 new tasks, kind=translation_ru_en. Output exactly 30 JSON lines in this order (one per task id), then "# check:". Ignore earlier output formats: use only the line format below.
+FORMAT translation_ru_en. `prompt` = a Russian sentence (natural, 6-14 words) that can only be translated with an infinitive / gerund / bare infinitive pattern of the given rule. `answer` = the best English translation; `accept` = 2-5 acceptable English translations (the answer included; contractions, natural synonyms, 'she'/'her' alternatives); all of them must use a correct pattern. No Russian in answers.
+Output line: {"id":"..","ref":"<anchor>","prompt":"<Russian>","answer":"..","accept":["..",".."],"why_ru":"..."}
+why_ru: short Russian explanation (up to 150 characters) of the pattern.
+LEVELS: basic = A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word; medium = common B1 words, every sentence at most 17 words; advanced = B1-B2 words, every sentence at most 25 words, at most one rare word. Keep to the level given for each task. Everyday situations; use the SCENE word as the setting of the sentence (not necessarily as a key word). Each task lists the allowed RULE anchors: choose ONE of them (field ref) so that the sentence really tests it. Use a different trigger verb / structure in each task: no verb may be the key more than twice in this batch; no two sentences may open with the same two words; do not reuse names more than once; vary subjects (I, she, they, the teacher, Tom and Anna...). British spelling. Final punctuation required. No repeated words.
+RULE anchors: ig-verb-to = verb + to do; ig-want = want/need/hope/plan/would like + to do; ig-decide = decide/agree/refuse/promise/offer + to do; ig-manage = manage/afford/fail/pretend + to do; ig-seem = seem/appear/happen/tend + to do; ig-wh = wh-word/whether + to do (know how to, where to); ig-verb-ing = verb + doing; ig-enjoy = enjoy/mind/fancy/dislike + doing; ig-avoid = avoid/risk/miss/postpone/delay + doing; ig-finish = finish/keep/practise/give up + doing; ig-admit = admit/deny/suggest/recommend/consider + doing; ig-go = go + doing / spend time doing / busy doing; ig-worth = worth doing / it is no use doing / can't help doing; ig-prep = preposition + doing (after, before, without, by, instead of); ig-prep-verb = verb + preposition + doing (insist on, apologise for); ig-prep-adj = adjective + preposition + doing (good at, tired of, afraid of); ig-prep-obj = verb + sb + preposition + doing (thank sb for, stop sb from); ig-prep-free = free-standing preposition phrases + doing; ig-to-prep = to as a preposition + doing (look forward to, be used to, object to); ig-bare = bare infinitive without to; ig-modal = modal verb + bare infinitive; ig-make-let = make/let sb + bare infinitive; ig-help = help (sb) + do / to do; ig-senses = see/hear/watch/feel sb + do or doing; ig-rather = would rather / had better + bare infinitive; ig-object = verb + sb + to do / doing; ig-obj-to = ask/tell/want/allow/advise sb + to do; ig-obj-ing = catch/find/imagine sb + doing; ig-suggest = suggest/recommend + doing (not suggest sb to do); ig-forbid = forbid/allow/permit sb to do vs permit/forbid + doing; ig-poss = possessive/object before -ing (mind my/me doing); ig-believe = believe/consider/know sb to be; ig-adj = adjective + to do / of/for sb to do; ig-adj-to = glad/happy/easy/hard/ready + to do; ig-too = too ... to do / ... enough to do; ig-first = the first/last/only/next + to do; ig-noun-to = noun + to do (a chance to, time to, a way to); ig-purpose = (in order) to do for purpose; ig-subject = doing / to do as the subject (It is nice to ..., Swimming is ...); ig-meaning = verbs with a change of meaning; ig-remember = remember + to do vs doing; ig-forget = forget + to do vs doing; ig-stop = stop to do vs stop doing; ig-try = try to do vs try doing; ig-regret = regret + to do vs doing; ig-go-on = go on to do vs go on doing; ig-mean = mean to do vs mean doing; ig-need = need to do vs need doing; ig-afraid = afraid to do vs afraid of doing; ig-sorry = sorry to do vs sorry for doing; ig-interested = interested in doing vs interested to do; ig-like = like/love/hate/prefer + to do vs doing; ig-same = verbs with no change of meaning (begin, start, continue); ig-love = would like/would love/would prefer + to do; ig-used = used to do vs be used to doing; ig-forms = special forms of infinitive/gerund; ig-perf-inf = to have done (perfect infinitive); ig-cont-inf = to be doing (continuous infinitive); ig-pass = to be done / being done (passive forms); ig-perf-ger = having done (perfect gerund); ig-needs = needs doing = needs to be done; ig-unreal = was/were to have done, hoped to have done (unreal past); ig-neg = negative forms: not to do, not doing
+TASKS (id | level | scene | allowed refs):
+ig-1201 | BASIC | cinema | any anchor above
+ig-1202 | ADVANCED | music | any anchor above
+ig-1203 | ADVANCED | weekend | any anchor above
+ig-1204 | ADVANCED | snow | any anchor above
+ig-1205 | MEDIUM | airport | any anchor above
+ig-1206 | MEDIUM | phone | any anchor above
+ig-1207 | MEDIUM | holiday | any anchor above
+ig-1208 | MEDIUM | bus | any anchor above
+ig-1209 | BASIC | wedding | any anchor above
+ig-1210 | BASIC | kitchen | any anchor above
+ig-1211 | BASIC | football | any anchor above
+ig-1212 | ADVANCED | farm | any anchor above
+ig-1213 | ADVANCED | restaurant | any anchor above
+ig-1214 | ADVANCED | computer | any anchor above
+ig-1215 | MEDIUM | gym | any anchor above
+ig-1216 | MEDIUM | school | any anchor above
+ig-1217 | MEDIUM | birthday | any anchor above
+ig-1218 | MEDIUM | beach | any anchor above
+ig-1219 | BASIC | homework | any anchor above
+ig-1220 | BASIC | doctor | any anchor above
+ig-1221 | BASIC | river | any anchor above
+ig-1222 | ADVANCED | hospital | any anchor above
+ig-1223 | ADVANCED | shopping | any anchor above
+ig-1224 | ADVANCED | neighbour | any anchor above
+ig-1225 | MEDIUM | market | any anchor above
+ig-1226 | MEDIUM | interview | any anchor above
+ig-1227 | MEDIUM | exam | any anchor above
+ig-1228 | MEDIUM | office | any anchor above
+ig-1229 | BASIC | hotel | any anchor above
+ig-1230 | BASIC | bike | any anchor above

@@ -1,0 +1,4 @@
+BATCH C04: 1 tasks, kind=cl, level=BASIC. Output exactly 1 JSON lines in this order, then '# check:'.
+LEVEL BASIC: A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0979 | KEY: need ; mind ing ; should | bass, grilled, olives, reservation | The Harbour Bistro is tiny, so you'll need {{1}} a table at least a week ahead. Even with a reservation, we didn't mind {{2}} five minutes by the window because the staff brought warm olives straight away. If you go, you should definitely {{3}} their grilled sea bass. || gaps: 1) book -> to book ; 2) wait -> waiting ; 3) try -> try

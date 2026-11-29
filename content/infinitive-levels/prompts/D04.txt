@@ -1,0 +1,6 @@
+BATCH D04: 3 tasks, kind=mc, level=BASIC. Output exactly 3 JSON lines in this order, then '# check:'.
+LEVEL BASIC: A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0088 | KEY: how | dough, knead | I've never baked bread before — could you show me how ___ the dough? || options: kneading ; knead ; to kneading ; to knead || correct: 3
+ig-0686 | KEY: - | builders, scrubbing | The kitchen floor needs ___ after the builders have finished. || options: scrub ; to scrub ; to scrubbing ; scrubbing || correct: 3
+ig-0927 | KEY: - | foraging, mushrooms, pine | Every autumn, my parents go ___ for wild mushrooms in the pine forest. || options: to forage ; forage ; foraged ; foraging || correct: 3

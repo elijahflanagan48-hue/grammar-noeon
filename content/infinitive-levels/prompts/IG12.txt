@@ -1,0 +1,5 @@
+BATCH IG12: 2 tasks, kind=mc, level=BASIC. Output exactly 2 JSON lines in this order, then '# check:'.
+LEVEL BASIC: A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0946 | KEY: keen | ceramics, watercolour | Are you keen on ___ ceramics, or do you prefer watercolour painting? || options: make ; to make ; making ; made || correct: 2
+ig-0961 | KEY: expect | bakery, loaves, sourdough | The bakery expects ___ its new sourdough loaves before seven tomorrow morning. || options: to bake ; baking ; bake ; to baking || correct: 0

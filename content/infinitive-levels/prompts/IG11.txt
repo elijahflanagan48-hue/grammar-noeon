@@ -1,0 +1,19 @@
+BATCH IG11: 16 tasks, kind=mc, level=BASIC. Output exactly 16 JSON lines in this order, then '# check:'.
+LEVEL BASIC: A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0600 | KEY: - | biology, marine | Hana is interested in ___ marine biology at university next year. || options: study ; studying ; to study ; to studying || correct: 1
+ig-0601 | KEY: - | assembling, instructions | I like ___ the instructions before assembling furniture; it saves mistakes. || options: read ; to reading ; to read ; reads || correct: 2
+ig-0608 | KEY: - | puppet, sneezed | The children started ___ when the puppet sneezed. || options: laugh ; laughing ; to laughing ; laughed || correct: 1
+ig-0686 | KEY: done worth | builders, scrubbing | The kitchen floor needs ___ after the builders have finished. || options: scrub ; to scrub ; to scrubbing ; scrubbing || correct: 3
+ig-0688 | KEY: not | apologised | He apologised for not ___ to my email last week. || options: reply ; replying ; to reply ; to replying || correct: 1
+ig-0689 | KEY: done worth | dull, polishing | The brass handles want ___; they have gone dull. || options: polish ; to polish ; polishing ; to polishing || correct: 2
+ig-0725 | KEY: make let have | caretaker | I'll have the caretaker ___ the heating before the guests arrive. || options: check ; to check ; to checking ; checked || correct: 0
+ig-0726 | KEY: - | membership, racket | You must ___ your membership card to borrow a racket. || options: to show ; show ; showing ; to showing || correct: 1
+ig-0729 | KEY: for | blade, cardboard | This special blade is for ___ thick cardboard safely. || options: cutting ; cut ; to cut ; to cutting || correct: 0
+ig-0806 | KEY: tomorrow don't forget | discount | Don't forget ___ your student card tomorrow — you won't get the discount without it. || options: bringing ; bring ; to bring ; having brought || correct: 2
+ig-0812 | KEY: mobile signal try | interval | I tried ___ you at the interval, but there was no mobile signal inside the theatre. || options: to ring ; ringing ; ring ; to ringing || correct: 0
+ig-0824 | KEY: needs replacing replaced | beeping, detector | The battery in the smoke detector is beeping — it needs ___ right away. || options: to replace ; replace ; replaced ; replacing || correct: 3
+ig-0830 | KEY: sorry bother | ginger | I'm sorry ___ you at this late hour, but have you seen our ginger cat? || options: bothering ; for bother ; to bother ; bother || correct: 2
+ig-0899 | KEY: enough strong | creaking | Is this wooden bench ___ three adults without creaking? || options: strong enough to hold ; enough strong to hold ; strong enough holding ; too strong to hold || correct: 0
+ig-0907 | KEY: for | brick, dough, paddle, sliding | This wide wooden paddle is specially shaped for ___ pizza dough into the brick oven. || options: slide ; to slide ; sliding ; to sliding || correct: 2
+ig-0927 | KEY: - | foraging, mushrooms, pine | Every autumn, my parents go ___ for wild mushrooms in the pine forest. || options: to forage ; forage ; foraged ; foraging || correct: 3

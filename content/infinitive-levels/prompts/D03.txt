@@ -1,0 +1,4 @@
+BATCH D03: 1 tasks, kind=cl, level=MEDIUM. Output exactly 1 JSON lines in this order, then '# check:'.
+LEVEL MEDIUM: common B1 words, every sentence at most 17 words.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0981 | KEY: have started ; watch smash enter ; thank for ing ; needs rewiring needs rewired | bakery, firefighters, neighbours, overheated, padlock, woken | A small fire broke out in a bakery on Market Street last night. It is thought {{1}} from an overheated oven. Neighbours were woken by alarms, and staff watched the firefighters {{2}} the padlock and enter the kitchen. The owner thanked the crew for {{3}} so quickly and said the building now needs {{4}}. || gaps: 1) start -> to have started ; 2) smash -> smash ; 3) arrive -> arriving ; 4) rewire -> rewiring

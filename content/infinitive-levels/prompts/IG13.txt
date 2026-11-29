@@ -1,0 +1,19 @@
+BATCH IG13: 16 tasks, kind=mc, level=MEDIUM. Output exactly 16 JSON lines in this order, then '# check:'.
+LEVEL MEDIUM: common B1 words, every sentence at most 17 words.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0035 | KEY: turn out | charming, cottage, guesthouse | The cheap guesthouse we booked online turned out ___ a charming little cottage. || options: being ; be ; to be ; to being || correct: 2
+ig-0053 | KEY: promise | helpline, operator | When I called the helpline, the operator promised ___ back within an hour. || options: ringing ; ring ; to ring ; to ringing || correct: 2
+ig-0082 | KEY: seem | intern, shortcuts | The new intern seems ___ quickly — she already knows all the shortcuts. || options: learning ; to learn ; learn ; to learning || correct: 1
+ig-0101 | KEY: risk | coursework, laptop | If you don't back up your laptop, you risk ___ all your coursework. || options: losing ; to lose ; lose ; to losing || correct: 0
+ig-0110 | KEY: quit | bookshop | After ten years in the industry, he decided to quit ___ and open a bookshop. || options: to teach ; teach ; teaching ; to teaching || correct: 2
+ig-0123 | KEY: feel like | takeaway | I don't feel like ___ dinner tonight — why don't we get a takeaway? || options: cooking ; to cook ; cook ; to cooking || correct: 0
+ig-0159 | KEY: - | sightseeing | When we visited Dubrovnik, we went ___ along the old city walls. || options: to sightsee ; sightseeing ; sightsee ; to sightseeing || correct: 1
+ig-0223 | KEY: instead | sand, varnish | Instead of ___ a new desk, we decided to sand and varnish the old one. || options: buying ; to buy ; buy ; bought || correct: 0
+ig-0306 | KEY: let sth | muddy, paws, sofa | Don't let the dog ___ onto the white sofa with muddy paws! || options: to jump ; jump ; jumping ; jumped || correct: 1
+ig-0343 | KEY: feel sth | lorry | I felt the floor ___ slightly when the heavy lorry drove past the house. || options: to shake ; shook ; shake ; to shaking || correct: 2
+ig-0377 | KEY: recommend | tram | For your first visit to Lisbon, I'd recommend ___ the tram up to the old castle. || options: taking ; to take ; take ; took || correct: 0
+ig-0414 | KEY: suggest | bookshop, heavier | With the rain getting heavier, Mia suggested ___ inside a bookshop for ten minutes. || options: to wait ; wait ; waited ; waiting || correct: 3
+ig-0418 | KEY: permit | campfires, campsite | The campsite doesn't permit ___ campfires during dry summer months. || options: lighting ; to light ; light ; lit || correct: 0
+ig-0574 | KEY: remember | asha, photograph | Asha remembers ___ that medal at school; she still has the photograph. || options: win ; to win ; to winning ; winning || correct: 3
+ig-0581 | KEY: stop | bootlace | While hiking, I stopped ___ my loose bootlace and then caught up with the group. || options: tie ; to tying ; to tie ; tied || correct: 2
+ig-0584 | KEY: try | experiment, restarting, restore, toolbar | Try ___ the app as a quick experiment; it may restore the missing toolbar. || options: restart ; restarting ; to restarting ; restarted || correct: 1

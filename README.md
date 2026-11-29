@@ -2,32 +2,32 @@
 
 Веб-приложение для практики английской грамматики для русскоязычных учеников A1–C2. Интерфейс — русский, учебный контент — British English. [Рабочий сайт](https://grammar-noeon.grammar-noeon.workers.dev).
 
-Банк: **17805 задания / 23729 полей**, 16 форматов.
+Банк: **17984 задания / 23908 полей**, 16 форматов.
 
 | Формат | Название | Заданий |
 |---|---|---|
-| `open_brackets` | Раскрытие скобок | 11147 |
-| `multiple_choice` | Выбор формы / предложения | 2895 |
-| `context_cloze` | Пропуски в контекстном тексте | 557 |
-| `translation_ru_en` | Перевод | 267 |
 | `active_to_passive` | Active → Passive | 100 |
-| `modal_gap` | Пропуск: модальная форма | 700 |
-| `modal_fix` | Исправление предложения | 50 |
-| `modal_meaning` | Выбор значения в контексте | 50 |
-| `direct_to_reported` | Direct → Reported | 837 |
-| `error_fix` | Исправить ошибку | 854 |
-| `sort` | Распределить по группам | 27 |
-| `match` | Соединить половинки | 19 |
-| `transformation` | Перефразирование | 240 |
-| `word_order` | Сборка цепочки | 24 |
 | `bank` | Слова из банка | 15 |
+| `context_cloze` | Пропуски в контекстном тексте | 557 |
+| `direct_to_reported` | Direct → Reported | 837 |
+| `error_fix` | Исправить ошибку | 943 |
 | `hunt` | Найти неверные предложения | 23 |
+| `match` | Соединить половинки | 19 |
+| `modal_fix` | Исправление предложения | 50 |
+| `modal_gap` | Пропуск: модальная форма | 700 |
+| `modal_meaning` | Выбор значения в контексте | 50 |
+| `multiple_choice` | Выбор формы / предложения | 2895 |
+| `open_brackets` | Раскрытие скобок | 11147 |
+| `sort` | Распределить по группам | 27 |
+| `transformation` | Перефразирование | 300 |
+| `translation_ru_en` | Перевод | 297 |
+| `word_order` | Сборка цепочки | 24 |
 
-Сложность: basic — 5793, medium — 7727, advanced — 4285.
+Сложность: basic — 5849, medium — 7794, advanced — 4341.
 
-Разделы: comparison — 2000, tenses — 4379, passive — 2880, modals — 1040, reported — 2000, nouns — 2000, speaking — 1500, infinitive — 1000, conditionals — 1006.
+Разделы: comparison — 2000, tenses — 4379, passive — 2880, modals — 1040, reported — 2000, nouns — 2000, speaking — 1500, infinitive — 1179, conditionals — 1006.
 
-Версии: `tenses-2026-11-28.2`, `comparison-2026-11-24.1`, `passive-2026-11-25.2`, `modals-2026-11-05.1`, `reported-2026-11-23.1`, `nouns-2026-11-23.1`, `speaking-2026-11-25.1`, `infinitive-2026-11-13.1`, `conditionals-2026-11-23.3`.
+Версии: `tenses-2026-11-28.2`, `comparison-2026-11-24.1`, `passive-2026-11-25.2`, `modals-2026-11-05.1`, `reported-2026-11-23.1`, `nouns-2026-11-23.1`, `speaking-2026-11-25.1`, `infinitive-2026-11-29.1`, `conditionals-2026-11-23.3`.
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 

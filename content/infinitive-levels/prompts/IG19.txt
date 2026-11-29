@@ -1,0 +1,25 @@
+BATCH IG19: 22 tasks, kind=ob, level=BASIC. Output exactly 22 JSON lines in this order, then '# check:'.
+LEVEL BASIC: A1-A2 words only, every sentence at most 11 words, at most 1 subordinate word.
+TASKS (id | KEY | hard words to replace | OLD => answer):
+ig-0406 | KEY: teach | shoelaces | My older sister taught me (tie) my shoelaces when I was five. => to tie
+ig-0416 | KEY: order | evacuate | The boss ordered everyone (evacuate) the building during the drill. => to evacuate
+ig-0422 | KEY: ready order | - | Are you ready (order), or do you need a few more minutes with the menu? => to order
+ig-0441 | KEY: chance | - | Did you get a chance (speak) to the manager about your holiday dates? => to speak
+ig-0445 | KEY: - | chemist, cough, plasters, syrup | I went to the chemist's (buy) some plasters and cough syrup. => to buy
+ig-0460 | KEY: silly | rainy, umbrella | It was silly of me (forget) my umbrella on a rainy morning like this. => to forget
+ig-0465 | KEY: book read | - | Take a good book (read) on the plane — it's a five-hour flight. => to read
+ig-0468 | KEY: - | stuffy | He opened the window (let) some fresh air into the stuffy room. => to let
+ig-0483 | KEY: remember | parcel, postcode | Before you post the parcel, remember (write) the postcode on it. => to write
+ig-0484 | KEY: remember | - | Leo remembers (ride) that red bicycle when he was six. => riding / having ridden
+ig-0486 | KEY: remember | snowstorm | We remember (sleep) on the airport floor during last winter's snowstorm. => sleeping / having slept
+ig-0497 | KEY: forget | cheque, unsigned | You forgot (sign) the cheque; the bank returned it unsigned. => to sign
+ig-0502 | KEY: stop | distracting, tapping | Please stop (tap) your pencil; the noise is distracting me. => tapping
+ig-0505 | KEY: stop | attic, halfway | Halfway through cleaning the attic, I stopped (drink) some water. => to drink
+ig-0506 | KEY: stop | loud, neighbours | The neighbours stopped (play) loud music at midnight; everything went quiet. => playing
+ig-0508 | KEY: stop | interrupting | Stop (interrupt) me and let me finish this sentence. => interrupting
+ig-0521 | KEY: regret | announce, cancelled, outdoor | We regret (announce) that tonight's outdoor concert is cancelled. => to announce
+ig-0523 | KEY: regret | unsuccessful | I regret (tell) you that your application has been unsuccessful. => to tell
+ig-0524 | KEY: regret | password, theo | Theo regrets (share) his password yesterday; someone has used his account. => sharing / having shared
+ig-0526 | KEY: regret | deserve | I regret (shout) at you earlier; you didn't deserve it. => shouting / having shouted
+ig-0556 | KEY: - | luca, restoring | Luca is interested in (restore) old furniture as a weekend hobby. => restoring
+ig-0566 | KEY: get used | paramedic | As a paramedic, Joel is used to (work) through the night. => working
