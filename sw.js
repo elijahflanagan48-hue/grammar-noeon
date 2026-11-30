@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v118-passive';
+const CACHE = 'grammar-v119-formats';
 const FILES = [
   "./",
   "styles.css",
