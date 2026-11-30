@@ -2,25 +2,25 @@ BATCH TL25: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this
 BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
 
 TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
-src-u08-007 | past_simple | TOO LONG | Dad (to bring) a wonderful Christmas tree home yesterday and set it up in the living room.  => 1) brought
-src-u07-094 | present_continuous | route | They (to argue) now about which route to take on the road trip. They simply can't agree on anything.  => 1) are arguing
-src-u09-008 | present_perfect | genuinely, curious, GRAMMAR: deep subordination, GRAMMAR: embedded question, TOO LONG | Let me see what you (to do) so far — I am genuinely curious about your progress.  => 1) have done
-src-u08-014 | past_simple | genuinely, GRAMMAR: reported speech (backshift), TOO LONG | He (to tell) me the exciting news about the job offer the other day — I was genuinely surprised.  => 1) told
-src-u09-015 | present_continuous, present_continuous | GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, GRAMMAR: embedded question | Ben (to eat) now, so I cannot hear what he (to say).  => 1) is eating ; 2) is saying
-src-u09-012 | present_perfect | inspiring, dedicated, academic, TOO LONG | He is honestly the most inspiring and dedicated teacher I (to meet) in my entire academic life.  => 1) have met
-src-u08-017 | past_simple | launch, TOO LONG | She (to invite) me to the product launch party just now — I'm really excited about it!  => 1) invited
-src-u09-041 | present_continuous | absolute, nonsense | You (to talk) absolute nonsense right now. I really don't want to listen to any of this.  => 1) are talking
-src-u09-027 | present_perfect | TOO LONG | I (never / to be) to Iceland — it's firmly at the very top of my travel bucket list.  => 1) have never been
-src-u08-021 | past_simple | device, transform | Bell (to invent) the telephone, a device that completely transformed human communication forever.  => 1) invented
-src-u09-042 | present_continuous | absorb, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | I don't know what he (to read) on his phone right now — he seems completely absorbed in it.  => 1) is reading
-src-u09-056 | present_perfect | TOO LONG | Look at this! You (to tear) a whole page right out of the book — be more careful please.  => 1) have torn
-src-u08-022 | past_simple | bracelet, TOO LONG | Ben (to give) Sally a beautiful bracelet the other day — she was absolutely over the moon.  => 1) gave
-src-u09-063 | present_continuous | informal | We (to have) a small and informal get-together tomorrow evening. Will you be able to join us?  => 1) are having
-src-u09-057 | present_perfect | herb, gorgeous, TOO LONG | She (to plant) a lot of beautiful flowers and herbs all around the yard. Now it looks absolutely gorgeous.  => 1) has planted
-src-u08-039 | past_simple | tech | Last month he (to take) part in an international tech conference in Berlin.  => 1) took
-src-u10-050 | present_continuous | guideline, TOO LONG | Listen carefully, everyone! You really shouldn't be talking while I (to explain) the new guidelines to you.  => 1) am explaining
-src-u09-073 | present_perfect | await | I (to save) enough money over the past several months. Now I can finally book my long-awaited trip.  => 1) have saved
-src-u08-053 | past_simple | contain, TOO LONG | I had to use an online dictionary as the article (to contain) a huge number of highly technical terms.  => 1) contained
-src-u10-063 | present_continuous | tech, sophisticated, extraordinary, relentless, pace, TOO LONG | At present, tech companies (to develop) increasingly sophisticated software at an extraordinary and relentless pace.  => 1) are developing
-src-u09-078 | present_perfect | TOO LONG | I (to read) only two pages in the past two hours — I simply cannot concentrate properly today.  => 1) have read
-src-u08-056 | past_simple | bitterly, GRAMMAR: embedded question | It's bitterly cold outside today. That's why I (to put) my thick coat on before leaving the house.  => 1) put
+src-u08-007 | past_simple | TOO LONG | Yesterday, Amy (to bring) fresh apples from the farm.  => 1) brought
+src-u07-094 | present_continuous | route | Carl and Josh (to argue) about the game right now.  => 1) are arguing
+src-u09-008 | present_perfect | genuinely, curious, GRAMMAR: deep subordination, GRAMMAR: embedded question, TOO LONG | So far, Vera (to paint) three rooms this week.  => 1) has painted
+src-u08-014 | past_simple | genuinely, GRAMMAR: reported speech (backshift), TOO LONG | Two days ago, Josh (to tell) us a funny joke.  => 1) told
+src-u09-015 | present_continuous, present_continuous | GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, GRAMMAR: embedded question | Amy (to sing) loudly now. Carl (to wash) the dishes.  => 1) is singing ; 2) is washing
+src-u09-012 | present_perfect | inspiring, dedicated, academic, TOO LONG | Vera (to teach) maths here for six years so far.  => 1) has taught
+src-u08-017 | past_simple | launch, TOO LONG | Just now, Carl (to invite) everyone to his birthday dinner.  => 1) invited
+src-u09-041 | present_continuous | absolute, nonsense | Please stop! Josh (to shout) too loudly right now.  => 1) is shouting
+src-u09-027 | present_perfect | TOO LONG | Amy (never / to visit) Spain. She hopes to travel there.  => 1) has never visited
+src-u08-021 | past_simple | device, transform | Last spring, Carl (to build) a small wooden table.  => 1) built
+src-u09-042 | present_continuous | absorb, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | Be quiet! Vera (to listen) to her favourite song now.  => 1) is listening
+src-u09-056 | present_perfect | TOO LONG | Oh no! Josh (to break) his favourite blue cup again.  => 1) has broken
+src-u08-022 | past_simple | bracelet, TOO LONG | Last Friday, Amy (to give) Vera a warm yellow scarf.  => 1) gave
+src-u09-063 | present_continuous | informal | Tomorrow evening, our friends (to host) a small garden dinner.  => 1) are hosting
+src-u09-057 | present_perfect | herb, gorgeous, TOO LONG | Carl (to plant) red roses around the garden. It looks lovely.  => 1) has planted
+src-u08-039 | past_simple | tech | Last month, Josh (to join) a local swimming club.  => 1) joined
+src-u10-050 | present_continuous | guideline, TOO LONG | Listen closely! The teacher (to explain) our new homework now.  => 1) is explaining
+src-u09-073 | present_perfect | await | This year, Vera (to save) enough money for a bike.  => 1) has saved
+src-u08-053 | past_simple | contain, TOO LONG | Yesterday afternoon, Amy (to open) the big brown box.  => 1) opened
+src-u10-063 | present_continuous | tech, sophisticated, extraordinary, relentless, pace, TOO LONG | These days, many shops (to sell) fresh fruit from local farms.  => 1) are selling
+src-u09-078 | present_perfect | TOO LONG | Today, Carl (to answer) only two messages so far.  => 1) has answered
+src-u08-056 | past_simple | bitterly, GRAMMAR: embedded question | Snow fell early today. Josh (to wear) his thick winter coat.  => 1) wore

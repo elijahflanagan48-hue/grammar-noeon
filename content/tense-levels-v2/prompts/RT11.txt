@@ -1,0 +1,10 @@
+BATCH RT11: 6 tasks, kind=ob, level=medium. Output exactly 6 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-past-perfect-continuous-202 | past_perfect_continuous | rehearse | They (to rehearse) the play for weeks before last Friday's opening night.  => 1) had been rehearsing
+ext-20261030-present-perfect-continuous-ob-047 | present_perfect_continuous | rash, scratch | The baby has a rash because she (to scratch) her face.  => 1) has been scratching
+ext-20261030-present-perfect-continuous-ob-056 | present_perfect_continuous, present_perfect_continuous | jog, sprint, TOO LONG | "Why are you both so red?" "We (to jog) in the park, and we (to do) sprints up the hill."  => 1) have been jogging ; 2) have been doing
+src-u10-087 | present_perfect_continuous, present_perfect | translate, dense, TOO LONG | I (to translate) this complex article already for two hours but (to finish) only half of it — it's extremely dense.  => 1) have been translating ; 2) have finished
+bal-20261030-future-perfect-continuous-235 | future_perfect_continuous | memoir | By next month, Grandad (to write) his memoirs for two years.  => 1) will have been writing
+ext-20261030-future-perfect-continuous-ob-010 | future_perfect_continuous | plumber, tap, dripping | By the time the plumber comes, the tap (to drip) for a week.  => 1) will have been dripping

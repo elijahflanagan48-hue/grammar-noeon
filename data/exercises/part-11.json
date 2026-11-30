@@ -2,23 +2,24 @@
   {
     "id": "new-translation-010",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Во вторник мы встречаемся с новым клиентом.",
-    "answer": "We are meeting the new client on Tuesday.",
-    "explanation_ru": "Present Continuous выражает уже организованную личную договорённость. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Во вторник Нора навещает свою тётю.",
+    "answer": "On Tuesday, Nora is visiting her aunt.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/02-present.md#present-continuous"
     ],
     "cefr_estimate": "B1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_continuous"
     ],
     "options": [
-      "We is meeting the new client on Tuesday.",
-      "We are meeting the new client on Tuesday.",
-      "We are meet the new client on Tuesday."
+      "On Tuesday, Nora visited her aunt.",
+      "On Tuesday, Nora has visited her aunt.",
+      "On Tuesday, Nora is visiting her aunt.",
+      "On Tuesday, Nora visits her aunt."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 2,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -71,21 +72,22 @@
   {
     "id": "new-translation-013",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Завтра в это время мы будем лететь над Атлантикой.",
-    "answer": "This time tomorrow, we will be flying over the Atlantic.",
-    "explanation_ru": "Future Continuous показывает процесс в конкретный будущий момент. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Завтра в полдень Алекс будет лететь в Испанию.",
+    "answer": "Tomorrow at noon, Alex will be flying to Spain.",
+    "explanation_ru": "Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
     "cefr_estimate": "B1+",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_continuous"
     ],
     "options": [
-      "This time tomorrow, we will be flying over the Atlantic.",
-      "This time tomorrow, we will be fly over the Atlantic.",
-      "This time tomorrow, we will being flying over the Atlantic."
+      "Tomorrow at noon, Alex will be flying to Spain.",
+      "Tomorrow at noon, Alex flew to Spain.",
+      "Tomorrow at noon, Alex has flown to Spain.",
+      "Tomorrow at noon, Alex flies to Spain."
     ],
     "correct_option_index": 0,
     "response_contract": "bounded-v1",
@@ -94,23 +96,24 @@
   {
     "id": "new-translation-014",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К июню он будет преподавать здесь уже десять лет.",
-    "answer": "By June, he will have been teaching here for ten years.",
-    "explanation_ru": "Will have been teaching подчёркивает длительность преподавания к июню. Will have taught допустимо с акцентом на факте десятилетнего стажа. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К июлю Грег будет тренировать команду уже шесть лет.",
+    "answer": "By July, Greg will have been training the team for six years.",
+    "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_perfect_continuous"
     ],
     "options": [
-      "By June, he will has been teaching here for ten years.",
-      "By June, he will have been teaching here for ten years.",
-      "By June, he will have being teaching here for ten years."
+      "By July, Greg trains the team for six years.",
+      "By July, Greg trained the team for six years.",
+      "By July, Greg will have been training the team for six years.",
+      "By July, Greg is training the team for six years."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 2,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -188,24 +191,25 @@
   {
     "id": "new-translation-018",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: На этой неделе я прочитал три отчёта, а на прошлой прочитал только один.",
-    "answer": "I have read three reports this week, but I read only one last week.",
-    "explanation_ru": "This week — открытый период, поэтому Present Perfect; last week — законченный период, поэтому Past Simple. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: На этой неделе Анна испекла четыре торта для своей семьи.",
+    "answer": "This week, Anna has baked four cakes for her family.",
+    "explanation_ru": "Present Perfect связывает прошлое действие с настоящим: важны текущий результат, опыт или период до настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#2-perfect-и-past-до-сейчас-или-законченное-прошлое"
     ],
     "cefr_estimate": "B1+",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_perfect",
       "past_simple"
     ],
     "options": [
-      "I have read three reports this week, but I have read only one last week.",
-      "I have read three reports this week, but I read only one last week.",
-      "I have reading three reports this week, but I read only one last week."
+      "This week, Anna has baked four cakes for her family.",
+      "This week, Anna bakes four cakes for her family.",
+      "This week, Anna was baking four cakes for her family.",
+      "This week, Anna will bake four cakes for her family."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 0,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -235,25 +239,26 @@
   {
     "id": "new-translation-020",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Раньше я работал по ночам, но теперь больше так не делаю.",
-    "answer": "I used to work at night, but I do not do that any more.",
-    "explanation_ru": "Used to показывает прошлую привычку, которая больше не актуальна. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Раньше Кейт плавала каждое утро, но сейчас нет.",
+    "answer": "Kate used to swim every morning, but not now.",
+    "explanation_ru": "Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#19-как-разбирать-неоднозначное-предложение",
       "content/tenses/03-past.md#3-повторяющиеся-действия-и-привычки-в-прошлом"
     ],
     "cefr_estimate": "B1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "other_constructions",
       "present_simple"
     ],
     "options": [
-      "I used to work at night, but I do not does that any more.",
-      "I used to working at night, but I do not do that any more.",
-      "I used to work at night, but I do not do that any more."
+      "Kate is using to swim every morning, but not now.",
+      "Kate uses to swim every morning, but not now.",
+      "Kate was used to swim every morning, but not now.",
+      "Kate used to swim every morning, but not now."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 3,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -354,21 +359,21 @@
   {
     "id": "new-choice-001",
     "type": "multiple_choice",
-    "prompt": "Every Friday Maya ___ from home as part of her permanent contract. This has been her regular arrangement for ten years.",
-    "answer": "Every Friday Maya works from home as part of her permanent contract. This has been her regular arrangement for ten years.",
-    "explanation_ru": "Правильный вариант: works. Every Friday обозначает привычку.",
+    "prompt": "Every Friday afternoon, Lucy ___ her grandparents after school.",
+    "answer": "Every Friday afternoon, Lucy helps her grandparents after school.",
+    "explanation_ru": "Правильный вариант: helps. Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие.",
     "rule_refs": [
       "content/tenses/02-present.md#present-simple"
     ],
     "cefr_estimate": "A2",
     "options": [
-      "worked",
-      "works",
-      "had worked",
-      "will have worked"
+      "helped",
+      "helps",
+      "has helped",
+      "is helping"
     ],
     "correct_option_index": 1,
-    "content_version": "tenses-2026-10-30.9",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
@@ -812,30 +817,22 @@
   {
     "id": "new-cloze-002",
     "type": "context_cloze",
-    "prompt": "When Leo {{1:arrive}} yesterday, everyone {{2:look}} for a file. Maya {{3:save}} it in the archive before leaving the previous evening. They {{4:search}} for half an hour before Leo found it there. Since then the team {{5:restore}} access, so everyone can open it now. Right now Maya {{6:write}} a backup guide. Leo {{7:know}} the system well. He promises he {{8:show}} everyone the recovery procedure tomorrow.",
+    "prompt": "When Leo {{1:arrive}} yesterday, everyone {{2:look}} for a bag. Maya {{3:leave}} it on the bus the evening before. They {{4:search}} for half an hour before Leo found it.",
     "answer": [
       "arrived",
       "was looking",
-      "had saved",
-      "had moved",
-      "had been searching",
-      "noticed",
-      "opened",
-      "found"
+      "had left",
+      "had been searching"
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was looking. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had saved. Также принимается: saved. 4) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: had searched. 5) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has restored. Также принимается: have restored. 6) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is writing. 7) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: knows. 8) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will show.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was looking. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had left. Также принимается: 'd left. 4) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: 'd been searching.",
     "rule_refs": [
-      "content/tenses/03-past.md#past-simple",
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/03-past.md#past-perfect-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/04-future.md#future-simple-will-v1"
+      "content/tenses/03-past.md#past-simple"
     ],
     "cefr_estimate": "B2",
-    "title": "The missing presentation",
+    "title": "The Lost Bag",
     "blanks": [
       {
         "id": "new-cloze-002-b1",
@@ -865,88 +862,35 @@
       },
       {
         "id": "new-cloze-002-b3",
-        "answer": "had saved",
+        "answer": "had left",
         "accepted_answers": [
-          "had saved",
-          "saved"
+          "had left",
+          "'d left"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had saved. Также принимается: saved.",
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had left. Также принимается: 'd left.",
         "tense_or_construction": "past_perfect",
-        "base_verb": "save"
+        "base_verb": "leave"
       },
       {
         "id": "new-cloze-002-b4",
         "answer": "had been searching",
         "accepted_answers": [
           "had been searching",
-          "had searched"
+          "'d been searching"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: had searched.",
+        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. Также принимается: 'd been searching.",
         "tense_or_construction": "past_perfect_continuous",
         "base_verb": "search"
-      },
-      {
-        "id": "new-cloze-002-b5",
-        "answer": "has restored",
-        "accepted_answers": [
-          "has restored",
-          "have restored"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has restored. Также принимается: have restored.",
-        "tense_or_construction": "present_perfect",
-        "base_verb": "restore"
-      },
-      {
-        "id": "new-cloze-002-b6",
-        "answer": "is writing",
-        "accepted_answers": [
-          "is writing"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "tense_or_construction": "present_continuous",
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is writing.",
-        "base_verb": "write"
-      },
-      {
-        "id": "new-cloze-002-b7",
-        "answer": "knows",
-        "accepted_answers": [
-          "knows"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "tense_or_construction": "present_simple",
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: knows.",
-        "base_verb": "know"
-      },
-      {
-        "id": "new-cloze-002-b8",
-        "answer": "will show",
-        "accepted_answers": [
-          "will show"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-simple-will-v1"
-        ],
-        "tense_or_construction": "future_simple",
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will show.",
-        "base_verb": "show"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "When Leo arrived yesterday, everyone was looking for a file. Maya had saved it in the archive before leaving the previous evening. They had been searching for half an hour before Leo found it there. Since then the team has restored access, so everyone can open it now. Right now Maya is writing a backup guide. Leo knows the system well. He promises he will show everyone the recovery procedure tomorrow.",
+    "content_version": "tenses-2026-11-30.1",
+    "answer_text": "When Leo arrived yesterday, everyone was looking for a bag. Maya had left it on the bus the evening before. They had been searching for half an hour before Leo found it.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -961,155 +905,89 @@
       "future_simple"
     ],
     "tags": [
-      "past_simple",
       "past_continuous",
       "past_perfect",
       "past_perfect_continuous",
-      "present_perfect",
-      "present_continuous",
-      "present_simple",
-      "future_simple"
+      "past_simple"
     ]
   },
   {
     "id": "new-cloze-003",
     "type": "context_cloze",
-    "prompt": "The conference {{1:begin}} at nine next Monday according to the programme. At ten that morning we {{2:welcome}} delegates; registration runs until eleven. By lunchtime the speaker {{3:give}} her talk and the technicians {{4:work}} for six hours without a break. I {{5:meet}} two editors after lunch; the appointment is confirmed. Yesterday they {{6:email}} me their questions. We {{7:already agree}} on an agenda, so it is ready now. I promise I {{8:send}} you a summary that evening.",
+    "prompt": "The school fair {{1:start}} at nine next Saturday. At ten we {{2:stand}} at our cake table. By noon we {{3:sell}} every cake. Yesterday we {{4:make}} twenty cakes.",
     "answer": [
-      "begins",
-      "will be welcoming",
-      "will have given",
-      "will have been working",
-      "am meeting",
-      "like",
-      "will sign",
-      "will send"
+      "starts",
+      "will be standing",
+      "will have sold",
+      "made"
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: begins. Также принимается: is beginning. 2) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be welcoming. 3) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have given. Также принимается: will give. 4) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked. 5) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am meeting. Также принимается: will be meeting. 6) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: emailed. 7) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already agreed. 8) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will send.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: starts. 2) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be standing. Также принимается: 'll be standing. 3) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have sold. Также принимается: 'll have sold. 4) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: made.",
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
       "content/tenses/04-future.md#future-continuous-will-be-v-ing",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
-      "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing",
-      "content/tenses/02-present.md#present-continuous",
       "content/tenses/03-past.md#past-simple",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/04-future.md#future-simple-will-v1"
+      "content/tenses/02-present.md#present-simple"
     ],
     "cefr_estimate": "B2",
-    "title": "The conference next month",
+    "title": "School Fair",
     "blanks": [
       {
         "id": "new-cloze-003-b1",
-        "answer": "begins",
+        "answer": "starts",
         "accepted_answers": [
-          "begins",
-          "is beginning"
+          "starts"
         ],
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
         "tense_or_construction": "present_simple",
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: begins. Также принимается: is beginning.",
-        "base_verb": "begin"
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: starts.",
+        "base_verb": "start"
       },
       {
         "id": "new-cloze-003-b2",
-        "answer": "will be welcoming",
+        "answer": "will be standing",
         "accepted_answers": [
-          "will be welcoming"
+          "will be standing",
+          "'ll be standing"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be welcoming.",
+        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be standing. Также принимается: 'll be standing.",
         "tense_or_construction": "future_continuous",
-        "base_verb": "welcome"
+        "base_verb": "stand"
       },
       {
         "id": "new-cloze-003-b3",
-        "answer": "will have given",
+        "answer": "will have sold",
         "accepted_answers": [
-          "will have given",
-          "will give"
+          "will have sold",
+          "'ll have sold"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have given. Также принимается: will give.",
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have sold. Также принимается: 'll have sold.",
         "tense_or_construction": "future_perfect",
-        "base_verb": "give"
-      },
-      {
-        "id": "new-cloze-003-b4",
-        "answer": "will have been working",
-        "accepted_answers": [
-          "will have been working",
-          "will have worked"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
-        ],
-        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked.",
-        "tense_or_construction": "future_perfect_continuous",
-        "base_verb": "work"
-      },
-      {
-        "id": "new-cloze-003-b5",
-        "answer": "am meeting",
-        "accepted_answers": [
-          "am meeting",
-          "will be meeting"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am meeting. Также принимается: will be meeting.",
-        "tense_or_construction": "present_continuous",
-        "base_verb": "meet"
+        "base_verb": "sell"
       },
       {
         "id": "new-cloze-003-b6",
-        "answer": "emailed",
+        "answer": "made",
         "accepted_answers": [
-          "emailed"
+          "made"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
         "tense_or_construction": "past_simple",
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: emailed.",
-        "base_verb": "email"
-      },
-      {
-        "id": "new-cloze-003-b7",
-        "answer": "have already agreed",
-        "accepted_answers": [
-          "have already agreed"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have already agreed.",
-        "tense_or_construction": "present_perfect",
-        "base_verb": "already agree"
-      },
-      {
-        "id": "new-cloze-003-b8",
-        "answer": "will send",
-        "accepted_answers": [
-          "will send"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-simple-will-v1"
-        ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will send.",
-        "tense_or_construction": "future_simple",
-        "base_verb": "send"
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: made.",
+        "base_verb": "make"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "The conference begins at nine next Monday according to the programme. At ten that morning we will be welcoming delegates; registration runs until eleven. By lunchtime the speaker will have given her talk and the technicians will have been working for six hours without a break. I am meeting two editors after lunch; the appointment is confirmed. Yesterday they emailed me their questions. We have already agreed on an agenda, so it is ready now. I promise I will send you a summary that evening.",
+    "content_version": "tenses-2026-11-30.1",
+    "answer_text": "The school fair starts at nine next Saturday. At ten we will be standing at our cake table. By noon we will have sold every cake. Yesterday we made twenty cakes.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -1124,14 +1002,10 @@
       "future_simple"
     ],
     "tags": [
-      "present_simple",
       "future_continuous",
       "future_perfect",
-      "future_perfect_continuous",
-      "present_continuous",
       "past_simple",
-      "present_perfect",
-      "future_simple"
+      "present_simple"
     ]
   },
   {
@@ -1347,23 +1221,24 @@
   {
     "id": "adv-translation-003",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К тому времени, когда комитет наконец принял решение, он рассматривал заявку уже почти год.",
-    "answer": "By the time the committee finally made its decision, it had been considering the application for almost a year.",
-    "explanation_ru": "Past Perfect Continuous показывает длительный процесс до прошлой точки; Past Simple ведёт основное событие. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Прошлым летом Мия покрасила садовый забор своей бабушки до того, как начались каникулы.",
+    "answer": "Last summer, Mia painted her grandmother's garden fence before the holidays began.",
+    "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/03-past.md#past-perfect-continuous",
       "content/tenses/03-past.md#повествовательная-схема"
     ],
     "cefr_estimate": "C1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "past_simple",
       "past_perfect_continuous"
     ],
     "options": [
-      "By the time the committee finally made its decision, it had being considering the application for almost a year.",
-      "By the time the committee finally made its decision, it had been consider the application for almost a year.",
-      "By the time the committee finally made its decision, it had been considering the application for almost a year."
+      "Last summer, Mia paints her grandmother's garden fence before the holidays began.",
+      "Last summer, Mia has painted her grandmother's garden fence before the holidays began.",
+      "Last summer, Mia painted her grandmother's garden fence before the holidays began.",
+      "Last summer, Mia will paint her grandmother's garden fence before the holidays began."
     ],
     "correct_option_index": 2,
     "response_contract": "bounded-v1",
@@ -1446,47 +1321,49 @@
   {
     "id": "adv-translation-007",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К июлю я буду знать её десять лет.",
-    "answer": "By July, I will have known her for ten years.",
-    "explanation_ru": "Know — глагол состояния, поэтому длительность к будущей точке выражается Future Perfect Simple, а не Continuous. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К июню Нина будет знать Оуэна уже десять лет.",
+    "answer": "By June, Nina will have known Owen for ten years.",
+    "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_perfect"
     ],
     "options": [
-      "By July, I will has known her for ten years.",
-      "By July, I will have knew her for ten years.",
-      "By July, I will have known her for ten years."
+      "By June, Nina will have known Owen for ten years.",
+      "By June, Nina knows Owen for ten years.",
+      "By June, Nina knew Owen for ten years.",
+      "By June, Nina is knowing Owen for ten years."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 0,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "adv-translation-008",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Завтра в это время я буду представлять результаты совету директоров.",
-    "answer": "This time tomorrow, I will be presenting the results to the board.",
-    "explanation_ru": "Future Continuous показывает процесс в конкретный будущий момент. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Завтра в семь вечера Анна будет готовить суп.",
+    "answer": "Tomorrow at seven, Anna will be cooking soup.",
+    "explanation_ru": "Future Continuous показывает действие, которое будет в процессе в названный момент будущего. Форма: will be + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_continuous"
     ],
     "options": [
-      "This time tomorrow, I will being presenting the results to the board.",
-      "This time tomorrow, I will be present the results to the board.",
-      "This time tomorrow, I will be presenting the results to the board."
+      "Tomorrow at seven, Anna cooks soup.",
+      "Tomorrow at seven, Anna will be cooking soup.",
+      "Tomorrow at seven, Anna cooked soup.",
+      "Tomorrow at seven, Anna has cooked soup."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 1,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -1517,45 +1394,47 @@
   {
     "id": "adv-translation-010",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К концу месяца команда будет тестировать систему уже двенадцать недель.",
-    "answer": "By the end of the month, the team will have been testing the system for twelve weeks.",
-    "explanation_ru": "Future Perfect Continuous подчёркивает длительность продолжающейся деятельности до будущего предела. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К маю Пол будет учить детей музыке уже пять лет.",
+    "answer": "By May, Paul will have been teaching music for five years.",
+    "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
     "cefr_estimate": "C1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_perfect_continuous"
     ],
     "options": [
-      "By the end of the month, the team will has been testing the system for twelve weeks.",
-      "By the end of the month, the team will have been testing the system for twelve weeks.",
-      "By the end of the month, the team will have being testing the system for twelve weeks."
+      "By May, Paul teaches music here for five years.",
+      "By May, Paul taught music here for five years.",
+      "By May, Paul will have been teaching music for five years.",
+      "By May, Paul is teaching music here for five years."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 2,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "adv-translation-011",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Сегодня он ведёт себя необычно сдержанно.",
-    "answer": "He is being unusually reserved today.",
-    "explanation_ru": "Is being reserved подчёркивает временное поведение. Is reserved today также возможно, если необычность состояния уже выражена словами today и unusually. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Сегодня Оуэн ведёт себя очень вежливо.",
+    "answer": "Owen is being very polite today.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения",
       "content/tenses/02-present.md#present-continuous"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_continuous"
     ],
     "options": [
-      "He is being unusually reserved today.",
-      "He is be unusually reserved today.",
-      "He does being unusually reserved today."
+      "Owen is being very polite today.",
+      "Owen was very polite today.",
+      "Owen will be very polite today.",
+      "Owen has been very polite today."
     ],
     "correct_option_index": 0,
     "response_contract": "bounded-v1",
@@ -1564,24 +1443,25 @@
   {
     "id": "adv-translation-012",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Я обдумываю ваше предложение, но пока считаю цену слишком высокой.",
-    "answer": "I am considering your proposal, but I still think the price is too high.",
-    "explanation_ru": "Think допускает Continuous в значении «обдумывать», но Simple в значении «иметь мнение». Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Сейчас Люси выбирает новый синий диван.",
+    "answer": "Right now, Lucy is choosing a new blue sofa.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_continuous",
       "present_simple"
     ],
     "options": [
-      "I am consider your proposal, but I still think the price is too high.",
-      "I am considering your proposal, but I still thinking the price is too high.",
-      "I am considering your proposal, but I still think the price is too high."
+      "Right now, Lucy is choosing a new blue sofa.",
+      "Right now, Lucy chooses a new blue sofa.",
+      "Right now, Lucy chose a new blue sofa.",
+      "Right now, Lucy will choose a new blue sofa."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 0,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -1637,71 +1517,73 @@
   {
     "id": "adv-translation-015",
     "type": "multiple_choice",
-    "prompt": "В финальной сцене герой открывает письмо и понимает, что агент всё это время вводил его в заблуждение. Выберите грамматически корректный живой пересказ.",
-    "answer": "In the final scene, the protagonist opens the letter and realises that the agent has been misleading him all along.",
-    "explanation_ru": "Живой пересказ: opens/realises. Has been misleading описывает длительный обман до момента осознания; пассивная конструкция больше не требуется. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "В финальной сцене Райан обнаруживает пропавшее письмо внутри старой книги. Выберите грамматически корректный живой пересказ.",
+    "answer": "During the final scene, Ryan discovers the missing letter inside an old book.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#18-маркированные-и-продвинутые-употребления",
       "content/tenses/02-present.md#present-perfect-continuous"
     ],
     "cefr_estimate": "C2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple",
       "present_perfect"
     ],
     "options": [
-      "In the final scene, the protagonist opens the letter and realises that the agent have been misleading him all along.",
-      "In the final scene, the protagonist opens the letter and realises that the agent has being misleading him all along.",
-      "In the final scene, the protagonist opens the letter and realises that the agent has been misleading him all along."
+      "During the final scene, Ryan discovered the missing letter inside an old book.",
+      "During the final scene, Ryan discovers the missing letter inside an old book.",
+      "During the final scene, Ryan has discovered the missing letter inside an old book.",
+      "During the final scene, Ryan will discover the missing letter inside an old book."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 1,
     "response_contract": "bounded-v1",
     "level": "medium"
   },
   {
     "id": "adv-translation-016",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: Он, вероятно, уже получил наше письмо — его помощник подтвердил доставку.",
-    "answer": "He will have received our letter by now — his assistant confirmed the delivery.",
-    "explanation_ru": "Will have received by now выражает предположение о уже состоявшейся доставке. Has probably already received передаёт тот же вывод без Future Perfect. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К вечеру Нина уже упакует все сумки.",
+    "answer": "By evening, Nina will have packed all her bags.",
+    "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/05-contrasts-and-pitfalls.md#18-маркированные-и-продвинутые-употребления"
     ],
     "cefr_estimate": "C1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_perfect",
       "past_simple"
     ],
     "options": [
-      "He will have received our letter by now — his assistant confirmed the delivery.",
-      "He will has received our letter by now — his assistant confirmed the delivery.",
-      "He will have receive our letter by now — his assistant confirmed the delivery."
+      "By evening, Nina packs all her bags.",
+      "By evening, Nina will have packed all her bags.",
+      "By evening, Nina packed all her bags.",
+      "By evening, Nina is packing all her bags."
     ],
-    "correct_option_index": 0,
+    "correct_option_index": 1,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
   {
     "id": "adv-choice-002",
     "type": "multiple_choice",
-    "prompt": "I ___ the report all morning, but I am only halfway through it.",
-    "answer": "I have been reading the report all morning, but I am only halfway through it.",
-    "explanation_ru": "Указаны длительная деятельность и незавершённость; нужен Present Perfect Continuous.",
+    "prompt": "All morning, Mark ___ the kitchen, and it is still messy.",
+    "answer": "All morning, Mark has been cleaning the kitchen, and it is still messy.",
+    "explanation_ru": "Present Perfect Continuous подчёркивает деятельность и её длительность от прошлого до настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#3-perfect-simple-и-perfect-continuous-результат-или-деятельность"
     ],
     "cefr_estimate": "B2",
     "options": [
-      "have read",
-      "have been reading",
-      "read",
-      "had read"
+      "cleans",
+      "has been cleaning",
+      "cleaned",
+      "will clean"
     ],
     "correct_option_index": 1,
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_perfect_continuous"
     ],
@@ -1711,21 +1593,21 @@
   {
     "id": "adv-choice-005",
     "type": "multiple_choice",
-    "prompt": "Look! The chef ___ the sauce right now to see whether it needs more salt.",
-    "answer": "Look! The chef is tasting the sauce right now to see whether it needs more salt.",
-    "explanation_ru": "Right now показывает текущее намеренное действие повара: is tasting. Tastes могло бы описывать привычку повара или вкус самого блюда в другом контексте.",
+    "prompt": "Quick, look! Paul ___ the warm vegetable soup right now.",
+    "answer": "Quick, look! Paul is tasting the warm vegetable soup right now.",
+    "explanation_ru": "Present Continuous показывает процесс в момент речи или временную ситуацию вокруг настоящего. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения"
     ],
     "cefr_estimate": "B2",
     "options": [
-      "is tasting",
-      "has tasted",
       "tastes",
-      "has been tasting"
+      "tasted",
+      "will taste",
+      "is tasting"
     ],
-    "correct_option_index": 0,
-    "content_version": "tenses-2026-10-30.10",
+    "correct_option_index": 3,
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_continuous"
     ],
@@ -1784,22 +1666,22 @@
   {
     "id": "adv-choice-010",
     "type": "multiple_choice",
-    "prompt": "In the final scene, the detective ___ the clock, pauses, and quietly leaves the room.",
-    "answer": "In the final scene, the detective notices the clock, pauses, and quietly leaves the room.",
-    "explanation_ru": "В кратком пересказе произведения используется narrative/historical present.",
+    "prompt": "In this story, the hero ___ the wooden door slowly.",
+    "answer": "In this story, the hero opens the wooden door slowly.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/02-present.md#present-simple",
       "content/tenses/05-contrasts-and-pitfalls.md#18-маркированные-и-продвинутые-употребления"
     ],
     "cefr_estimate": "C1",
     "options": [
-      "has noticed",
-      "noticed",
-      "is noticing",
-      "notices"
+      "opened",
+      "will open",
+      "opens",
+      "has opened"
     ],
-    "correct_option_index": 3,
-    "content_version": "tenses-2026-10-30.10",
+    "correct_option_index": 2,
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
@@ -1976,21 +1858,22 @@
     "id": "adv-transform-009",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректный вариант живого пересказа сюжета, в котором события представлены как происходящие сейчас.",
-    "answer": "In the last chapter, Mira opens the safe and discovers that it is empty.",
-    "explanation_ru": "В пересказе сюжета историческое настоящее переносит точку наблюдения внутрь сцены. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "At the end, Dan opens the box and smiles.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/02-present.md#present-simple",
       "content/tenses/05-contrasts-and-pitfalls.md#18-маркированные-и-продвинутые-употребления"
     ],
     "cefr_estimate": "C1",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
     "options": [
-      "In the last chapter, Mira opens the safe and discover that it is empty.",
-      "In the last chapter, Mira open the safe and discovers that it is empty.",
-      "In the last chapter, Mira opens the safe and discovers that it is empty."
+      "At the end, Dan opened the box and smiled.",
+      "At the end, Dan will open the box and smile.",
+      "At the end, Dan opens the box and smiles.",
+      "At the end, Dan has opened the box and smiled."
     ],
     "correct_option_index": 2,
     "response_contract": "bounded-v1",
@@ -2072,48 +1955,50 @@
     "id": "adv-edit-002",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "answer": "I know exactly what you mean.",
-    "explanation_ru": "Know в значении состояния обычно не употребляется в Continuous. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "Every Sunday, Nina visits her grandmother.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
     "options": [
-      "I am know exactly what you mean.",
-      "I knows exactly what you mean.",
-      "I know exactly what you mean."
+      "Every Sunday, Nina is visiting her grandmother.",
+      "Every Sunday, Nina visited her grandmother.",
+      "Every Sunday, Nina has visited her grandmother.",
+      "Every Sunday, Nina visits her grandmother."
     ],
-    "correct_option_index": 2,
+    "correct_option_index": 3,
     "response_contract": "bounded-v1",
-    "summary": "I know exactly what you mean.",
+    "summary": "Every Sunday, Nina visits her grandmother.",
     "level": "basic"
   },
   {
     "id": "adv-edit-003",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "answer": "When the courier arrives, ask him to wait downstairs.",
-    "explanation_ru": "В придаточном будущего времени после when нужен Present Simple, а не will. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "Once Jack packs his suitcase, remind him to lock the back door.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-time-clauses"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
     "options": [
-      "When the courier arrives, ask him to wait downstairs.",
-      "When the courier arrive, ask him to wait downstairs.",
-      "When the courier will arrive, ask him to wait downstairs."
+      "Once Jack packs his suitcase, remind him to lock the back door.",
+      "Once Jack will pack his suitcase, remind him to lock the back door.",
+      "Once Jack packed his suitcase, remind him to lock the back door.",
+      "Once Jack is packing his suitcase, remind him to lock the back door."
     ],
     "correct_option_index": 0,
     "response_contract": "bounded-v1",
-    "summary": "When the courier arrives, ask him to wait downstairs.",
+    "summary": "Once Jack packs his suitcase, remind him to lock the back door.",
     "level": "medium"
   },
   {
@@ -2170,49 +2055,51 @@
     "id": "adv-edit-008",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "answer": "The manuscript appeared in 1928 and changed the field.",
-    "explanation_ru": "Дата 1928 требует Past Simple для appeared. Во второй части changed относит влияние к прошлому, а has changed подчёркивает его связь с настоящим; оба прочтения возможны. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "Our small school opened in 1995.",
+    "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#2-perfect-и-past-до-сейчас-или-законченное-прошлое"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "past_simple"
     ],
     "options": [
-      "The manuscript has appeared in 1928 and changed the field.",
-      "The manuscript appeared in 1928 and changed the field.",
-      "The manuscript appear in 1928 and changed the field."
+      "Our small school opens in 1995.",
+      "Our small school has opened in 1995.",
+      "Our small school opened in 1995.",
+      "Our small school will open in 1995."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 2,
     "response_contract": "bounded-v1",
-    "summary": "The manuscript appeared in 1928 and changed the field.",
+    "summary": "Our small school opened in 1995.",
     "level": "basic"
   },
   {
     "id": "adv-edit-009",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "answer": "Last year she said she would send the revised draft the following morning.",
-    "explanation_ru": "Будущее относительно прошлой точки обычно выражается would + infinitive. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "Last Friday, Mia sent a postcard to her aunt.",
+    "explanation_ru": "Past Simple помещает завершённое событие в законченный период прошлого. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/04-future.md#future-in-the-past"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "past_simple",
       "other_constructions"
     ],
     "options": [
-      "Last year she said she would sent the revised draft the following morning.",
-      "Last year she said she would send the revised draft the following morning.",
-      "Last year she said she will sent the revised draft the following morning."
+      "Last Friday, Mia sends a postcard to her aunt.",
+      "Last Friday, Mia has sent a postcard to her aunt.",
+      "Last Friday, Mia will send a postcard to her aunt.",
+      "Last Friday, Mia sent a postcard to her aunt."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 3,
     "response_contract": "bounded-v1",
-    "summary": "Last year she said she would send the revised draft the following morning.",
+    "summary": "Last Friday, Mia sent a postcard to her aunt.",
     "level": "basic"
   }
 ]

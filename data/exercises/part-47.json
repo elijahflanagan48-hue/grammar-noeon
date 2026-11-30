@@ -32,17 +32,17 @@
     "id": "ext-20261030-future-perfect-continuous-mc-004",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "By next October, we ___ in this village for a decade.",
+    "prompt": "By June, we ___ here for five years.",
     "options": [
-      "will have been living",
-      "have been living",
       "will live",
+      "have lived",
+      "will have been living",
       "are living"
     ],
-    "correct_option_index": 0,
-    "answer": "By next October, we will have been living in this village for a decade.",
-    "summary": "By next October, we will have been living in this village for a decade.",
-    "explanation_ru": "Точка отсчёта в тексте — «By next October». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Правильный вариант: will have been living. Future Perfect Continuous показывает накопленную к будущей границе длительность. Present Perfect Continuous относится к настоящему, а Future Simple не выражает такую длительность с since или к годовщине.",
+    "correct_option_index": 2,
+    "answer": "By June, we will have been living here for five years.",
+    "summary": "By June, we will have been living here for five years.",
+    "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -53,7 +53,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -234,58 +234,56 @@
   {
     "id": "ext-20261030-future-perfect-continuous-cl-001",
     "type": "context_cloze",
-    "title": "A long journey. Раскройте скобки в тексте.",
-    "prompt": "By the time we reach Edinburgh tomorrow we {{1:drive}} for nine hours. The kids {{2:sleep}} in the back at this very moment. I {{3:buy}} a flask of coffee before we boarded this morning.",
+    "title": "Trip to the Mountains. Раскройте скобки в тексте.",
+    "prompt": "Before Carl reaches the mountain cabin tomorrow, he {{1:travel}} for eight hours. Right here, Maya {{2:pack}} warm blankets into the car. Earlier today, Josh {{3:fill}} a bottle with hot tea.",
     "answer": [
-      "will have been driving",
-      "will have been sleeping",
-      "will have been drinking"
+      "will have been travelling",
+      "is packing",
+      "filled"
     ],
-    "answer_text": "By the time we reach Edinburgh tomorrow we will have been driving for nine hours. The kids are sleeping in the back at this very moment. I bought a flask of coffee before we boarded this morning.",
+    "answer_text": "Before Carl reaches the mountain cabin tomorrow, he will have been travelling for eight hours. Right here, Maya is packing warm blankets into the car. Earlier today, Josh filled a bottle with hot tea.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-cl-001-b1",
-        "base_verb": "drive",
-        "answer": "will have been driving",
+        "base_verb": "travel",
+        "answer": "will have been travelling",
         "accepted_answers": [
-          "will have been driving",
-          "will have driven"
+          "will have been travelling"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been driving. Также принимается: will have driven."
+        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been travelling."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-cl-001-b2",
-        "base_verb": "sleep",
-        "answer": "are sleeping",
+        "base_verb": "pack",
+        "answer": "is packing",
         "accepted_answers": [
-          "are sleeping"
+          "is packing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are sleeping."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is packing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-cl-001-b3",
-        "base_verb": "buy",
-        "answer": "bought",
+        "base_verb": "fill",
+        "answer": "filled",
         "accepted_answers": [
-          "bought",
-          "had bought"
+          "filled"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought. Также принимается: had bought."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: filled."
       }
     ],
-    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been driving. Также принимается: will have driven. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are sleeping. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought. Также принимается: had bought.",
+    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been travelling. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is packing. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: filled.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous",
@@ -302,7 +300,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -809,43 +807,42 @@
   {
     "id": "ext-20261030-future-perfect-continuous-cl-010",
     "type": "context_cloze",
-    "title": "The tired negotiators. Раскройте скобки в тексте.",
-    "prompt": "The deadline is eight tomorrow morning. By then the negotiators {{1:work}} for twelve hours without a break. It is ten tonight. They {{2:drink}} a quick cup of coffee at seven this evening before starting the session.",
+    "title": "Packing for the Move. Раскройте скобки в тексте.",
+    "prompt": "The van arrives at eight tomorrow. By then, Vera {{1:pack}} boxes for six hours. Tonight at seven, Noah {{2:carry}} the chairs downstairs.",
     "answer": [
-      "will have been working",
-      "will have been drinking"
+      "will have been packing",
+      "carried"
     ],
-    "answer_text": "The deadline is eight tomorrow morning. By then the negotiators will have been working for twelve hours without a break. It is ten tonight. They drank a quick cup of coffee at seven this evening before starting the session.",
+    "answer_text": "The van arrives at eight tomorrow. By then, Vera will have been packing boxes for six hours. Tonight at seven, Noah carried the chairs downstairs.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-cl-010-b1",
-        "base_verb": "work",
-        "answer": "will have been working",
+        "base_verb": "pack",
+        "answer": "will have been packing",
         "accepted_answers": [
-          "will have been working",
-          "will have worked"
+          "will have been packing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked."
+        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been packing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-cl-010-b2",
-        "base_verb": "drink",
-        "answer": "drank",
+        "base_verb": "carry",
+        "answer": "carried",
         "accepted_answers": [
-          "drank"
+          "carried"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: drank."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: carried."
       }
     ],
-    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: drank.",
+    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been packing. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: carried.",
     "cefr_estimate": "C1",
     "tags": [
       "future_perfect_continuous",
@@ -859,7 +856,7 @@
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1097,44 +1094,42 @@
   {
     "id": "ext-20261030-future-perfect-continuous-cl-015",
     "type": "context_cloze",
-    "title": "The concert. Раскройте скобки в тексте.",
-    "prompt": "By midnight tomorrow the band {{1:play}} for three hours without a break. Yesterday the crowd {{2:sing}} the chorus after the singer invited them to join in.",
+    "title": "The Summer Concert. Раскройте скобки в тексте.",
+    "prompt": "Tomorrow at midnight, Josh {{1:sing}} on stage for three hours. Yesterday, the crowd {{2:cheer}} loudly after every song.",
     "answer": [
-      "will have been playing",
-      "will have been singing"
+      "will have been singing",
+      "cheered"
     ],
-    "answer_text": "By midnight tomorrow the band will have been playing for three hours without a break. Yesterday the crowd sang the chorus after the singer invited them to join in.",
+    "answer_text": "Tomorrow at midnight, Josh will have been singing on stage for three hours. Yesterday, the crowd cheered loudly after every song.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-cl-015-b1",
-        "base_verb": "play",
-        "answer": "will have been playing",
+        "base_verb": "sing",
+        "answer": "will have been singing",
         "accepted_answers": [
-          "will have been playing",
-          "will have played"
+          "will have been singing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been playing. Также принимается: will have played."
+        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been singing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-cl-015-b2",
-        "base_verb": "sing",
-        "answer": "sang",
+        "base_verb": "cheer",
+        "answer": "cheered",
         "accepted_answers": [
-          "sang",
-          "was singing"
+          "cheered"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: sang. Также принимается: was singing."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: cheered."
       }
     ],
-    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been playing. Также принимается: will have played. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: sang. Также принимается: was singing.",
+    "explanation_ru": "1) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been singing. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: cheered.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous",
@@ -1148,7 +1143,7 @@
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1330,16 +1325,16 @@
   {
     "id": "mix-20261030-001",
     "type": "context_cloze",
-    "title": "Postcard from Lisbon. Раскройте скобки в тексте.",
-    "prompt": "We {{1:arrive}} in Lisbon last Friday. So far we {{2:see}} the castle and the market. Right now I {{3:sit}} in a café. Before this holiday Tom {{4:never visit}} Portugal. I think you {{5:love}} it here when you come next month.",
+    "title": "Weekend in Rome. Раскройте скобки в тексте.",
+    "prompt": "Vera {{1:arrive}} in Rome last Friday. So far, she {{2:visit}} two old squares. Right now, she {{3:drink}} coffee outdoors. Before this trip, Noah {{4:never fly}} abroad. Surely you {{5:love}} this city too.",
     "answer": [
       "arrived",
-      "have seen",
-      "am sitting",
-      "is trying",
+      "has visited",
+      "is drinking",
+      "had never flown",
       "will love"
     ],
-    "answer_text": "We arrived in Lisbon last Friday. So far we have seen the castle and the market. Right now I am sitting in a café. Before this holiday Tom had never visited Portugal. I think you will love it here when you come next month.",
+    "answer_text": "Vera arrived in Rome last Friday. So far, she has visited two old squares. Right now, she is drinking coffee outdoors. Before this trip, Noah had never flown abroad. Surely you will love this city too.",
     "blanks": [
       {
         "id": "mix-20261030-001-b1",
@@ -1356,42 +1351,42 @@
       },
       {
         "id": "mix-20261030-001-b2",
-        "base_verb": "see",
-        "answer": "have seen",
+        "base_verb": "visit",
+        "answer": "has visited",
         "accepted_answers": [
-          "have seen"
+          "has visited"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have seen."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has visited."
       },
       {
         "id": "mix-20261030-001-b3",
-        "base_verb": "sit",
-        "answer": "am sitting",
+        "base_verb": "drink",
+        "answer": "is drinking",
         "accepted_answers": [
-          "am sitting"
+          "is drinking"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am sitting."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is drinking."
       },
       {
         "id": "mix-20261030-001-b4",
-        "base_verb": "never visit",
-        "answer": "had never visited",
+        "base_verb": "never fly",
+        "answer": "had never flown",
         "accepted_answers": [
-          "had never visited"
+          "had never flown"
         ],
         "tense_or_construction": "past_perfect",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never visited."
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never flown."
       },
       {
         "id": "mix-20261030-001-b5",
@@ -1407,7 +1402,7 @@
         "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will love."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have seen. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am sitting. 4) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never visited. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will love.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has visited. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is drinking. 4) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never flown. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will love.",
     "cefr_estimate": "B1",
     "tags": [
       "past_simple",
@@ -1430,7 +1425,7 @@
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1546,16 +1541,16 @@
   {
     "id": "mix-20261030-003",
     "type": "context_cloze",
-    "title": "Waiting for the interview. Раскройте скобки в тексте.",
-    "prompt": "The receptionist {{1:tell}} me half an hour ago that the manager would see me soon, but nobody {{2:come}} yet. I {{3:sit}} here since nine, and I am still waiting. A cleaner {{4:dust}} the chairs at this very moment. By the time the manager calls me at ten thirty, I {{5:wait}} for ninety minutes.",
+    "title": "Waiting at the Dentist. Раскройте скобки в тексте.",
+    "prompt": "The nurse {{1:tell}} Tara at nine to wait briefly. Nobody {{2:call}} her name yet. She {{3:sit}} here for forty minutes. Right now, a helper {{4:water}} the plants. By ten, Tara {{5:wait}} a full hour.",
     "answer": [
       "told",
-      "has come",
-      "have been sitting",
-      "have read",
+      "has called",
+      "has been sitting",
+      "is watering",
       "will have waited"
     ],
-    "answer_text": "The receptionist told me half an hour ago that the manager would see me soon, but nobody has come yet. I have been sitting here since nine, and I am still waiting. A cleaner is dusting the chairs at this very moment. By the time the manager calls me at ten thirty, I will have waited for ninety minutes.",
+    "answer_text": "The nurse told Tara at nine to wait briefly. Nobody has called her name yet. She has been sitting here for forty minutes. Right now, a helper is watering the plants. By ten, Tara will have waited a full hour.",
     "blanks": [
       {
         "id": "mix-20261030-003-b1",
@@ -1572,59 +1567,58 @@
       },
       {
         "id": "mix-20261030-003-b2",
-        "base_verb": "come",
-        "answer": "has come",
+        "base_verb": "call",
+        "answer": "has called",
         "accepted_answers": [
-          "has come"
+          "has called"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has come."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has called."
       },
       {
         "id": "mix-20261030-003-b3",
         "base_verb": "sit",
-        "answer": "have been sitting",
+        "answer": "has been sitting",
         "accepted_answers": [
-          "have been sitting"
+          "has been sitting"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been sitting."
+        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: has been sitting."
       },
       {
         "id": "mix-20261030-003-b4",
-        "base_verb": "dust",
-        "answer": "is dusting",
+        "base_verb": "water",
+        "answer": "is watering",
         "accepted_answers": [
-          "is dusting"
+          "is watering"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is dusting."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is watering."
       },
       {
         "id": "mix-20261030-003-b5",
         "base_verb": "wait",
         "answer": "will have waited",
         "accepted_answers": [
-          "will have waited",
-          "will have been waiting"
+          "will have waited"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have waited. Также принимается: will have been waiting."
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have waited."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: told. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has come. 3) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been sitting. 4) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is dusting. 5) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have waited. Также принимается: will have been waiting.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: told. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has called. 3) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: has been sitting. 4) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is watering. 5) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have waited.",
     "cefr_estimate": "B2",
     "tags": [
       "past_simple",
@@ -1647,7 +1641,7 @@
       "content/tenses/02-present.md#present-continuous",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1655,30 +1649,29 @@
   {
     "id": "mix-20261030-004",
     "type": "context_cloze",
-    "title": "Trip to Japan. Раскройте скобки в тексте.",
-    "prompt": "As soon as we {{1:arrive}} in Tokyo next Saturday, I {{2:send}} a photo, I promise. At noon the following day we {{3:walk}} around Kyoto; our tour lasts from ten until two. By then we {{4:spend}} a day in Tokyo. Last night I {{5:buy}} a guidebook.",
+    "title": "Weekend in Paris. Раскройте скобки в тексте.",
+    "prompt": "As soon as Carl {{1:reach}} Paris on Saturday, he {{2:send}} a photo. Tomorrow at noon, we {{3:walk}} along the river. By then, we {{4:visit}} two museums. Last night, Josh {{5:pack}} our bags.",
     "answer": [
-      "arrive",
+      "reaches",
       "will send",
       "will be walking",
-      "will have spent",
-      "will have eaten"
+      "will have visited",
+      "packed"
     ],
-    "answer_text": "As soon as we arrive in Tokyo next Saturday, I will send a photo, I promise. At noon the following day we will be walking around Kyoto; our tour lasts from ten until two. By then we will have spent a day in Tokyo. Last night I bought a guidebook.",
+    "answer_text": "As soon as Carl reaches Paris on Saturday, he will send a photo. Tomorrow at noon, we will be walking along the river. By then, we will have visited two museums. Last night, Josh packed our bags.",
     "blanks": [
       {
         "id": "mix-20261030-004-b1",
-        "base_verb": "arrive",
-        "answer": "arrive",
+        "base_verb": "reach",
+        "answer": "reaches",
         "accepted_answers": [
-          "arrive",
-          "have arrived"
+          "reaches"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: arrive. Также принимается: have arrived."
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: reaches."
       },
       {
         "id": "mix-20261030-004-b2",
@@ -1708,32 +1701,32 @@
       },
       {
         "id": "mix-20261030-004-b4",
-        "base_verb": "spend",
-        "answer": "will have spent",
+        "base_verb": "visit",
+        "answer": "will have visited",
         "accepted_answers": [
-          "will have spent"
+          "will have visited"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have spent."
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have visited."
       },
       {
         "id": "mix-20261030-004-b5",
-        "base_verb": "buy",
-        "answer": "bought",
+        "base_verb": "pack",
+        "answer": "packed",
         "accepted_answers": [
-          "bought"
+          "packed"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: packed."
       }
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: arrive. Также принимается: have arrived. 2) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will send. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be walking. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have spent. 5) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: reaches. 2) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will send. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be walking. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have visited. 5) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: packed.",
     "cefr_estimate": "B2",
     "tags": [
       "present_simple",
@@ -1756,7 +1749,7 @@
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1764,15 +1757,15 @@
   {
     "id": "mix-20261030-005",
     "type": "context_cloze",
-    "title": "A late train. Раскройте скобки в тексте.",
-    "prompt": "Every Tuesday my sister {{1:finish}} work at five. Today, though, she is late because her train {{2:break down}} an hour ago. She {{3:wait}} at the station right now, and she has just texted me. I {{4:cook}} dinner without her.",
+    "title": "A Late Train. Раскройте скобки в тексте.",
+    "prompt": "Every Tuesday, Amy {{1:finish}} work at five. Today, she is late because her train {{2:stop}} an hour ago. Right now, she {{3:wait}} on the platform. I {{4:cook}} pasta without her.",
     "answer": [
       "finishes",
-      "broke down",
+      "stopped",
       "is waiting",
       "will cook"
     ],
-    "answer_text": "Every Tuesday my sister finishes work at five. Today, though, she is late because her train broke down an hour ago. She is waiting at the station right now, and she has just texted me. I will cook dinner without her.",
+    "answer_text": "Every Tuesday, Amy finishes work at five. Today, she is late because her train stopped an hour ago. Right now, she is waiting on the platform. I will cook pasta without her.",
     "blanks": [
       {
         "id": "mix-20261030-005-b1",
@@ -1789,16 +1782,16 @@
       },
       {
         "id": "mix-20261030-005-b2",
-        "base_verb": "break down",
-        "answer": "broke down",
+        "base_verb": "stop",
+        "answer": "stopped",
         "accepted_answers": [
-          "broke down"
+          "stopped"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: broke down."
+        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: stopped."
       },
       {
         "id": "mix-20261030-005-b3",
@@ -1818,17 +1811,16 @@
         "base_verb": "cook",
         "answer": "will cook",
         "accepted_answers": [
-          "will cook",
-          "am going to cook"
+          "will cook"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will cook. Также принимается: am going to cook."
+        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will cook."
       }
     ],
-    "explanation_ru": "1) Present Simple. Форма: основа глагола; с he/she/it — окончание -s/-es. Вопрос и отрицание — с do/does. Основной ответ: finishes. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: broke down. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is waiting. 4) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will cook. Также принимается: am going to cook.",
+    "explanation_ru": "1) Present Simple. Форма: основа глагола; с he/she/it — окончание -s/-es. Вопрос и отрицание — с do/does. Основной ответ: finishes. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: stopped. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is waiting. 4) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will cook.",
     "cefr_estimate": "B1",
     "tags": [
       "present_simple",
@@ -1848,7 +1840,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1856,16 +1848,16 @@
   {
     "id": "mix-20261030-006",
     "type": "context_cloze",
-    "title": "Where is my phone? Раскройте скобки в тексте.",
-    "prompt": "I {{1:lose}} my phone, and I can't remember where. At lunchtime I {{2:use}} it to order a sandwich, so it must be somewhere between the café and here. I {{3:search}} my bag for twenty minutes, and I {{4:start}} to panic. Maybe someone {{5:find}} it and call me.",
+    "title": "My Lost Phone. Раскройте скобки в тексте.",
+    "prompt": "I {{1:lose}} my phone. This morning I {{2:use}} it on the bus. I {{3:look}} for it for twenty minutes. Now I {{4:ask}} the shop worker for help. Maybe someone {{5:find}} it and call me.",
     "answer": [
       "have lost",
       "used",
-      "have been searching",
-      "am starting",
+      "have been looking",
+      "am asking",
       "will find"
     ],
-    "answer_text": "I have lost my phone, and I can't remember where. At lunchtime I used it to order a sandwich, so it must be somewhere between the café and here. I have been searching my bag for twenty minutes, and I am starting to panic. Maybe someone will find it and call me.",
+    "answer_text": "I have lost my phone. This morning I used it on the bus. I have been looking for it for twenty minutes. Now I am asking the shop worker for help. Maybe someone will find it and call me.",
     "blanks": [
       {
         "id": "mix-20261030-006-b1",
@@ -1873,13 +1865,13 @@
         "answer": "have lost",
         "accepted_answers": [
           "have lost",
-          "lost"
+          "'ve lost"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have lost. Также принимается: lost."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have lost. Также принимается: 've lost."
       },
       {
         "id": "mix-20261030-006-b2",
@@ -1896,31 +1888,31 @@
       },
       {
         "id": "mix-20261030-006-b3",
-        "base_verb": "search",
-        "answer": "have been searching",
+        "base_verb": "look",
+        "answer": "have been looking",
         "accepted_answers": [
-          "have been searching",
-          "have searched"
+          "have been looking",
+          "'ve been looking"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been searching. Также принимается: have searched."
+        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been looking. Также принимается: 've been looking."
       },
       {
         "id": "mix-20261030-006-b4",
-        "base_verb": "start",
-        "answer": "am starting",
+        "base_verb": "ask",
+        "answer": "am asking",
         "accepted_answers": [
-          "am starting",
-          "have started"
+          "am asking",
+          "'m asking"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am starting. Также принимается: have started."
+        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am asking. Также принимается: 'm asking."
       },
       {
         "id": "mix-20261030-006-b5",
@@ -1928,16 +1920,16 @@
         "answer": "will find",
         "accepted_answers": [
           "will find",
-          "is going to find"
+          "'ll find"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will find. Также принимается: is going to find."
+        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will find. Также принимается: 'll find."
       }
     ],
-    "explanation_ru": "1) Present Perfect. Форма: have/has + V3. Основной ответ: have lost. Также принимается: lost. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: used. 3) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been searching. Также принимается: have searched. 4) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am starting. Также принимается: have started. 5) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will find. Также принимается: is going to find.",
+    "explanation_ru": "1) Present Perfect. Форма: have/has + V3. Основной ответ: have lost. Также принимается: 've lost. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: used. 3) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been looking. Также принимается: 've been looking. 4) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am asking. Также принимается: 'm asking. 5) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will find. Также принимается: 'll find.",
     "cefr_estimate": "B1",
     "tags": [
       "present_continuous",
@@ -1960,7 +1952,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1968,29 +1960,28 @@
   {
     "id": "mix-20261030-007",
     "type": "context_cloze",
-    "title": "Fire in the city centre. Раскройте скобки в тексте.",
-    "prompt": "Firefighters {{1:battle}} a large fire in the city centre. The fire {{2:start}} at about six this morning, and so far crews {{3:rescue}} ten people from the upper floors. By tonight, the firefighters {{4:work}} for twelve hours without a break.",
+    "title": "Cleaning the Beach. Раскройте скобки в тексте.",
+    "prompt": "Local helpers {{1:collect}} rubbish along the beach right now. They {{2:start}} at seven this morning. So far, Josh {{3:fill}} twelve large bags. By evening, Gina {{4:work}} outside for ten hours.",
     "answer": [
-      "are battling",
+      "are collecting",
       "started",
-      "have rescued",
+      "has filled",
       "will have been working"
     ],
-    "answer_text": "Firefighters are battling a large fire in the city centre. The fire started at about six this morning, and so far crews have rescued ten people from the upper floors. By tonight, the firefighters will have been working for twelve hours without a break.",
+    "answer_text": "Local helpers are collecting rubbish along the beach right now. They started at seven this morning. So far, Josh has filled twelve large bags. By evening, Gina will have been working outside for ten hours.",
     "blanks": [
       {
         "id": "mix-20261030-007-b1",
-        "base_verb": "battle",
-        "answer": "are battling",
+        "base_verb": "collect",
+        "answer": "are collecting",
         "accepted_answers": [
-          "are battling",
-          "have been battling"
+          "are collecting"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are battling. Также принимается: have been battling."
+        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are collecting."
       },
       {
         "id": "mix-20261030-007-b2",
@@ -2007,33 +1998,32 @@
       },
       {
         "id": "mix-20261030-007-b3",
-        "base_verb": "rescue",
-        "answer": "have rescued",
+        "base_verb": "fill",
+        "answer": "has filled",
         "accepted_answers": [
-          "have rescued"
+          "has filled"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have rescued."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has filled."
       },
       {
         "id": "mix-20261030-007-b4",
         "base_verb": "work",
         "answer": "will have been working",
         "accepted_answers": [
-          "will have been working",
-          "will have worked"
+          "will have been working"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked."
+        "explanation_ru": "Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been working."
       }
     ],
-    "explanation_ru": "1) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are battling. Также принимается: have been battling. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: started. 3) Present Perfect. Форма: have/has + V3. Основной ответ: have rescued. 4) Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been working. Также принимается: will have worked.",
+    "explanation_ru": "1) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are collecting. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: started. 3) Present Perfect. Форма: have/has + V3. Основной ответ: has filled. 4) Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been working.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous",
@@ -2053,7 +2043,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2061,16 +2051,16 @@
   {
     "id": "mix-20261030-008",
     "type": "context_cloze",
-    "title": "A career in marketing. Раскройте скобки в тексте.",
-    "prompt": "It is October 2024. Sophie {{1:join}} the company in 2015. She {{2:work}} in marketing ever since and still does. Right now she {{3:prepare}} a campaign. Before joining, she {{4:never lead}} a team. By next March she {{5:work}} here for ten years.",
+    "title": "Ten Years at the Shop. Раскройте скобки в тексте.",
+    "prompt": "Mona {{1:join}} our bookshop in 2016. She {{2:manage}} the children's corner ever since. Right now, she {{3:arrange}} new arrivals. Before joining, she {{4:never sell}} books. By May, she {{5:work}} here ten years.",
     "answer": [
       "joined",
-      "has worked",
-      "won",
-      "has launched",
+      "has managed",
+      "is arranging",
+      "had never sold",
       "will have worked"
     ],
-    "answer_text": "It is October 2024. Sophie joined the company in 2015. She has worked in marketing ever since and still does. Right now she is preparing a campaign. Before joining, she had never led a team. By next March she will have worked here for ten years.",
+    "answer_text": "Mona joined our bookshop in 2016. She has managed the children's corner ever since. Right now, she is arranging new arrivals. Before joining, she had never sold books. By May, she will have worked here ten years.",
     "blanks": [
       {
         "id": "mix-20261030-008-b1",
@@ -2087,60 +2077,58 @@
       },
       {
         "id": "mix-20261030-008-b2",
-        "base_verb": "work",
-        "answer": "has worked",
+        "base_verb": "manage",
+        "answer": "has managed",
         "accepted_answers": [
-          "has worked",
-          "has been working"
+          "has managed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has worked. Также принимается: has been working."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has managed."
       },
       {
         "id": "mix-20261030-008-b3",
-        "base_verb": "prepare",
-        "answer": "is preparing",
+        "base_verb": "arrange",
+        "answer": "is arranging",
         "accepted_answers": [
-          "is preparing"
+          "is arranging"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is preparing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is arranging."
       },
       {
         "id": "mix-20261030-008-b4",
-        "base_verb": "never lead",
-        "answer": "had never led",
+        "base_verb": "never sell",
+        "answer": "had never sold",
         "accepted_answers": [
-          "had never led"
+          "had never sold"
         ],
         "tense_or_construction": "past_perfect",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never led."
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never sold."
       },
       {
         "id": "mix-20261030-008-b5",
         "base_verb": "work",
         "answer": "will have worked",
         "accepted_answers": [
-          "will have worked",
-          "will have been working"
+          "will have worked"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have worked. Также принимается: will have been working."
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have worked."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: joined. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has worked. Также принимается: has been working. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is preparing. 4) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never led. 5) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have worked. Также принимается: will have been working.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: joined. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has managed. 3) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is arranging. 4) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never sold. 5) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have worked.",
     "cefr_estimate": "B2",
     "tags": [
       "past_simple",
@@ -2163,7 +2151,7 @@
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2280,56 +2268,55 @@
   {
     "id": "mix-20261030-010",
     "type": "context_cloze",
-    "title": "Lost in the mountains. Раскройте скобки в тексте.",
-    "prompt": "Last night we {{1:walk}} for five hours when fog {{2:come}} down. The sun {{3:set}} before we reached the ridge. While Dan {{4:check}} the map, I called for help. We {{5:never feel}} so relieved in our lives as we do now, safe at home.",
+    "title": "A Mountain Walk. Раскройте скобки в тексте.",
+    "prompt": "Last night, Noah {{1:hike}} for four hours when thick mist {{2:arrive}}. The sun {{3:already set}} behind the hills. While Rita {{4:check}} the path, Brad called for help. We {{5:never feel}} so grateful to see home.",
     "answer": [
-      "had been walking",
-      "came",
-      "had set",
+      "had been hiking",
+      "arrived",
+      "had already set",
       "was checking",
-      "heard"
+      "have never felt"
     ],
-    "answer_text": "Last night we had been walking for five hours when fog came down. The sun had set before we reached the ridge. While Dan was checking the map, I called for help. We have never felt so relieved in our lives as we do now, safe at home.",
+    "answer_text": "Last night, Noah had been hiking for four hours when thick mist arrived. The sun had already set behind the hills. While Rita was checking the path, Brad called for help. We have never felt so grateful to see home.",
     "blanks": [
       {
         "id": "mix-20261030-010-b1",
-        "base_verb": "walk",
-        "answer": "had been walking",
+        "base_verb": "hike",
+        "answer": "had been hiking",
         "accepted_answers": [
-          "had been walking",
-          "had walked"
+          "had been hiking"
         ],
         "tense_or_construction": "past_perfect_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been walking. Также принимается: had walked."
+        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been hiking."
       },
       {
         "id": "mix-20261030-010-b2",
-        "base_verb": "come",
-        "answer": "came",
+        "base_verb": "arrive",
+        "answer": "arrived",
         "accepted_answers": [
-          "came"
+          "arrived"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: came."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived."
       },
       {
         "id": "mix-20261030-010-b3",
-        "base_verb": "set",
-        "answer": "had set",
+        "base_verb": "already set",
+        "answer": "had already set",
         "accepted_answers": [
-          "had set"
+          "had already set"
         ],
         "tense_or_construction": "past_perfect",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had set."
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had already set."
       },
       {
         "id": "mix-20261030-010-b4",
@@ -2358,7 +2345,7 @@
         "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have never felt."
       }
     ],
-    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been walking. Также принимается: had walked. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: came. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had set. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was checking. 5) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have never felt.",
+    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been hiking. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had already set. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was checking. 5) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have never felt.",
     "cefr_estimate": "B2",
     "tags": [
       "past_perfect_continuous",
@@ -2381,7 +2368,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2389,29 +2376,28 @@
   {
     "id": "mix-20261030-011",
     "type": "context_cloze",
-    "title": "Moving house. Раскройте скобки в тексте.",
-    "prompt": "At the moment we {{1:live}} with my parents because we {{2:sell}} our flat in May and the new house isn't ready yet. The builders {{3:work}} there since June. This time next month we {{4:unpack}} our boxes in the new kitchen, I hope.",
+    "title": "Moving House. Раскройте скобки в тексте.",
+    "prompt": "Currently, Kyle {{1:stay}} with his aunt. He {{2:sell}} his flat in May. Builders {{3:paint}} his new house since June. Next month, he {{4:unpack}} boxes in his bright kitchen.",
     "answer": [
-      "are living",
+      "is staying",
       "sold",
-      "have been working",
+      "have been painting",
       "will be unpacking"
     ],
-    "answer_text": "At the moment we are living with my parents because we sold our flat in May and the new house isn't ready yet. The builders have been working there since June. This time next month we will be unpacking our boxes in the new kitchen, I hope.",
+    "answer_text": "Currently, Kyle is staying with his aunt. He sold his flat in May. Builders have been painting his new house since June. Next month, he will be unpacking boxes in his bright kitchen.",
     "blanks": [
       {
         "id": "mix-20261030-011-b1",
-        "base_verb": "live",
-        "answer": "are living",
+        "base_verb": "stay",
+        "answer": "is staying",
         "accepted_answers": [
-          "are living",
-          "live"
+          "is staying"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are living. Также принимается: live."
+        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is staying."
       },
       {
         "id": "mix-20261030-011-b2",
@@ -2428,34 +2414,32 @@
       },
       {
         "id": "mix-20261030-011-b3",
-        "base_verb": "work",
-        "answer": "have been working",
+        "base_verb": "paint",
+        "answer": "have been painting",
         "accepted_answers": [
-          "have been working",
-          "have worked"
+          "have been painting"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been working. Также принимается: have worked."
+        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been painting."
       },
       {
         "id": "mix-20261030-011-b4",
         "base_verb": "unpack",
         "answer": "will be unpacking",
         "accepted_answers": [
-          "will be unpacking",
-          "will unpack"
+          "will be unpacking"
         ],
         "tense_or_construction": "future_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "Future Continuous. Форма: will be + V-ing. Основной ответ: will be unpacking. Также принимается: will unpack."
+        "explanation_ru": "Future Continuous. Форма: will be + V-ing. Основной ответ: will be unpacking."
       }
     ],
-    "explanation_ru": "1) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: are living. Также принимается: live. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: sold. 3) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been working. Также принимается: have worked. 4) Future Continuous. Форма: will be + V-ing. Основной ответ: will be unpacking. Также принимается: will unpack.",
+    "explanation_ru": "1) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is staying. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: sold. 3) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been painting. 4) Future Continuous. Форма: will be + V-ing. Основной ответ: will be unpacking.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous",
@@ -2475,7 +2459,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2576,41 +2560,41 @@
   {
     "id": "mix-20261030-013",
     "type": "context_cloze",
-    "title": "The school trip. Раскройте скобки в тексте.",
-    "prompt": "Last Monday our class {{1:go}} to the museum. We {{2:walk}} through the dinosaur hall when a guard stopped us. Ben {{3:never see}} a real skeleton before that visit. At this very moment we {{4:write}} reports about the trip.",
+    "title": "A Trip to the Zoo. Раскройте скобки в тексте.",
+    "prompt": "Last Monday, Amy {{1:visit}} the city zoo. She {{2:watch}} the penguins when a keeper spoke to her. Carl {{3:never see}} a penguin before that day. Right now, we {{4:draw}} pictures from the trip.",
     "answer": [
-      "went",
-      "were walking",
-      "stopped",
-      "will write"
+      "visited",
+      "was watching",
+      "had never seen",
+      "are drawing"
     ],
-    "answer_text": "Last Monday our class went to the museum. We were walking through the dinosaur hall when a guard stopped us. Ben had never seen a real skeleton before that visit. At this very moment we are writing reports about the trip.",
+    "answer_text": "Last Monday, Amy visited the city zoo. She was watching the penguins when a keeper spoke to her. Carl had never seen a penguin before that day. Right now, we are drawing pictures from the trip.",
     "blanks": [
       {
         "id": "mix-20261030-013-b1",
-        "base_verb": "go",
-        "answer": "went",
+        "base_verb": "visit",
+        "answer": "visited",
         "accepted_answers": [
-          "went"
+          "visited"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: went."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: visited."
       },
       {
         "id": "mix-20261030-013-b2",
-        "base_verb": "walk",
-        "answer": "were walking",
+        "base_verb": "watch",
+        "answer": "was watching",
         "accepted_answers": [
-          "were walking"
+          "was watching"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were walking."
+        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was watching."
       },
       {
         "id": "mix-20261030-013-b3",
@@ -2627,19 +2611,19 @@
       },
       {
         "id": "mix-20261030-013-b4",
-        "base_verb": "write",
-        "answer": "are writing",
+        "base_verb": "draw",
+        "answer": "are drawing",
         "accepted_answers": [
-          "are writing"
+          "are drawing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are writing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are drawing."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: went. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were walking. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never seen. 4) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are writing.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: visited. 2) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was watching. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never seen. 4) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: are drawing.",
     "cefr_estimate": "B1",
     "tags": [
       "past_simple",
@@ -2659,7 +2643,7 @@
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/02-present.md#present-continuous"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2667,15 +2651,15 @@
   {
     "id": "mix-20261030-014",
     "type": "context_cloze",
-    "title": "Marathon training. Раскройте скобки в тексте.",
-    "prompt": "Mia {{1:train}} for the marathon since January. Last Sunday she {{2:run}} thirty kilometres in under three hours. So far she {{3:wear out}} three pairs of trainers, and by race day she {{4:run}} more than a thousand kilometres.",
+    "title": "Mia and the Race. Раскройте скобки в тексте.",
+    "prompt": "Mia {{1:train}} for a big race since January. Last Sunday she {{2:win}} a small one. So far she {{3:buy}} two pairs of new shoes. By June she {{4:run}} a thousand kilometres.",
     "answer": [
       "has been training",
-      "ran",
-      "has worn out",
+      "won",
+      "has bought",
       "will have run"
     ],
-    "answer_text": "Mia has been training for the marathon since January. Last Sunday she ran thirty kilometres in under three hours. So far she has worn out three pairs of trainers, and by race day she will have run more than a thousand kilometres.",
+    "answer_text": "Mia has been training for a big race since January. Last Sunday she won a small one. So far she has bought two pairs of new shoes. By June she will have run a thousand kilometres.",
     "blanks": [
       {
         "id": "mix-20261030-014-b1",
@@ -2683,39 +2667,40 @@
         "answer": "has been training",
         "accepted_answers": [
           "has been training",
-          "has trained"
+          "'s been training"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: has been training. Также принимается: has trained."
+        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: has been training. Также принимается: 's been training."
       },
       {
         "id": "mix-20261030-014-b2",
-        "base_verb": "run",
-        "answer": "ran",
+        "base_verb": "win",
+        "answer": "won",
         "accepted_answers": [
-          "ran"
+          "won"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: ran."
+        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: won."
       },
       {
         "id": "mix-20261030-014-b3",
-        "base_verb": "wear out",
-        "answer": "has worn out",
+        "base_verb": "buy",
+        "answer": "has bought",
         "accepted_answers": [
-          "has worn out"
+          "has bought",
+          "'s bought"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has worn out."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has bought. Также принимается: 's bought."
       },
       {
         "id": "mix-20261030-014-b4",
@@ -2723,16 +2708,16 @@
         "answer": "will have run",
         "accepted_answers": [
           "will have run",
-          "will run"
+          "'ll have run"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "Future Perfect. Форма: will have + V3. Основной ответ: will have run. Также принимается: will run."
+        "explanation_ru": "Future Perfect. Форма: will have + V3. Основной ответ: will have run. Также принимается: 'll have run."
       }
     ],
-    "explanation_ru": "1) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: has been training. Также принимается: has trained. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: ran. 3) Present Perfect. Форма: have/has + V3. Основной ответ: has worn out. 4) Future Perfect. Форма: will have + V3. Основной ответ: will have run. Также принимается: will run.",
+    "explanation_ru": "1) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: has been training. Также принимается: 's been training. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: won. 3) Present Perfect. Форма: have/has + V3. Основной ответ: has bought. Также принимается: 's bought. 4) Future Perfect. Форма: will have + V3. Основной ответ: will have run. Также принимается: 'll have run.",
     "cefr_estimate": "B2",
     "tags": [
       "present_perfect",
@@ -2752,7 +2737,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2851,16 +2836,16 @@
   {
     "id": "mix-20261030-016",
     "type": "context_cloze",
-    "title": "A complaint. Раскройте скобки в тексте.",
-    "prompt": "I {{1:buy}} this laptop on 3 March. Since then it {{2:crash}} five times. Yesterday I {{3:write}} a report when it switched itself off. The repair shop {{4:charge}} £50 for every inspection, which seems unfair. Unless you replace it, I {{5:contact}} the consumer authority.",
+    "title": "A Broken Phone. Раскройте скобки в тексте.",
+    "prompt": "I {{1:buy}} this phone in March. Since then it {{2:break}} twice. Yesterday I {{3:talk}} to my mum when it switched off. The shop {{4:charge}} £50 for a new screen. If it breaks again, I {{5:get}} a new one.",
     "answer": [
       "bought",
-      "has crashed",
-      "was writing",
-      "switched",
-      "will contact"
+      "has broken",
+      "was talking",
+      "charges",
+      "will get"
     ],
-    "answer_text": "I bought this laptop on 3 March. Since then it has crashed five times. Yesterday I was writing a report when it switched itself off. The repair shop charges £50 for every inspection, which seems unfair. Unless you replace it, I will contact the consumer authority.",
+    "answer_text": "I bought this phone in March. Since then it has broken twice. Yesterday I was talking to my mum when it switched off. The shop charges £50 for a new screen. If it breaks again, I will get a new one.",
     "blanks": [
       {
         "id": "mix-20261030-016-b1",
@@ -2877,29 +2862,30 @@
       },
       {
         "id": "mix-20261030-016-b2",
-        "base_verb": "crash",
-        "answer": "has crashed",
+        "base_verb": "break",
+        "answer": "has broken",
         "accepted_answers": [
-          "has crashed"
+          "has broken",
+          "'s broken"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has crashed."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has broken. Также принимается: 's broken."
       },
       {
         "id": "mix-20261030-016-b3",
-        "base_verb": "write",
-        "answer": "was writing",
+        "base_verb": "talk",
+        "answer": "was talking",
         "accepted_answers": [
-          "was writing"
+          "was talking"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was writing."
+        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was talking."
       },
       {
         "id": "mix-20261030-016-b4",
@@ -2916,19 +2902,20 @@
       },
       {
         "id": "mix-20261030-016-b5",
-        "base_verb": "contact",
-        "answer": "will contact",
+        "base_verb": "get",
+        "answer": "will get",
         "accepted_answers": [
-          "will contact"
+          "will get",
+          "'ll get"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will contact."
+        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will get. Также принимается: 'll get."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has crashed. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was writing. 4) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: charges. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will contact.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: bought. 2) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has broken. Также принимается: 's broken. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was talking. 4) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: charges. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will get. Также принимается: 'll get.",
     "cefr_estimate": "B2",
     "tags": [
       "past_simple",
@@ -2951,7 +2938,7 @@
       "content/tenses/02-present.md#present-simple",
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.1",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2959,73 +2946,70 @@
   {
     "id": "mix-20261030-017",
     "type": "context_cloze",
-    "title": "A new tax. Раскройте скобки в тексте.",
-    "prompt": "The government {{1:announce}} the new tax in March. Since then, opposition parties {{2:criticise}} it, and several ministers {{3:resign}}. Analysts say that by the end of next year the tax {{4:raise}} two billion pounds.",
+    "title": "The New Bus Lane. Раскройте скобки в тексте.",
+    "prompt": "Our town {{1:open}} the new bus lane in April. Since then, drivers {{2:complain}} about traffic, and several shops {{3:lose}} customers. By December, the council {{4:spend}} thousands on signs.",
     "answer": [
-      "announced",
-      "have been criticising",
-      "have resigned",
-      "will have raised"
+      "opened",
+      "have been complaining",
+      "have lost",
+      "will have spent"
     ],
-    "answer_text": "The government announced the new tax in March. Since then, opposition parties have been criticising it, and several ministers have resigned. Analysts say that by the end of next year the tax will have raised two billion pounds.",
+    "answer_text": "Our town opened the new bus lane in April. Since then, drivers have been complaining about traffic, and several shops have lost customers. By December, the council will have spent thousands on signs.",
     "blanks": [
       {
         "id": "mix-20261030-017-b1",
-        "base_verb": "announce",
-        "answer": "announced",
+        "base_verb": "open",
+        "answer": "opened",
         "accepted_answers": [
-          "announced",
-          "have announced"
+          "opened"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: announced. Также принимается: have announced."
+        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: opened."
       },
       {
         "id": "mix-20261030-017-b2",
-        "base_verb": "criticise",
-        "answer": "have been criticising",
+        "base_verb": "complain",
+        "answer": "have been complaining",
         "accepted_answers": [
-          "have been criticising",
-          "have been criticizing"
+          "have been complaining"
         ],
         "tense_or_construction": "present_perfect_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been criticising. Также принимается: have been criticizing."
+        "explanation_ru": "Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been complaining."
       },
       {
         "id": "mix-20261030-017-b3",
-        "base_verb": "resign",
-        "answer": "have resigned",
+        "base_verb": "lose",
+        "answer": "have lost",
         "accepted_answers": [
-          "have resigned"
+          "have lost"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have resigned."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have lost."
       },
       {
         "id": "mix-20261030-017-b4",
-        "base_verb": "raise",
-        "answer": "will have raised",
+        "base_verb": "spend",
+        "answer": "will have spent",
         "accepted_answers": [
-          "will have raised",
-          "will raise"
+          "will have spent"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "Future Perfect. Форма: will have + V3. Основной ответ: will have raised. Также принимается: will raise."
+        "explanation_ru": "Future Perfect. Форма: will have + V3. Основной ответ: will have spent."
       }
     ],
-    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: announced. Также принимается: have announced. 2) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been criticising. Также принимается: have been criticizing. 3) Present Perfect. Форма: have/has + V3. Основной ответ: have resigned. 4) Future Perfect. Форма: will have + V3. Основной ответ: will have raised. Также принимается: will raise.",
+    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: opened. 2) Present Perfect Continuous. Форма: have/has been + V-ing. Основной ответ: have been complaining. 3) Present Perfect. Форма: have/has + V3. Основной ответ: have lost. 4) Future Perfect. Форма: will have + V3. Основной ответ: will have spent.",
     "cefr_estimate": "C1",
     "tags": [
       "present_perfect",
@@ -3045,7 +3029,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3053,42 +3037,42 @@
   {
     "id": "mix-20261030-018",
     "type": "context_cloze",
-    "title": "My grandfather. Раскройте скобки в тексте.",
-    "prompt": "My grandfather {{1:be}} a train driver for forty years before retiring in 2010. He {{2:grow}} vegetables in his greenhouse right now. Since retiring he {{3:win}} three gardening prizes. His garden {{4:cover}} half an acre. He promises he {{5:give}} us tomatoes next weekend.",
+    "title": "Grandad's Garden. Раскройте скобки в тексте.",
+    "prompt": "Pete {{1:drive}} buses for forty years before retiring. Right now, he {{2:water}} tomatoes in his yard. Since retiring, he {{3:win}} three flower prizes. His garden {{4:hold}} twenty fruit trees. He promises he {{5:bring}} us apples tomorrow.",
     "answer": [
-      "was",
-      "retired",
-      "has spent",
-      "grows",
-      "gives"
+      "drove",
+      "is watering",
+      "has won",
+      "holds",
+      "will bring"
     ],
-    "answer_text": "My grandfather was a train driver for forty years before retiring in 2010. He is growing vegetables in his greenhouse right now. Since retiring he has won three gardening prizes. His garden covers half an acre. He promises he will give us tomatoes next weekend.",
+    "answer_text": "Pete drove buses for forty years before retiring. Right now, he is watering tomatoes in his yard. Since retiring, he has won three flower prizes. His garden holds twenty fruit trees. He promises he will bring us apples tomorrow.",
     "blanks": [
       {
         "id": "mix-20261030-018-b1",
-        "base_verb": "be",
-        "answer": "was",
+        "base_verb": "drive",
+        "answer": "drove",
         "accepted_answers": [
-          "was"
+          "drove"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: was."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: drove."
       },
       {
         "id": "mix-20261030-018-b2",
-        "base_verb": "grow",
-        "answer": "is growing",
+        "base_verb": "water",
+        "answer": "is watering",
         "accepted_answers": [
-          "is growing"
+          "is watering"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is growing."
+        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is watering."
       },
       {
         "id": "mix-20261030-018-b3",
@@ -3105,32 +3089,32 @@
       },
       {
         "id": "mix-20261030-018-b4",
-        "base_verb": "cover",
-        "answer": "covers",
+        "base_verb": "hold",
+        "answer": "holds",
         "accepted_answers": [
-          "covers"
+          "holds"
         ],
         "tense_or_construction": "present_simple",
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: covers."
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: holds."
       },
       {
         "id": "mix-20261030-018-b5",
-        "base_verb": "give",
-        "answer": "will give",
+        "base_verb": "bring",
+        "answer": "will bring",
         "accepted_answers": [
-          "will give"
+          "will bring"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will give."
+        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will bring."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: was. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is growing. 3) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has won. 4) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: covers. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will give.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: drove. 2) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is watering. 3) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has won. 4) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: holds. 5) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will bring.",
     "cefr_estimate": "B1",
     "tags": [
       "past_simple",
@@ -3153,7 +3137,7 @@
       "content/tenses/02-present.md#present-simple",
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3254,15 +3238,15 @@
   {
     "id": "mix-20261030-020",
     "type": "context_cloze",
-    "title": "The empty flat. Раскройте скобки в тексте.",
-    "prompt": "The detective {{1:enter}} the flat at nine. Someone {{2:leave}} in a hurry: the TV {{3:play}} quietly and a half-eaten sandwich lay on the table. The ashtray was full, which meant that the thief {{4:wait}} there for a long time.",
+    "title": "An Open Kitchen. Раскройте скобки в тексте.",
+    "prompt": "Sara {{1:enter}} the kitchen at nine. Someone {{2:leave}} in a rush: the kettle {{3:boil}} loudly and warm toast lay on a plate. Dirty cups filled the sink, so Pete {{4:host}} guests earlier.",
     "answer": [
       "entered",
       "had left",
-      "was playing",
-      "had been waiting"
+      "was boiling",
+      "had been hosting"
     ],
-    "answer_text": "The detective entered the flat at nine. Someone had left in a hurry: the TV was playing quietly and a half-eaten sandwich lay on the table. The ashtray was full, which meant that the thief had been waiting there for a long time.",
+    "answer_text": "Sara entered the kitchen at nine. Someone had left in a rush: the kettle was boiling loudly and warm toast lay on a plate. Dirty cups filled the sink, so Pete had been hosting guests earlier.",
     "blanks": [
       {
         "id": "mix-20261030-020-b1",
@@ -3292,33 +3276,32 @@
       },
       {
         "id": "mix-20261030-020-b3",
-        "base_verb": "play",
-        "answer": "was playing",
+        "base_verb": "boil",
+        "answer": "was boiling",
         "accepted_answers": [
-          "was playing"
+          "was boiling"
         ],
         "tense_or_construction": "past_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Past Continuous. Форма: was/were + V-ing. Основной ответ: was playing."
+        "explanation_ru": "Past Continuous. Форма: was/were + V-ing. Основной ответ: was boiling."
       },
       {
         "id": "mix-20261030-020-b4",
-        "base_verb": "wait",
-        "answer": "had been waiting",
+        "base_verb": "host",
+        "answer": "had been hosting",
         "accepted_answers": [
-          "had been waiting",
-          "had waited"
+          "had been hosting"
         ],
         "tense_or_construction": "past_perfect_continuous",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "Past Perfect Continuous. Форма: had been + V-ing. Основной ответ: had been waiting. Также принимается: had waited."
+        "explanation_ru": "Past Perfect Continuous. Форма: had been + V-ing. Основной ответ: had been hosting."
       }
     ],
-    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: entered. 2) Past Perfect. Форма: had + V3. Основной ответ: had left. 3) Past Continuous. Форма: was/were + V-ing. Основной ответ: was playing. 4) Past Perfect Continuous. Форма: had been + V-ing. Основной ответ: had been waiting. Также принимается: had waited.",
+    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: entered. 2) Past Perfect. Форма: had + V3. Основной ответ: had left. 3) Past Continuous. Форма: was/were + V-ing. Основной ответ: was boiling. 4) Past Perfect Continuous. Форма: had been + V-ing. Основной ответ: had been hosting.",
     "cefr_estimate": "B2",
     "tags": [
       "past_simple",
@@ -3338,7 +3321,7 @@
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/03-past.md#past-perfect-continuous"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3440,15 +3423,15 @@
   {
     "id": "mix-20261030-022",
     "type": "context_cloze",
-    "title": "Surprise party. Раскройте скобки в тексте.",
-    "prompt": "Last Saturday my brother {{1:turn}} eighteen. We {{2:decorate}} the room before he arrived home. He {{3:stand}} in the doorway when we shouted 'Surprise!' He {{4:already post}} the photos, so you can see them online now.",
+    "title": "A Surprise Party. Раскройте скобки в тексте.",
+    "prompt": "Last Saturday, Olga {{1:turn}} eighteen. We {{2:hang}} balloons before she came home. She {{3:stand}} near the door when everyone shouted. Dave {{4:already share}} the party photos online.",
     "answer": [
       "turned",
-      "got",
-      "had decorated",
-      "was standing"
+      "had hung",
+      "was standing",
+      "has already shared"
     ],
-    "answer_text": "Last Saturday my brother turned eighteen. We had decorated the room before he arrived home. He was standing in the doorway when we shouted 'Surprise!' He has already posted the photos, so you can see them online now.",
+    "answer_text": "Last Saturday, Olga turned eighteen. We had hung balloons before she came home. She was standing near the door when everyone shouted. Dave has already shared the party photos online.",
     "blanks": [
       {
         "id": "mix-20261030-022-b1",
@@ -3465,17 +3448,16 @@
       },
       {
         "id": "mix-20261030-022-b2",
-        "base_verb": "decorate",
-        "answer": "had decorated",
+        "base_verb": "hang",
+        "answer": "had hung",
         "accepted_answers": [
-          "had decorated",
-          "decorated"
+          "had hung"
         ],
         "tense_or_construction": "past_perfect",
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had decorated. Также принимается: decorated."
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had hung."
       },
       {
         "id": "mix-20261030-022-b3",
@@ -3492,19 +3474,19 @@
       },
       {
         "id": "mix-20261030-022-b4",
-        "base_verb": "already post",
-        "answer": "has already posted",
+        "base_verb": "already share",
+        "answer": "has already shared",
         "accepted_answers": [
-          "has already posted"
+          "has already shared"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already posted."
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already shared."
       }
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: turned. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had decorated. Также принимается: decorated. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was standing. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already posted.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: turned. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had hung. 3) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was standing. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already shared.",
     "cefr_estimate": "B1",
     "tags": [
       "past_simple",
@@ -3524,7 +3506,7 @@
       "content/tenses/03-past.md#past-continuous",
       "content/tenses/02-present.md#present-perfect-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3532,29 +3514,28 @@
   {
     "id": "mix-20261030-023",
     "type": "context_cloze",
-    "title": "Retirement speech. Раскройте скобки в тексте.",
-    "prompt": "By tomorrow I {{1:work}} here for exactly thirty years. I {{2:join}} the firm when I was twenty-two, and since then the company {{3:grow}} from ten employees to two thousand. After tomorrow I {{4:spend}} my mornings in the garden.",
+    "title": "Thirty Years of Teaching. Раскройте скобки в тексте.",
+    "prompt": "By Friday, Ella {{1:teach}} music here for thirty years. She {{2:join}} us at twenty-two, and since then she {{3:train}} hundreds of young singers. Next month, she {{4:spend}} her mornings gardening.",
     "answer": [
-      "will have worked",
+      "will have taught",
       "joined",
-      "has grown",
+      "has trained",
       "will spend"
     ],
-    "answer_text": "By tomorrow I will have worked here for exactly thirty years. I joined the firm when I was twenty-two, and since then the company has grown from ten employees to two thousand. After tomorrow I will spend my mornings in the garden.",
+    "answer_text": "By Friday, Ella will have taught music here for thirty years. She joined us at twenty-two, and since then she has trained hundreds of young singers. Next month, she will spend her mornings gardening.",
     "blanks": [
       {
         "id": "mix-20261030-023-b1",
-        "base_verb": "work",
-        "answer": "will have worked",
+        "base_verb": "teach",
+        "answer": "will have taught",
         "accepted_answers": [
-          "will have worked",
-          "will have been working"
+          "will have taught"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By tomorrow». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect показывает состояние или накопленный результат к этой границе. Форма: will have + V3. Основной ответ: will have worked. Также принимается: will have been working."
+        "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Основной ответ: will have taught."
       },
       {
         "id": "mix-20261030-023-b2",
@@ -3571,33 +3552,32 @@
       },
       {
         "id": "mix-20261030-023-b3",
-        "base_verb": "grow",
-        "answer": "has grown",
+        "base_verb": "train",
+        "answer": "has trained",
         "accepted_answers": [
-          "has grown"
+          "has trained"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has grown."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has trained."
       },
       {
         "id": "mix-20261030-023-b4",
         "base_verb": "spend",
         "answer": "will spend",
         "accepted_answers": [
-          "will spend",
-          "am going to spend"
+          "will spend"
         ],
         "tense_or_construction": "future_simple",
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will spend. Также принимается: am going to spend."
+        "explanation_ru": "Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will spend."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By tomorrow». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect показывает состояние или накопленный результат к этой границе. Форма: will have + V3. Основной ответ: will have worked. Также принимается: will have been working. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: joined. 3) Present Perfect. Форма: have/has + V3. Основной ответ: has grown. 4) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will spend. Также принимается: am going to spend.",
+    "explanation_ru": "1) Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Основной ответ: will have taught. 2) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: joined. 3) Present Perfect. Форма: have/has + V3. Основной ответ: has trained. 4) Future Simple. Форма: will + основа (отрицание — will not / won't). Основной ответ: will spend.",
     "cefr_estimate": "C1",
     "tags": [
       "present_perfect",
@@ -3617,7 +3597,7 @@
       "content/tenses/04-future.md#future-simple-will-v1",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3684,15 +3664,15 @@
   {
     "id": "mix-20261030-025",
     "type": "context_cloze",
-    "title": "Studying abroad. Раскройте скобки в тексте.",
-    "prompt": "I {{1:move}} to Madrid in September, and I {{2:make}} a lot of friends since then. At the moment I {{3:study}} for my first exams. This time next week I {{4:sit}} in the exam hall and probably panicking.",
+    "title": "Starting College. Раскройте скобки в тексте.",
+    "prompt": "Pete {{1:move}} to London in September. He {{2:meet}} many kind classmates since then. Currently, he {{3:revise}} for his first exams. Next Monday at ten, he {{4:sit}} in the exam room.",
     "answer": [
       "moved",
-      "have made",
-      "am studying",
+      "has met",
+      "is revising",
       "will be sitting"
     ],
-    "answer_text": "I moved to Madrid in September, and I have made a lot of friends since then. At the moment I am studying for my first exams. This time next week I will be sitting in the exam hall and probably panicking.",
+    "answer_text": "Pete moved to London in September. He has met many kind classmates since then. Currently, he is revising for his first exams. Next Monday at ten, he will be sitting in the exam room.",
     "blanks": [
       {
         "id": "mix-20261030-025-b1",
@@ -3709,46 +3689,45 @@
       },
       {
         "id": "mix-20261030-025-b2",
-        "base_verb": "make",
-        "answer": "have made",
+        "base_verb": "meet",
+        "answer": "has met",
         "accepted_answers": [
-          "have made"
+          "has met"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: have made."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has met."
       },
       {
         "id": "mix-20261030-025-b3",
-        "base_verb": "study",
-        "answer": "am studying",
+        "base_verb": "revise",
+        "answer": "is revising",
         "accepted_answers": [
-          "am studying"
+          "is revising"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am studying."
+        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is revising."
       },
       {
         "id": "mix-20261030-025-b4",
         "base_verb": "sit",
         "answer": "will be sitting",
         "accepted_answers": [
-          "will be sitting",
-          "am going to be sitting"
+          "will be sitting"
         ],
         "tense_or_construction": "future_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "Future Continuous. Форма: will be + V-ing. Основной ответ: will be sitting. Также принимается: am going to be sitting."
+        "explanation_ru": "Future Continuous. Форма: will be + V-ing. Основной ответ: will be sitting."
       }
     ],
-    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: moved. 2) Present Perfect. Форма: have/has + V3. Основной ответ: have made. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: am studying. 4) Future Continuous. Форма: will be + V-ing. Основной ответ: will be sitting. Также принимается: am going to be sitting.",
+    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: moved. 2) Present Perfect. Форма: have/has + V3. Основной ответ: has met. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is revising. 4) Future Continuous. Форма: will be + V-ing. Основной ответ: will be sitting.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous",
@@ -3768,7 +3747,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-continuous-will-be-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3887,72 +3866,70 @@
   {
     "id": "mix-20261030-027",
     "type": "context_cloze",
-    "title": "A space probe. Раскройте скобки в тексте.",
-    "prompt": "This mission report is dated June 2025. The probe {{1:leave}} Earth in 2018. It {{2:travel}} more than three billion kilometres since then, and right now it {{3:approach}} Jupiter. By the time it arrives, it {{4:travel}} for seven years.",
+    "title": "The Old Sailing Boat. Раскройте скобки в тексте.",
+    "prompt": "Olga {{1:buy}} this wooden boat in 2019. She {{2:sail}} across four seas since then. Right now, she {{3:cross}} a calm bay. By next month, she {{4:travel}} by sea for seven years.",
     "answer": [
-      "left",
-      "has travelled",
-      "is approaching",
+      "bought",
+      "has sailed",
+      "is crossing",
       "will have been travelling"
     ],
-    "answer_text": "This mission report is dated June 2025. The probe left Earth in 2018. It has travelled more than three billion kilometres since then, and right now it is approaching Jupiter. By the time it arrives, it will have been travelling for seven years.",
+    "answer_text": "Olga bought this wooden boat in 2019. She has sailed across four seas since then. Right now, she is crossing a calm bay. By next month, she will have been travelling by sea for seven years.",
     "blanks": [
       {
         "id": "mix-20261030-027-b1",
-        "base_verb": "leave",
-        "answer": "left",
+        "base_verb": "buy",
+        "answer": "bought",
         "accepted_answers": [
-          "left"
+          "bought"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: left."
+        "explanation_ru": "Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: bought."
       },
       {
         "id": "mix-20261030-027-b2",
-        "base_verb": "travel",
-        "answer": "has travelled",
+        "base_verb": "sail",
+        "answer": "has sailed",
         "accepted_answers": [
-          "has travelled",
-          "has traveled"
+          "has sailed"
         ],
         "tense_or_construction": "present_perfect",
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has travelled. Также принимается: has traveled."
+        "explanation_ru": "Present Perfect. Форма: have/has + V3. Основной ответ: has sailed."
       },
       {
         "id": "mix-20261030-027-b3",
-        "base_verb": "approach",
-        "answer": "is approaching",
+        "base_verb": "cross",
+        "answer": "is crossing",
         "accepted_answers": [
-          "is approaching"
+          "is crossing"
         ],
         "tense_or_construction": "present_continuous",
         "rule_refs": [
           "content/tenses/02-present.md#present-continuous"
         ],
-        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is approaching."
+        "explanation_ru": "Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is crossing."
       },
       {
         "id": "mix-20261030-027-b4",
         "base_verb": "travel",
         "answer": "will have been travelling",
         "accepted_answers": [
-          "will have been travelling",
-          "will have been traveling"
+          "will have been travelling"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been travelling. Также принимается: will have been traveling."
+        "explanation_ru": "Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been travelling."
       }
     ],
-    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: left. 2) Present Perfect. Форма: have/has + V3. Основной ответ: has travelled. Также принимается: has traveled. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is approaching. 4) Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been travelling. Также принимается: will have been traveling.",
+    "explanation_ru": "1) Past Simple. Форма: V2 (у неправильных глаголов — вторая форма). Вопрос и отрицание — с did + основа. Основной ответ: bought. 2) Present Perfect. Форма: have/has + V3. Основной ответ: has sailed. 3) Present Continuous. Форма: am/is/are + V-ing. Основной ответ: is crossing. 4) Future Perfect Continuous. Форма: will have been + V-ing. Основной ответ: will have been travelling.",
     "cefr_estimate": "B2",
     "tags": [
       "present_continuous",
@@ -3972,7 +3949,7 @@
       "content/tenses/03-past.md#past-simple",
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."

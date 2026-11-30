@@ -293,17 +293,17 @@
     "id": "ext-20261030-future-perfect-mc-011",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "By the end of next week’s festival, more than 100,000 people ___ through the gates.",
+    "prompt": "By Sunday night, our class ___ fifty warm coats.",
     "options": [
-      "pass",
-      "passed",
-      "will have passed",
-      "have passed"
+      "collects",
+      "will have collected",
+      "collected",
+      "is collecting"
     ],
-    "correct_option_index": 2,
-    "answer": "By the end of next week’s festival, more than 100,000 people will have passed through the gates.",
-    "summary": "By the end of the festival, more than 100,000 people will have passed through the gates.",
-    "explanation_ru": "К названному будущему моменту действие уже будет завершено. Подсказка в контексте: «By the end of the festival». Форма: will have + V3. Остальные варианты неверны по форме или не подходят к контексту.",
+    "correct_option_index": 1,
+    "answer": "By Sunday night, our class will have collected fifty warm coats.",
+    "summary": "By Sunday night, our class will have collected fifty warm coats.",
+    "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Остальные варианты неверны по форме или не подходят к контексту.",
     "cefr_estimate": "C1",
     "tags": [
       "future_perfect"
@@ -314,7 +314,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -1298,27 +1298,27 @@
   {
     "id": "ext-20261030-future-perfect-cl-013",
     "type": "context_cloze",
-    "title": "The reforms. Раскройте скобки в тексте.",
-    "prompt": "The reforms take effect next April. By then the government {{1:change}}, analysts predict. The economy currently {{2:depend}} on oil exports. Yesterday voters {{3:protest}} outside parliament.",
+    "title": "Upgrading the Ferry Service. Раскройте скобки в тексте.",
+    "prompt": "The new timetable takes effect next April. By then, the port {{1:expand}} its main terminal, local planners predict. The island currently {{2:depend}} on seasonal tourism. Yesterday, residents {{3:discuss}} the ferry schedule at the town hall.",
     "answer": [
-      "will have changed",
-      "will have shifted",
-      "will have lost"
+      "will have expanded",
+      "depends",
+      "discussed"
     ],
-    "answer_text": "The reforms take effect next April. By then the government will have changed, analysts predict. The economy currently depends on oil exports. Yesterday voters protested outside parliament.",
+    "answer_text": "The new timetable takes effect next April. By then, the port will have expanded its main terminal, local planners predict. The island currently depends on seasonal tourism. Yesterday, residents discussed the ferry schedule at the town hall.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-cl-013-b1",
-        "base_verb": "change",
-        "answer": "will have changed",
+        "base_verb": "expand",
+        "answer": "will have expanded",
         "accepted_answers": [
-          "will have changed"
+          "will have expanded"
         ],
         "tense_or_construction": "future_perfect",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have changed."
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have expanded."
       },
       {
         "id": "ext-20261030-future-perfect-cl-013-b2",
@@ -1335,20 +1335,19 @@
       },
       {
         "id": "ext-20261030-future-perfect-cl-013-b3",
-        "base_verb": "protest",
-        "answer": "protested",
+        "base_verb": "discuss",
+        "answer": "discussed",
         "accepted_answers": [
-          "protested",
-          "were protesting"
+          "discussed"
         ],
         "tense_or_construction": "past_simple",
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: protested. Также принимается: were protesting."
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: discussed."
       }
     ],
-    "explanation_ru": "1) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have changed. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: depends. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: protested. Также принимается: were protesting.",
+    "explanation_ru": "1) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have expanded. 2) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: depends. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: discussed.",
     "cefr_estimate": "C2",
     "tags": [
       "future_perfect",
@@ -1365,7 +1364,7 @@
       "content/tenses/02-present.md#present-simple",
       "content/tenses/03-past.md#past-simple"
     ],
-    "content_version": "tenses-2026-10-31.6",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -1772,25 +1771,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-003",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Her babysitting shift tomorrow runs from eight in the morning until six in the evening. By six tomorrow evening, she'll be exhausted: she (to look) after five toddlers for ten hours.",
-    "answer_text": "Her babysitting shift tomorrow runs from eight in the morning until six in the evening. By six tomorrow evening, she'll be exhausted: she will have been looking after five toddlers for ten hours.",
+    "prompt": "Ella's shift ends at six tomorrow. By then, she (to help) shoppers for ten hours.",
+    "answer_text": "Ella's shift ends at six tomorrow. By then, she will have been helping shoppers for ten hours.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-003-b1",
-        "base_verb": "look",
-        "answer": "will have been looking",
+        "base_verb": "help",
+        "answer": "will have been helping",
         "accepted_answers": [
-          "will have been looking",
-          "will have looked"
+          "will have been helping"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been looking. Также принимается: will have looked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been helping."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been looking. Также принимается: will have looked.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been helping.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -1801,7 +1799,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2038,25 +2036,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-010",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the time the plumber comes, the tap (to drip) for a week.",
-    "answer_text": "By the time the plumber comes, the tap will have been dripping for a week.",
+    "prompt": "Before the bus arrives, Lily (to stand) outside for forty minutes.",
+    "answer_text": "Before the bus arrives, Lily will have been standing outside for forty minutes.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-010-b1",
-        "base_verb": "drip",
-        "answer": "will have been dripping",
+        "base_verb": "stand",
+        "answer": "will have been standing",
         "accepted_answers": [
-          "will have been dripping",
-          "will have dripped"
+          "will have been standing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a week», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been dripping. Также принимается: will have dripped."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been standing."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a week», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been dripping. Также принимается: will have dripped.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been standing.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -2067,7 +2064,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2228,25 +2225,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-015",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By next October, we (to live) in this village for a decade.",
-    "answer_text": "By next October, we will have been living in this village for a decade.",
+    "prompt": "By October, Ivan (to teach) music here for ten years.",
+    "answer_text": "By October, Ivan will have been teaching music here for ten years.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-015-b1",
-        "base_verb": "live",
-        "answer": "will have been living",
+        "base_verb": "teach",
+        "answer": "will have been teaching",
         "accepted_answers": [
-          "will have been living",
-          "will have lived"
+          "will have been teaching"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By next October». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been living. Также принимается: will have lived."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been teaching."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By next October». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been living. Также принимается: will have lived.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been teaching.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -2257,7 +2253,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "basic",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2418,25 +2414,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-020",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Rehearsals start next Monday and continue until the premiere three months later. By the premiere, they'll know every word: they (to rehearse) for three months.",
-    "answer_text": "Rehearsals start next Monday and continue until the premiere three months later. By the premiere, they'll know every word: they will have been rehearsing for three months.",
+    "prompt": "Opening night is in June. By then, Dan (to practise) his lines for three months.",
+    "answer_text": "Opening night is in June. By then, Dan will have been practising his lines for three months.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-020-b1",
-        "base_verb": "rehearse",
-        "answer": "will have been rehearsing",
+        "base_verb": "practise",
+        "answer": "will have been practising",
         "accepted_answers": [
-          "will have been rehearsing",
-          "will have rehearsed"
+          "will have been practising"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By the premiere». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been rehearsing. Также принимается: will have rehearsed."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been practising."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By the premiere». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been rehearsing. Также принимается: will have rehearsed.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been practising.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -2447,7 +2442,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2684,25 +2679,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-027",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "The baby will spend tomorrow in a noisy hospital ward from eight until six. By six tomorrow evening, she'll be cranky: she (not to sleep) well for ten hours.",
-    "answer_text": "The baby will spend tomorrow in a noisy hospital ward from eight until six. By six tomorrow evening, she'll be cranky: she will not have been sleeping well for ten hours.",
+    "prompt": "Tomorrow's noisy repairs end at six. By then, Nora (not to rest) properly for ten hours.",
+    "answer_text": "Tomorrow's noisy repairs end at six. By then, Nora will not have been resting properly for ten hours.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-027-b1",
-        "base_verb": "not sleep",
-        "answer": "will not have been sleeping",
+        "base_verb": "not rest",
+        "answer": "will not have been resting",
         "accepted_answers": [
-          "will not have been sleeping",
-          "will not have slept"
+          "will not have been resting"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will not have been sleeping. Также принимается: will not have slept."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will not have been resting."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By six tomorrow evening». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will not have been sleeping. Также принимается: will not have slept.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will not have been resting.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -2713,7 +2707,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -2797,25 +2791,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-030",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the end of this decade, the lighthouse (to guide) ships for two hundred years.",
-    "answer_text": "By the end of this decade, the lighthouse will have been guiding ships for two hundred years.",
+    "prompt": "By 2030, our local bakery (to serve) warm bread for fifty years.",
+    "answer_text": "By 2030, our local bakery will have been serving warm bread for fifty years.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-030-b1",
-        "base_verb": "guide",
-        "answer": "will have been guiding",
+        "base_verb": "serve",
+        "answer": "will have been serving",
         "accepted_answers": [
-          "will have been guiding",
-          "will have guided"
+          "will have been serving"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Временная опора в тексте: «this decade». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for two hundred years», «By the end of the decade». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been guiding. Также принимается: will have guided."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been serving."
       }
     ],
-    "explanation_ru": "1) Временная опора в тексте: «this decade». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for two hundred years», «By the end of the decade». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been guiding. Также принимается: will have guided.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been serving.",
     "cefr_estimate": "C1",
     "tags": [
       "future_perfect_continuous"
@@ -2826,7 +2819,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.1",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3063,25 +3056,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-037",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By 2035, researchers (to study) the coral reef for four decades.",
-    "answer_text": "By 2035, researchers will have been studying the coral reef for four decades.",
+    "prompt": "By 2035, Jack (to teach) guitar at our club for twenty years.",
+    "answer_text": "By 2035, Jack will have been teaching guitar at our club for twenty years.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-037-b1",
-        "base_verb": "study",
-        "answer": "will have been studying",
+        "base_verb": "teach",
+        "answer": "will have been teaching",
         "accepted_answers": [
-          "will have been studying",
-          "will have studied"
+          "will have been teaching"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for four decades», «By 2035». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been studying. Также принимается: will have studied."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been teaching."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for four decades», «By 2035». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been studying. Также принимается: will have studied.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been teaching.",
     "cefr_estimate": "C1",
     "tags": [
       "future_perfect_continuous"
@@ -3092,7 +3084,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3404,25 +3396,24 @@
     "id": "ext-20261030-future-perfect-continuous-ob-046",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Tomorrow's training session runs from one to five. By the end, the players will be exhausted: they (to train) in the heat since one o'clock.",
-    "answer_text": "Tomorrow's training session runs from one to five. By the end, the players will be exhausted: they will have been training in the heat since one o'clock.",
+    "prompt": "Tomorrow's football practice ends at five. By then, Mia (to train) in the heat since one.",
+    "answer_text": "Tomorrow's football practice ends at five. By then, Mia will have been training in the heat since one.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-046-b1",
         "base_verb": "train",
         "answer": "will have been training",
         "accepted_answers": [
-          "will have been training",
-          "will have trained"
+          "will have been training"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Завтрашняя тренировка длится с часа до пяти. К её окончанию рассматриваем процесс, который продолжался с часа: will have been training. Допустимо will have trained. Since one o’clock задаёт начало этого периода; Future Continuous не передаёт накопленную к концу длительность. Глагол из скобок — train (тренироваться), поэтому формы от play не подходят."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been training."
       }
     ],
-    "explanation_ru": "Завтрашняя тренировка длится с часа до пяти. К её окончанию рассматриваем процесс, который продолжался с часа: will have been training. Допустимо will have trained. Since one o’clock задаёт начало этого периода; Future Continuous не передаёт накопленную к концу длительность. Глагол из скобок — train (тренироваться), поэтому формы от play не подходят.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been training.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3433,7 +3424,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.3",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3594,39 +3585,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-051",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By eight tomorrow evening, I (to work) for twelve hours, and my colleague (to work) even longer.",
-    "answer_text": "By eight tomorrow evening, I will have been working for twelve hours, and my colleague will have been working even longer.",
+    "prompt": "By eight tonight, Adam (to paint) for six hours. Nora (to clean) even longer.",
+    "answer_text": "By eight tonight, Adam will have been painting for six hours. Nora will have been cleaning even longer.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-051-b1",
-        "base_verb": "work",
-        "answer": "will have been working",
+        "base_verb": "paint",
+        "answer": "will have been painting",
         "accepted_answers": [
-          "will have been working",
-          "will have worked"
+          "will have been painting"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been painting."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-051-b2",
-        "base_verb": "work",
-        "answer": "will have been working",
+        "base_verb": "clean",
+        "answer": "will have been cleaning",
         "accepted_answers": [
-          "will have been working",
-          "will have worked"
+          "will have been cleaning"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cleaning."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked. 2) К названному будущему моменту процесс будет длиться уже определённое время. Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been painting. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cleaning.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3637,7 +3626,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3646,39 +3635,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-052",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the time we arrive, we (to drive) for hours, and the kids (to argue) the whole way.",
-    "answer_text": "By the time we arrive, we will have been driving for hours, and the kids will have been arguing the whole way.",
+    "prompt": "Our train reaches Rome at nine. By then, Jack (to travel) for hours. Mia (to chat) non-stop.",
+    "answer_text": "Our train reaches Rome at nine. By then, Jack will have been travelling for hours. Mia will have been chatting non-stop.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-052-b1",
-        "base_verb": "drive",
-        "answer": "will have been driving",
+        "base_verb": "travel",
+        "answer": "will have been travelling",
         "accepted_answers": [
-          "will have been driving",
-          "will have driven"
+          "will have been travelling"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been driving. Также принимается: will have driven."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been travelling."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-052-b2",
-        "base_verb": "argue",
-        "answer": "will have been arguing",
+        "base_verb": "chat",
+        "answer": "will have been chatting",
         "accepted_answers": [
-          "will have been arguing",
-          "will have argued"
+          "will have been chatting"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been arguing. Также принимается: will have argued."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been chatting."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been driving. Также принимается: will have driven. 2) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been arguing. Также принимается: will have argued.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been travelling. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been chatting.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3689,7 +3676,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3698,39 +3685,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-053",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "\"How long (you / to study) by the time you graduate?\" \"I (to study) for five years.\"",
-    "answer_text": "\"How long will you have been studying by the time you graduate?\" \"I will have been studying for five years.\"",
+    "prompt": "\"For how long (Adam / to cook) by six?\" \"He (to prepare) dinner for three hours.\"",
+    "answer_text": "\"For how long will Adam have been cooking by six?\" \"He will have been preparing dinner for three hours.\"",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-053-b1",
-        "base_verb": "study",
-        "answer": "will you have been studying",
+        "base_verb": "cook",
+        "answer": "will Adam have been cooking",
         "accepted_answers": [
-          "will you have been studying",
-          "will you have studied"
+          "will Adam have been cooking"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for five years», «How long», «by the time». Форма: will have been + V-ing. В вопросе вспомогательный глагол стоит перед подлежащим. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will you have been studying. Также принимается: will you have studied."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will Adam have been cooking."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-053-b2",
-        "base_verb": "study",
-        "answer": "will have been studying",
+        "base_verb": "prepare",
+        "answer": "will have been preparing",
         "accepted_answers": [
-          "will have been studying",
-          "will have studied"
+          "will have been preparing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for five years», «How long», «by the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been studying. Также принимается: will have studied."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been preparing."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for five years», «How long», «by the time». Форма: will have been + V-ing. В вопросе вспомогательный глагол стоит перед подлежащим. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will you have been studying. Также принимается: will you have studied. 2) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for five years», «How long», «by the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been studying. Также принимается: will have studied.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will Adam have been cooking. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been preparing.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3741,7 +3726,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3750,39 +3735,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-054",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "Tomorrow's walk starts at nine and ends at five, with rain forecast throughout. By five tomorrow afternoon, we'll be soaked: it (to rain) all day, and we (to walk) in it for eight hours.",
-    "answer_text": "Tomorrow's walk starts at nine and ends at five, with rain forecast throughout. By five tomorrow afternoon, we'll be soaked: it will have been raining all day, and we will have been walking in it for eight hours.",
+    "prompt": "Tomorrow's walk ends at five. By then, rain (to fall) all day. Nora (to hike) for eight hours.",
+    "answer_text": "Tomorrow's walk ends at five. By then, rain will have been falling all day. Nora will have been hiking for eight hours.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-054-b1",
-        "base_verb": "rain",
-        "answer": "will have been raining",
+        "base_verb": "fall",
+        "answer": "will have been falling",
         "accepted_answers": [
-          "will have been raining",
-          "will have rained"
+          "will have been falling"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By five tomorrow afternoon». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been raining. Также принимается: will have rained."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been falling."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-054-b2",
-        "base_verb": "walk",
-        "answer": "will have been walking",
+        "base_verb": "hike",
+        "answer": "will have been hiking",
         "accepted_answers": [
-          "will have been walking",
-          "will have walked"
+          "will have been hiking"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Точка отсчёта в тексте — «By five tomorrow afternoon». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been walking. Также принимается: will have walked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been hiking."
       }
     ],
-    "explanation_ru": "1) Точка отсчёта в тексте — «By five tomorrow afternoon». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been raining. Также принимается: will have rained. 2) Точка отсчёта в тексте — «By five tomorrow afternoon». К этому будущему моменту указанный интервал уже пройдёт; это не начало нового периода. Future Perfect Continuous подчёркивает длительность предшествующего процесса. Форма: will have been + V-ing. Основной ответ: will have been walking. Также принимается: will have walked.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been falling. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been hiking.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3793,7 +3776,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.4",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3802,39 +3785,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-055",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By next June, she (to work) here for ten years, and she (to lead) the team for five.",
-    "answer_text": "By next June, she will have been working here for ten years, and she will have been leading the team for five.",
+    "prompt": "By June, Jack (to manage) this shop for ten years. He (to train) staff for five.",
+    "answer_text": "By June, Jack will have been managing this shop for ten years. He will have been training staff for five.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-055-b1",
-        "base_verb": "work",
-        "answer": "will have been working",
+        "base_verb": "manage",
+        "answer": "will have been managing",
         "accepted_answers": [
-          "will have been working",
-          "will have worked"
+          "will have been managing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Временная опора в тексте: «next June». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for ten years». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been managing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-055-b2",
-        "base_verb": "lead",
-        "answer": "will have been leading",
+        "base_verb": "train",
+        "answer": "will have been training",
         "accepted_answers": [
-          "will have been leading",
-          "will have led"
+          "will have been training"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Временная опора в тексте: «next June». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for ten years». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been leading. Также принимается: will have led."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been training."
       }
     ],
-    "explanation_ru": "1) Временная опора в тексте: «next June». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for ten years». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been working. Также принимается: will have worked. 2) Временная опора в тексте: «next June». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for ten years». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been leading. Также принимается: will have led.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been managing. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been training.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3845,7 +3826,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.1",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3854,39 +3835,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-056",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the end of tomorrow night, the DJ (to play) for six hours, and we (to dance) for most of it.",
-    "answer_text": "By the end of tomorrow night, the DJ will have been playing for six hours, and we will have been dancing for most of it.",
+    "prompt": "Tomorrow's party ends at midnight. By then, the band (to sing) for hours. Guests (to dance) all night.",
+    "answer_text": "Tomorrow's party ends at midnight. By then, the band will have been singing for hours. Guests will have been dancing all night.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-056-b1",
-        "base_verb": "play",
-        "answer": "will have been playing",
+        "base_verb": "sing",
+        "answer": "will have been singing",
         "accepted_answers": [
-          "will have been playing",
-          "will have played"
+          "will have been singing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Временная опора в тексте: «tomorrow night». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for six hours», «By the end of the night». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been playing. Также принимается: will have played."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been singing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-056-b2",
         "base_verb": "dance",
         "answer": "will have been dancing",
         "accepted_answers": [
-          "will have been dancing",
-          "will have danced"
+          "will have been dancing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "Временная опора в тексте: «tomorrow night». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for six hours», «By the end of the night». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been dancing. Также принимается: will have danced."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been dancing."
       }
     ],
-    "explanation_ru": "1) Временная опора в тексте: «tomorrow night». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for six hours», «By the end of the night». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been playing. Также принимается: will have played. 2) Временная опора в тексте: «tomorrow night». К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for six hours», «By the end of the night». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been dancing. Также принимается: will have danced.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been singing. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been dancing.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3897,7 +3876,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-31.1",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -3956,39 +3935,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-058",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the time the film ends, we (to sit) here for three hours, and I (to check) my watch every ten minutes.",
-    "answer_text": "By the time the film ends, we will have been sitting here for three hours, and I will have been checking my watch every ten minutes.",
+    "prompt": "The show ends at ten. By then, Mia (to stand) for three hours. Adam (to cheer) every minute.",
+    "answer_text": "The show ends at ten. By then, Mia will have been standing for three hours. Adam will have been cheering every minute.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-058-b1",
-        "base_verb": "sit",
-        "answer": "will have been sitting",
+        "base_verb": "stand",
+        "answer": "will have been standing",
         "accepted_answers": [
-          "will have been sitting",
-          "will have sat"
+          "will have been standing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for three hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been sitting. Также принимается: will have sat."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been standing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-058-b2",
-        "base_verb": "check",
-        "answer": "will have been checking",
+        "base_verb": "cheer",
+        "answer": "will have been cheering",
         "accepted_answers": [
-          "will have been checking",
-          "will have checked"
+          "will have been cheering"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for three hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been checking. Также принимается: will have checked."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cheering."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for three hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been sitting. Также принимается: will have sat. 2) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for three hours», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been checking. Также принимается: will have checked.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been standing. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been cheering.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -3999,7 +3976,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4268,39 +4245,37 @@
     "id": "ext-20261030-future-perfect-continuous-ob-064",
     "type": "open_brackets",
     "title": "Раскройте скобки: поставьте глагол в нужную форму.",
-    "prompt": "By the time the reforms pass, economists (to debate) them for a decade, and voters (to lose) interest.",
-    "answer_text": "By the time the reforms pass, economists will have been debating them for a decade, and voters will have been losing interest.",
+    "prompt": "Once the new bus schedule starts, commuters (to discuss) the routes for months, and drivers (to test) the electric buses.",
+    "answer_text": "Once the new bus schedule starts, commuters will have been discussing the routes for months, and drivers will have been testing the electric buses.",
     "blanks": [
       {
         "id": "ext-20261030-future-perfect-continuous-ob-064-b1",
-        "base_verb": "debate",
-        "answer": "will have been debating",
+        "base_verb": "discuss",
+        "answer": "will have been discussing",
         "accepted_answers": [
-          "will have been debating",
-          "will have debated"
+          "will have been discussing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a decade», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been debating. Также принимается: will have debated."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been discussing."
       },
       {
         "id": "ext-20261030-future-perfect-continuous-ob-064-b2",
-        "base_verb": "lose",
-        "answer": "will have been losing",
+        "base_verb": "test",
+        "answer": "will have been testing",
         "accepted_answers": [
-          "will have been losing",
-          "will have lost"
+          "will have been testing"
         ],
         "tense_or_construction": "future_perfect_continuous",
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a decade», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been losing. Также принимается: will have lost."
+        "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been testing."
       }
     ],
-    "explanation_ru": "1) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a decade», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been debating. Также принимается: will have debated. 2) К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for a decade», «By the time». Форма: will have been + V-ing. С глаголами вроде live, work, study, teach при for/since простая и длительная перфектная форма здесь почти равнозначны, поэтому принимаются обе. Основной ответ: will have been losing. Также принимается: will have lost.",
+    "explanation_ru": "1) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been discussing. 2) Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Основной ответ: will have been testing.",
     "cefr_estimate": "C2",
     "tags": [
       "future_perfect_continuous"
@@ -4311,7 +4286,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.10",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму."
@@ -4358,17 +4333,17 @@
     "id": "ext-20261030-future-perfect-continuous-mc-001",
     "type": "multiple_choice",
     "title": "Выберите правильный вариант.",
-    "prompt": "By the end of this year, I ___ the violin for ten years.",
+    "prompt": "By December, Alex ___ the guitar for six years.",
     "options": [
-      "will play",
-      "will have been playing",
-      "have been playing",
-      "play"
+      "practises",
+      "will have been practising",
+      "practised",
+      "is practising"
     ],
     "correct_option_index": 1,
-    "answer": "By the end of this year, I will have been playing the violin for ten years.",
-    "summary": "By the end of this year, I will have been playing the violin for ten years.",
-    "explanation_ru": "К названному будущему моменту процесс будет длиться уже определённое время. Подсказка в контексте: «for ten years», «By the end of this year». Форма: will have been + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
+    "answer": "By December, Alex will have been practising the guitar for six years.",
+    "summary": "By December, Alex will have been practising the guitar for six years.",
+    "explanation_ru": "Future Perfect Continuous показывает процесс, который к названной границе в будущем будет длиться уже определённое время. Форма: will have been + V-ing. Остальные варианты неверны по форме или не подходят к контексту.",
     "cefr_estimate": "B2",
     "tags": [
       "future_perfect_continuous"
@@ -4379,7 +4354,7 @@
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
     ],
-    "content_version": "tenses-2026-10-30.8",
+    "content_version": "tenses-2026-11-30.3",
     "response_contract": "bounded-v1",
     "level": "basic"
   },

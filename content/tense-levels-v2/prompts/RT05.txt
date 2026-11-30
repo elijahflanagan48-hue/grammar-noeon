@@ -1,0 +1,20 @@
+BATCH RT05: 16 tasks, kind=ob, level=medium. Output exactly 16 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-perfect-continuous-003 | future_perfect_continuous, future_perfect_continuous | TOO LONG | "How long (you / to work) there by next year?" "I (to work) there for twenty years."  => 1) will you have been working ; 2) will have been working
+bal-20261030-present-perfect-continuous-016 | present_perfect_continuous, present_perfect_continuous | ceiling, leak, landlord, ignore | The ceiling is wet again today. The roof (to leak) for weeks, and the landlord (to ignore) our emails.  => 1) has been leaking ; 2) has been ignoring
+bal-20261030-past-perfect-031 | past_perfect, past_perfect | contaminate, worthless, GRAMMAR: 3 clauses | The scientists realised that they (to contaminate) the samples and that the results (to be) worthless.  => 1) had contaminated ; 2) had been
+bal-20261030-past-perfect-076 | past_perfect | spotless, GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | When Dad came back, the house was spotless because we (to clean) the whole house earlier that afternoon.  => 1) had cleaned
+bal-20261030-past-continuous-051 | past_continuous | o'clock | At eight o'clock last night, I (to have) dinner with my family.  => 1) was having
+bal-20261030-present-perfect-continuous-031 | present_perfect_continuous, present_perfect_continuous | unchanged, laptop, TOO LONG | The situation is unchanged now: for days, my laptop (to overheat), and the fan (to make) a terrible noise.  => 1) has been overheating ; 2) has been making
+bal-20261030-past-perfect-143 | past_perfect | rescue, suspect, hiker, stray | The rescue team suspected that the hikers (to stray) from the marked path.  => 1) had strayed
+src-u05-012 | present_perfect | bestselle | This author (to publish) several bestselling novels over the past three years, each one better than the last.  => 1) has published
+ext-20261030-present-continuous-ob-045 | present_continuous | reliance, tech, deepen | These days, our reliance on a handful of tech companies (to deepen) year by year.  => 1) is deepening
+src-u05-025 | present_perfect | rooftop, GRAMMAR: complex passive, TOO LONG | It is the first time I (to visit) this rooftop restaurant and I am already blown away by the view.  => 1) have visited
+bal-20261030-past-perfect-continuous-070 | past_perfect_continuous, past_perfect_continuous | tunnel, GRAMMAR: 3 clauses, TOO LONG | By the time the miners stopped work yesterday, they (to dig) for hours, and the air in the tunnel (to get) thinner.  => 1) had been digging ; 2) had been getting
+src-u03-023 | present_simple | miso | People in Japan (to eat) rice for breakfast along with miso soup and grilled fish.  => 1) eat
+bal-20261030-past-perfect-153 | past_perfect | empire, disintegrate | By the turn of the twentieth century, the empire (to disintegrate).  => 1) had disintegrated
+bal-20261030-present-perfect-continuous-146 | present_perfect_continuous | cinnamon | The kitchen smells wonderful; somebody (to bake) fresh cinnamon rolls.  => 1) has been baking
+src-u06-024 | past_simple | efficiently, bootcamp, GRAMMAR: embedded question | You code so cleanly and efficiently. Who (to teach) you — did you do a bootcamp?  => 1) taught
+src-u08-046 | present_perfect | authentic, raman, incredible, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses | It's the very first time I (to taste) authentic Japanese ramen — it's absolutely incredible.  => 1) have tasted

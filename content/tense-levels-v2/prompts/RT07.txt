@@ -1,0 +1,12 @@
+BATCH RT07: 8 tasks, kind=ob, level=basic. Output exactly 8 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-past-perfect-continuous-010 | past_perfect_continuous, past_perfect_continuous | TOO LONG | Everyone was laughing. Tom (to tell) jokes, and the others (to tease) him about his hat.  => 1) had been telling ; 2) had been teasing
+ext-20261030-past-simple-ob-001 | past_simple | fox | I (to see) a fox in our garden last night.  => 1) saw
+bal-20261030-future-simple-091 | future_simple | TOO LONG | "This shirt is too small." "No problem, we (to exchange) it for a bigger size."  => 1) will exchange
+bal-20261030-past-perfect-132 | past_perfect | considerable, harbour, GRAMMAR: cleft | It was clear that the storm (to cause) considerable damage to the harbour.  => 1) had caused
+src-u03-020 | present_perfect, present_continuous, future_simple | grocery, homemade, TOO LONG | He (to order) a lot of groceries online today. Mum (to cook) pasta with homemade tomato sauce now. The pasta (to be) ready in 10 minutes.  => 1) has ordered ; 2) is cooking ; 3) will be
+bal-20261030-present-perfect-continuous-144 | present_perfect_continuous | GRAMMAR: participle clause, TOO LONG | Judging by the state of the garden, the builders (to work) here for days.  => 1) have been working
+ext-20261030-present-simple-ob-061 | present_simple, present_simple | employ, export | The company (to employ) 500 people and (to export) to thirty countries.  => 1) employs ; 2) exports
+src-u07-028 | present_continuous | finger, practical | Keep your fingers very tightly crossed for him right now. He (to take) his practical driving test as we speak.  => 1) is taking

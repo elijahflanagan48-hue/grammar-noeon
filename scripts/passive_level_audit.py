@@ -193,7 +193,7 @@ def item_text(item):
             t = item['summary']
         elif item.get('options') is not None and item.get('correct_option_index') is not None:
             o = item['options'][item['correct_option_index']]
-            t = item['prompt'].replace('___', o) if '___' in item['prompt'] else item['prompt'] + ' ' + o
+            t = item['prompt'].replace('___', o) if '___' in item['prompt'] else (o if re.search('[А-Яа-я]', item['prompt']) else item['prompt'] + ' ' + o)
     if ty == 'error_fix':
         t = item.get('answer') or item['prompt']
     if not t:

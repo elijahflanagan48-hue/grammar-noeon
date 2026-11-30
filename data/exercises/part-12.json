@@ -3,46 +3,48 @@
     "id": "adv-edit-010",
     "type": "multiple_choice",
     "prompt": "Выберите грамматически корректное предложение.",
-    "answer": "The soup tastes too salty today.",
-    "explanation_ru": "Taste описывает свойство супа и потому используется в Simple; Continuous означал бы намеренное пробование человеком. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "answer": "This fresh apple juice tastes very sweet.",
+    "explanation_ru": "Present Simple показывает привычку, факт, состояние или регулярно повторяющееся действие. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#11-stative-verbs-категории-и-исключения"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "present_simple"
     ],
     "options": [
-      "The soup taste too salty today.",
-      "The soup tastes too salty today.",
-      "The soup is taste too salty today."
+      "This fresh apple juice is tasting very sweet.",
+      "This fresh apple juice tasted very sweet now.",
+      "This fresh apple juice will taste very sweet always.",
+      "This fresh apple juice tastes very sweet."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 3,
     "response_contract": "bounded-v1",
-    "summary": "The soup tastes too salty today.",
+    "summary": "This fresh apple juice tastes very sweet.",
     "level": "basic"
   },
   {
     "id": "adv-edit-011",
     "type": "multiple_choice",
-    "prompt": "Комиссия достигнет решения не позднее 17:00 завтра. Выберите предложение, передающее именно этот крайний срок.",
-    "answer": "By 5 p.m. tomorrow, the panel will have reached a decision.",
-    "explanation_ru": "By задаёт крайний срок достижения результата; until описывало бы продолжение процесса до момента. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
+    "prompt": "Марк закончит красить дверь не позднее пятницы. Выберите предложение, передающее именно этот крайний срок.",
+    "answer": "By Friday, Mark will have painted the door.",
+    "explanation_ru": "Future Perfect показывает действие, которое будет завершено к названному моменту в будущем. Форма: will have + V3. Остальные варианты неверны по форме или не подходят к контексту.",
     "rule_refs": [
       "content/tenses/05-contrasts-and-pitfalls.md#7-by-и-until-till"
     ],
     "cefr_estimate": "B2",
-    "content_version": "tenses-2026-10-29.1",
+    "content_version": "tenses-2026-11-30.3",
     "practice_tenses": [
       "future_perfect"
     ],
     "options": [
-      "By 5 p.m. tomorrow, the panel will have reach a decision.",
-      "By 5 p.m. tomorrow, the panel will have reached a decision.",
-      "Until 5 p.m. tomorrow, the panel will have reached a decision."
+      "By Friday, Mark will have painted the door.",
+      "By Friday, Mark painted the door.",
+      "By Friday, Mark is painting the door.",
+      "By Friday, Mark paints the door."
     ],
-    "correct_option_index": 1,
+    "correct_option_index": 0,
     "response_contract": "bounded-v1",
     "level": "basic"
   },
@@ -74,140 +76,81 @@
   {
     "id": "adv-cloze-001",
     "type": "context_cloze",
-    "prompt": "When the team {{1:meet}} last Monday, the supplier {{2:not deliver}} a critical part yet. By then the engineers {{3:work}} on the release for six months. They {{4:prepare}} a delay notice when the part finally arrived. Since Monday they {{5:complete}} every test, and the product is ready now. The company normally {{6:release}} software on Fridays. At noon this Friday engineers {{7:monitor}} the launch; their shift runs from ten until four. By four they {{8:check}} every customer account.",
+    "prompt": "When Ben {{1:arrive}} on Monday, his friend {{2:not come}} yet. By then Ben {{3:wait}} for twenty minutes. Tomorrow at eight, he {{4:walk}} to school.",
     "answer": [
-      "met",
-      "had not delivered",
-      "had expected",
-      "had planned",
-      "had been working",
-      "would postpone",
-      "turned up",
-      "was preparing"
+      "arrived",
+      "had not come",
+      "had been waiting",
+      "will be walking"
     ],
-    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: met. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had not delivered. 3) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been working. Также принимается: had worked. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were preparing. 5) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have completed. 6) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: releases. 7) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be monitoring. 8) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have checked. Также принимается: will check.",
+    "explanation_ru": "1) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had not come. Также принимается: hadn't come. 3) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been waiting. Также принимается: 'd been waiting. 4) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be walking. Также принимается: 'll be walking.",
     "rule_refs": [
-      "content/tenses/03-past.md#past-simple",
+      "content/tenses/04-future.md#future-continuous-will-be-v-ing",
       "content/tenses/03-past.md#past-perfect-simple",
       "content/tenses/03-past.md#past-perfect-continuous",
-      "content/tenses/03-past.md#past-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/04-future.md#future-continuous-will-be-v-ing",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      "content/tenses/03-past.md#past-simple"
     ],
     "cefr_estimate": "C1",
-    "title": "The delayed launch",
+    "title": "Waiting for a Friend",
     "blanks": [
       {
         "id": "adv-cloze-001-b1",
-        "answer": "met",
+        "answer": "arrived",
         "accepted_answers": [
-          "met"
+          "arrived"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
         "tense_or_construction": "past_simple",
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: met.",
-        "base_verb": "meet"
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: arrived.",
+        "base_verb": "arrive"
       },
       {
         "id": "adv-cloze-001-b2",
-        "answer": "had not delivered",
+        "answer": "had not come",
         "accepted_answers": [
-          "had not delivered"
+          "had not come",
+          "hadn't come"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had not delivered.",
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had not come. Также принимается: hadn't come.",
         "tense_or_construction": "past_perfect",
-        "base_verb": "deliver"
+        "base_verb": "not come"
       },
       {
         "id": "adv-cloze-001-b3",
-        "answer": "had been working",
+        "answer": "had been waiting",
         "accepted_answers": [
-          "had been working",
-          "had worked"
+          "had been waiting",
+          "'d been waiting"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been working. Также принимается: had worked.",
+        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been waiting. Также принимается: 'd been waiting.",
         "tense_or_construction": "past_perfect_continuous",
-        "base_verb": "work"
-      },
-      {
-        "id": "adv-cloze-001-b4",
-        "answer": "were preparing",
-        "accepted_answers": [
-          "were preparing"
-        ],
-        "rule_refs": [
-          "content/tenses/03-past.md#past-continuous"
-        ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: were preparing.",
-        "tense_or_construction": "past_continuous",
-        "base_verb": "prepare"
-      },
-      {
-        "id": "adv-cloze-001-b5",
-        "answer": "have completed",
-        "accepted_answers": [
-          "have completed"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have completed.",
-        "tense_or_construction": "present_perfect",
-        "base_verb": "complete"
-      },
-      {
-        "id": "adv-cloze-001-b6",
-        "answer": "releases",
-        "accepted_answers": [
-          "releases"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-simple"
-        ],
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: releases.",
-        "tense_or_construction": "present_simple",
-        "base_verb": "release"
+        "base_verb": "wait"
       },
       {
         "id": "adv-cloze-001-b7",
-        "answer": "will be monitoring",
+        "answer": "will be walking",
         "accepted_answers": [
-          "will be monitoring"
+          "will be walking",
+          "'ll be walking"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
         "tense_or_construction": "future_continuous",
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be monitoring.",
-        "base_verb": "monitor"
-      },
-      {
-        "id": "adv-cloze-001-b8",
-        "answer": "will have checked",
-        "accepted_answers": [
-          "will have checked",
-          "will check"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
-        ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have checked. Также принимается: will check.",
-        "tense_or_construction": "future_perfect",
-        "base_verb": "check"
+        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be walking. Также принимается: 'll be walking.",
+        "base_verb": "walk"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "When the team met last Monday, the supplier had not delivered a critical part yet. By then the engineers had been working on the release for six months. They were preparing a delay notice when the part finally arrived. Since Monday they have completed every test, and the product is ready now. The company normally releases software on Fridays. At noon this Friday engineers will be monitoring the launch; their shift runs from ten until four. By four they will have checked every customer account.",
+    "content_version": "tenses-2026-11-30.1",
+    "answer_text": "When Ben arrived on Monday, his friend had not come yet. By then Ben had been waiting for twenty minutes. Tomorrow at eight, he will be walking to school.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -222,156 +165,89 @@
       "future_perfect"
     ],
     "tags": [
-      "past_simple",
+      "future_continuous",
       "past_perfect",
       "past_perfect_continuous",
-      "past_continuous",
-      "present_perfect",
-      "present_simple",
-      "future_continuous",
-      "future_perfect"
+      "past_simple"
     ]
   },
   {
     "id": "adv-cloze-002",
     "type": "context_cloze",
-    "prompt": "The observatory {{1:open}} its new wing next April according to the programme. By then researchers {{2:collect}} data here for twenty-five years and {{3:complete}} a regional model. At noon on opening day scientists {{4:demonstrate}} the instruments; the demonstration runs from eleven until one. The director {{5:meet}} donors afterwards; that appointment is confirmed. The team {{6:already print}} every visitor's badge, so those are ready now. Yesterday a technician {{7:repair}} the entrance scanner. The director promises everyone {{8:receive}} a safety briefing before entering.",
+    "prompt": "The new library {{1:open}} next April. By then workers {{2:build}} it for two years. At noon on opening day the head teacher {{3:speak}} to everyone. Yesterday a man {{4:paint}} the front door.",
     "answer": [
       "opens",
-      "will have been collecting",
-      "will have completed",
-      "will be using",
-      "is meeting",
-      "arrive",
-      "will give",
-      "will transform"
+      "will have been building",
+      "will be speaking",
+      "painted"
     ],
-    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: opens. Также принимается: is opening. 2) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been collecting. Также принимается: will have collected. 3) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have completed. Также принимается: will complete. 4) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be demonstrating. 5) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is meeting. Также принимается: will be meeting. 6) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already printed. Также принимается: have already printed. 7) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: repaired. 8) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will receive.",
+    "explanation_ru": "1) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: opens. 2) К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been building. Также принимается: 'll have been building. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be speaking. Также принимается: 'll be speaking. 4) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: painted.",
     "rule_refs": [
-      "content/tenses/02-present.md#present-simple",
-      "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing",
-      "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
       "content/tenses/04-future.md#future-continuous-will-be-v-ing",
-      "content/tenses/02-present.md#present-continuous",
-      "content/tenses/02-present.md#present-perfect-simple",
+      "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing",
       "content/tenses/03-past.md#past-simple",
-      "content/tenses/04-future.md#future-simple-will-v1"
+      "content/tenses/02-present.md#present-simple"
     ],
     "cefr_estimate": "C1",
-    "title": "A long-term forecast",
+    "title": "The New Library",
     "blanks": [
       {
         "id": "adv-cloze-002-b1",
         "answer": "opens",
         "accepted_answers": [
-          "opens",
-          "is opening"
+          "opens"
         ],
         "rule_refs": [
           "content/tenses/02-present.md#present-simple"
         ],
         "tense_or_construction": "present_simple",
-        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: opens. Также принимается: is opening.",
+        "explanation_ru": "Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: opens.",
         "base_verb": "open"
       },
       {
         "id": "adv-cloze-002-b2",
-        "answer": "will have been collecting",
+        "answer": "will have been building",
         "accepted_answers": [
-          "will have been collecting",
-          "will have collected"
+          "will have been building",
+          "'ll have been building"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-continuous-will-have-been-v-ing"
         ],
-        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been collecting. Также принимается: will have collected.",
+        "explanation_ru": "К явно названной будущей границе процесс будет длиться указанный период. Форма: will have been + V-ing. Основной ответ: will have been building. Также принимается: 'll have been building.",
         "tense_or_construction": "future_perfect_continuous",
-        "base_verb": "collect"
-      },
-      {
-        "id": "adv-cloze-002-b3",
-        "answer": "will have completed",
-        "accepted_answers": [
-          "will have completed",
-          "will complete"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
-        ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have completed. Также принимается: will complete.",
-        "tense_or_construction": "future_perfect",
-        "base_verb": "complete"
+        "base_verb": "build"
       },
       {
         "id": "adv-cloze-002-b4",
-        "answer": "will be demonstrating",
+        "answer": "will be speaking",
         "accepted_answers": [
-          "will be demonstrating"
+          "will be speaking",
+          "'ll be speaking"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be demonstrating.",
+        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be speaking. Также принимается: 'll be speaking.",
         "tense_or_construction": "future_continuous",
-        "base_verb": "demonstrate"
-      },
-      {
-        "id": "adv-cloze-002-b5",
-        "answer": "is meeting",
-        "accepted_answers": [
-          "is meeting",
-          "will be meeting"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-continuous"
-        ],
-        "explanation_ru": "Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: is meeting. Также принимается: will be meeting.",
-        "tense_or_construction": "present_continuous",
-        "base_verb": "meet"
-      },
-      {
-        "id": "adv-cloze-002-b6",
-        "answer": "has already printed",
-        "accepted_answers": [
-          "has already printed",
-          "have already printed"
-        ],
-        "rule_refs": [
-          "content/tenses/02-present.md#present-perfect-simple"
-        ],
-        "tense_or_construction": "present_perfect",
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already printed. Также принимается: have already printed.",
-        "base_verb": "already print"
+        "base_verb": "speak"
       },
       {
         "id": "adv-cloze-002-b7",
-        "answer": "repaired",
+        "answer": "painted",
         "accepted_answers": [
-          "repaired"
+          "painted"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: repaired.",
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: painted.",
         "tense_or_construction": "past_simple",
-        "base_verb": "repair"
-      },
-      {
-        "id": "adv-cloze-002-b8",
-        "answer": "will receive",
-        "accepted_answers": [
-          "will receive"
-        ],
-        "rule_refs": [
-          "content/tenses/04-future.md#future-simple-will-v1"
-        ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will receive.",
-        "tense_or_construction": "future_simple",
-        "base_verb": "receive"
+        "base_verb": "paint"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "The observatory opens its new wing next April according to the programme. By then researchers will have been collecting data here for twenty-five years and will have completed a regional model. At noon on opening day scientists will be demonstrating the instruments; the demonstration runs from eleven until one. The director is meeting donors afterwards; that appointment is confirmed. The team has already printed every visitor's badge, so those are ready now. Yesterday a technician repaired the entrance scanner. The director promises everyone will receive a safety briefing before entering.",
+    "content_version": "tenses-2026-11-30.1",
+    "answer_text": "The new library opens next April. By then workers will have been building it for two years. At noon on opening day the head teacher will be speaking to everyone. Yesterday a man painted the front door.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -386,27 +262,23 @@
       "future_simple"
     ],
     "tags": [
-      "present_simple",
-      "future_perfect_continuous",
-      "future_perfect",
       "future_continuous",
-      "present_continuous",
-      "present_perfect",
+      "future_perfect_continuous",
       "past_simple",
-      "future_simple"
+      "present_simple"
     ]
   },
   {
     "id": "adv-cloze-003",
     "type": "context_cloze",
-    "prompt": "Maya {{1:search}} the attic for days when she found Grandpa's diary yesterday. Someone {{2:tear}} out two pages earlier. At noon tomorrow, she {{3:scan}} the pages; by two, she {{4:save}} every image.",
+    "prompt": "Maya {{1:look}} for her old diary for days when she found it yesterday. Someone {{2:put}} it in a box before. At noon tomorrow, she {{3:read}} it; by two, she {{4:finish}} it.",
     "answer": [
-      "had been searching",
-      "had torn",
-      "will be scanning",
-      "will have saved"
+      "had been looking",
+      "had put",
+      "will be reading",
+      "will have finished"
     ],
-    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had torn. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be scanning. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have saved.",
+    "explanation_ru": "1) К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been looking. Также принимается: 'd been looking. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had put. Также принимается: 'd put. 3) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be reading. Также принимается: 'll be reading. 4) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have finished. Также принимается: 'll have finished.",
     "rule_refs": [
       "content/tenses/04-future.md#future-continuous-will-be-v-ing",
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3",
@@ -414,63 +286,67 @@
       "content/tenses/03-past.md#past-perfect-continuous"
     ],
     "cefr_estimate": "C2",
-    "title": "The Missing Diary",
+    "title": "The Old Diary",
     "blanks": [
       {
         "id": "adv-cloze-003-b1",
-        "answer": "had been searching",
+        "answer": "had been looking",
         "accepted_answers": [
-          "had been searching"
+          "had been looking",
+          "'d been looking"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-continuous"
         ],
-        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been searching.",
+        "explanation_ru": "К указанной прошлой границе процесс уже длился названный период. Форма: had been + V-ing. Основной ответ: had been looking. Также принимается: 'd been looking.",
         "tense_or_construction": "past_perfect_continuous",
-        "base_verb": "search"
+        "base_verb": "look"
       },
       {
         "id": "adv-cloze-003-b2",
-        "answer": "had torn",
+        "answer": "had put",
         "accepted_answers": [
-          "had torn"
+          "had put",
+          "'d put"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had torn.",
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had put. Также принимается: 'd put.",
         "tense_or_construction": "past_perfect",
-        "base_verb": "tear"
+        "base_verb": "put"
       },
       {
         "id": "adv-cloze-003-b7",
-        "answer": "will be scanning",
+        "answer": "will be reading",
         "accepted_answers": [
-          "will be scanning"
+          "will be reading",
+          "'ll be reading"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-continuous-will-be-v-ing"
         ],
         "tense_or_construction": "future_continuous",
-        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be scanning.",
-        "base_verb": "scan"
+        "explanation_ru": "В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be reading. Также принимается: 'll be reading.",
+        "base_verb": "read"
       },
       {
         "id": "adv-cloze-003-b8",
-        "answer": "will have saved",
+        "answer": "will have finished",
         "accepted_answers": [
-          "will have saved"
+          "will have finished",
+          "'ll have finished"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
         ],
-        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have saved.",
+        "explanation_ru": "К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have finished. Также принимается: 'll have finished.",
         "tense_or_construction": "future_perfect",
-        "base_verb": "save"
+        "base_verb": "finish"
       }
     ],
-    "content_version": "tenses-2026-11-28.2",
-    "answer_text": "Maya had been searching the attic for days when she found Grandpa's diary yesterday. Someone had torn out two pages earlier. At noon tomorrow, she will be scanning the pages; by two, she will have saved every image.",
+    "content_version": "tenses-2026-11-30.3",
+    "answer_text": "Maya had been looking for her old diary for days when she found it yesterday. Someone had put it in a box before. At noon tomorrow, she will be reading it; by two, she will have finished it.",
     "response_contract": "bounded-v1",
     "level": "medium",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",
@@ -589,18 +465,18 @@
   {
     "id": "adv-cloze-005",
     "type": "context_cloze",
-    "prompt": "In January the council announced that the bridge {{1:close}} in June. Engineers {{2:complete}} their surveys the previous November. Inspectors {{3:discover}} unexpected damage last Friday while the mayor {{4:tour}} the site. Since Friday engineers {{5:assess}} that damage continuously; the assessment is still underway. The council {{6:already publish}} a diversion map, so drivers can download it now. The bridge normally {{7:carry}} ten thousand vehicles daily. The mayor promises the council {{8:provide}} a temporary ferry next month.",
+    "prompt": "In January the town said the old bridge {{1:close}} in June. Workers {{2:finish}} their checks the November before. Last Friday they {{3:find}} a new crack while the mayor {{4:walk}} across the bridge. Since Friday engineers {{5:study}} the crack every day. The town {{6:already put}} a map of the new road online. The bridge normally {{7:carry}} ten thousand cars a day. The mayor promises the town {{8:provide}} a free bus next month.",
     "answer": [
       "would close",
-      "were to begin",
-      "was due to start",
-      "was visiting",
-      "would be using",
-      "had anticipated",
-      "was about to",
-      "would remain"
+      "had finished",
+      "found",
+      "was walking",
+      "have been studying",
+      "has already put",
+      "carries",
+      "will provide"
     ],
-    "explanation_ru": "1) Будущее из прошлой точки может выражаться would, was/were going to, was/were to или was/were due to — в зависимости от смысла плана. Основной ответ: would close. Также принимается: was due to close. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had completed. Также принимается: completed. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: discovered. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was touring. 5) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been assessing. 6) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already published. Также принимается: have already published. 7) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: carries. 8) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will provide.",
+    "explanation_ru": "1) Будущее из прошлой точки может выражаться would, was/were going to, was/were to или was/were due to — в зависимости от смысла плана. Основной ответ: would close. 2) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had finished. Также принимается: 'd finished. 3) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: found. 4) Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was walking. 5) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been studying. Также принимается: 've been studying. 6) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already put. Также принимается: 's already put. 7) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: carries. 8) Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will provide. Также принимается: 'll provide.",
     "rule_refs": [
       "content/tenses/04-future.md#future-in-the-past",
       "content/tenses/03-past.md#past-perfect-simple",
@@ -612,88 +488,88 @@
       "content/tenses/04-future.md#future-simple-will-v1"
     ],
     "cefr_estimate": "C1",
-    "title": "Plans viewed from the past",
+    "title": "The Old Bridge",
     "blanks": [
       {
         "id": "adv-cloze-005-b1",
         "answer": "would close",
         "accepted_answers": [
-          "would close",
-          "was due to close"
+          "would close"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-in-the-past"
         ],
-        "explanation_ru": "Будущее из прошлой точки может выражаться would, was/were going to, was/were to или was/were due to — в зависимости от смысла плана. Основной ответ: would close. Также принимается: was due to close.",
+        "explanation_ru": "Будущее из прошлой точки может выражаться would, was/were going to, was/were to или was/were due to — в зависимости от смысла плана. Основной ответ: would close.",
         "tense_or_construction": "future_in_past",
         "base_verb": "close"
       },
       {
         "id": "adv-cloze-005-b2",
-        "answer": "had completed",
+        "answer": "had finished",
         "accepted_answers": [
-          "had completed",
-          "completed"
+          "had finished",
+          "'d finished"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-perfect-simple"
         ],
-        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had completed. Также принимается: completed.",
+        "explanation_ru": "Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had finished. Также принимается: 'd finished.",
         "tense_or_construction": "past_perfect",
-        "base_verb": "complete"
+        "base_verb": "finish"
       },
       {
         "id": "adv-cloze-005-b3",
-        "answer": "discovered",
+        "answer": "found",
         "accepted_answers": [
-          "discovered"
+          "found"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-simple"
         ],
-        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: discovered.",
+        "explanation_ru": "Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: found.",
         "tense_or_construction": "past_simple",
-        "base_verb": "discover"
+        "base_verb": "find"
       },
       {
         "id": "adv-cloze-005-b4",
-        "answer": "was touring",
+        "answer": "was walking",
         "accepted_answers": [
-          "was touring"
+          "was walking"
         ],
         "rule_refs": [
           "content/tenses/03-past.md#past-continuous"
         ],
-        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was touring.",
+        "explanation_ru": "Процесс шёл в указанный прошлый момент или служил фоном событию. Форма: was/were + V-ing. Основной ответ: was walking.",
         "tense_or_construction": "past_continuous",
-        "base_verb": "tour"
+        "base_verb": "walk"
       },
       {
         "id": "adv-cloze-005-b5",
-        "answer": "have been assessing",
+        "answer": "have been studying",
         "accepted_answers": [
-          "have been assessing"
+          "have been studying",
+          "'ve been studying"
         ],
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-continuous"
         ],
-        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been assessing.",
+        "explanation_ru": "Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been studying. Также принимается: 've been studying.",
         "tense_or_construction": "present_perfect_continuous",
-        "base_verb": "assess"
+        "base_verb": "study"
       },
       {
         "id": "adv-cloze-005-b6",
-        "answer": "has already published",
+        "answer": "has already put",
         "accepted_answers": [
-          "has already published",
-          "have already published"
+          "has already put",
+          "'s already put"
         ],
         "rule_refs": [
           "content/tenses/02-present.md#present-perfect-simple"
         ],
-        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already published. Также принимается: have already published.",
+        "explanation_ru": "Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: has already put. Также принимается: 's already put.",
         "tense_or_construction": "present_perfect",
-        "base_verb": "already publish"
+        "base_verb": "already put"
       },
       {
         "id": "adv-cloze-005-b7",
@@ -712,18 +588,19 @@
         "id": "adv-cloze-005-b8",
         "answer": "will provide",
         "accepted_answers": [
-          "will provide"
+          "will provide",
+          "'ll provide"
         ],
         "rule_refs": [
           "content/tenses/04-future.md#future-simple-will-v1"
         ],
-        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will provide.",
+        "explanation_ru": "Обещание, решение или прогноз на будущее. Форма: will + V1. Основной ответ: will provide. Также принимается: 'll provide.",
         "tense_or_construction": "future_simple",
         "base_verb": "provide"
       }
     ],
-    "content_version": "tenses-2026-10-31.6",
-    "answer_text": "In January the council announced that the bridge would close in June. Engineers had completed their surveys the previous November. Inspectors discovered unexpected damage last Friday while the mayor was touring the site. Since Friday engineers have been assessing that damage continuously; the assessment is still underway. The council has already published a diversion map, so drivers can download it now. The bridge normally carries ten thousand vehicles daily. The mayor promises the council will provide a temporary ferry next month.",
+    "content_version": "tenses-2026-11-30.1",
+    "answer_text": "In January the town said the old bridge would close in June. Workers had finished their checks the November before. Last Friday they found a new crack while the mayor was walking across the bridge. Since Friday engineers have been studying the crack every day. The town has already put a map of the new road online. The bridge normally carries ten thousand cars a day. The mayor promises the town will provide a free bus next month.",
     "response_contract": "bounded-v1",
     "level": "advanced",
     "review_note_ru": "Вводите форму глагола и все слова, указанные в скобках. Слова, уже напечатанные вне пропуска, повторять не нужно. Можно использовать полную или сокращённую форму.",

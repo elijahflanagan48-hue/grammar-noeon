@@ -2,25 +2,25 @@ BATCH TL13: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this
 BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
 
 TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
-bal-20261030-future-continuous-154 | future_continuous | cashier | The cashier is about to finish the sale. (you / to need) a receipt?  => 1) Will you be needing
-src-u01-017 | future_perfect | deserve, TOO LONG | I (to finish) the entire project by next Friday and then finally take a well-deserved break.  => 1) will have finished
-bal-20261030-future-simple-191 | future_simple | TOO LONG | "I can't reach the top shelf." "Here, I (to get) it down for you."  => 1) will get
-src-u02-033 | past_simple | TOO LONG | Last spring we (to have) four extremely difficult exams but somehow managed to get through them all in one piece.  => 1) had
-bal-20261030-present-continuous-131 | present_continuous | steadily, decline | At present, public trust in the media (steadily / to decline).  => 1) is steadily declining
-src-u04-005 | present_perfect | merger, TOO LONG | I (just / to learn) the news about the merger — it came completely out of nowhere.  => 1) have just learned
-bal-20261030-present-perfect-continuous-162 | present_perfect_continuous | yoga, flexible, TOO LONG | I (to do) yoga for a year, and I feel much more flexible.  => 1) have been doing
-src-u01-069 | present_simple | trivial, TOO LONG | They often (to argue) about trivial things but always manage to sort it out quickly afterwards.  => 1) argue
-bal-20261030-future-continuous-155 | future_continuous | delegate, treaty, TOO LONG | At this time next month, the delegates (to debate) the new treaty in Geneva.  => 1) will be debating
-src-u01-060 | future_perfect | TOO LONG | She (to write) the article by lunch tomorrow so the editor can review it tomorrow afternoon.  => 1) will have written
-bal-20261030-future-simple-192 | future_simple | cancel, airline, GRAMMAR: complex passive, TOO LONG | "Our flight's been cancelled!" "Right, I (to ring) the airline and you look for a hotel."  => 1) will ring
-src-u02-038 | past_simple, present_continuous, future_simple | settle, partnership, TOO LONG | The international delegation (to arrive) three hours ago and settled in quickly. Now they (to discuss) the main points of the partnership plan in the conference room. They (to finish) in about an hour.  => 1) arrived ; 2) are discussing ; 3) will finish
-bal-20261030-present-continuous-132 | present_continuous | coastal, struggle, cope | Sea levels (to rise), and coastal towns are struggling to cope.  => 1) are rising
-src-u04-013 | present_perfect | client | The boss (to sign) all the contracts. You can send them to the client now.  => 1) has signed
-bal-20261030-present-perfect-continuous-167 | present_perfect_continuous | TOO LONG | He (to drive) for six hours without a break now, and he is still behind the wheel.  => 1) has been driving
-src-u01-071 | present_simple | GRAMMAR: participle clause, TOO LONG | Lunch (to last) about an hour in their school, giving everyone a proper and much-needed rest.  => 1) lasts
-bal-20261030-future-continuous-157 | future_continuous | monitor, asteroid | Tomorrow, scientists (to monitor) the asteroid closely as it approaches Earth.  => 1) will be monitoring
-src-u02-039 | future_perfect, future_continuous | reward | He (to finish) all his homework by 8 tomorrow evening. At 8 he (to watch) his favourite series as a reward.  => 1) will have finished ; 2) will be watching
-bal-20261030-future-simple-197 | future_simple | spare | We (to spare) no effort to find the people responsible.  => 1) will spare
-src-u02-070 | past_simple | yoga, TOO LONG | Yesterday she (to work) from 9 to 5 as usual and then went straight to her evening yoga class afterwards.  => 1) worked
-bal-20261030-present-continuous-134 | present_continuous | glacier, retreat | The glacier (to retreat) faster every year.  => 1) is retreating
-src-u04-027 | present_perfect | GRAMMAR: embedded question | Let's see what you (to write) for your latest blog post.  => 1) have written
+bal-20261030-future-continuous-154 | future_continuous | cashier | Dinner starts at seven tomorrow. (you / to bring) your sister?  => 1) Will you be bringing
+src-u01-017 | future_perfect | deserve, TOO LONG | By Friday, Pete (to paint) the whole kitchen.  => 1) will have painted
+bal-20261030-future-simple-191 | future_simple | TOO LONG | "This box is heavy." "Wait, I (to carry) it for you."  => 1) will carry
+src-u02-033 | past_simple | TOO LONG | Last spring, Olga (to pass) four big tests at school.  => 1) passed
+bal-20261030-present-continuous-131 | present_continuous | steadily, decline | Right now, bus ticket prices (slowly / to rise) in our town.  => 1) are slowly rising
+src-u04-005 | present_perfect | merger, TOO LONG | Dave (just / to hear) the good news about his new job.  => 1) has just heard
+bal-20261030-present-perfect-continuous-162 | present_perfect_continuous | yoga, flexible, TOO LONG | For one year, Sara (to swim) every morning. She feels strong.  => 1) has been swimming
+src-u01-069 | present_simple | trivial, TOO LONG | Often, my two cousins (to talk) about football for hours.  => 1) talk
+bal-20261030-future-continuous-155 | future_continuous | delegate, treaty, TOO LONG | Tomorrow at noon, Pete (to cook) lunch for his family.  => 1) will be cooking
+src-u01-060 | future_perfect | TOO LONG | By six tonight, Olga (to send) all the party cards.  => 1) will have sent
+bal-20261030-future-simple-192 | future_simple | cancel, airline, GRAMMAR: complex passive, TOO LONG | "The bus is late!" "Okay, I (to call) a taxi now."  => 1) will call
+src-u02-038 | past_simple, present_continuous | settle, partnership, TOO LONG | Two hours ago, Dave (to visit) the market. Now he (to cook) soup.  => 1) visited ; 2) is cooking
+bal-20261030-present-continuous-132 | present_continuous | coastal, struggle, cope | Warm weather (to melt) the snow in the park today.  => 1) is melting
+src-u04-013 | present_perfect | client | Sara (to pack) all the bags. We can go now.  => 1) has packed
+bal-20261030-present-perfect-continuous-167 | present_perfect_continuous | TOO LONG | For three hours, Pete (to walk) in the hills. He is still walking.  => 1) has been walking
+src-u01-071 | present_simple | GRAMMAR: participle clause, TOO LONG | Every day, our lunch break (to last) forty minutes.  => 1) lasts
+bal-20261030-future-continuous-157 | future_continuous | monitor, asteroid | At eight tomorrow, Olga (to travel) on the morning train.  => 1) will be travelling
+src-u02-039 | future_perfect, future_continuous | reward | By seven tomorrow, Dave (to clean) his room. At eight, he (to listen) to music.  => 1) will have cleaned ; 2) will be listening
+bal-20261030-future-simple-197 | future_simple | spare | Our team (to try) very hard in the game tomorrow.  => 1) will try
+src-u02-070 | past_simple | yoga, TOO LONG | Yesterday afternoon, Sara (to wash) her car and cleaned the garden.  => 1) washed
+bal-20261030-present-continuous-134 | present_continuous | glacier, retreat | Every year, this small town (to grow) bigger.  => 1) is growing
+src-u04-027 | present_perfect | GRAMMAR: embedded question | Pete (to draw) a nice map for our walk. Come and see!  => 1) has drawn

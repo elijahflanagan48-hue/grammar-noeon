@@ -2,25 +2,25 @@ BATCH TL24: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this
 BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
 
 TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
-src-u08-048 | present_perfect | gym, TOO LONG | I'll have to buy a new phone as somebody (to steal) my brand-new one from the gym locker.  => 1) has stolen
-src-u10-061 | present_simple, present_simple | journalist, profession, publication, TOO LONG | Bob (to be) a journalist by profession. As a regular part of his job, he (to work) with several online publications each month.  => 1) is ; 2) works
-ext-20261030-future-continuous-ob-061 | future_continuous, future_continuous | TOO LONG | The ministers (to meet) in Brussels next week, and they (to discuss) trade.  => 1) will be meeting ; 2) will be discussing
-src-u07-021 | past_simple | underground, railway, metro, GRAMMAR: participle clause, TOO LONG | The first underground railway system (to open) in London in 1863, making it the oldest metro system in the entire world.  => 1) opened
-src-u07-024 | present_continuous | launch, colleague, wrap, TOO LONG | He (still / to discuss) the new product launch strategy with his team of colleagues. They will wrap up the meeting in about an hour.  => 1) is still discussing
-src-u08-071 | present_perfect, present_simple | prize, laptop | He (already / to decide) what to do with the prize money. He (to want) to buy a new laptop.  => 1) has already decided ; 2) wants
-src-u10-084 | present_simple, present_continuous | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | I really don't want to listen to him right now. I (to know) that he (to tell) me something that simply isn't true.  => 1) know ; 2) is telling
-ext-20261030-future-continuous-ob-065 | future_continuous | TOO LONG | At half past eight tomorrow, the new students (to arrive) for their first lesson.  => 1) will be arriving
-src-u07-027 | past_simple | reasonably, TOO LONG | I (to sit) my final written exam two days ago and came out feeling reasonably confident about most of it.  => 1) sat
-src-u07-028 | present_continuous | finger, practical | Keep your fingers very tightly crossed for him right now. He (to take) his practical driving test as we speak.  => 1) is taking
-src-u08-080 | present_perfect | assessment, thoroughly | I think I will do well in the assessment. I (to learn) all the material very thoroughly.  => 1) have learned
-src-u01-090 | future_continuous | TOO LONG | I (to write) a long and detailed travel article all next week for the online magazine.  => 1) will be writing
-src-u07-069 | past_simple | quote, TOO LONG | William Shakespeare (to write) some of the most celebrated, quoted and performed plays in the entire English language.  => 1) wrote
-src-u07-055 | present_continuous | assignment, guideline, TOO LONG | She (to explain) the new assignment guidelines carefully to the students right now — please wait outside.  => 1) is explaining
-src-u08-084 | present_perfect | documentary, streaming | I (to watch) the documentary already. You can use my streaming account to watch it.  => 1) have watched
-src-u04-075 | future_continuous | incredibly, thesis, deadline | I will be incredibly busy all next month. I (to work) on my thesis for the final submission deadline.  => 1) will be working
-src-u07-098 | past_simple | TOO LONG | I (to find out) about the surprise changes just now — honestly, no one had told me a single thing earlier.  => 1) found out
-src-u07-074 | present_continuous | toddler | Look! The toddler (to reach) for your phone on the table. Don't let her play with it — she'll drop it.  => 1) is reaching
-src-u08-094 | present_perfect | briefly, occasion | I (to meet) him only twice this week, briefly on both occasions.  => 1) have met
-src-u07-099 | past_simple | TOO LONG | They (to get) married twenty years ago this weekend and are celebrating their anniversary with a big party.  => 1) got
-src-u07-087 | present_continuous | stream, TOO LONG | Listen! Your favourite artist (to perform) live on the stream right this very moment — quick, come and watch!  => 1) is performing
-src-u08-097 | present_perfect | thrilled, laptop, TOO LONG | I am absolutely thrilled. My parents (to give) me a brand-new laptop for my birthday — perfect timing!  => 1) have given
+src-u08-048 | present_perfect | gym, TOO LONG | Someone (to steal) Noah's bike from the school yard.  => 1) has stolen
+src-u10-061 | present_simple, present_simple | journalist, profession, publication, TOO LONG | Rita (to teach) art. Every week, she (to help) twenty children.  => 1) teaches ; 2) helps
+ext-20261030-future-continuous-ob-061 | future_continuous, future_continuous | TOO LONG | Tomorrow at noon, Carl (to cook) pasta. Ella (to cut) tomatoes.  => 1) will be cooking ; 2) will be cutting
+src-u07-021 | past_simple | underground, railway, metro, GRAMMAR: participle clause, TOO LONG | In 1995, our small city (to open) its first train station.  => 1) opened
+src-u07-024 | present_continuous | launch, colleague, wrap, TOO LONG | Noah (still / to check) the map with his brother.  => 1) is still checking
+src-u08-071 | present_perfect, present_simple | prize, laptop | Rita (already / to choose) a gift. She (to want) a blue scarf.  => 1) has already chosen ; 2) wants
+src-u10-084 | present_simple, present_continuous | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | Carl (to know) the truth. Ella (to joke) right now.  => 1) knows ; 2) is joking
+ext-20261030-future-continuous-ob-065 | future_continuous | TOO LONG | Tomorrow at nine, new students (to enter) the main hall.  => 1) will be entering
+src-u07-027 | past_simple | reasonably, TOO LONG | Two days ago, Noah (to pass) his final swimming test.  => 1) passed
+src-u07-028 | present_continuous | finger, practical | Listen closely! Ryan (to sing) his favourite song now.  => 1) is singing
+src-u08-080 | present_perfect | assessment, thoroughly | Carl (to practise) every song carefully for the concert.  => 1) has practised
+src-u01-090 | future_continuous | TOO LONG | All next week, Ella (to paint) her grandmother's kitchen.  => 1) will be painting
+src-u07-069 | past_simple | quote, TOO LONG | Last century, that famous artist (to draw) hundreds of pictures.  => 1) drew
+src-u07-055 | present_continuous | assignment, guideline, TOO LONG | Please wait outside. Mr Green (to talk) to Noah now.  => 1) is talking
+src-u08-084 | present_perfect | documentary, streaming | Rita (to clean) the kitchen already. You can rest now.  => 1) has cleaned
+src-u04-075 | future_continuous | incredibly, thesis, deadline | All next month, Carl (to train) for the summer race.  => 1) will be training
+src-u07-098 | past_simple | TOO LONG | Just now, Ella (to hear) the good news from her dad.  => 1) heard
+src-u07-074 | present_continuous | toddler | Watch out! That small boy (to reach) for your hot cup.  => 1) is reaching
+src-u08-094 | present_perfect | briefly, occasion | Noah (to visit) his uncle twice this week.  => 1) has visited
+src-u07-099 | past_simple | TOO LONG | Ten years ago, Rita's parents (to buy) this quiet house.  => 1) bought
+src-u07-087 | present_continuous | stream, TOO LONG | Listen! Carl's favourite band (to sing) on the radio now.  => 1) is singing
+src-u08-097 | present_perfect | thrilled, laptop, TOO LONG | Ella is so happy! Her parents (to give) her a new guitar.  => 1) have given

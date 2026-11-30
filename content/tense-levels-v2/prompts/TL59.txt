@@ -2,13 +2,13 @@ BATCH TL59: 10 tasks, kind=mc, level=basic. Output exactly 10 JSON lines in this
 BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
 
 TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
-ext-20261030-present-simple-mc-003 | present_simple | TOO LONG | style=bare | At present, ___ your brother play any sports, or does he have no time for that? | answer: Does
-src-u01-098 | future_continuous | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: I will be waiting for you at the main entrance at 5 tomorrow — please don't be late!
-ext-20261030-present-perfect-mc-024 | present_perfect | confidence, institution, decade, GRAMMAR: complex passive | style=bare | Public confidence in the institution ___ badly shaken over the past decade. | answer: has been
-ext-20261030-present-simple-mc-006 | present_simple | routine, gym | style=bare | In your current weekly routine, how often ___ you go to the gym? | answer: do
-new-translation-018 | present_perfect | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: На этой неделе я прочитал три отчёта, а на прошлой прочитал только один. | correct: I have read three reports this week, but I read only one last week.
-ext-20261030-present-simple-mc-010 | present_simple | GRAMMAR: embedded question | style=bare | Now I ___ what you mean. It finally makes sense to me. | answer: understand
-ext-20261030-present-simple-mc-012 | present_simple | GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | style=bare | Our manager rarely ___ meetings on Fridays; she says people are tired by then. | answer: holds
-ext-20261030-present-simple-mc-016 | present_simple | dominate, steep | style=bare | Today the castle ___ the town from the top of a steep hill. | answer: dominates
-ext-20261030-present-simple-mc-019 | present_simple | phrase, derive | style=bare | In modern English, the phrase ___ its meaning from an old sailing term. | answer: derives
-new-choice-001 | present_simple | permanent, arrangement | style=bare | Every Friday Maya ___ from home as part of her permanent contract. This has been her regular arrangement for ten years. | answer: works
+ext-20261030-present-simple-mc-003 | present_simple | TOO LONG | style=bare | ___ Anna swim at the local pool every Saturday? | answer: Does
+src-u01-098 | future_continuous | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: Tomorrow at five, Mark will be cooking dinner at home.
+ext-20261030-present-perfect-mc-024 | present_perfect | confidence, institution, decade, GRAMMAR: complex passive | style=bare | Over the past month, Lucy ___ three lovely pictures. | answer: has painted
+ext-20261030-present-simple-mc-006 | present_simple | routine, gym | style=bare | How often ___ Paul visit his grandparents in the village? | answer: does
+new-translation-018 | present_perfect | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: На этой неделе Анна испекла четыре торта для своей семьи. | correct: This week, Anna has baked four cakes for her family.
+ext-20261030-present-simple-mc-010 | present_simple | GRAMMAR: embedded question | style=bare | Now Mark ___ the new bus map very clearly. | answer: understands
+ext-20261030-present-simple-mc-012 | present_simple | GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | style=bare | Our teacher rarely ___ homework on Friday afternoons. | answer: gives
+ext-20261030-present-simple-mc-016 | present_simple | dominate, steep | style=bare | Today, that tall white building ___ near the main square. | answer: stands
+ext-20261030-present-simple-mc-019 | present_simple | phrase, derive | style=bare | This sweet yellow fruit ___ best in warm summer weather. | answer: grows
+new-choice-001 | present_simple | permanent, arrangement | style=bare | Every Friday afternoon, Lucy ___ her grandparents after school. | answer: helps

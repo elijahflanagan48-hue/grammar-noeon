@@ -1,0 +1,12 @@
+BATCH RT06: 8 tasks, kind=ob, level=medium. Output exactly 8 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-perfect-continuous-081 | future_perfect_continuous, future_perfect_continuous | irregular, TOO LONG | The lesson ends in two hours. By then, we (to practise) irregular verbs for an hour, and I (to make) the same mistakes all along!  => 1) will have been practising ; 2) will have been making
+src-u09-007 | present_perfect | locksmith, nightmare, TOO LONG | I (to lose) my keys somewhere and now I am going to have to call a locksmith — what a nightmare.  => 1) have lost
+src-u06-096 | future_perfect, future_continuous | client, TOO LONG | By 7 this evening we (to send) all the client emails, and at 7 we (to play) table tennis in the company break room.  => 1) will have sent ; 2) will be playing
+ext-20261030-future-continuous-ob-049 | future_continuous | warn, jury, deliberate | The trial starts next Monday. The judge warns that the jury (to deliberate) for several days.  => 1) will be deliberating
+ext-20261030-present-perfect-continuous-ob-023 | present_perfect_continuous | rehearse | They (to rehearse) the school play since September.  => 1) have been rehearsing
+bal-20261030-past-perfect-continuous-183 | past_perfect_continuous | eavesdropping, exact, GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses | I knew he (to eavesdrop), because he repeated my exact words.  => 1) had been eavesdropping
+ext-20261030-past-perfect-ob-044 | past_perfect | underestimate, rival | She realised, too late, that she (to underestimate) her rival.  => 1) had underestimated
+bal-20261030-past-perfect-continuous-187 | past_perfect_continuous | accountant, embezzle, decade | It turned out that the accountant (to embezzle) funds for a decade.  => 1) had been embezzling

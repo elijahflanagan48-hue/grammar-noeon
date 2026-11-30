@@ -425,10 +425,16 @@ def build_new(old, raw):
     opts = [str(x).strip() for x in raw.get('options') or []]
     ci = raw.get('correct')
     if not isinstance(ci, int) or not (0 <= ci < len(opts)): return None, ['bad correct index']
-    if len(opts) != len(old['options']): probs.append(f"{len(opts)} options, expected {len(old['options'])}")
+    if len(opts) < len(old['options']) or len(opts) > 4: probs.append(f"{len(opts)} options, expected {len(old['options'])}")
     if len({o.lower() for o in opts}) != len(opts): probs.append('duplicate options')
     style = mc_style(old)
-    prompt = (raw.get('prompt') or old['prompt']).strip() if style == 'bare' else old['prompt']
+    if style == 'bare':
+        prompt = (raw.get('prompt') or old['prompt']).strip()
+    else:
+        rp = (raw.get('prompt') or '').strip()
+        prompt = rp if re.search('[А-Яа-я]', rp) and len(rp) > 20 else old['prompt']
+        if prompt != old['prompt'] and 'передающее смысл:' in old['prompt'] and 'передающее смысл:' not in prompt:
+            probs.append('translation instruction lost its wording')
     if style == 'bare' and prompt.count('___') != 1: probs.append('prompt needs exactly one ___')
     correct = opts[ci]
     tense = tense_of(old)[0]
@@ -582,9 +588,10 @@ def cmd_apply(a):
     manifest['content_version'] = manifest.get('content_version')
     all_items = [i for d in manifest['parts'] for i in json.loads((ROOT / d['file']).read_text())]
     manifest['levels3'] = dict(collections.Counter(x['level'] for x in all_items))
+    manifest['answer_slots'] = sum(len(i.get('blanks', [])) or 1 for i in all_items)
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')
     rel_path = ROOT / 'docs/current-release.json'
-    rel = json.loads(rel_path.read_text()); rel['content_versions'] = manifest['content_versions']
+    rel = json.loads(rel_path.read_text()); rel['content_versions'] = manifest['content_versions']; rel['answer_slots'] = manifest['answer_slots']
     rel_path.write_text(json.dumps(rel, ensure_ascii=False, indent=2) + '\n')
     print('applied', changed, 'items; tenses version', version)
 
