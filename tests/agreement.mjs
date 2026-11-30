@@ -21,8 +21,8 @@ assert.deepEqual(checkItems([{id:'speaking',topic:'speaking',prompt:'Mira (says 
 // This subject heuristic was authored for the original active-tense bank.
 const items=loadBank().filter(i=>i.topic!=='passive'&&i.topic!=='conditionals');assert.deepEqual(checkItems(items),[]);
 const item=items.find(i=>i.id==='src-u03-092');
-const historical=structuredClone(item);historical.content_version='historical-fixture';historical.blanks[0].answer='has chosen';historical.blanks[0].accepted_answers=['has chosen'];assert.equal(grade(historical,['has chosen']).correct,true,'Historical embedded keys retain their original grading');
-for(const check of [evaluate,(i,a)=>grade(i,a).correct]){assert.equal(check(item,['have chosen']),true);assert.equal(check(item,['has chosen']),false);}
+const historical=structuredClone(item);historical.content_version='historical-fixture';historical.blanks[0].answer='have chosen';historical.blanks[0].accepted_answers=['have chosen'];assert.equal(grade(historical,['have chosen']).correct,true,'Historical embedded keys retain their original grading');
+for(const check of [evaluate,(i,a)=>grade(i,a).correct]){assert.equal(check(item,['has chosen']),true);assert.equal(check(item,['have chosen']),false);}
 let checked=0;
 for(const i of items.filter(i=>i.response_contract!=='manual-review-v1')){const answer=i.options?i.correct_option_index:i.blanks?i.blanks.map(b=>b.answer):i.answer;assert.equal(evaluate(i,answer),true,i.id);assert.equal(grade(i,answer).correct,true,i.id);checked++;}
 const review=JSON.parse(fs.readFileSync(new URL('../docs/review/V8-2026-10-30/rejected-answers.json',import.meta.url)));
