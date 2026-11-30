@@ -34,6 +34,7 @@ if(process.argv.includes('--live')) {
   run(python,['-B','scripts/build_cloudflare.py']);
   run(python,['-B','scripts/update_docs.py','--check']);
   run(python,['-B','scripts/validate_content.py']);
+  run(python,['-B','scripts/repair_section_types.py','--check']);
   run(python,['-B','scripts/audit_variety.py','--gate','docs/variety/passive-gates.json']);
   run(python,['-B','scripts/lexical_audit.py','passive','--gate','0.05']);
   run(python,['-B','scripts/lexical_audit.py','conditionals','--gate','0.05']);

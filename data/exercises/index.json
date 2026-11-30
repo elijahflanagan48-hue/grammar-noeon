@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "content_version": "tenses-2026-11-09.1",
+  "content_version": "tenses-2026-11-30.4",
   "editorial_language": "British English",
   "total_items": 17984,
   "answer_slots": 23872,
@@ -3439,33 +3439,27 @@
   },
   "levels3": {
     "advanced": 4341,
-    "medium": 7794,
-    "basic": 5849
+    "basic": 5849,
+    "medium": 7794
   },
   "section_types": {
     "comparison": {
-      "context_cloze": 4,
-      "multiple_choice": 16,
-      "open_brackets": 980
+      "error_fix": 131,
+      "multiple_choice": 207,
+      "open_brackets": 589,
+      "transformation": 73
     },
     "tenses": {
-      "bank": 15,
-      "context_cloze": 296,
-      "error_fix": 249,
-      "hunt": 23,
-      "match": 19,
-      "multiple_choice": 836,
-      "open_brackets": 4725,
-      "sort": 27,
-      "transformation": 171,
-      "word_order": 24
+      "context_cloze": 182,
+      "multiple_choice": 289,
+      "open_brackets": 3908
     },
     "passive": {
-      "active_to_passive": 100,
-      "error_fix": 181,
-      "multiple_choice": 460,
-      "open_brackets": 2039,
-      "translation_ru_en": 100
+      "active_to_passive": 50,
+      "error_fix": 98,
+      "multiple_choice": 248,
+      "open_brackets": 682,
+      "translation_ru_en": 50
     },
     "modals": {
       "context_cloze": 40,
@@ -3475,27 +3469,22 @@
       "multiple_choice": 200
     },
     "reported": {
-      "direct_to_reported": 837,
+      "direct_to_reported": 55,
       "error_fix": 133,
       "multiple_choice": 225,
-      "open_brackets": 705,
-      "translation_ru_en": 100
+      "open_brackets": 587
     },
     "nouns": {
-      "context_cloze": 107,
       "error_fix": 137,
-      "multiple_choice": 476,
-      "open_brackets": 1211,
-      "transformation": 42,
-      "translation_ru_en": 27
+      "multiple_choice": 226,
+      "open_brackets": 595,
+      "transformation": 42
     },
     "speaking": {
-      "context_cloze": 40,
       "error_fix": 154,
-      "multiple_choice": 415,
-      "open_brackets": 844,
-      "transformation": 27,
-      "translation_ru_en": 20
+      "multiple_choice": 265,
+      "open_brackets": 554,
+      "transformation": 27
     },
     "infinitive": {
       "context_cloze": 70,
@@ -3505,7 +3494,18 @@
       "transformation": 60,
       "translation_ru_en": 50
     },
-    "conditionals": {}
+    "conditionals": {
+      "bank": 15,
+      "context_cloze": 114,
+      "error_fix": 118,
+      "hunt": 23,
+      "match": 19,
+      "multiple_choice": 340,
+      "open_brackets": 228,
+      "sort": 27,
+      "transformation": 98,
+      "word_order": 24
+    }
   },
   "construction_counts": {
     "conditionals": {
