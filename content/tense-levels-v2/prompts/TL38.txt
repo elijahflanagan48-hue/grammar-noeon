@@ -1,0 +1,26 @@
+BATCH TL38: 22 tasks, kind=ob, level=medium. Output exactly 22 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-perfect-continuous-030 | future_perfect_continuous, future_perfect_continuous | TOO LONG | By the end of next year, the kids (to learn) French for three years, and they (to study) German for one.  => 1) will have been learning ; 2) will have been studying
+bal-20261030-future-simple-157 | future_simple | budge | However hard I push, this drawer (not to budge).  => 1) will not budge
+bal-20261030-past-continuous-143 | past_continuous | restless, drone | The audience (to grow) restless as the speaker droned on.  => 1) was growing
+bal-20261030-past-perfect-148 | past_perfect | reform, confidence, evaporate | By the time the reforms took effect, public confidence (to evaporate).  => 1) had evaporated
+bal-20261030-past-perfect-continuous-067 | past_perfect_continuous, past_perfect_continuous | grill, ignore, TOO LONG | The kitchen was full of smoke because Dad (to grill) sausages for an hour and (to ignore) the smoke alarm for ten minutes.  => 1) had been grilling ; 2) had been ignoring
+src-u02-093 | past_simple | florist | He (to choose) some absolutely beautiful flowers for his mother's birthday yesterday at the florist down the road.  => 1) chose
+ext-20261030-present-continuous-ob-048 | present_continuous | draft, sequel | The author (currently / to draft) a sequel set in post-war Vienna.  => 1) is currently drafting
+src-u05-080 | present_perfect | flatmate, TOO LONG | Nobody (to come) to see me today, but my flatmate may stop by in the evening for a catch-up.  => 1) has come
+bal-20261030-present-perfect-continuous-130 | present_perfect_continuous | grapple | He (to grapple) with the same problem for weeks now and still cannot solve it.  => 1) has been grappling
+src-u03-022 | present_simple, present_continuous | carbon, footprint | He (to like) to travel by plane because it saves time. But this year he (to travel) by electric car to reduce his carbon footprint.  => 1) likes ; 2) is travelling
+bal-20261030-future-continuous-087 | future_continuous | o'clock | At ten o'clock next Monday, we (to sit) our final exam.  => 1) will be sitting
+bal-20261030-future-perfect-155 | future_perfect | glaci, vanish | By the end of this century, the glacier (to vanish) entirely.  => 1) will have vanished
+bal-20261030-future-perfect-continuous-032 | future_perfect_continuous, future_perfect_continuous | shift, TOO LONG | By noon tomorrow, we (to sail) for two days, and the crew (to work) in shifts all night.  => 1) will have been sailing ; 2) will have been working
+bal-20261030-future-simple-161 | future_simple | visa, TOO LONG | Under the new rules, which come into force next month, students (no longer / to need) a visa for short courses.  => 1) will no longer need
+bal-20261030-past-continuous-149 | past_continuous | juggle | She (to juggle) two jobs when she decided to go back to university.  => 1) was juggling
+bal-20261030-past-perfect-150 | past_perfect | scholar, assume, manuscript, perish | Scholars had long assumed that the manuscript (to perish) in the fire.  => 1) had perished
+bal-20261030-past-perfect-continuous-070 | past_perfect_continuous, past_perfect_continuous | tunnel, GRAMMAR: 3 clauses, TOO LONG | By the time the miners stopped work yesterday, they (to dig) for hours, and the air in the tunnel (to get) thinner.  => 1) had been digging ; 2) had been getting
+src-u02-095 | past_simple | thoroughly, overdue | Tony (to meet) his old school friend the other day for coffee and a long and thoroughly overdue catch-up.  => 1) met
+ext-20261030-present-continuous-ob-049 | present_continuous | volcano, spew, ash, atmosphere | The volcano (to spew) ash high into the atmosphere right now.  => 1) is spewing
+src-u05-099 | present_perfect | translate, proofread | I (already / to translate) the article into English and it's ready. Will you proofread it when you have a moment?  => 1) have already translated
+bal-20261030-present-perfect-continuous-131 | present_perfect_continuous | inflation, erode, crisis | Inflation (to erode) people's savings since the crisis began.  => 1) has been eroding
+src-u03-023 | present_simple | miso | People in Japan (to eat) rice for breakfast along with miso soup and grilled fish.  => 1) eat

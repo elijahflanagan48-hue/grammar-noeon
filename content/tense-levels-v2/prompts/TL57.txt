@@ -1,0 +1,15 @@
+BATCH TL57: 11 tasks, kind=mc, level=basic. Output exactly 11 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+ext-20261030-future-perfect-continuous-mc-004 | future_perfect_continuous | decade, TOO LONG | style=bare | By next October, we ___ in this village for a decade. | answer: will have been living
+ext-20261030-past-simple-mc-017 | past_simple | bankrupt | style=bare | The company ___ bankrupt in 2008. | answer: went
+adv-translation-012 | present_continuous | proposal, GRAMMAR: 3 clauses, TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: Я обдумываю ваше предложение, но пока считаю цену слишком высокой. | correct: I am considering your proposal, but I still think the price is too high.
+ext-20261030-present-perfect-mc-009 | present_perfect | TOO LONG | style=bare | She ___ for the same company for twelve years and has no plans to leave. | answer: has worked
+ext-20261030-present-perfect-continuous-mc-005 | present_perfect_continuous | TOO LONG | style=bare | We ___ TV ever since we got home three hours ago — let’s go out. | answer: have been watching
+adv-edit-010 | present_simple | salty | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: The soup tastes too salty today.
+src-u01-011 | future_continuous | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: At this time tomorrow we will be flying over Europe on our way to the conference in Singapore.
+ext-20261030-future-perfect-mc-011 | future_perfect | TOO LONG | style=bare | By the end of next week’s festival, more than 100,000 people ___ through the gates. | answer: will have passed
+new-translation-014 | future_perfect_continuous | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: К июню он будет преподавать здесь уже десять лет. | correct: By June, he will have been teaching here for ten years.
+ext-20261030-past-simple-mc-023 | past_simple | select | style=bare | The coach ___ the team for the first time in 2019. | answer: selected
+ext-20261030-present-continuous-mc-014 | present_continuous | TOO LONG | style=bare | The team ___ to Madrid on Thursday; the club has already booked the flights. | answer: is flying

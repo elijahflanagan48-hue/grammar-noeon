@@ -1,0 +1,26 @@
+BATCH TL41: 22 tasks, kind=ob, level=medium. Output exactly 22 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+ext-20261030-present-continuous-ob-063 | present_continuous, present_continuous | firefighter, tackle, blaze, evacuate, nearby, GRAMMAR: 3 clauses, TOO LONG | This is a live report from the scene right now: firefighters (to tackle) the blaze, and police (to evacuate) nearby homes.  => 1) are tackling ; 2) are evacuating
+src-u06-056 | present_perfect | prestigious, tech, delighted, TOO LONG | He (just / to land) a new position at one of the most prestigious tech firms in the city — everyone is delighted for him.  => 1) has just landed
+bal-20261030-present-perfect-continuous-146 | present_perfect_continuous | cinnamon | The kitchen smells wonderful; somebody (to bake) fresh cinnamon rolls.  => 1) has been baking
+src-u04-007 | present_simple, present_continuous, future_simple | tasty, o'clock | Usually she (to bake) tasty cakes for her food blog. Now she (to make) one for a birthday celebration too. The cake (to be) ready by 3 o'clock.  => 1) bakes ; 2) is making ; 3) will be
+bal-20261030-future-continuous-172 | future_continuous | probe, skim, layer, atmosphere | At this very moment next week, the probe (to skim) the outer layers of the Sun’s atmosphere.  => 1) will be skimming
+bal-20261030-future-perfect-191 | future_perfect | ambassador, disperse | By the time the ambassador arrives, the protesters (to disperse).  => 1) will have dispersed
+bal-20261030-future-perfect-continuous-067 | future_perfect_continuous, future_perfect_continuous | TOO LONG | By six tonight, I (to paint) the fence for five hours, and my neighbour (to watch) me the entire time!  => 1) will have been painting ; 2) will have been watching
+bal-20261030-future-simple-170 | future_simple | keynote, cancel, deliver | "The keynote speaker has cancelled." "Then I (to deliver) the opening address myself."  => 1) will deliver
+bal-20261030-past-continuous-183 | past_continuous | lecturer, quantum | The lecturer (to explain) quantum theory when half the students fell asleep.  => 1) was explaining
+bal-20261030-past-perfect-156 | past_perfect | acutely, squander | He was acutely aware that he (to squander) his one chance.  => 1) had squandered
+bal-20261030-past-perfect-continuous-101 | past_perfect_continuous | hoarse | His voice was hoarse because he (to shout) at the match.  => 1) had been shouting
+src-u04-032 | past_simple | smoothie | I (to finish) my breakfast smoothie bowl a moment ago and am feeling ready for the day.  => 1) finished
+ext-20261030-present-continuous-ob-065 | present_continuous, present_continuous | currency, weaken, inflation, creep | The currency (to weaken), and inflation (to creep) up this month.  => 1) is weakening ; 2) is creeping
+src-u06-074 | present_perfect | pastry, extraordinary, GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses | It's honestly the most delicious dessert I (ever / to eat) — the pastry chef here is extraordinary.  => 1) have ever eaten
+bal-20261030-present-perfect-continuous-153 | present_perfect_continuous | champion, migrant | She (to champion) the rights of migrant workers throughout her career, and her campaign is still going strong.  => 1) has been championing
+src-u04-035 | present_simple | riverside | My neighbour (to walk) his dog along the riverside path every morning before work.  => 1) walks
+bal-20261030-future-continuous-175 | future_continuous | historian, pore | For years to come, historians (to pore) over these emails.  => 1) will be poring
+bal-20261030-future-perfect-193 | future_perfect | negotiator, suspect | The negotiators (to hammer) out a deal by next weekend, I suspect.  => 1) will have hammered
+bal-20261030-future-perfect-continuous-068 | future_perfect_continuous, future_perfect_continuous | TOO LONG | By the end of next week, the kids (to stay) with us for a month, and we (to enjoy) every minute.  => 1) will have been staying ; 2) will have been enjoying
+bal-20261030-future-simple-195 | future_simple | grind, halt | If the bridge closes, traffic in the town centre (to grind) to a halt.  => 1) will grind
+bal-20261030-past-continuous-187 | past_continuous | launch, hacker | The company (to launch) a new app when hackers stole customer data.  => 1) was launching
+bal-20261030-past-perfect-179 | past_perfect | newsletter, subscriber | By the time I noticed the mistake, the newsletter (to go) out to 10,000 subscribers.  => 1) had gone

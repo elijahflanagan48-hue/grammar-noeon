@@ -1,0 +1,26 @@
+BATCH TL20: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u06-038 | present_perfect | advance, wrap, wardrobe | I (to prepare) birthday presents for my parents well in advance. They are already wrapped and hidden in my wardrobe.  => 1) have prepared
+src-u05-037 | present_perfect_continuous | marathon | Next weekend Gerry is going to run a half-marathon in the city. He (to train) very hard for it over the past few months.  => 1) has been training
+src-u06-043 | present_simple | schedule, incredibly, reliable, TOO LONG | Usually he (to do) everything on time and ahead of schedule — he is incredibly reliable.  => 1) does
+bal-20261030-future-continuous-232 | future_continuous | concrete, TOO LONG | At this time tomorrow, the builders (to pour) concrete for the new car park.  => 1) will be pouring
+src-u01-075 | future_simple | TOO LONG | We (to discuss) it very soon at the next team meeting — please come well prepared.  => 1) will discuss
+src-u04-090 | past_simple | TOO LONG | Our professor (to mark) all the online submissions last Friday and sent the results by email.  => 1) marked
+src-u02-100 | present_continuous | chase | Look over there! Our cat (to chase) a yellow ball across the floor.  => 1) is chasing
+src-u06-051 | present_perfect | hacker | The authorities (to catch) the hackers after a long and complex investigation. They are now facing serious charges.  => 1) have caught
+src-u06-081 | present_perfect_continuous | TOO LONG | The boy (to play) video games for three hours already without taking a single break.  => 1) has been playing
+src-u06-050 | present_simple | TOO LONG | He (to follow) the news closely every single day to stay well informed about current events.  => 1) follows
+bal-20261030-future-continuous-233 | future_continuous | TOO LONG | At the time of tomorrow’s vote, the minister (to fly) back from Brussels.  => 1) will be flying
+src-u04-045 | future_simple | TOO LONG | Do you know Kate's new number? I don't remember it, but I (to look) for it in my contacts app.  => 1) will look
+src-u04-091 | past_simple | recover, exhausting | I (to sleep) from 3 to 5 yesterday afternoon to recover from the exhausting week.  => 1) slept
+src-u03-003 | present_continuous | TOO LONG | He (to move) to Amsterdam next year to take up a position at a digital marketing agency.  => 1) is moving
+src-u06-058 | present_perfect | thoughtful | Look! Sam (to send) us a beautifully designed digital Christmas card — how thoughtful!  => 1) has sent
+src-u07-025 | present_perfect_continuous | TOO LONG | Please stop it! You two (to argue) about this particular issue for a full half hour already — come to a decision.  => 1) have been arguing
+src-u06-082 | present_simple, present_continuous | crucial | The whole team (to be) in the meeting room right now. They (to have) a crucial strategy session.  => 1) is ; 2) are having
+ext-20261030-future-continuous-ob-007 | future_continuous | GRAMMAR: complex passive | At noon tomorrow, my sister (to get) married.  => 1) will be getting
+src-u04-070 | future_simple | TOO LONG | Ben and Tim (to graduate) from university next year and are already actively looking for jobs.  => 1) will graduate
+src-u05-047 | past_simple | gym, coincidence, TOO LONG | I (to run into) him last Monday at the gym — it was a complete coincidence.  => 1) ran into
+src-u03-033 | present_continuous | TOO LONG | She (to leave) for Australia one of these days to start a brand new chapter in her life.  => 1) is leaving
+src-u06-066 | present_perfect | TOO LONG | I (to decide) to apply for a position at a company in a completely new city. Are you really sure about such a big move?  => 1) have decided

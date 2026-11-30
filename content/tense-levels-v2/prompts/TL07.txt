@@ -1,0 +1,26 @@
+BATCH TL07: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-continuous-095 | future_continuous | TOO LONG | I (to pass) the post office on my way home, so I can post your letter.  => 1) will be passing
+bal-20261030-future-perfect-124 | future_perfect | TOO LONG | By the end of this month, I (to write) more than a hundred articles for this magazine.  => 1) will have written
+bal-20261030-future-perfect-continuous-200 | future_perfect_continuous | TOO LONG | My teaching day tomorrow runs from eight in the morning until eight in the evening. By eight tomorrow night, I'll be ready for bed: I (to teach) for twelve hours.  => 1) will have been teaching
+bal-20261030-future-simple-105 | future_simple | TOO LONG | When you show them your exam results tomorrow, your parents (to be) so proud of you.  => 1) will be
+ext-20261030-past-continuous-ob-043 | past_continuous | jury, verdict | When the judge returned yesterday, the jury (to consider) its verdict.  => 1) was considering
+bal-20261030-past-perfect-132 | past_perfect | considerable, harbour, GRAMMAR: cleft | It was clear that the storm (to cause) considerable damage to the harbour.  => 1) had caused
+ext-20261030-past-perfect-continuous-ob-016 | past_perfect_continuous | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | We (to dance) for hours last night, so our feet hurt when we got home.  => 1) had been dancing
+ext-20261030-past-simple-ob-023 | past_simple | tiny, cottage | Last summer we (to stay) in a tiny cottage in Cornwall.  => 1) stayed
+bal-20261030-present-continuous-090 | present_continuous | constantly, crash | My computer (constantly / to crash) — I need a new one.  => 1) is constantly crashing
+src-u02-051 | present_perfect | impressive, client, TOO LONG | Dan (to paint) an impressive new portrait as a commission for an important client. Let's go and have a proper look at it.  => 1) has painted
+bal-20261030-present-perfect-continuous-086 | present_perfect_continuous | unchanged, cycle, TOO LONG | The situation is unchanged now: she (to campaign) for better cycle lanes in the city for years.  => 1) has been campaigning
+bal-20261030-present-simple-079 | present_simple | premier | The new season of the show (to premiere) next Thursday.  => 1) premieres
+bal-20261030-future-continuous-099 | future_continuous | GRAMMAR: complex passive | Next Friday at this time, they (to get) married!  => 1) will be getting
+bal-20261030-future-perfect-135 | future_perfect | carbon, emission | By next year, the company (to cut) its carbon emissions by half.  => 1) will have cut
+bal-20261030-future-perfect-continuous-219 | future_perfect_continuous | TOO LONG | By next June, I (to work) as a nurse for fifteen years.  => 1) will have been working
+bal-20261030-future-simple-114 | future_simple | reckon | I reckon the film (to win) at least three Oscars.  => 1) will win
+src-u01-010 | past_continuous | edit, TOO LONG | At this time yesterday Mary (to edit) a new video for her YouTube channel.  => 1) was editing
+bal-20261030-past-perfect-135 | past_perfect | investor, TOO LONG | Investors were alarmed to learn that the CEO (to sell) his shares a week earlier.  => 1) had sold
+ext-20261030-past-perfect-continuous-ob-019 | past_perfect_continuous | cottage | Before they bought that cottage in 2019, my grandparents (to save) for years.  => 1) had been saving
+ext-20261030-past-simple-ob-028 | past_simple | TOO LONG | The police (to find) the stolen car in a car park in Leeds last Tuesday.  => 1) found
+bal-20261030-present-continuous-091 | present_continuous | jury, verdict | Quiet, please — the jury (to consider) its verdict.  => 1) is considering
+src-u02-059 | present_perfect | thoughtful, TOO LONG | They (already / to receive) your email and are currently preparing a detailed and thoughtful reply.  => 1) have already received

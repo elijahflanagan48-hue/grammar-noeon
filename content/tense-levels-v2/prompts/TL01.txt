@@ -1,0 +1,26 @@
+BATCH TL01: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-continuous-006 | future_continuous, future_continuous | TOO LONG | Don't call at nine tomorrow morning — we (to have) breakfast and the baby (to sleep).  => 1) will be having ; 2) will be sleeping
+bal-20261030-future-perfect-002 | future_perfect, future_perfect | TOO LONG | By next Friday, I (to finish) the report and my boss (to read) it.  => 1) will have finished ; 2) will have read
+bal-20261030-future-perfect-continuous-087 | future_perfect_continuous | decade | By next June, they (to live) in Canada for a decade.  => 1) will have been living
+bal-20261030-future-simple-003 | future_simple, future_simple | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | I think it (to be) sunny tomorrow, so we (to go) to the beach.  => 1) will be ; 2) will go
+bal-20261030-past-continuous-019 | past_continuous, past_continuous | TOO LONG | Yesterday evening, he (not to tell) the truth, and everyone (to begin) to realise it.  => 1) was not telling ; 2) was beginning
+bal-20261030-past-perfect-082 | past_perfect | GRAMMAR: 3 clauses, TOO LONG | He thanked me for the present, but I could tell he (not to like) it.  => 1) had not liked
+bal-20261030-past-perfect-continuous-002 | past_perfect_continuous, past_perfect_continuous | filthy, chase, mud, TOO LONG | The children were filthy. They (to play) in the garden, and the dog (to chase) them through the mud.  => 1) had been playing ; 2) had been chasing
+bal-20261030-past-simple-009 | past_simple | TOO LONG | Yesterday morning I (to wake) up late, jumped in the shower and ran for the bus.  => 1) woke
+bal-20261030-present-continuous-010 | present_continuous, present_continuous | client, TOO LONG | "(you / to come) to the meeting tomorrow?" "No, I (to visit) a client in Leeds."  => 1) Are you coming ; 2) am visiting
+ext-20261030-present-perfect-ob-008 | present_perfect | TOO LONG | My grandparents (to travel) all over the world, and they are planning yet another trip.  => 1) have travelled
+bal-20261030-present-perfect-continuous-008 | present_perfect_continuous, present_perfect_continuous | filthy, mud, TOO LONG | They're filthy! They (to play) in the mud, and the dog (to roll) in it too.  => 1) have been playing ; 2) has been rolling
+bal-20261030-present-simple-023 | present_simple | penguin | Penguins (to live) in the Southern Hemisphere.  => 1) live
+bal-20261030-future-continuous-013 | future_continuous, future_continuous | TOO LONG | At six tomorrow evening, the shops (to close) and everyone (to head) home.  => 1) will be closing ; 2) will be heading
+bal-20261030-future-perfect-030 | future_perfect, future_perfect | TOO LONG | By 2030, we (to open) fifty new stores and (to create) two thousand jobs.  => 1) will have opened ; 2) will have created
+bal-20261030-future-perfect-continuous-094 | future_perfect_continuous | TOO LONG | The course starts next Monday and ends in June next year. How long (you / to study) English by the end of the course?  => 1) will you have been studying
+bal-20261030-future-simple-005 | future_simple, future_simple | TOO LONG | I (not to forget) your birthday this year, and I (to buy) you something special.  => 1) will not forget ; 2) will buy
+bal-20261030-past-continuous-045 | past_continuous, past_continuous | GRAMMAR: 3 clauses, TOO LONG | When I got home, my dad (to sleep) on the sofa, and my mum (to watch) the news.  => 1) was sleeping ; 2) was watching
+bal-20261030-past-perfect-093 | past_perfect | witness, GRAMMAR: reported speech (backshift) | The witness admitted that she (not to see) the accident clearly.  => 1) had not seen
+bal-20261030-past-perfect-continuous-010 | past_perfect_continuous, past_perfect_continuous | TOO LONG | Everyone was laughing. Tom (to tell) jokes, and the others (to tease) him about his hat.  => 1) had been telling ; 2) had been teasing
+bal-20261030-past-simple-019 | past_simple | grab, laptop | The thief (to break) the window, grabbed a laptop and disappeared into the night.  => 1) broke
+bal-20261030-present-continuous-024 | present_continuous, present_continuous | TOO LONG | "Where's Emma?" "She (to chat) to someone in the hall, while Ollie (to wait) for her in the car."  => 1) is chatting ; 2) is waiting
+ext-20261030-present-perfect-ob-013 | present_perfect | TOO LONG | My little brother (to break) his arm, so he can't play football this month.  => 1) has broken

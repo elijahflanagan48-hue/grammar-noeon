@@ -1,0 +1,26 @@
+BATCH TL37: 22 tasks, kind=ob, level=medium. Output exactly 22 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-past-continuous-120 | past_continuous | sprain | She sprained her ankle while she (to hike) in the Alps.  => 1) was hiking
+bal-20261030-past-perfect-143 | past_perfect | rescue, suspect, hiker, stray | The rescue team suspected that the hikers (to stray) from the marked path.  => 1) had strayed
+bal-20261030-past-perfect-continuous-063 | past_perfect_continuous, past_perfect_continuous | campsite, GRAMMAR: 3 clauses, TOO LONG | By the time we reached the campsite yesterday, we (to walk) for hours, and the sun (to beat) down on us all day.  => 1) had been walking ; 2) had been beating
+src-u02-077 | past_simple | relative, TOO LONG | My parents (to travel) down to the south last summer to visit relatives they hadn't seen in a very long time.  => 1) travelled
+ext-20261030-present-continuous-ob-041 | present_continuous | undergo, restructuring | The company (currently / to undergo) a major restructuring.  => 1) is currently undergoing
+src-u05-012 | present_perfect | bestselle | This author (to publish) several bestselling novels over the past three years, each one better than the last.  => 1) has published
+bal-20261030-present-perfect-continuous-116 | present_perfect_continuous | hoarse | Her voice is hoarse; she (to sing) at a wedding all afternoon.  => 1) has been singing
+src-u02-011 | present_simple, present_perfect, past_simple, present_continuous | delighted, heartfelt, loud, grin, GRAMMAR: participle clause, TOO LONG | Bill (to be) absolutely delighted right now. He (to receive) a long and heartfelt message from his girlfriend who is studying abroad. He (to get) it three hours ago. Now he (to read) it out loud to Jim, grinning the entire time.  => 1) is ; 2) has received ; 3) got ; 4) is reading
+bal-20261030-future-continuous-080 | future_continuous, future_continuous | TOO LONG | At this time next Monday, the kids (to go) back to school and I (to enjoy) some peace.  => 1) will be going ; 2) will be enjoying
+bal-20261030-future-perfect-132 | future_perfect | decade, overtake, fossil | By the end of this decade, renewable energy (to overtake) fossil fuels.  => 1) will have overtaken
+bal-20261030-future-perfect-continuous-028 | future_perfect_continuous, future_perfect_continuous | rescuer, TOO LONG | By 10 p.m. tomorrow, the rescuers (to search) for twelve hours, and the families (to wait) anxiously all day.  => 1) will have been searching ; 2) will have been waiting
+bal-20261030-future-simple-153 | future_simple | drought, persist, soar | If the drought persists, food prices (to soar).  => 1) will soar
+bal-20261030-past-continuous-140 | past_continuous | journalist, investigate, corruption, scandal, threat | The journalist (to investigate) a corruption scandal when she received the first threat.  => 1) was investigating
+bal-20261030-past-perfect-147 | past_perfect | historian, orchestrate, rebellion | The historian argued that the king (to orchestrate) the rebellion himself.  => 1) had orchestrated
+bal-20261030-past-perfect-continuous-066 | past_perfect_continuous, past_perfect_continuous | GRAMMAR: 3 clauses, TOO LONG | By the time my train arrived yesterday, I (to wait) at the station for an hour, and the trains (to run) late all day.  => 1) had been waiting ; 2) had been running
+src-u02-090 | past_simple | TOO LONG | Yesterday my dad (to buy) a large brand-new washing machine to finally replace the old one that had completely broken down.  => 1) bought
+ext-20261030-present-continuous-ob-045 | present_continuous | reliance, tech, deepen | These days, our reliance on a handful of tech companies (to deepen) year by year.  => 1) is deepening
+src-u05-025 | present_perfect | rooftop, GRAMMAR: complex passive, TOO LONG | It is the first time I (to visit) this rooftop restaurant and I am already blown away by the view.  => 1) have visited
+bal-20261030-present-perfect-continuous-125 | present_perfect_continuous | stagnate, decade, recovery, TOO LONG | The economy (to stagnate) for the best part of a decade now, and there is still no sign of a recovery.  => 1) has been stagnating
+src-u02-013 | present_simple | TOO LONG | It (to snow) heavily here every winter, so the roads are often closed for days and most people end up working from home.  => 1) snows
+bal-20261030-future-continuous-083 | future_continuous, future_continuous | entertaining, TOO LONG | Next week, throughout the festival, street performers (to entertain) crowds and local bands (to play) in the square.  => 1) will be entertaining ; 2) will be playing
+bal-20261030-future-perfect-138 | future_perfect | vaccine, approve, virus, mutate | By the time the vaccine is approved, the virus (to mutate).  => 1) will have mutated

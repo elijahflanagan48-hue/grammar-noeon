@@ -1,0 +1,15 @@
+BATCH TL58: 11 tasks, kind=mc, level=basic. Output exactly 11 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+ext-20261030-present-perfect-mc-017 | present_perfect | TOO LONG | style=bare | The family ___ the estate for five generations, and they show no sign of selling it. | answer: has owned
+adv-transform-009 | present_simple | TOO LONG | style=sentence | instruction: Выберите грамматически корректный вариант живого пересказа сюжета, в котором события представлены как происходящие сейчас. | correct: In the last chapter, Mira opens the safe and discovers that it is empty.
+src-u01-044 | future_continuous | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: He will be cooking a special birthday breakfast for the whole family all morning tomorrow.
+new-translation-005 | past_simple | client | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: Вчера я отправил отчёт клиенту. | correct: I sent the report to the client yesterday.
+ext-20261030-present-continuous-mc-017 | present_continuous | react, announcement | style=bare | Markets ___ to the surprise announcement as we speak. | answer: are reacting
+ext-20261030-present-perfect-mc-019 | present_perfect | TOO LONG | style=bare | The government ___ to review the policy yet, despite months of pressure. | answer: has not agreed
+ext-20261030-present-simple-mc-001 | present_simple | TOO LONG | style=bare | This is our usual routine: we ___ to the cinema very often, so we usually rent films. | answer: do not go
+src-u01-096 | future_continuous | shift, TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: I will be sleeping at 3 pm tomorrow — I have a night shift later and need to rest properly beforehand.
+new-translation-006 | past_simple | edit, presentation | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: Когда ты позвонил, я редактировал презентацию. | correct: When you called, I was editing the presentation.
+new-translation-010 | present_continuous | client | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: Во вторник мы встречаемся с новым клиентом. | correct: We are meeting the new client on Tuesday.
+ext-20261030-present-perfect-mc-022 | present_perfect | treaty | style=bare | The treaty ___ in force since 1957. | answer: has been

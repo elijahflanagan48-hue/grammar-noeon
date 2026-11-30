@@ -1,0 +1,26 @@
+BATCH TL09: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u02-088 | present_perfect | TOO LONG | My sister (to finish) school with outstanding grades. Now she is going to enter university to study medicine — we are all enormously proud.  => 1) has finished
+bal-20261030-present-perfect-continuous-091 | present_perfect_continuous | GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses, GRAMMAR: embedded question, TOO LONG | I (not to follow) the news lately, so I don't know what happened.  => 1) have not been following
+bal-20261030-present-simple-102 | present_simple | involve, typical | What (your job / to involve) on a typical day?  => 1) does your job involve
+bal-20261030-future-continuous-113 | future_continuous | TOO LONG | I (to think) of you all day tomorrow — good luck in your interview!  => 1) will be thinking
+bal-20261030-future-perfect-153 | future_perfect | jury, witness | The trial ends next Friday. By then, the jury (to hear) from more than fifty witnesses.  => 1) will have heard
+bal-20261030-future-simple-123 | future_simple | presentation, TOO LONG | "I'm terrible at presentations." "Don't worry, I (to go) through it with you tonight."  => 1) will go
+src-u05-095 | past_continuous | GRAMMAR: reported speech (backshift), GRAMMAR: embedded question, TOO LONG | He asked me what I (to do) in the kitchen so very early in the morning.  => 1) was doing
+bal-20261030-past-perfect-170 | past_perfect | assume, GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses | The lights were off, so I assumed everyone (to go) to bed.  => 1) had gone
+src-u07-089 | past_perfect_continuous | competitive, fitness | He retired from competitive sport in 2020. Before retiring, he (to do) sport regularly for many years. That training explained his fitness at the time.  => 1) had been doing
+ext-20261030-past-simple-ob-060 | past_simple, past_simple | TOO LONG | Last month, I (to apply) for the job, but they (not to invite) me to an interview.  => 1) applied ; 2) did not invite
+bal-20261030-present-continuous-106 | present_continuous | volunteer | (your sister / still / to volunteer) at the hospital?  => 1) Is your sister still volunteering
+src-u03-004 | present_perfect | schedule, TOO LONG | I (to complete) all the tasks on my to-do list ahead of schedule. What should I do next?  => 1) have completed
+bal-20261030-present-perfect-continuous-092 | present_perfect_continuous | unchanged, decade, TOO LONG | The situation is unchanged now: the two countries (to dispute) the border for decades.  => 1) have been disputing
+bal-20261030-present-simple-123 | present_simple | TOO LONG | The festival (to kick off) next Friday evening with a free concert in the square.  => 1) kicks off
+bal-20261030-future-continuous-114 | future_continuous | TOO LONG | Next week, look for me near the stage; I (to wear) a red jacket.  => 1) will be wearing
+bal-20261030-future-perfect-167 | future_perfect | laptop, TOO LONG | By the end of next summer, I (to save) enough for a new laptop.  => 1) will have saved
+bal-20261030-future-simple-132 | future_simple | ceremony, cathedral | The ceremony (to take) place in the cathedral at noon tomorrow.  => 1) will take
+src-u06-004 | past_continuous | TOO LONG | At this time yesterday I (to train) at the new climbing centre downtown — it was brilliant.  => 1) was training
+bal-20261030-past-perfect-181 | past_perfect | GRAMMAR: reported speech (backshift) | They asked if we (to enjoy) our stay.  => 1) had enjoyed
+src-u01-023 | past_simple | lecture, TOO LONG | I (to get up) at 7 every morning last year to make it to my early lectures on time.  => 1) got up
+bal-20261030-present-continuous-107 | present_continuous | loan | The government (to review) its policy on student loans at present.  => 1) is reviewing
+src-u03-014 | present_perfect | grant, tech, startup, sector, TOO LONG | They (to receive) a large grant from a tech foundation. They are going to spend it on a startup in the green energy sector.  => 1) have received

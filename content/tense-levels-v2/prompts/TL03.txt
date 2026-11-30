@@ -1,0 +1,26 @@
+BATCH TL03: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-present-continuous-046 | present_continuous | TOO LONG | I (not to do) anything special at the moment, so I can help you.  => 1) am not doing
+ext-20261030-present-perfect-ob-026 | present_perfect | pancake | Mum (just / to make) pancakes — come and eat!  => 1) has just made
+bal-20261030-present-perfect-continuous-054 | present_perfect_continuous | TOO LONG | Our neighbours (to argue) for hours; I can hear them through the wall.  => 1) have been arguing
+bal-20261030-present-simple-037 | present_simple | GRAMMAR: complex passive | The term dates for next year have just been announced. Term (to begin) on 4 September.  => 1) begins
+bal-20261030-future-continuous-034 | future_continuous, future_continuous | TOO LONG | In a few hours, the sun (to rise) and the birds (to sing).  => 1) will be rising ; 2) will be singing
+bal-20261030-future-perfect-091 | future_perfect | TOO LONG | By the end of next month, they (to move) into their new flat.  => 1) will have moved
+bal-20261030-future-perfect-continuous-107 | future_perfect_continuous | TOO LONG | By next March, I (to drive) for twenty years without a single accident.  => 1) will have been driving
+bal-20261030-future-simple-033 | future_simple, future_simple | popcorn, GRAMMAR: 3 clauses, TOO LONG | "I'm bored." "Me too. I know — we (to play) a board game, and I (to make) some popcorn."  => 1) will play ; 2) will make
+bal-20261030-past-continuous-137 | past_continuous | fierce, criticism, crisis, TOO LONG | Back in 2020, the government (to face) fierce criticism over its handling of the crisis.  => 1) was facing
+bal-20261030-past-perfect-103 | past_perfect | goodbye | We discovered that our neighbours (to move) out without saying goodbye.  => 1) had moved
+bal-20261030-past-perfect-continuous-102 | past_perfect_continuous | defeat, disappointment, TOO LONG | The team (to train) hard all season, so the defeat was a huge disappointment.  => 1) had been training
+bal-20261030-past-simple-037 | past_simple | throat | He (to stand) up, cleared his throat and began to speak.  => 1) stood
+bal-20261030-present-continuous-055 | present_continuous | candidate | Can you call back later? The manager (to interview) a candidate.  => 1) is interviewing
+src-u01-076 | present_perfect | phrase, TOO LONG | We (to learn) many new words and useful phrases lately in our advanced language course.  => 1) have learned
+bal-20261030-present-perfect-continuous-061 | present_perfect_continuous | unchanged, TOO LONG | The situation is unchanged now: the printer (to make) a strange noise all morning.  => 1) has been making
+bal-20261030-present-simple-039 | present_simple | leak | Every time it rains, the roof in the kitchen (to leak).  => 1) leaks
+bal-20261030-future-continuous-035 | future_continuous, future_continuous | client, TOO LONG | Next week, i (to visit) clients all week, so my assistant (to handle) my calls.  => 1) will be visiting ; 2) will be handling
+bal-20261030-future-perfect-092 | future_perfect | TOO LONG | By the end of next month's tour, the band (to play) forty concerts in twelve countries.  => 1) will have played
+bal-20261030-future-perfect-continuous-114 | future_perfect_continuous | TOO LONG | By next month, the shop (to trade) on this street for a century.  => 1) will have been trading
+bal-20261030-future-simple-036 | future_simple, future_simple | GRAMMAR: 3 clauses, TOO LONG | "Thanks for lending me the book. I (to look) after it," said Ella, "and I (to give) it back next week."  => 1) will look ; 2) will give
+bal-20261030-past-continuous-145 | past_continuous | GRAMMAR: embedded question, TOO LONG | He (not to look) where he was going and walked straight into a lamp post.  => 1) was not looking
+bal-20261030-past-perfect-104 | past_perfect | relieve | He was relieved to hear that he (to pass) his driving test.  => 1) had passed

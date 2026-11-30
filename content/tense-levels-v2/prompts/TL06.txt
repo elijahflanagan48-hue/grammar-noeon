@@ -1,0 +1,26 @@
+BATCH TL06: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-perfect-continuous-141 | future_perfect_continuous | shift | My shift ends in eleven hours. By then, I (to stand) for ten hours.  => 1) will have been standing
+bal-20261030-future-simple-091 | future_simple | TOO LONG | "This shirt is too small." "No problem, we (to exchange) it for a bigger size."  => 1) will exchange
+bal-20261030-past-continuous-190 | past_continuous | verdict, TOO LONG | At the moment the verdict was read out, the defendant (to stare) at the floor.  => 1) was staring
+bal-20261030-past-perfect-123 | past_perfect | TOO LONG | The teacher could see that the student (to copy) the essay from the internet.  => 1) had copied
+bal-20261030-past-perfect-continuous-212 | past_perfect_continuous | spa | I (to feel) stressed for weeks, so I booked a spa weekend.  => 1) had been feeling
+ext-20261030-past-simple-ob-015 | past_simple | TOO LONG | I (to run) all the way to the station, but I still missed the train.  => 1) ran
+bal-20261030-present-continuous-076 | present_continuous | TOO LONG | Ruth (to write) a book about her travels in South America at the moment.  => 1) is writing
+src-u02-043 | present_perfect | careless, TOO LONG | You (to make) quite a few careless mistakes in your essay this time around. You really should go back through it and correct them carefully.  => 1) have made
+bal-20261030-present-perfect-continuous-077 | present_perfect_continuous | unchanged, TOO LONG | The situation is unchanged now: sorry about the mess — the children (to make) cakes all afternoon.  => 1) have been making
+bal-20261030-present-simple-064 | present_simple | recipe, pinch | This recipe (to need) three eggs and a pinch of salt.  => 1) needs
+bal-20261030-future-continuous-094 | future_continuous | TOO LONG | Don't come round at nine tomorrow evening; the kids (to get) ready for bed.  => 1) will be getting
+bal-20261030-future-perfect-122 | future_perfect | TOO LONG | By the end of next year, she (to complete) her training as a pilot.  => 1) will have completed
+bal-20261030-future-perfect-continuous-180 | future_perfect_continuous | surgery, TOO LONG | How long (the patient / to wait) for surgery by the time the operation begins tomorrow?  => 1) will the patient have been waiting
+bal-20261030-future-simple-104 | future_simple | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses | We have just finished our first family holiday. As we leave, we promise each other: we (always / to remember) this holiday.  => 1) will always remember
+ext-20261030-past-continuous-ob-032 | past_continuous | bark | I (to try) to sleep, but the neighbours' dog kept barking.  => 1) was trying
+bal-20261030-past-perfect-128 | past_perfect | suspect, colleague, leak | She suspected that her colleague (to leak) the information to the press.  => 1) had leaked
+bal-20261030-past-perfect-continuous-213 | past_perfect_continuous | guilty, GRAMMAR: 3 clauses, GRAMMAR: 2 subordinate clauses | They looked guilty: they (to eat) the biscuits I'd hidden.  => 1) had been eating
+ext-20261030-past-simple-ob-017 | past_simple | hang | She (to pick) up the phone, listened for a moment and hung up.  => 1) picked
+bal-20261030-present-continuous-078 | present_continuous | wage | Prices (to rise) faster than wages this year.  => 1) are rising
+src-u02-044 | present_perfect | TOO LONG | I (to order) pizza for everyone from that brilliant place around the corner. Have some while it is still hot!  => 1) have ordered
+bal-20261030-present-perfect-continuous-082 | present_perfect_continuous | unchanged, consecutive, TOO LONG | The situation is unchanged now: the company (to lose) money for three consecutive years.  => 1) has been losing
+bal-20261030-present-simple-066 | present_simple | olive | Olive trees (not to grow) well in cold, wet climates.  => 1) do not grow

@@ -1,0 +1,19 @@
+NOEON TENSES REWRITE: SETUP. I will send batches of old English grammar tasks (tense practice for Russian-speaking learners). For each batch rewrite every old task as a NEW task with the same grammar target but simpler, more common words and a fresh situation. Keep the id. Reply "ready" now; apply these rules to every following batch.
+
+FORMATS (one JSON object per line):
+kind=ob: {"id":"<id>","prompt":"... (to verb) ...","blanks":[{"answer":"...","accepted":["..."]}]}
+kind=cl: {"id":"<id>","title":"short English title","prompt":"... {{1:verb}} ... {{2:not verb}} ...","blanks":[{"answer":"...","accepted":["..."]}]}  (gap marker {{n:verb}}: base verb, "not verb" for a negative answer; keep the old number of gaps; one coherent short text)
+kind=mc: {"id":"<id>","prompt":"...","options":["..",".."],"correct":<0-based index>}  exactly one option is correct; each wrong option uses a different wrong tense or a wrong form and is clearly wrong in context; vary the position of the correct option. style=sentence: options are 4 complete sentences that differ only in the verb form, prompt is the Russian instruction copied from OLD. style=bare: prompt is one or two sentences with exactly one ___ and options are 4 short verb groups.
+
+RULES
+1. Keep the same grammar target: the same number of gaps and the same tense in each gap, in the same order (tenses are listed per task). The topic may change: the OLD task is only a model of the structure. Do not copy the OLD sentence.
+2. The text itself must make exactly one tense natural: use clear context (yesterday, for two hours, by Friday, at this time tomorrow, when the phone rang, since 2019...). Never name a tense and never hint at it. No answer should be equally good in another tense; if a second tense is truly natural, add it to accepted.
+3. Answers are written in full (did not, has not, I am), British spelling. Bracket style as in OLD: (to verb), (not to verb) for a negative answer, (already / to verb) when OLD had an adverb. Put the answer words that are NOT in the bracket (subject excluded) inside the answer, e.g. "(already / to learn)" -> "have already learned".
+4. Replace the listed hard words with common ones; use everyday situations (home, school, work, travel, shops, friends, hobbies, health). No brands, no real people, no politics, no violence.
+5. Variety: every task has a different opening and a different situation; do not start two tasks with the same two words; each main verb at most twice in the batch; use different short common first names (2-4 per batch at most).
+6. Proofread each task before output: no word written twice in a row, no missing or double spaces, brackets balanced, sentences start with a capital and end with . ? or !, spelling correct, the answer fits the sentence grammatically, the sentence sounds natural.
+Output exactly one JSON object per line, in the given order, then one last line starting with '# check:' and the counts. No code fences, no other text.
+
+AVOID overused openings: by the; i have; by next; i will; when i; i was; he has; i am; will you; she has; i had; we have; we will; how long; she was; we are; next week; at this; he was; when the; he is; they have; it is; we had; the company; we were; if you; i can't; he had; she had; at the; the museum; they were; this time; don't worry; yesterday evening; the situation; will the; they had; look at; when we; at present; the kids; the baby; right now; it was; i don't; yesterday i; i think; in the; the children; by midnight; they will; she is; my brother; do you; when you; why are; by six; she will.
+AVOID overused names: Tom, Sam, Leo, Ben, Have.
+AVOID overused verbs (use other verbs where the tense target allows): work, go, be, finish, wait, play, run, get, have, read, make, take, do, leave, lose, come, sit, sleep, see, drive, fall, live, watch, learn, eat, look, meet, write, arrive, study.

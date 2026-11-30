@@ -1,0 +1,26 @@
+BATCH TL14: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-present-perfect-continuous-175 | present_perfect_continuous | route, TOO LONG | We (to plan) this trip for ages now, but we are still deciding on the route.  => 1) have been planning
+src-u01-085 | present_simple | TOO LONG | He (to call) me every single day just to check in and have a chat — it is really quite sweet.  => 1) calls
+bal-20261030-future-continuous-159 | future_continuous | compensation, scheme, affected | The compensation scheme is due to begin next month. (the company / to offer) any compensation to affected customers?  => 1) Will the company be offering
+src-u03-005 | future_perfect | grab, café, TOO LONG | I (to finish) all the tasks by 10 in the morning. Then I'll grab a flat white with my friends at the café around the corner.  => 1) will have finished
+bal-20261030-future-simple-209 | future_simple | TOO LONG | "I can't find my pen." "You can borrow mine, and I (to find) you some paper too."  => 1) will find
+src-u02-079 | past_simple | confirmation, delighted, TOO LONG | Bob and Bill (to get) the official confirmation message a moment ago and are absolutely delighted with the news.  => 1) got
+bal-20261030-present-continuous-137 | present_continuous | perpetually | He (perpetually / to lose) his reading glasses.  => 1) is perpetually losing
+src-u04-046 | present_perfect | sustainable, eco | My uncle (to order) sustainable building materials. He is going to build an eco-friendly house in the countryside.  => 1) has ordered
+bal-20261030-present-perfect-continuous-179 | present_perfect_continuous | TOO LONG | They (to test) the new software for weeks, but it still has bugs.  => 1) have been testing
+src-u02-034 | present_simple | genuinely, TOO LONG | He (to call) me every evening on WhatsApp for a long chat — I genuinely appreciate it.  => 1) calls
+bal-20261030-future-continuous-161 | future_continuous | robot, routine | At this time in twenty years, robots (to perform) many routine operations.  => 1) will be performing
+src-u03-058 | future_perfect | TOO LONG | We (to master) all the Python functions by the end of the month. Then we'll get down to the frameworks and build our very first real app.  => 1) will have mastered
+bal-20261030-future-simple-213 | future_simple | steer | "The car won't start." "I (to push), and you steer."  => 1) will push
+src-u03-009 | past_simple | adopt, shelter | I (to adopt) a dog from the local shelter last weekend. It is very cute and already feels right at home.  => 1) adopted
+bal-20261030-present-continuous-140 | present_continuous | rescue, comb, survivor | Right now, rescue teams (to comb) the area for survivors.  => 1) are combing
+src-u04-051 | present_perfect | laptop, charger, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | I am afraid I (to leave) my laptop charger at home again — this keeps happening.  => 1) have left
+bal-20261030-present-perfect-continuous-181 | present_perfect_continuous | TOO LONG | She (to teach) at this school for twenty years now and is still on the staff.  => 1) has been teaching
+src-u03-008 | present_simple | rooftop | She always (to invite) me to her rooftop parties on Friday nights. There are always a lot of interesting people there.  => 1) invites
+bal-20261030-future-continuous-162 | future_continuous | correspondent, summit, TOO LONG | Next week, our correspondent (to report) live from the summit throughout the day.  => 1) will be reporting
+src-u04-068 | future_perfect, present_perfect_continuous | renovate | They (to renovate) their apartment completely by the end of next month. They (to work) on it for half a year already.  => 1) will have renovated ; 2) have been working
+bal-20261030-future-simple-216 | future_simple | queue | "There's a queue of twenty people!" "Forget it, I (to come) back tomorrow."  => 1) will come
+src-u03-010 | past_simple | adopt, rescue, delighted, TOO LONG | He (to adopt) a dog from the rescue centre the other day and has been absolutely delighted.  => 1) adopted

@@ -1,0 +1,26 @@
+BATCH TL23: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u05-013 | present_continuous | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses | Don't worry about a single thing. I know exactly what I (do) — trust me.  => 1) am doing
+src-u08-016 | present_perfect | outfit, sustainable, label, TOO LONG | She (to make) a lot of new outfits of late for her growing sustainable fashion label.  => 1) has made
+src-u10-014 | present_simple, past_simple | server, GRAMMAR: embedded question | Nobody in our team (to know) exactly what (to cause) the server failure last night.  => 1) knows ; 2) caused
+ext-20261030-future-continuous-ob-033 | future_continuous | cure | In twenty years, doctors (to treat) diseases we can't cure today.  => 1) will be treating
+src-u10-031 | future_simple | arrangement, TOO LONG | I (to get) in touch with you one of these days to discuss all the details of the arrangement.  => 1) will get
+src-u06-075 | past_simple | unexpected, TOO LONG | I (to get) a voice message from him late last night — it was completely unexpected and rather mysterious.  => 1) got
+src-u05-023 | present_continuous | exact, TOO LONG | Look! Tina (to wear) the exact same jacket as you — what are the chances of that happening!  => 1) is wearing
+src-u08-020 | present_perfect | gripping | I (already / to read) the novel. It is absolutely gripping — I couldn't put it down.  => 1) have already read
+src-u10-016 | present_simple | contain, vast, manuscript, TOO LONG | The Library of Congress (to contain) a vast collection of books, manuscripts and other materials.  => 1) contains
+ext-20261030-future-continuous-ob-035 | future_continuous | volunteer, donation | Volunteers (to collect) donations outside the supermarket all next weekend.  => 1) will be collecting
+src-u06-088 | past_simple, present_simple, future_simple | salary, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | They (to offer) me a really exciting remote position the other day with a great salary. I (to think) I (to accept) it — it feels like the right move.  => 1) offered ; 2) think ; 3) will accept
+src-u05-076 | present_continuous | scroll, tablet | He is in the living room now. He (still / to scroll) through the morning news on his tablet.  => 1) is still scrolling
+src-u08-025 | present_perfect | illustration, portfolio, TOO LONG | Bill and Sam (to draw) a lot of digital illustrations lately for their growing online portfolio.  => 1) have drawn
+src-u10-017 | present_simple | iconic, situate, TOO LONG | The president of the USA (to work) in the iconic Oval Office situated at the White House.  => 1) works
+ext-20261030-future-continuous-ob-038 | future_continuous | dawn, fleet | At dawn tomorrow, the fishing fleet (to head) out to sea.  => 1) will be heading
+src-u07-011 | past_simple | TOO LONG | In the early nineteenth century, over 80 per cent of the region’s population (to speak) the local language.  => 1) spoke
+src-u05-089 | present_continuous | skip, GRAMMAR: embedded question | I can't follow what he's saying right now. He (to speak) far too quickly and skipping over all the details.  => 1) is speaking
+src-u08-035 | present_perfect | salty | The soup is far too salty. You (to put) way too much salt into it.  => 1) have put
+src-u10-046 | present_simple, present_continuous | dramatically, GRAMMAR: embedded question | He often (to change) his personal style dramatically. I wonder what he (to wear) right now.  => 1) changes ; 2) is wearing
+ext-20261030-future-continuous-ob-059 | future_continuous, future_continuous | TOO LONG | I (to study) abroad next year, so my brother (to use) my room.  => 1) will be studying ; 2) will be using
+src-u07-020 | past_simple | TOO LONG | The local council (to build) this library almost a century ago, and it still serves the community today.  => 1) built
+src-u06-005 | present_continuous | barely, TOO LONG | The weather is absolutely perfect today. The sun (to shine) brightly and there is barely a cloud in the sky.  => 1) is shining

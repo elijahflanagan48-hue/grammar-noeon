@@ -1,0 +1,26 @@
+BATCH TL02: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-present-perfect-continuous-042 | present_perfect_continuous | unchanged, TOO LONG | The situation is unchanged now: we (to live) in this town for almost ten years.  => 1) have been living
+bal-20261030-present-simple-035 | present_simple | TOO LONG | Our flight (to leave) at 6.20 tomorrow morning, so we need to be at the airport by four.  => 1) leaves
+bal-20261030-future-continuous-015 | future_continuous, future_continuous | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | When I get to the station, you (to wait) for me, won't you? I (to carry) two heavy bags.  => 1) will be waiting ; 2) will be carrying
+bal-20261030-future-perfect-072 | future_perfect | mortgage | By next June, we (to pay) off the mortgage.  => 1) will have paid
+bal-20261030-future-perfect-continuous-095 | future_perfect_continuous | TOO LONG | By midnight tonight, the band (to play) for five hours non-stop.  => 1) will have been playing
+bal-20261030-future-simple-007 | future_simple, future_simple | TOO LONG | "Do you think she (to like) the present?" "I'm sure she (to love) it."  => 1) will like ; 2) will love
+bal-20261030-past-continuous-097 | past_continuous | TOO LONG | At half past seven earlier this morning, I (to stand) on a crowded train.  => 1) was standing
+bal-20261030-past-perfect-097 | past_perfect | collector | It turned out that the painting (to belong) to a famous collector.  => 1) had belonged
+bal-20261030-past-perfect-continuous-032 | past_perfect_continuous, past_perfect_continuous | cough | He looked terrible. He (to cough) all week and (not to eat) properly.  => 1) had been coughing ; 2) had not been eating
+bal-20261030-past-simple-021 | past_simple | spare, TOO LONG | We (to catch) the last train home with just a few seconds to spare last night.  => 1) caught
+bal-20261030-present-continuous-032 | present_continuous | GRAMMAR: 3 clauses | I can't talk now; I (to drive) and the roads are busy.  => 1) am driving
+ext-20261030-present-perfect-ob-017 | present_perfect | TOO LONG | He (to be) to Disneyland three times so far, and he is planning another visit.  => 1) has been
+bal-20261030-present-perfect-continuous-050 | present_perfect_continuous | TOO LONG | We (to look) for a flat for months, but everything is too expensive.  => 1) have been looking
+bal-20261030-present-simple-036 | present_simple | TOO LONG | The film (to start) at eight, so let's meet at the cinema at quarter to.  => 1) starts
+bal-20261030-future-continuous-022 | future_continuous, future_continuous | colleague, TOO LONG | At 3 p.m. tomorrow, she (to land) in Tokyo and her colleagues (to wait) at the airport.  => 1) will be landing ; 2) will be waiting
+bal-20261030-future-perfect-078 | future_perfect | GRAMMAR: complex passive | By next month, my parents (to be) married for thirty years.  => 1) will have been
+bal-20261030-future-perfect-continuous-096 | future_perfect_continuous | TOO LONG | By next year, Mr Jones (to teach) at our school for thirty years.  => 1) will have been teaching
+bal-20261030-future-simple-023 | future_simple, future_simple | TOO LONG | I (to finish) the report tonight, and I (to send) it first thing tomorrow.  => 1) will finish ; 2) will send
+bal-20261030-past-continuous-127 | past_continuous | TOO LONG | I (not to concentrate), and I put salt in my coffee instead of sugar.  => 1) was not concentrating
+bal-20261030-past-perfect-098 | past_perfect | bombing, TOO LONG | By the time the war ended, the bombing (to destroy) much of the city.  => 1) had destroyed
+bal-20261030-past-perfect-continuous-100 | past_perfect_continuous | cancel, TOO LONG | I (to look) forward to the concert for months, but then it was cancelled.  => 1) had been looking
+bal-20261030-past-simple-025 | past_simple | bankrupt, height, crisis | The company (to go) bankrupt in 2009, at the height of the financial crisis.  => 1) went

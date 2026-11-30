@@ -1,0 +1,26 @@
+BATCH TL19: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u02-017 | present_continuous, present_perfect | shift, TOO LONG | Listen! Somebody (to knock) at the front door. Oh, it must be Jim — he (to come) back from his late shift at work.  => 1) is knocking ; 2) has come
+src-u06-009 | present_perfect | thoughtful, literature, TOO LONG | She (to write) a very thoughtful and well-argued essay for her literature course. Do you want to read it?  => 1) has written
+src-u03-097 | present_perfect_continuous, present_perfect | exhausting, drain, agenda, TOO LONG | We (to sit) in this exhausting meeting already for three hours and everyone is completely drained. We (to cover) only half the agenda, unfortunately.  => 1) have been sitting ; 2) have covered
+src-u06-008 | present_simple | incredibly, fond | He is incredibly fond of reading. He (to read) at least two books every week without fail.  => 1) reads
+bal-20261030-future-continuous-223 | future_continuous | document, TOO LONG | I (to drive) past your office anyway, so I can drop off the documents.  => 1) will be driving
+ext-20261030-future-simple-ob-065 | future_simple | TOO LONG | "I have no idea where the station is." "Come on, I (to walk) there with you."  => 1) will walk
+src-u04-063 | past_simple | TOO LONG | I (to lose) my phone yesterday and spent the whole day trying to find it.  => 1) lost
+src-u02-036 | present_continuous | TOO LONG | Tom (to leave) for Rome tomorrow morning on a very early flight — he has already packed all his bags.  => 1) is leaving
+src-u06-013 | present_perfect | TOO LONG | Now that everybody (to read) the full report, let's sit down and discuss the main findings together.  => 1) has read
+src-u04-083 | present_perfect_continuous | TOO LONG | The professor (to explain) the new grammar rule already for ten minutes and students are still looking confused.  => 1) has been explaining
+src-u06-019 | present_simple | smartphone, TOO LONG | At present almost everyone in our team (to have) a smartphone with mobile internet access.  => 1) has
+bal-20261030-future-continuous-227 | future_continuous | charity, workshop | The charity (to run) free workshops for parents throughout next autumn.  => 1) will be running
+src-u01-025 | future_simple, future_continuous | crucial | I won't be able to come to the event at all. I (to be) completely tied up. I (to prepare) for a crucial exam.  => 1) will be ; 2) will be preparing
+src-u04-079 | past_simple | electricity, considerably, TOO LONG | We (to pay) our electricity bills online last month and noticed they had gone up considerably.  => 1) paid
+src-u02-067 | present_continuous | quit, GRAMMAR: reported speech (backshift), GRAMMAR: 4 clauses, GRAMMAR: nested clauses, TOO LONG | Look! Your brother (to smoke) outside on the balcony again — I thought he said he was seriously trying to quit!  => 1) is smoking
+src-u06-022 | present_perfect | tech | I (to get) a new job at a brilliant tech company downtown. Oh, really? That's absolutely wonderful news!  => 1) have got
+src-u05-021 | present_perfect_continuous | progression, TOO LONG | I really need a change of direction in my career. I (to do) the same job for far too long without any progression.  => 1) have been doing
+src-u06-020 | present_simple | genuinely, fond, outdoor | All students in my group (to be) genuinely fond of sports and outdoor activities.  => 1) are
+bal-20261030-future-continuous-228 | future_continuous | stroke, TOO LONG | At the stroke of midnight tonight, the new law (to come) into effect.  => 1) will be coming
+src-u01-065 | future_simple | TOO LONG | He (to buy) a brand-new electric car very soon, once his end-of-year bonus finally comes through.  => 1) will buy
+src-u04-084 | past_simple | presentation, TOO LONG | The professor (to explain) the new grammar rule yesterday with the help of a detailed video presentation.  => 1) explained
+src-u02-098 | present_continuous, future_perfect | tricky, TOO LONG | The students (to learn) a long and tricky list of new vocabulary items right now. They (to finish) going through them all by 7.  => 1) are learning ; 2) will have finished

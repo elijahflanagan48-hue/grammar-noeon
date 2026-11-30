@@ -1,0 +1,26 @@
+BATCH TL45: 22 tasks, kind=ob, level=medium. Output exactly 22 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+ext-20261030-future-continuous-ob-039 | future_continuous | telescope, peer, universe | At this very moment next year, the telescope (to peer) into the early universe.  => 1) will be peering
+ext-20261030-future-perfect-ob-051 | future_perfect, future_perfect | mow, lawn | By the time you get home, I (to wash) the car and (to mow) the lawn.  => 1) will have washed ; 2) will have mowed
+bal-20261030-future-perfect-continuous-082 | future_perfect_continuous, future_perfect_continuous | TOO LONG | By midnight tonight, the party (to go) on for six hours, and the neighbours (to complain) for at least three.  => 1) will have been going ; 2) will have been complaining
+ext-20261030-future-simple-ob-046 | future_simple | regulator, pledge | The regulator has pledged that it (to hold) the banks to account.  => 1) will hold
+ext-20261030-past-continuous-ob-001 | past_continuous | seagull | I (to eat) a sandwich when a seagull stole it.  => 1) was eating
+bal-20261030-past-perfect-208 | past_perfect | warning, evacuate, GRAMMAR: complex passive, GRAMMAR: third conditional, GRAMMAR: modal perfect | If the warning (to come) sooner, the town could have been evacuated.  => 1) had come
+bal-20261030-past-perfect-continuous-173 | past_perfect_continuous | disqualify, ban, substance | The athlete was disqualified because she (to take) banned substances.  => 1) had been taking
+src-u07-019 | past_simple | iconic, recognisable, landmark | Sir Christopher Wren (to design) St. Paul's Cathedral, one of the most iconic and recognisable landmarks in all of London.  => 1) designed
+src-u03-098 | present_continuous | possibility, TOO LONG | Tony (to speak) to his manager about the possibility of working remotely two days a week from home right now.  => 1) is speaking
+src-u09-079 | present_perfect | spotlessly | I (to tidy) my entire flat from top to bottom. Now it is spotlessly clean and I feel so much better.  => 1) have tidied
+bal-20261030-present-perfect-continuous-200 | present_perfect_continuous | maintain, innocence, arrest | The defendant (to maintain) his innocence since the day of his arrest.  => 1) has been maintaining
+src-u08-032 | present_simple | courier, parcel | The courier (to bring) us parcels three times a week from various online shops.  => 1) brings
+ext-20261030-future-continuous-ob-040 | future_continuous | scrutinise, bid | The commission (to scrutinise) the bids over the coming months.  => 1) will be scrutinising
+src-u01-099 | future_perfect | o'clock | Tomorrow's lesson (to finish) by 2 o'clock, so we can get something to eat afterwards.  => 1) will have finished
+bal-20261030-future-perfect-continuous-097 | future_perfect_continuous | editing, shift, TOO LONG | Her editing shift tomorrow runs from eight in the morning until six in the evening. By the end of it, her eyes will be tired: she (to stare) at a screen for ten hours.  => 1) will have been staring
+ext-20261030-future-simple-ob-048 | future_simple | witness, testify | The witness (not to testify) unless she receives protection.  => 1) will not testify
+ext-20261030-past-continuous-ob-002 | past_continuous | o'clock | At seven o'clock earlier this morning, I (still / to sleep).  => 1) was still sleeping
+bal-20261030-past-perfect-221 | past_perfect | biographer, poet, draft | The biographer revealed that the poet (to destroy) most of his early drafts.  => 1) had destroyed
+bal-20261030-past-perfect-continuous-174 | past_perfect_continuous | tension, riot | Tensions (to build) for months before the riots broke out.  => 1) had been building
+src-u07-056 | past_simple | tension, profoundly, TOO LONG | The tensions between the two communities (to start) a very long time ago and left a profoundly deep mark on the region's history.  => 1) started
+src-u07-043 | present_continuous | recognise, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | I don't recognise the author of the e-book you (to read) on your phone right now — what's it about?  => 1) are reading
+src-u10-029 | present_perfect | acclaim, documentary, hook | It's the very first time I (to watch) this critically acclaimed documentary — and I'm hooked.  => 1) have watched

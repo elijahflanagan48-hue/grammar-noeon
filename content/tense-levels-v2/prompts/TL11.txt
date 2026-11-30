@@ -1,0 +1,26 @@
+BATCH TL11: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-future-perfect-181 | future_perfect | TOO LONG | I'm sure the police (to catch) the thief by the end of the week.  => 1) will have caught
+bal-20261030-future-simple-158 | future_simple | venue, negotiate, refund, TOO LONG | "The venue has double-booked us." "Leave it to me — I (to negotiate) a refund."  => 1) will negotiate
+bal-20261030-past-perfect-215 | past_perfect | GRAMMAR: embedded question | I finally understood what my parents (to mean) all those years.  => 1) had meant
+src-u01-063 | past_simple | loud, TOO LONG | I (to hear) a very loud knock at the front door just now — did you hear it too?  => 1) heard
+bal-20261030-present-continuous-119 | present_continuous | TOO LONG | She (always / to complain) about her job, but she never looks for a new one.  => 1) is always complaining
+src-u03-029 | present_perfect | charger, TOO LONG | I am so sorry — I (to lose) your charger somewhere between the airport and the hotel.  => 1) have lost
+bal-20261030-present-perfect-continuous-118 | present_perfect_continuous | tan | "Why are you so tanned?" "I (to sail) in Greece."  => 1) have been sailing
+ext-20261030-present-simple-ob-022 | present_simple | owe, pound | My brother (to owe) me twenty pounds.  => 1) owes
+bal-20261030-future-continuous-141 | future_continuous | TOO LONG | I (to see) the doctor tomorrow anyway, so I'll ask her about it.  => 1) will be seeing
+bal-20261030-future-perfect-183 | future_perfect | candidate | By the end of today, we (to interview) all the candidates.  => 1) will have interviewed
+bal-20261030-future-simple-160 | future_simple | suspect, scandal, dominate, headline | I suspect the scandal (to dominate) the headlines for weeks.  => 1) will dominate
+ext-20261030-past-perfect-ob-018 | past_perfect | GRAMMAR: reported speech (backshift) | She told me that she (to work) in Japan for two years.  => 1) had worked
+src-u01-073 | past_simple | corridor, delighted, TOO LONG | I (to see) her just now in the corridor — she looked absolutely delighted about something.  => 1) saw
+bal-20261030-present-continuous-121 | present_continuous | scroll, TOO LONG | I (to scroll) through the latest figures right now, and they don't look good.  => 1) am scrolling
+src-u03-071 | present_perfect | draft | The assistant (to draft) all the emails you needed. You can read them through and send them now whenever you are ready.  => 1) has drafted
+bal-20261030-present-perfect-continuous-119 | present_perfect_continuous | soak | He's soaking wet. He (to swim) in the lake, even though it's freezing.  => 1) has been swimming
+ext-20261030-present-simple-ob-033 | present_simple | overlook | The hotel (to overlook) a sandy bay.  => 1) overlooks
+bal-20261030-future-continuous-147 | future_continuous | queue | Next week, thousands of fans (to queue) for tickets all night.  => 1) will be queuing
+ext-20261030-future-perfect-ob-004 | future_perfect | pound | By the end of next year, we (to save) three thousand pounds.  => 1) will have saved
+bal-20261030-future-simple-163 | future_simple | volunteer, stall, TOO LONG | "We're short of volunteers for Saturday." "Count me in — I (to run) the cake stall."  => 1) will run
+src-u05-030 | past_perfect | TOO LONG | The TV series was playing in the background but he was not watching any of it. He (to fall) asleep on the sofa.  => 1) had fallen
+src-u01-088 | past_simple | TOO LONG | She (to go) to the theatre every month last year and never missed a single performance.  => 1) went

@@ -20,7 +20,8 @@ import passive_level_audit as P
 _orig_tokens = P.tokens
 P.tokens = lambda t: _orig_tokens(re.sub(r'[Ѐ-ӿ]+', ' ', t))
 
-BANK = ROOT / 'content/tense-levels'
+BANK = ROOT / 'content/tense-levels-v2'
+import level_audit_v2 as V2
 PLAN = BANK / 'plan.json'
 LEVELS = ['basic', 'medium', 'advanced']
 
@@ -110,15 +111,15 @@ def audit_item(it, level=None):
 
 
 def find_problems(items):
-    rows = []
-    for iid, (f, it) in items.items():
-        req, hard, v, s = audit_item(it)
-        lab = level_idx(it['level'])
-        over = req - lab
-        severe = over >= 2 or (it['level'] == 'advanced' and over > 0)
-        if severe:
-            rows.append({'id': iid, 'level': it['level'], 'type': it['type'], 'required': req, 'hard': [h[0] for h in hard]})
-    return rows
+    """Every task above its level by the strict v2 audit (vocabulary + grammar + size)."""
+    ids = list(items)
+    rows = V2.audit([items[i][1] for i in ids])
+    out = []
+    for r in rows:
+        if r['over'] > 0:
+            out.append({'id': r['id'], 'level': r['level'], 'type': items[r['id']][1]['type'], 'required': LEVELS.index(r['required']) if r['required'] in LEVELS else 3,
+                        'hard': [h[0] for h in r['hard']][:6] + ['GRAMMAR: ' + x for x in r['gflags']][:3] + (['TOO LONG'] if r['size'] > V2.LV.get(r['level'], 0) else [])})
+    return out
 
 
 # ------------------------------------------------------------------ OLD views
@@ -165,9 +166,9 @@ def avoid_lists(items):
 
 
 LEVEL_RULES = {
-    'basic': 'BASIC: common A1-A2 words only (the 1500 most common English words); at most 2 gaps; every sentence max 13 words; whole text max 26 words; max 1 subordinate clause (because/when/if/that/while...). No rare or specialised words (no job, science or technology jargon).',
-    'medium': 'MEDIUM: everyday B1 words; at most 3 gaps; every sentence max 19 words; whole text max 40 words; max 2 subordinate clauses; at most one less common word.',
-    'advanced': 'ADVANCED: B1-B2 words; at most 4 gaps (cloze texts: keep the number of gaps of the OLD task); every sentence max 27 words; whole text max 60 words (cloze: max 80); at most one rare word, no specialised jargon.',
+    'basic': 'BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.',
+    'medium': 'MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.',
+    'advanced': 'ADVANCED (B2): B1-B2 words, at most one rare word, no jargon; sentences max 25 words each, whole text max 60 words (cloze: max 80), max 4 gaps (cloze: keep the number of gaps of the OLD task). Grammar: up to 4 clauses; relative clauses, passive, reported speech and second conditional are fine; avoid inversion and third conditional.',
 }
 
 COMMON_RULES = """RULES
@@ -206,11 +207,11 @@ def make_prompt(batch, items, avoid):
     kind, level = batch['kind'], batch['level']
     lines = [f"BATCH {batch['id']}: {len(batch['items'])} tasks, kind={kind}, level={level}. Output exactly {len(batch['items'])} JSON lines in this order, then '# check:'.",
              level_text(level), '',
-             'TASKS (id | tenses in gap order | hard words to replace | OLD):']
+             'TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):']
     for n, iid in enumerate(batch['items'], 1):
         it = items[iid][1]
         ts = ', '.join(tense_of(it))
-        hw = ', '.join(batch['hard'].get(iid, [])[:5]) or '-'
+        hw = ', '.join(batch['hard'].get(iid, [])[:8]) or '-'
         if kind in ('ob', 'cl'):
             ans = ' ; '.join(f"{i}) {b['answer']}" for i, b in enumerate(it['blanks'], 1))
             old = f"{it['prompt']}  => {ans}"
@@ -456,9 +457,9 @@ def build_new(old, raw):
 
 
 def level_problems(it, level):
-    req, hard, v, s = audit_item(it)
-    if req > level_idx(level):
-        return [f"level: needs {LEVELS[min(req, 2)] if req < 3 else 'beyond'} (vocab {v}, size {s}); hard: " + ', '.join(h[0] for h in hard[:5])]
+    r = V2.audit_one(it)
+    if r['over'] > 0:
+        return ['level: still above %s - ' % level + '; '.join(V2.why(r))]
     return []
 
 

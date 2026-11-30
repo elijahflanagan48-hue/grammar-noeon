@@ -1,0 +1,26 @@
+BATCH TL05: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-past-continuous-152 | past_continuous | tension, mount | Tension (to mount) in the capital as the election results came in.  => 1) was mounting
+bal-20261030-past-perfect-107 | past_perfect | GRAMMAR: embedded question | The manager wanted to know why I (not to report) the problem earlier.  => 1) had not reported
+bal-20261030-past-perfect-continuous-168 | past_perfect_continuous | inquiry, struggle, shortage, TOO LONG | The inquiry heard that the hospital (to struggle) with staff shortages for years.  => 1) had been struggling
+ext-20261030-past-simple-ob-001 | past_simple | fox | I (to see) a fox in our garden last night.  => 1) saw
+bal-20261030-present-continuous-069 | present_continuous | marathon | Paul (to train) for a marathon, so he goes running every morning.  => 1) is training
+src-u02-028 | present_perfect | TOO LONG | Tom (to do) many exercises over the past week to get back into shape ahead of his summer holiday.  => 1) has done
+bal-20261030-present-perfect-continuous-067 | present_perfect_continuous | unchanged, TOO LONG | The situation is unchanged now: my brother (to play) that video game all weekend.  => 1) has been playing
+bal-20261030-present-simple-048 | present_simple | GRAMMAR: clausal subject | In our family, whoever cooks dinner (not to do) the washing-up.  => 1) does not do
+bal-20261030-future-continuous-091 | future_continuous | firework, TOO LONG | At midnight this coming New Year’s Eve, we (to watch) the fireworks over the river.  => 1) will be watching
+bal-20261030-future-perfect-112 | future_perfect | brace | By next week, I (to have) my braces removed.  => 1) will have had
+bal-20261030-future-perfect-continuous-139 | future_perfect_continuous | charity, homeless, TOO LONG | By next autumn, the charity (to help) homeless people for forty years.  => 1) will have been helping
+bal-20261030-future-simple-085 | future_simple | GRAMMAR: complex passive | The window (not to open) — I think it's been painted shut.  => 1) will not open
+bal-20261030-past-continuous-184 | past_continuous | mechanic, TOO LONG | My car (to make) a strange noise, so I took it to a mechanic.  => 1) was making
+bal-20261030-past-perfect-120 | past_perfect | TOO LONG | I suddenly remembered that I (to promise) to pick up my sister from school.  => 1) had promised
+bal-20261030-past-perfect-continuous-207 | past_perfect_continuous | promotion, delighted | He (to hope) for a promotion for years, so he was delighted.  => 1) had been hoping
+ext-20261030-past-simple-ob-009 | past_simple | pound | I (to find) twenty pounds in my old jacket yesterday morning.  => 1) found
+bal-20261030-present-continuous-070 | present_continuous | TOO LONG | We (to save) up for a new car, so we aren't eating out much these days.  => 1) are saving
+src-u02-029 | present_perfect | TOO LONG | Bill and Sandra (to read) many books over the past month for their demanding university literature course.  => 1) have read
+bal-20261030-present-perfect-continuous-075 | present_perfect_continuous | mmm | Mmm, it smells delicious in here! (you / to bake)?  => 1) Have you been baking
+bal-20261030-present-simple-053 | present_simple | volunteer, shelter | Mia (to volunteer) at an animal shelter every other weekend.  => 1) volunteers
+bal-20261030-future-continuous-092 | future_continuous | TOO LONG | Wave to me from the window — I (to stand) by the bus stop.  => 1) will be standing
+bal-20261030-future-perfect-113 | future_perfect | volunteer, pound, TOO LONG | By the end of tomorrow, the volunteers (to collect) over a thousand pounds.  => 1) will have collected

@@ -1,0 +1,26 @@
+BATCH TL12: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+bal-20261030-present-continuous-126 | present_continuous | bold | The theatre (to stage) a bold new production of Hamlet this season.  => 1) is staging
+src-u03-092 | present_perfect | playlist, upcoming | I (to choose) this playlist for our upcoming road trip. I will share it with Bill before we set off.  => 1) have chosen
+bal-20261030-present-perfect-continuous-132 | present_perfect_continuous | migration, TOO LONG | Researchers (to collect) data on bird migration for over forty years now, and the study is still running.  => 1) have been collecting
+ext-20261030-present-simple-ob-039 | present_simple | collector | This painting (to belong) to a private collector in Geneva.  => 1) belongs
+bal-20261030-future-continuous-148 | future_continuous | GRAMMAR: complex passive | The Christmas opening hours have just been announced. The shop (not to open) on Boxing Day this year.  => 1) will not be opening
+ext-20261030-future-perfect-ob-013 | future_perfect | TOO LONG | By the end of next month, the doctors (to take) off the cast.  => 1) will have taken
+bal-20261030-future-simple-180 | future_simple | GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses | I'm sure she (to get) the job — she's perfect for it.  => 1) will get
+src-u08-086 | past_perfect | experiment, submit, TOO LONG | They (to complete) the experiment successfully by the end of last year and submitted their paper.  => 1) had completed
+src-u01-093 | past_simple | unexpected, GRAMMAR: reported speech (backshift), TOO LONG | He (to tell) me about it during our coffee break yesterday — it was quite unexpected news.  => 1) told
+bal-20261030-present-continuous-127 | present_continuous | mentor, colleague | I (to mentor) two junior colleagues this term.  => 1) am mentoring
+src-u03-095 | present_perfect | tech, documentation, GRAMMAR: embedded question, TOO LONG | He (to learn) a lot of technical coding terms over the past few months through daily practice. That's why he reads complex tech documentation so easily and confidently.  => 1) has learned
+bal-20261030-present-perfect-continuous-136 | present_perfect_continuous | resident, protest, runway, TOO LONG | Local residents (to protest) against the new runway for months now, and their campaign is still active.  => 1) have been protesting
+ext-20261030-present-simple-ob-042 | present_simple | narrator | In the novel, the narrator (to address) the reader directly.  => 1) addresses
+bal-20261030-future-continuous-150 | future_continuous | assembly, TOO LONG | At 8.30 tomorrow morning, the kids (to sit) in assembly, so you can't call the school then.  => 1) will be sitting
+ext-20261030-future-perfect-ob-052 | future_perfect, future_perfect | client, TOO LONG | By next Friday, we (to finish) the project and the client (to pay) us.  => 1) will have finished ; 2) will have paid
+bal-20261030-future-simple-188 | future_simple | icy | The roads (to be) icy tomorrow morning, so drive carefully.  => 1) will be
+src-u10-076 | past_perfect | legendary, amateur, TOO LONG | By the age of 12, this legendary director (already / to make) his very first amateur short film.  => 1) had already made
+src-u02-015 | past_simple | stunning, illustration, client, TOO LONG | She (to create) a stunning digital illustration just now for her client's brand-new marketing campaign.  => 1) created
+bal-20261030-present-continuous-128 | present_continuous | appeal, witness | Right now, the police (to appeal) for witnesses to come forward.  => 1) are appealing
+src-u03-099 | present_perfect | gym, workout | He is not home right now. He (to go) to the gym for his regular evening workout session.  => 1) has gone
+bal-20261030-present-perfect-continuous-144 | present_perfect_continuous | GRAMMAR: participle clause, TOO LONG | Judging by the state of the garden, the builders (to work) here for days.  => 1) have been working
+ext-20261030-present-simple-ob-061 | present_simple, present_simple | employ, export | The company (to employ) 500 people and (to export) to thirty countries.  => 1) employs ; 2) exports

@@ -1,0 +1,26 @@
+BATCH TL18: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u04-019 | past_simple | document, urgent | He (to ask) me to sign the digital documents just now — it's rather urgent.  => 1) asked
+ext-20261030-present-continuous-ob-053 | present_continuous, present_continuous | TOO LONG | Look outside right now: the sun (to shine), and the children (to swim) in the lake.  => 1) is shining ; 2) are swimming
+src-u05-065 | present_perfect | TOO LONG | He (just / to come) back from his morning run and is in the shower.  => 1) has just come
+src-u01-042 | present_perfect_continuous | TOO LONG | It is ten this evening. He started reading news at eight and is still reading without a break. He (to read) news articles online for two hours now.  => 1) has been reading
+src-u05-068 | present_simple | impressive, GRAMMAR: 3 clauses, GRAMMAR: nested clauses, GRAMMAR: 2 subordinate clauses, TOO LONG | Every time the professor asks a question, John (to know) the answer immediately — it's quite impressive.  => 1) knows
+bal-20261030-future-continuous-197 | future_continuous | TOO LONG | On tomorrow’s journey, the train (to call) at Reading, Swindon and Bristol Parkway.  => 1) will be calling
+ext-20261030-future-simple-ob-056 | future_simple, future_simple | TOO LONG | "(there / to be) a lot of traffic on our journey tomorrow?" "I think the roads (to be) quiet."  => 1) Will there be ; 2) will be
+src-u04-054 | past_simple | breathtaking | I (to be) in Iceland back in 2019 — the landscapes were absolutely breathtaking.  => 1) was
+src-u01-057 | present_continuous | homemade, TOO LONG | Mum (to make) homemade pizza for dinner tonight — the whole flat smells absolutely amazing.  => 1) is making
+src-u05-088 | present_perfect | TOO LONG | I (to learn) 150 new Spanish words so far with my language app — only 850 to go!  => 1) have learned
+src-u03-027 | present_perfect_continuous | innovative, client, TOO LONG | They (to develop) innovative software solutions for fifteen years and now have clients in over 30 countries.  => 1) have been developing
+src-u05-082 | present_simple | deliberately, switch, TOO LONG | He (to check) his messages twice a day and then deliberately switches off his phone. It's his personal rule.  => 1) checks
+bal-20261030-future-continuous-202 | future_continuous | TOO LONG | At this hour tomorrow, officials (to count) the votes in the town hall.  => 1) will be counting
+ext-20261030-future-simple-ob-058 | future_simple, future_simple | expert, frequent, GRAMMAR: 3 clauses, TOO LONG | Experts predict that, over the next fifty years, temperatures (to rise) and storms (to become) more frequent.  => 1) will rise ; 2) will become
+src-u04-057 | past_simple | TOO LONG | I (to sit) my driving theory test last Monday and passed on the very first attempt.  => 1) sat
+src-u01-058 | present_continuous | TOO LONG | I (to paint) a landscape picture as part of my art course project this semester.  => 1) am painting
+src-u06-007 | present_perfect | recover, illness | The boy (to recover) from his illness and is feeling much better. Now he can finally go back to school.  => 1) has recovered
+src-u03-031 | present_perfect_continuous | TOO LONG | She (to explore) a lot of Asian cities lately as part of her remote work lifestyle.  => 1) has been exploring
+src-u05-096 | present_simple, present_simple | podcast, commute, hook | He (to listen) to podcasts every day during his morning commute. He (to be) completely hooked on them.  => 1) listens ; 2) is
+bal-20261030-future-continuous-204 | future_continuous | volunteer, distribute, parcel | Volunteers (to distribute) food parcels throughout the coming holiday period.  => 1) will be distributing
+ext-20261030-future-simple-ob-061 | future_simple, future_simple | reform | The reforms have not begun yet. The reforms (to take) time, and they (not to please) everyone.  => 1) will take ; 2) will not please
+src-u04-058 | past_simple | TOO LONG | He (to move) in with his partner two years ago and they seem very happy.  => 1) moved

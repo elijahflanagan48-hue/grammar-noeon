@@ -1,0 +1,26 @@
+BATCH TL26: 22 tasks, kind=ob, level=basic. Output exactly 22 JSON lines in this order, then '# check:'.
+BASIC (A1-A2): ONLY the 1500 most common English words (A1-A2); no job, science, technology, finance or travel jargon; at most ONE slightly harder (B1) word. Sentences max 11 words each, whole text max 24 words, max 2 gaps. Grammar: simple sentences; at most ONE subordinate clause (when/because/if/that) per sentence; NO relative clauses, NO passive with perfect/continuous, NO reported speech, NO participle clauses, NO embedded questions, NO conditionals other than a simple if-clause.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+src-u10-069 | present_continuous | documentary, gripping, TOO LONG | They (still / to watch) the documentary — it must be either very long or absolutely gripping.  => 1) are still watching
+src-u09-081 | present_perfect | dedicated, TOO LONG | She (to learn) a lot of new Spanish vocabulary of late using her favourite dedicated language app.  => 1) has learned
+src-u08-078 | past_simple | lift, TOO LONG | Bill (to give) me a lift to the station the other day — very kind and helpful of him.  => 1) gave
+src-u10-004 | present_perfect | remarkable, genuinely, TOO LONG | Scientists (to invent) a remarkable number of genuinely useful technologies over the past century alone.  => 1) have invented
+src-u09-036 | past_simple | presentation, TOO LONG | The professor (to explain) the challenging new concept in great detail yesterday using a clear presentation.  => 1) explained
+src-u10-006 | present_perfect | unlock | The office door is already open. Someone (to unlock) it early — perhaps the first person in today.  => 1) has unlocked
+src-u09-039 | past_simple | TOO LONG | She (to explain) the whole situation to me very clearly the other day and I finally understand everything.  => 1) explained
+src-u10-028 | present_perfect, past_simple | urgently, TOO LONG | I need to buy a new pair of gloves urgently as I (to lose) the old ones. I (to leave) them behind in the taxi.  => 1) have lost ; 2) left
+src-u09-040 | past_simple, past_simple | laptop, GRAMMAR: embedded question | The laptop (to be) completely broken yesterday. That's why we (to use) our phones all evening long.  => 1) was ; 2) used
+src-u10-030 | present_perfect | miserable, TOO LONG | It's honestly the worst weather we (to have) this entire month — truly grey and miserable.  => 1) have had
+src-u09-049 | past_simple | TOO LONG | My parents (to go) to the theatre yesterday for the first time in several years and absolutely loved it.  => 1) went
+src-u10-034 | present_perfect | upcoming, TOO LONG | Let's read the message John (to send) us today about the upcoming team event.  => 1) has sent
+src-u09-060 | past_simple | GRAMMAR: participle clause | Joseph Stalin (to die) in 1953, marking a major turning point in Soviet history.  => 1) died
+src-u10-040 | present_perfect | impressive, TOO LONG | Paul (to be) to the impressive new modern art gallery twice this year and absolutely loves it.  => 1) has been
+src-u09-074 | past_simple | startup, TOO LONG | He (to work) with that exciting startup from 2015 to 2020 and learned an enormous amount there.  => 1) worked
+src-u10-051 | present_perfect | renovate, scratch, stunning, TOO LONG | They (already / to renovate) their flat completely from scratch and the result looks absolutely stunning.  => 1) have already renovated
+src-u10-003 | past_simple | widespread, destruction | The powerful earthquake of 2011 (to shake) Japan and caused enormous and widespread destruction.  => 1) shook
+src-u10-052 | present_perfect | TOO LONG | He (just / to come) back from a work trip to Japan and has so many fascinating stories to share.  => 1) has just come
+src-u10-026 | past_simple | TOO LONG | We (to meet) him earlier this week at the industry networking event and had a great conversation.  => 1) met
+src-u10-060 | present_perfect | arrest, suspect, lengthy, GRAMMAR: complex passive | The police (to arrest) the suspects following a lengthy and complex investigation. They are being questioned now.  => 1) have arrested
+src-u10-033 | past_simple | unexpected, coincidence, TOO LONG | I (to run into) him at the farmers' market this morning — what a pleasant and unexpected coincidence!  => 1) ran into
+src-u10-074 | present_perfect | steadily, TOO LONG | The number of people cycling to work (to increase) significantly and steadily over the past few years.  => 1) has increased

@@ -1,0 +1,13 @@
+BATCH TL60: 9 tasks, kind=mc, level=medium. Output exactly 9 JSON lines in this order, then '# check:'.
+MEDIUM (B1): everyday B1 words, at most ONE B2 word and no rare words; sentences max 17 words each, whole text max 40 words, max 3 gaps. Grammar: at most 2 clauses plus one subordinate clause per sentence; a simple relative clause or passive is fine; NO inversion, NO third conditional, NO participle clauses, no 4-clause sentences.
+
+TASKS (id | tenses in gap order | what is too hard in OLD: words to replace, GRAMMAR to simplify, TOO LONG to shorten | OLD):
+ext-20261030-future-continuous-mc-003 | future_continuous | o'clock | style=bare | At ten o'clock tomorrow, she ___ her exam. | answer: will be taking
+ext-20261030-past-continuous-mc-005 | past_continuous | blackout, interrupt, surgeon | style=bare | Yesterday, a blackout interrupted the operation. At that moment, the surgeons ___ a heart transplant. | answer: were performing
+ext-20261030-past-perfect-mc-001 | past_perfect | firefighter, barn, collapse | style=bare | By the time the firefighters reached the barn, the roof ___. | answer: had collapsed
+ext-20261030-past-perfect-continuous-mc-011 | past_perfect_continuous | rescuer, survivor | style=bare | Rescuers ___ for days when they found the survivors. | answer: had been searching
+adv-translation-003 | past_simple | TOO LONG | style=sentence | instruction: Выберите грамматически корректное предложение, передающее смысл: К тому времени, когда комитет наконец принял решение, он рассматривал заявку уже почти год. | correct: By the time the committee finally made its decision, it had been considering the application for almost a year.
+ext-20261030-present-perfect-continuous-mc-018 | present_perfect_continuous | monitor, glacier | style=bare | Scientists ___ the glacier since the 1980s. | answer: have been monitoring
+adv-edit-003 | present_simple | courier | style=sentence | instruction: Выберите грамматически корректное предложение. | correct: When the courier arrives, ask him to wait downstairs.
+ext-20261030-past-perfect-mc-010 | past_perfect | GRAMMAR: third conditional, GRAMMAR: modal perfect | style=bare | If you ___ me, I would have helped you. | answer: had asked
+ext-20261030-past-perfect-continuous-mc-012 | past_perfect_continuous | vineyard | style=bare | The family ___ the vineyard for generations before they sold it. | answer: had been running
