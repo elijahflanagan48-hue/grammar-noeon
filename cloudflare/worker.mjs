@@ -14,17 +14,21 @@ import { assignmentSentenceKeys } from './generated/assignment-keys.mjs';
 // Банк либо вшит в сборку (тесты, локально), либо при первом запросе читается частями из ASSETS (боевой деплой, см. build_cloudflare.py).
 const exercises = preloaded ? preloaded : [];
 const bank = new Map(exercises.map(item => [item.id, item]));
-let bankLoading = preloaded ? Promise.resolve() : null;
-function ensureBank(env, origin) {
-  return bankLoading ??= (async () => {
-    const loaded = [];
-    for (let number = 0; number < BANK_CHUNKS; number++) {
-      const response = await env.ASSETS.fetch(new Request(`${origin}/data/exercises/worker-bank-${String(number).padStart(2, '0')}.json`));
-      if (!response.ok) throw new Error('Не удалось загрузить банк заданий.');
-      loaded.push(...await response.json());
-    }
-    for (const item of loaded) { exercises.push(item); bank.set(item.id, item); }
-  })().catch(error => { bankLoading = null; throw error; });
+let bankReady = !!preloaded;
+// Нельзя делиться одним Promise между запросами: при handle_cross_request_promise_resolution Promise, созданный
+// завершившимся запросом, никогда не разрешится (ошибка «promise created by a request that has since ended»).
+// Поэтому каждый запрос, которому нужен банк, грузит его сам, а общим остаётся только готовый результат.
+async function ensureBank(env, origin) {
+  if (bankReady) return;
+  const loaded = [];
+  for (let number = 0; number < BANK_CHUNKS; number++) {
+    const response = await env.ASSETS.fetch(new Request(`${origin}/data/exercises/worker-bank-${String(number).padStart(2, '0')}.json`));
+    if (!response.ok) throw new Error('Не удалось загрузить банк заданий.');
+    loaded.push(...await response.json());
+  }
+  if (bankReady) return;
+  for (const item of loaded) { exercises.push(item); bank.set(item.id, item); }
+  bankReady = true;
 }
 const now = () => Date.now() / 1000;
 const token = () => randomBytes(32).toString('hex');
