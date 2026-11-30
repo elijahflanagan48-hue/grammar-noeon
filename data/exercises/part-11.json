@@ -49,8 +49,8 @@
   {
     "id": "new-translation-012",
     "type": "multiple_choice",
-    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К пятнице она закончит все расчёты.",
-    "answer": "She will have completed all the calculations by Friday.",
+    "prompt": "Выберите грамматически корректное предложение, передающее смысл: К пятнице она закончит все отчёты.",
+    "answer": "She will have completed all the reports by Friday.",
     "explanation_ru": "Will have completed подчёркивает готовый результат к пятнице. Обещание will finish / will complete by Friday также передаёт исходный смысл. Проверяется выбор среди показанных вариантов; писать или перефразировать предложение не требуется.",
     "rule_refs": [
       "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
@@ -61,9 +61,9 @@
       "future_perfect"
     ],
     "options": [
-      "She will has completed all the calculations by Friday.",
-      "She will have complete all the calculations by Friday.",
-      "She will have completed all the calculations by Friday."
+      "She will has completed all the reports by Friday.",
+      "She will have complete all the reports by Friday.",
+      "She will have completed all the reports by Friday."
     ],
     "correct_option_index": 2,
     "response_contract": "bounded-v1",
@@ -1014,13 +1014,13 @@
     "prompt": "I {{1:work}} from home since 2021 and still do. Last month I {{2:join}} a co-working space. Before joining it, I {{3:never meet}} any of the people there. Since then I {{4:make}} several useful contacts. This week I {{5:try}} a desk by the window. I {{6:think}} it is the best spot. At noon tomorrow I {{7:give}} a presentation in their meeting room; my slot runs from eleven until one. By the end of the session I {{8:present}} all three proposals.",
     "answer": [
       "have been working",
-      "started",
-      "had not met",
+      "joined",
+      "had never met",
       "have made",
-      "have felt",
       "am trying",
       "think",
-      "is talking"
+      "will be giving",
+      "will have presented"
     ],
     "explanation_ru": "1) Процесс начался раньше и продолжается до настоящего. Форма: have/has been + V-ing. Основной ответ: have been working. Также принимается: have worked. 2) Отдельное событие в указанном законченном прошлом периоде. Форма: V2. Основной ответ: joined. 3) Событие уже произошло до указанной прошлой границы. Форма: had + V3. Основной ответ: had never met. 4) Результат к настоящему или период, продолжающийся до настоящего. Форма: have/has + V3. Основной ответ: have made. 5) Текущий процесс или явно подтверждённая договорённость. Форма: am/is/are + V-ing. Основной ответ: am trying. 6) Настоящее состояние, привычка или опубликованное расписание. Форма: V1 / V-s. Основной ответ: think. 7) В названный будущий момент процесс будет в ходе выполнения. Форма: will be + V-ing. Основной ответ: will be giving. 8) К явно названной будущей границе результат будет достигнут. Форма: will have + V3. Основной ответ: will have presented. Также принимается: will present.",
     "rule_refs": [
