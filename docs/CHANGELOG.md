@@ -1,3 +1,7 @@
+# 2 декабря 2026. Reported, Comparison, Infinitive — +100 заданий basic
+
+Добавлено в Reported 99, в Comparison 100, в Infinitive 99 новых заданий уровня basic (раскройте скобки, выбор, исправьте ошибку); все прошли NOEON QA без замечаний. Всего: Reported 1099, Comparison 1100, Infinitive 1278. Версии: reported-2026-12-02.1, comparison-2026-12-02.1, infinitive-2026-12-02.1; PWA: grammar-v130-rp-cp-ig-basic.
+
 # 2 декабря 2026. Nouns и Speaking — +100 заданий basic
 
 В Nouns добавлено 102, в Speaking 99 новых заданий уровня basic (раскройте скобки, выбор, исправьте ошибку); все прошли NOEON QA без замечаний. Nouns 1102 (basic 157→259), Speaking 1099 (basic 142→241). Версии: nouns-2026-12-02.1, speaking-2026-12-02.1; PWA: grammar-v129-nn-sp-basic.

@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
-  "total_items": 13033,
-  "answer_slots": 17319,
+  "total_items": 13331,
+  "answer_slots": 17619,
   "excluded_non_publishable": 62,
   "levels": {
     "B1+": 442,
@@ -12,18 +12,18 @@
     "B2": 1402,
     "C1": 712,
     "C2": 291,
-    "unrated": 8654
+    "unrated": 8952
   },
   "types": {
-    "open_brackets": 7911,
-    "multiple_choice": 2387,
+    "open_brackets": 8032,
+    "multiple_choice": 2504,
     "context_cloze": 406,
     "translation_ru_en": 100,
     "active_to_passive": 50,
     "modal_gap": 700,
     "modal_fix": 50,
     "modal_meaning": 50,
-    "error_fix": 916,
+    "error_fix": 976,
     "sort": 27,
     "match": 19,
     "transformation": 300,
@@ -2689,40 +2689,88 @@
       "levels": {
         "unrated": 99
       }
+    },
+    {
+      "file": "data/exercises/part-188.json",
+      "count": 99,
+      "section": "reported",
+      "types": {
+        "open_brackets": 40,
+        "multiple_choice": 39,
+        "error_fix": 20
+      },
+      "levels3": {
+        "basic": 99
+      },
+      "levels": {
+        "unrated": 99
+      }
+    },
+    {
+      "file": "data/exercises/part-189.json",
+      "count": 100,
+      "section": "comparison",
+      "types": {
+        "open_brackets": 41,
+        "multiple_choice": 39,
+        "error_fix": 20
+      },
+      "levels3": {
+        "basic": 100
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-190.json",
+      "count": 99,
+      "section": "infinitive",
+      "types": {
+        "open_brackets": 40,
+        "multiple_choice": 39,
+        "error_fix": 20
+      },
+      "levels3": {
+        "basic": 99
+      },
+      "levels": {
+        "unrated": 99
+      }
     }
   ],
   "sections": {
-    "comparison": 1000,
+    "comparison": 1100,
     "tenses": 4379,
     "passive": 1128,
     "modals": 1040,
-    "reported": 1000,
+    "reported": 1099,
     "nouns": 1102,
     "speaking": 1099,
-    "infinitive": 1179,
+    "infinitive": 1278,
     "conditionals": 1106
   },
   "content_versions": {
     "tenses": "tenses-2026-11-30.5",
-    "comparison": "comparison-2026-12-01.1",
+    "comparison": "comparison-2026-12-02.1",
     "passive": "passive-2026-11-30.1",
     "modals": "modals-2026-12-01.1",
-    "reported": "reported-2026-12-01.1",
+    "reported": "reported-2026-12-02.1",
     "nouns": "nouns-2026-12-02.1",
     "speaking": "speaking-2026-12-02.1",
-    "infinitive": "infinitive-2026-12-01.1",
+    "infinitive": "infinitive-2026-12-02.1",
     "conditionals": "conditionals-2026-12-01.2"
   },
   "levels3": {
     "advanced": 3800,
     "medium": 5350,
-    "basic": 3883
+    "basic": 4181
   },
   "section_types": {
     "comparison": {
-      "error_fix": 131,
-      "multiple_choice": 207,
-      "open_brackets": 589,
+      "error_fix": 151,
+      "multiple_choice": 246,
+      "open_brackets": 630,
       "transformation": 73
     },
     "tenses": {
@@ -2746,9 +2794,9 @@
     },
     "reported": {
       "direct_to_reported": 55,
-      "error_fix": 133,
-      "multiple_choice": 225,
-      "open_brackets": 587
+      "error_fix": 153,
+      "multiple_choice": 264,
+      "open_brackets": 627
     },
     "nouns": {
       "open_brackets": 640,
@@ -2764,9 +2812,9 @@
     },
     "infinitive": {
       "context_cloze": 70,
-      "error_fix": 89,
-      "multiple_choice": 267,
-      "open_brackets": 643,
+      "error_fix": 109,
+      "multiple_choice": 306,
+      "open_brackets": 683,
       "transformation": 60,
       "translation_ru_en": 50
     },
@@ -2847,6 +2895,9 @@
       "cd_zero_imperative": 12
     },
     "nouns": {},
-    "speaking": {}
+    "speaking": {},
+    "reported": {},
+    "comparison": {},
+    "infinitive": {}
   }
 }

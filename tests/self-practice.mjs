@@ -151,7 +151,7 @@ try {
   await teacher.ok(permission,{allowed:true});
   const comparison={topic:'comparison',tenses:['cmp_forms'],levels:['basic','medium'],type:'all',count:5};
   const cmp=await student.ok('practice/start',comparison),cmpView=await student.ok('practice/'+cmp.id);
-  ok(cmpView.items.length<=5&&cmpView.items.every(i=>/^(cmp-|cp-C)/.test(i.id)),'Comparison filters honoured');noAnswers(cmpView.items);
+  ok(cmpView.items.length<=5&&cmpView.items.every(i=>/^(cmp-|cp-[A-C])/.test(i.id)),'Comparison filters honoured');noAnswers(cmpView.items);
   const passiveTargets=['present_simple','past_simple','future_simple','present_continuous','present_perfect','past_continuous','past_perfect','future_perfect'].map(t=>'pv_'+t);
   for(const topic of ['tenses','comparison','passive']){
     const types=topic==='passive'?['open_brackets','active_to_passive']:['open_brackets','multiple_choice'];

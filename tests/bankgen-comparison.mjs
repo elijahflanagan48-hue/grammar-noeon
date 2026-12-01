@@ -14,15 +14,14 @@ const source = fs.readdirSync(dir).sort().flatMap(f=>fs.readFileSync(new URL(f,d
 const bySource = new Map(source.map(r=>[r.id,r]));
 const mapping = read('content/bankgen/comparison/id-map.json');
 assert.equal(source.length,1000);
-assert.equal(active.length,1000);
+assert.equal(active.length,1100);
 assert.equal(all.filter(i=>i.retired).length,0);
 assert.equal(index.sections.comparison,all.length);
-assert.equal(index.content_versions.comparison,'comparison-2026-12-01.1');
+assert.equal(index.content_versions.comparison,'comparison-2026-12-02.1');
 let variants = 0;
 for(const item of active){
   const row = bySource.get(item.bankgen_id);
-  assert(row,item.id);
-  assert.equal(mapping[row.id],item.id);
+  if(!item.bankgen_id){assert(item.id.startsWith('cp-A'),item.id);}else{assert(row,item.id);assert.equal(mapping[row.id],item.id);}
   // 2026-12-01: texts were revised after generation by the NOEON QA filter, so prompts/options are no longer compared with the raw source.
   assert.equal(exerciseSection(item),'comparison');
   assert(supportedResponseContract(item));
@@ -30,7 +29,7 @@ for(const item of active){
   if(item.options){
     for(let ix=0;ix<4;ix++)assert.equal(grade(item,ix).correct,(item.accepted_option_indices||[item.correct_option_index]).includes(ix),item.id);
   }else{
-    const fields=item.blanks||[item], originals=row.blanks||[row];
+    const fields=item.blanks||[item], originals=row?(row.blanks||[row]):[];
     const canonical=fields.map(f=>f.answer);
     for(let n=0;n<fields.length;n++){
       assert(fields[n].accepted_answers.length>=1,item.id);
@@ -63,4 +62,4 @@ for(const item of active.filter(i=>i.bankgen_format==='transform')){
   context.item=item;assert(vm.runInContext('answerControls(item)',context).includes('<textarea'));
   assert(!vm.runInContext('needsReview(item)',context));
 }
-console.log(`Comparison bank: 1000 active, archive removed, 31 selectable targets, ${variants} accepted variants, six formats.`);
+console.log(`Comparison bank: 1100 active, archive removed, 31 selectable targets, ${variants} accepted variants, six formats.`);
