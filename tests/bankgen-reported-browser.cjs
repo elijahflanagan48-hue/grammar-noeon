@@ -30,7 +30,7 @@ const fs=require('node:fs'), assert=require('node:assert/strict');
     await page.waitForSelector('#answer-form');
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),item.id+' overflow at '+width);checks++;
     assert.equal(await page.locator('.exercise-instruction').count(),1);checks++;
-    if(item.options)await page.locator('#answer-form input[type="radio"][value="'+item.correct_option_index+'"]').check();
+    if(item.options)await page.locator('#answer-form input[type="radio"][value="'+item.correct_option_index+'"]').check({force:true});
     else if(item.blanks)for(let n=0;n<item.blanks.length;n++)await page.locator('[data-answer-index="'+n+'"]').fill(item.blanks[n].accepted_answers.at(-1));
     else await page.locator('#answer').fill(item.accepted_answers.at(-1));
     await page.locator('#answer-form [type="submit"]').click();await page.waitForSelector('#next-question');

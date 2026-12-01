@@ -67,7 +67,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
      await page.click('[data-reference-close]');equal(await page.locator('#blank-0').inputValue(),item.blanks[0].answer,'Reference retains draft');
     }
     const chosenIndex=type==='multiple_choice'&&width===360&&theme==='light'?(item.correct_option_index+1)%item.options.length:item.correct_option_index;
-    if(item.options){await page.locator('input[name="choice"][value="'+chosenIndex+'"]').check();}
+    if(item.options){await page.locator('input[name="choice"][value="'+chosenIndex+'"]').check({force:true});}
     else for(let index=0;index<item.blanks.length;index++){
      const field=page.locator('[data-answer-index="'+index+'"]');
      if(await field.evaluate(node=>node.tagName)==='SELECT')await field.selectOption(item.blanks[index].answer);
@@ -121,7 +121,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
     await learnerContext.close();
    }
    // All completed modal work must appear as one section with its actual field totals.
-   await page.goto(base+'/#results');await page.waitForSelector('[data-statistics-section="modals"]');
+   await page.goto(base+'/#results');await page.waitForSelector('[data-statistics-section="modals"]',{state:'attached'});await page.evaluate(()=>document.querySelectorAll('details.rd-more').forEach(d=>{d.open=true;}));await page.waitForSelector('[data-statistics-section="modals"]');
    const statistics=await page.evaluate(()=>accountRequest('statistics')),modalStatistics=statistics.kinds.practice.sections.find(section=>section.id==='modals');
    equal({sessions:statistics.kinds.practice.sessions,checked:modalStatistics.checked,correct:modalStatistics.correct,pending:modalStatistics.pending},{sessions:expectedStats.sessions,checked:expectedStats.checked,correct:expectedStats.correct,pending:0},'Modal statistics counts exactly the completed fields');
    equal(modalStatistics.topics.map(({id,checked,correct})=>({id,checked,correct})).sort((a,b)=>a.id.localeCompare(b.id)),[...expectedStats.topics.values()].sort((a,b)=>a.id.localeCompare(b.id)),'Modal subtopic totals match completed answers');

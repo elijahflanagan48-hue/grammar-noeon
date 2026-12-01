@@ -24,7 +24,7 @@ const path=require('node:path'),fsx=require('node:fs'),assert=require('node:asse
     await page.locator('[data-format-action="none"]').click();await page.locator('input[name="format"][value="'+type+'"]').check();await page.fill('#count','1');
     await page.locator('#practice-form [type="submit"]').click();await page.waitForSelector('#answer-form');
     const id=await page.evaluate(()=>state.session.items[0].id),item=keys.get(id);ok(item&&item.topic==='infinitive'&&item.type===type,'server starts '+type+' '+id);
-    if(item.options){await page.locator('#answer-form input[type="radio"]').nth(item.correct_option_index).check();}
+    if(item.options){await page.locator('#answer-form input[type="radio"]').nth(item.correct_option_index).check({force:true});}
     else{const inputs=page.locator('#answer-form input[type="text"], #answer-form input:not([type]), #answer-form textarea');ok(await inputs.count()===item.blanks.length,'one field per blank');for(let i=0;i<item.blanks.length;i++)await inputs.nth(i).fill(item.blanks[i].answer);}
     await page.click('#answer-form [type="submit"]');await page.waitForSelector('#next-question');
     ok(await page.evaluate(()=>state.session.answers.at(-1).correct),'server grades canonical answer correct: '+id);

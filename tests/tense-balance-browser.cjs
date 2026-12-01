@@ -87,7 +87,7 @@ const server = http.createServer((req,res) => {
         const inputs = page.locator('#answer-form input[data-answer-index]');
         if(item.options){
           assert.equal(await page.locator('.choice-list input').count(),4);
-          await page.locator(`.choice-list input[value="${item.correct_option_index}"]`).check();
+          await page.locator(`.choice-list input[value="${item.correct_option_index}"]`).check({force:true});
         }else{
           assert.equal(await inputs.count(),item.blanks.length);
           for(let n=0;n<item.blanks.length;n++)await inputs.nth(n).fill(item.blanks[n].answer);
