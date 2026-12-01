@@ -1,0 +1,19 @@
+{
+  "_comment": "Tests that pin the exact state of an earlier release (counts, hashes, ids of files that were later rebuilt). They still run, but a failure is reported as STALE, not as a failed check, because the bank was intentionally rewritten after those releases. Re-run them on the archived release under docs/review/ when auditing history. Do not add live-bank checks here.",
+  "tests": {
+    "adjective-clarity.mjs": "Adjective bank of 2026-11-01 (comparison later extended to 1100 items)",
+    "adjective-constructions.mjs": "Pack in part-48 of 2026-11-01; parts were renumbered",
+    "adjective-mix.mjs": "Adjective mix snapshot of 2026-11-01",
+    "adjectives-300.mjs": "300-adjective release of 2026-11-01",
+    "adjectives-advanced.mjs": "Advanced adjectives pack in part-48 of 2026-11-01; parts were renumbered",
+    "answer-cues.mjs": "Cue snapshot of 2026-10-31 (part layout changed)",
+    "cloze-variety.mjs": "CD03 cloze sequence of 2026-10-31 (Tenses v2 rewrote it)",
+    "course-context.mjs": "Course deadlines of 2026-11 (course schedule changed)",
+    "final-answer-policy.mjs": "Final answer policy fixtures of 2026-10-31 (items rewritten in Tenses v2)",
+    "future-reference.mjs": "Candidate list of 2026-10-31 future-reference review",
+    "practice-formats.mjs": "Practice format list before new topics (reported, nouns, ...)",
+    "reported-release.mjs": "Original 1000-item Reported release before the bankgen rebuild",
+    "temporal-context.mjs": "Canonical answers of 2026-10-30 (Tenses v2 rewrote items)",
+    "v8-review.mjs": "V8 audit of 2026-10-30 against old part layout"
+  }
+}

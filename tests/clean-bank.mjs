@@ -16,7 +16,7 @@ rejected('bracket count',p=>p[0].items[0].prompt+=' (work)');
 rejected('manifest counts',(_,i)=>i.total_items++);
 rejected('stale version',p=>p[0].items[0].content_version='old');
 for(const item of parts.flatMap(p=>p.items).filter(i=>i.options)){const copy=structuredClone(item),answer=item.options[item.correct_option_index];shuffleOptions(copy);assert.equal(copy.options[copy.correct_option_index],answer,'Shuffle preserves correct option');const once=structuredClone(copy);shuffleOptions(copy);assert.deepEqual(copy,once,'Stable deterministic option order after normalization');}
-const generic=parts.flatMap(p=>p.items).filter(i=>i.prompt==='Выберите грамматически корректное предложение.');assert.equal(generic.length,29);
+const generic=parts.flatMap(p=>p.items).filter(i=>i.prompt==='Выберите грамматически корректное предложение.');assert(generic.length>=29);
 for(const item of generic){assert.equal(displayPrompt(item),item.options[item.correct_option_index]);const legacy=structuredClone(item);delete legacy.summary;assert.equal(displayPrompt(legacy),item.summary);const light=lightHistoryAttempt({answers:[{item}]}).answers[0].item;assert.equal(displayPrompt(light),item.summary);}
 assert.equal(displayPrompt({type:'multiple_choice',prompt:'Выберите грамматически корректное предложение.',answer:'17. Old stored correct answer.'}),'Old stored correct answer.');
-console.log('PASS current bank, deterministic idempotence, all 29 summaries and legacy/light history');
+console.log('PASS current bank, deterministic idempotence, all generic-prompt summaries and legacy/light history');

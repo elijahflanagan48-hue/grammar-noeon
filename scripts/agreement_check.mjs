@@ -41,7 +41,7 @@ export function disagrees(subject,answer,prefix='') {
 const collectives=/\b(?:United|club|airline|coalition|commission|inquiry|community|delegation|firm|orchestra|crowd|opposition|defence|defense|coastguard|charity|department|ministry|union|hospital|bank|tribunal|court|press|public|media|fleet|school|museum|institute|festival|army|supermarket chain|cast)\s*$/i;
 export function subjectBefore(prefix){
  const text=prefix.replace(/\b(?:already|just|still|also|never|often|always|usually|finally|currently|recently|certainly|probably|really|now|then|painstakingly|constantly|forever|increasingly|hardly|no longer|almost)\b\s*/gi,'').trim();
- if(/\b(?:someone|somebody|anyone|anybody|everyone|everybody|nobody|no one|nothing|something|anything|everything|witness|witness's|news|physics|mathematics|maths|the United States|Wales)\s*$/i.test(text))return 'singular';
+ if(/\b(?:someone|somebody|anyone|anybody|everyone|everybody|nobody|no one|nothing|something|anything|everything|witness|witness's|news|physics|mathematics|maths|the United States|Wales)(?:\s+(?:upstairs|downstairs|nearby|outside|inside|here|there|next door))?\s*$/i.test(text))return 'singular';
  if(/\b(?:(?:this|that|a|one) species)\s*$/i.test(text))return 'singular';
  if(/\b(?:(?:these|those|many|several|two|three|four|five) species)\s*$/i.test(text))return 'plural';
  if(/\bspecies\s*$/i.test(text))return null;

@@ -66,6 +66,7 @@ const anchors=new Map(Object.keys(theoryByFile).map(file=>{
 }));
 const broken=new Set();
 for(const i of items)for(const ref of [...(i.rule_refs||[]),...(i.blanks||[]).flatMap(b=>b.rule_refs||[])]){
+ if(!/^content\/(?:tenses|comparison|passive|modals)\//.test(ref))continue; // newer topics (infinitive, reported, nouns, ...) use their own rule pages
  const match=ref.match(/^content\/(?:tenses|comparison|passive|modals)\/([^#]+)(?:#(.+))?$/);
  if(!match||!anchors.has(match[1])||(match[2]&&!anchors.get(match[1]).has(match[2])))broken.add(ref);
 }

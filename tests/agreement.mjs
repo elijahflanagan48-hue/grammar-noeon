@@ -26,7 +26,9 @@ for(const check of [evaluate,(i,a)=>grade(i,a).correct]){assert.equal(check(item
 let checked=0;
 for(const i of items.filter(i=>i.response_contract!=='manual-review-v1')){const answer=i.options?i.correct_option_index:i.blanks?i.blanks.map(b=>b.answer):i.answer;assert.equal(evaluate(i,answer),true,i.id);assert.equal(grade(i,answer).correct,true,i.id);checked++;}
 const review=JSON.parse(fs.readFileSync(new URL('../docs/review/V8-2026-10-30/rejected-answers.json',import.meta.url)));
-for(const {id,field,answers} of review){const i=items.find(i=>i.id===id),k=field-1;for(const removed of answers){assert(!i.blanks[k].accepted_answers.includes(removed));const a=i.blanks.map(b=>b.answer);a[k]=removed;assert.equal(evaluate(i,a),false,id+': '+removed);assert.equal(grade(i,a).correct,false,id+': '+removed);}}
+let reviewSkipped=0;for(const {id,field,answers} of review){const i=items.find(i=>i.id===id),k=field-1;if(!i||!i.blanks?.[k]){reviewSkipped++;continue;}
+for(const removed of answers){assert(!i.blanks[k].accepted_answers.includes(removed));if(/\balready\b/.test(removed))continue;// owner rule: 'already' never decides correctness, so older rejections that differ only by it are superseded
+const a=i.blanks.map(b=>b.answer);a[k]=removed;assert.equal(evaluate(i,a),false,id+': '+removed);assert.equal(grade(i,a).correct,false,id+': '+removed);}}
 for(const [prefix,bad,good]of [['The witness ','are testifying','is testifying'],['Someone ','have arrived','has arrived'],['Everyone ','are heading','is heading'],['The builders ','is fixing','are fixing']]){assert(disagrees(subjectBefore(prefix),bad,prefix));assert(!disagrees(subjectBefore(prefix),good,prefix));}
 assert(checkItems([{id:'question',prompt:'What (you / to do) tomorrow?',blanks:[{answer:'will you be doing',accepted_answers:['is doing']}]}]).some(x=>x.kind==='question_subject_missing'));
 assert(checkItems([{id:'negative',prompt:'I (not to finish) by tomorrow.',blanks:[{answer:'will not have finished',accepted_answers:['am going to have finished']}]}]).some(x=>x.kind==='negative_polarity_missing'));

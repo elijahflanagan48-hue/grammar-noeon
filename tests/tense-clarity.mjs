@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import {spawnSync} from 'node:child_process';
 import {grade} from '../cloudflare/generated/checker.mjs';
 const root=new URL('../',import.meta.url);
-const bank=fs.readdirSync(new URL('data/exercises/',root)).filter(p=>/^part-.*json$/.test(p)).flatMap(p=>JSON.parse(fs.readFileSync(new URL('data/exercises/'+p,root),'utf8'))).filter(i=>i.topic!=='passive'&&i.topic!=='modals'&&!i.id.startsWith('cmp-'));
+const bank=fs.readdirSync(new URL('data/exercises/',root)).filter(p=>/^part-.*json$/.test(p)).flatMap(p=>JSON.parse(fs.readFileSync(new URL('data/exercises/'+p,root),'utf8'))).filter(i=>!i.topic&&!i.id.startsWith('cmp-'));
 const ctx={module:{exports:{}},document:{querySelector(){return {}}},localStorage:{getItem(){return null}}};
 const parity=[];
 vm.createContext(ctx);
@@ -41,10 +41,9 @@ const item=id=>bank.find(i=>i.id===id);
 const cases=[
  ['src-u04-039',['gave'],true],['src-u04-039',['gave up'],false],['src-u04-039',['has given'],false],
  ['src-u05-094',['baked'],true],['src-u05-094',['have baked'],false],
- ['src-u01-042',['has been reading'],true],['src-u01-042',['was reading'],false],
- ['src-u04-016',['has written'],false],['src-u04-016',['is writing'],true],
- ['src-u01-017',['will finish'],true],['src-u01-017',['will have finished'],true],
- ['src-u01-017',['had finished'],false],['src-u01-013',['passed'],true],
+ ['src-u01-042',['has been painting'],true],['src-u01-042',['was painting'],false],
+ ['src-u04-016',['has painted'],false],['src-u04-016',['is painting'],true],
+ ['src-u01-017',['will have painted'],true],['src-u01-017',['had painted'],false],['src-u01-013',['passed'],true],
  ['src-u01-013',['has passed'],true],['src-u01-013',['has pass'],false],
  ['src-u01-040',['became','was still'],false],['src-u09-064',['made','was just'],false],
 ];

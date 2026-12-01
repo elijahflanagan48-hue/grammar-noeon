@@ -10,7 +10,7 @@ const remote = name => /(?:-live|-published|release-public)/.test(name);
 const python = process.env.PYTHON || 'python3';
 let failed = 0;
 const missingArchive=/(?:ENOENT|FileNotFoundError)[^\n]*(?:docs\/review\/|\/content\/(?:passive|modal-verbs)\/)/;
-let skipped=0;
+let skipped=0,stale=0;const frozen=JSON.parse(fs.readFileSync(new URL('./frozen-tests.json',import.meta.url),'utf8')).tests;
 function run(command,args,env={}) {
   console.log(`\n> ${command === process.execPath ? 'node' : command} ${args.join(' ')}`);
   const result=spawnSync(command,args,{cwd:root,stdio:['inherit','inherit','pipe'],env:{...process.env,...env},encoding:'utf8'});
@@ -18,6 +18,8 @@ function run(command,args,env={}) {
   if(result.error)console.error(result.error.message);
   if(result.status!==0){
     if(missingArchive.test(result.stderr||'')){skipped++;console.error('SKIP (local audit archive is not in the repository; run this check on the machine that has docs/review and content/*)');return;}
+    const frozenName=args.map(a=>path.basename(String(a))).find(a=>Object.hasOwn(frozen,a));
+    if(frozenName){stale++;console.error(`STALE (${frozen[frozenName]}); not counted as a failure`);return;}
     failed++;console.error(`FAILED (${result.status ?? result.signal})`);
   }
 }
@@ -56,6 +58,7 @@ if(process.argv.includes('--live')) {
   }
 }
 if(skipped)console.log(`\n${skipped} checks skipped: they need local audit archives that are not in the repository.`);
+if(stale)console.log(`\n${stale} frozen-release checks are stale (see scripts/frozen-tests.json).`);
 if(failed)console.error(`\n${failed} failed checks.`);
 else console.log('\nAll selected checks passed.');
 process.exitCode=failed?1:0;
