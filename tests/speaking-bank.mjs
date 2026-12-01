@@ -11,7 +11,7 @@ const manifest=JSON.parse(read('data/exercises/index.json'));
 const items=manifest.parts.filter(p=>p.section==='speaking').flatMap(p=>JSON.parse(read(p.file)));
 const active=items.filter(i=>!i.retired);
 const retired=items.filter(i=>i.retired);
-assert.equal(active.length,1000,'active speaking bank size');
+assert.equal(active.length,1099,'active speaking bank size');
 assert.equal(retired.length,0,'legacy speaking archive removed');
 assert.equal(manifest.sections.speaking,items.length);
 assert.equal(new Set(items.map(i=>i.id)).size,items.length,'unique ids');
@@ -22,7 +22,7 @@ const verbs=/\b(say|says|said|saying|tell|tells|told|telling|speak|speaks|spoke|
 for(const item of items){
   assert.equal(item.topic,'speaking',item.id);
   assert(item.practice_tenses.length&&item.practice_tenses.every(t=>t.startsWith(item.retired?'sv_':'sp_')),item.id);
-  if(!item.retired)assert.equal(idMap[item.bankgen_id],item.id);
+  if(!item.retired&&item.bankgen_id)assert.equal(idMap[item.bankgen_id],item.id);else if(!item.retired)assert(item.id.startsWith('sp-A'),item.id);
   assert(!/[А-Яа-яЁё]/.test(item.prompt)||item.type==='translation_ru_en',item.id+': Cyrillic in English prompt');
   for(const ref of refs(item)){
     const [file,anchor]=ref.split('#');
@@ -56,7 +56,7 @@ for(const i of items.filter(i=>i.response_contract!=='manual-review-v1')){
     if(bad&&!b.accepted_answers.some(a=>lemma(a)===lemma(bad)))assert.equal(evaluate(i,[bad]),false,i.id+' accepts '+bad);
   }
 }
-console.log('PASS speaking bank: 1000 active, archive removed, anchors, schema, balance, targets, grading');
+console.log('PASS speaking bank: 1099 active, archive removed, anchors, schema, balance, targets, grading');
 
 const factoryTargets = PRACTICE_TENSES.filter(t=>t.id.startsWith('sp_'));
 assert.equal(factoryTargets.length,12);

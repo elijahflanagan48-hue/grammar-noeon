@@ -14,16 +14,15 @@ const final = fs.readdirSync(new URL('../content/bankgen/nouns/final/', import.m
     .split('\n').filter(l => l.startsWith('{')).map(l => JSON.parse(l)));
 const bySource = new Map(final.map(r => [r.id, r]));
 const mapping = read('content/bankgen/nouns/id-map.json');
-assert.equal(active.length, 1000);
+assert.equal(active.length, 1102);
 assert.equal(nounsAll.filter(i => i.retired).length, 0);
-assert.equal(index.sections.nouns, 1000);
-assert.equal(active.reduce((n, i) => n+(i.blanks?.length||1), 0), 1547);
+assert.equal(index.sections.nouns, 1102);
+assert.equal(active.reduce((n, i) => n+(i.blanks?.length||1), 0), 1649);
 assert.equal(read('docs/current-release.json').passive_v7_status, 'built; deployment and verification pending');
 let variants = 0;
 for (const item of active) {
   const row = bySource.get(item.bankgen_id);
-  assert(row, item.id);
-  assert.equal(mapping[row.id], item.id);
+  if (item.bankgen_id) { assert(row, item.id); assert.equal(mapping[row.id], item.id); } else assert(item.id.startsWith('nn-A'), 'items added after generation carry nn-A ids: '+item.id);
   // 2026-12-01: texts were revised after generation by the NOEON QA filter, so prompts/options are no longer compared with the raw source.
   assert(supportedResponseContract(item));
   assert.deepEqual(item.tags, item.practice_tenses);
@@ -69,4 +68,4 @@ for (const item of active.filter(i => i.bankgen_format==='transform')) {
   assert(!vm.runInContext('needsReview(item)', context));
 }
 for (const t of targets) assert(context.todayRuleLink(t).startsWith('#theory/nouns/'), t);
-console.log(`Reviewed Nouns: 1000 active, archive removed, 1547 fields, ${variants} accepted variants, 25 selectable targets, 14 legacy targets migrated.`);
+console.log(`Reviewed Nouns: 1102 active, archive removed, 1649 fields, ${variants} accepted variants, 25 selectable targets, 14 legacy targets migrated.`);

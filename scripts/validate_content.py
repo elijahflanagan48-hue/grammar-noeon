@@ -33,10 +33,10 @@ def main() -> None:
     reported=[i for i in items if i.get('topic')=='reported']
     assert len(reported)==manifest['sections']['reported']
     nouns=[i for i in items if i.get('topic')=='nouns' and not i.get('retired')]
-    assert len(nouns)==1000 and manifest['sections']['nouns']==len([i for i in items if i.get('topic')=='nouns'])
+    assert len(nouns)==1102 and manifest['sections']['nouns']==len([i for i in items if i.get('topic')=='nouns'])
     speaking=[i for i in items if i.get('topic')=='speaking']
     assert len(speaking)==manifest['sections']['speaking']
-    assert sum(not i.get('retired') for i in speaking)==1000
+    assert sum(not i.get('retired') for i in speaking)==1099
     infinitive=[i for i in items if i.get('topic')=='infinitive']
     assert len(infinitive)==manifest['sections']['infinitive']==1179
     comparisons = [item for item in items if item.get('topic')=='comparison' or item['id'].startswith('cmp-')]

@@ -1,3 +1,7 @@
+# 2 декабря 2026. Nouns и Speaking — +100 заданий basic
+
+В Nouns добавлено 102, в Speaking 99 новых заданий уровня basic (раскройте скобки, выбор, исправьте ошибку); все прошли NOEON QA без замечаний. Nouns 1102 (basic 157→259), Speaking 1099 (basic 142→241). Версии: nouns-2026-12-02.1, speaking-2026-12-02.1; PWA: grammar-v129-nn-sp-basic.
+
 # 1 декабря 2026 (вечер). Conditionals — +100 заданий basic
 
 Добавлено 100 новых заданий уровня basic (раскройте скобки, выбор, исправьте ошибку) по всем 9 группам конструкций; все прошли NOEON QA (PASS 100). Всего Conditionals 1106, basic 197→297. Версия контента: conditionals-2026-12-01.2; PWA: grammar-v128-cd-basic.
