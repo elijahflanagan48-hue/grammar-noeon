@@ -48,7 +48,7 @@ check({type:'error_correction',answer:'She has gone.'},'She have gone.',false,fa
 check({type:'error_correction',answer:'They can come.'},"They can't come.",false,false);
 check({type:'error_correction',answer:'It is cheaper.'},'It is not cheaper.',false,false);
 // Check real exercise keys, not only synthetic fixtures.
-const bank = JSON.parse(fs.readFileSync(new URL('data/exercises/part-13.json',root),'utf8'));
+const bank = JSON.parse(fs.readFileSync(new URL('data/exercises/part-02.json',root),'utf8'));
 for (const item of bank.filter(i=>!i.options)) {
   const fields = item.blanks || [item];
   const answers = fields.map(f=>f.answer.toUpperCase().replaceAll('-', '‑')+' . ');

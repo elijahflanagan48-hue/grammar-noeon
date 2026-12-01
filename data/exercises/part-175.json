@@ -4370,58 +4370,6 @@
     "answer_text": "I am upset because food prices at our local store have risen twice this month."
   },
   {
-    "id": "pv7-D2-300",
-    "topic": "passive",
-    "level": "medium",
-    "content_version": "passive-2026-11-25.2",
-    "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
-    "prompt": "Please take a seat while all customer forms (to check) by the bank staff.",
-    "instruction_ru": "Раскройте скобки.",
-    "explanation_ru": "Сотрудники банка проверяют анкеты прямо сейчас (while), поэтому нужен Present Continuous Passive: are being checked.",
-    "rule_refs": [
-      "content/passive/07-passive.md#pv-focus",
-      "content/passive/07-passive.md#pv-boundaries"
-    ],
-    "cell": "D2",
-    "genre": "work",
-    "seed_id": "BN09-04",
-    "skeleton": "w a w while all w G by the w .",
-    "practice_tenses": [
-      "pv_D2",
-      "pv_present_continuous"
-    ],
-    "tags": [
-      "pv_D2",
-      "pv_present_continuous"
-    ],
-    "practice_group": "sentence",
-    "practice_weight": 40,
-    "type": "open_brackets",
-    "layout": "sentence",
-    "blanks": [
-      {
-        "id": "pv7-D2-300-b1",
-        "answer": "are being checked",
-        "accepted_answers": [
-          "are being checked",
-          "'re being checked"
-        ],
-        "base_verb": "to check",
-        "supplied_words": [],
-        "tense_or_construction": "pv_present_continuous",
-        "voice": "passive",
-        "explanation_ru": "Сотрудники банка проверяют анкеты прямо сейчас (while), поэтому нужен Present Continuous Passive: are being checked.",
-        "rule_refs": [
-          "content/passive/07-passive.md#pv-focus",
-          "content/passive/07-passive.md#pv-boundaries"
-        ]
-      }
-    ],
-    "answer_text": "Please take a seat while all customer forms are being checked by the bank staff.",
-    "retired": "passive-v8-variety"
-  },
-  {
     "id": "pv7-D2-301",
     "topic": "passive",
     "level": "medium",
@@ -4564,81 +4512,6 @@
       }
     ],
     "answer_text": "My phone screen went dark while I was sending a voice message to my sister."
-  },
-  {
-    "id": "pv7-D2-304",
-    "topic": "passive",
-    "level": "medium",
-    "content_version": "passive-2026-11-25.2",
-    "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
-    "prompt": "The hiring team liked the top candidates from today's meetings. Three people (to invite) for a second talk tomorrow. Each candidate (to meet) the team leader in the main room.",
-    "instruction_ru": "Раскройте скобки в тексте.",
-    "explanation_ru": "Кандидатов пригласят на собеседование (пассив: will be invited), а затем каждый из них сам встретится с руководителем (актив: will meet).",
-    "rule_refs": [
-      "content/passive/07-passive.md#pv-focus",
-      "content/passive/07-passive.md#pv-boundaries"
-    ],
-    "cell": "D2",
-    "genre": "work",
-    "seed_id": "BN09-08",
-    "skeleton": "the w the w from w . w G for a w TOMORROW . each w G the w in the w .",
-    "practice_tenses": [
-      "pv_D2",
-      "pv_future_simple",
-      "active_future_simple"
-    ],
-    "tags": [
-      "pv_D2",
-      "pv_future_simple",
-      "active_future_simple"
-    ],
-    "practice_group": "mini_text",
-    "practice_weight": 25,
-    "type": "open_brackets",
-    "layout": "mini_text",
-    "blanks": [
-      {
-        "id": "pv7-D2-304-b1",
-        "answer": "will be invited",
-        "accepted_answers": [
-          "will be invited",
-          "'ll be invited",
-          "are going to be invited",
-          "'re going to be invited"
-        ],
-        "base_verb": "to invite",
-        "supplied_words": [],
-        "tense_or_construction": "pv_future_simple",
-        "voice": "passive",
-        "explanation_ru": "Кандидатов пригласят на собеседование (пассив: will be invited), а затем каждый из них сам встретится с руководителем (актив: will meet).",
-        "rule_refs": [
-          "content/passive/07-passive.md#pv-focus",
-          "content/passive/07-passive.md#pv-boundaries"
-        ]
-      },
-      {
-        "id": "pv7-D2-304-b2",
-        "answer": "will meet",
-        "accepted_answers": [
-          "will meet",
-          "'ll meet",
-          "is going to meet",
-          "'s going to meet"
-        ],
-        "base_verb": "to meet",
-        "supplied_words": [],
-        "tense_or_construction": "active_future_simple",
-        "voice": "active",
-        "explanation_ru": "Кандидатов пригласят на собеседование (пассив: will be invited), а затем каждый из них сам встретится с руководителем (актив: will meet).",
-        "rule_refs": [
-          "content/passive/07-passive.md#pv-focus",
-          "content/passive/07-passive.md#pv-boundaries"
-        ]
-      }
-    ],
-    "answer_text": "The hiring team liked the top candidates from today's meetings. Three people will be invited for a second talk tomorrow. Each candidate will meet the team leader in the main room.",
-    "retired": "passive-v8-variety"
   },
   {
     "id": "pv7-D2-305",
@@ -4971,57 +4844,6 @@
       }
     ],
     "answer_text": "Please keep your boarding pass ready near gate four. Right now, your big bags are being loaded onto the plane. You will board the aircraft in about ten minutes."
-  },
-  {
-    "id": "pv7-D2-311",
-    "topic": "passive",
-    "level": "medium",
-    "content_version": "passive-2026-11-25.2",
-    "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
-    "prompt": "The history museum was closed, so the pupils (to take) to the city zoo instead.",
-    "instruction_ru": "Раскройте скобки.",
-    "explanation_ru": "Учеников отвели в зоопарк в рамках рассказа о прошлом (was closed), поэтому нужен Past Simple Passive: were taken.",
-    "rule_refs": [
-      "content/passive/07-passive.md#pv-focus",
-      "content/passive/07-passive.md#pv-boundaries"
-    ],
-    "cell": "D2",
-    "genre": "school",
-    "seed_id": "BN09-17",
-    "skeleton": "the w was w , so the w G to the w .",
-    "practice_tenses": [
-      "pv_D2",
-      "pv_past_simple"
-    ],
-    "tags": [
-      "pv_D2",
-      "pv_past_simple"
-    ],
-    "practice_group": "sentence",
-    "practice_weight": 40,
-    "type": "open_brackets",
-    "layout": "sentence",
-    "blanks": [
-      {
-        "id": "pv7-D2-311-b1",
-        "answer": "were taken",
-        "accepted_answers": [
-          "were taken"
-        ],
-        "base_verb": "to take",
-        "supplied_words": [],
-        "tense_or_construction": "pv_past_simple",
-        "voice": "passive",
-        "explanation_ru": "Учеников отвели в зоопарк в рамках рассказа о прошлом (was closed), поэтому нужен Past Simple Passive: were taken.",
-        "rule_refs": [
-          "content/passive/07-passive.md#pv-focus",
-          "content/passive/07-passive.md#pv-boundaries"
-        ]
-      }
-    ],
-    "answer_text": "The history museum was closed, so the pupils were taken to the city zoo instead.",
-    "retired": "passive-v8-variety"
   },
   {
     "id": "pv7-D2-312",

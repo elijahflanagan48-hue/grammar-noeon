@@ -170,7 +170,7 @@ try{
   assert.equal((await student.call('practice/start',{ids:[known.id]},{origin:'https://evil.test'})).status,403);
   assert.equal((await student.call('practice/start',{ids:[known.id]})).status,403);
   async function assignedPractice(ids){const assigned=await teacher.ok('teacher/students/'+studentID+'/assignments',{title:'Test practice',ids});return {id:assigned.practiceId,revision:0};}
-  for(const name of ['part-01.json','part-13.json'])for(const [client,status] of [[anonymous,401],[student,403]])assert.equal((await runtime.dispatchFetch('https://grammar.test/data/exercises/'+name,{headers:{Cookie:client.cookie}})).status,status);
+  for(const name of ['part-01.json','part-02.json'])for(const [client,status] of [[anonymous,401],[student,403]])assert.equal((await runtime.dispatchFetch('https://grammar.test/data/exercises/'+name,{headers:{Cookie:client.cookie}})).status,status);
   assert.equal((await runtime.dispatchFetch('https://grammar.test/%64ata/exercises/part-01.json')).status,404);
   const legacy='legacy-free';
   await db.prepare('INSERT INTO practice(id,user_id,items,created) VALUES(?,?,?,?)').bind(legacy,studentID,JSON.stringify([known]),Date.now()/1000).run();

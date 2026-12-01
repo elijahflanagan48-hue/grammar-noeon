@@ -12,7 +12,7 @@ const items=manifest.parts.filter(p=>p.section==='speaking').flatMap(p=>JSON.par
 const active=items.filter(i=>!i.retired);
 const retired=items.filter(i=>i.retired);
 assert.equal(active.length,1000,'active speaking bank size');
-assert.equal(retired.length,500,'legacy speaking archive');
+assert.equal(retired.length,0,'legacy speaking archive removed');
 assert.equal(manifest.sections.speaking,items.length);
 assert.equal(new Set(items.map(i=>i.id)).size,items.length,'unique ids');
 const idMap=JSON.parse(read('content/bankgen/speaking/id-map.json'));
@@ -44,7 +44,6 @@ assert(Math.max(...positions)-Math.min(...positions)<=Math.ceil(positions.reduce
 const src=read('app.js');
 const targets=[...src.matchAll(/"id":\s*"(sv_[a-z_]+)"/g)].map(m=>m[1]);
 assert.equal(targets.length,7);
-for(const target of targets)assert(retired.filter(i=>i.practice_tenses.includes(target)).length>=30,'too few archived tasks for '+target);
 for(const level of ['basic','medium','advanced'])assert(active.filter(i=>i.level===level).length>=100,level);
 // a wrong verb from the brackets is rejected, the official answer is accepted by client and server
 const wrong={say:'told',tell:'said',speak:'talked',talk:'spoke'};
@@ -57,7 +56,7 @@ for(const i of items.filter(i=>i.response_contract!=='manual-review-v1')){
     if(bad&&!b.accepted_answers.some(a=>lemma(a)===lemma(bad)))assert.equal(evaluate(i,[bad]),false,i.id+' accepts '+bad);
   }
 }
-console.log('PASS speaking bank: 1000 active, 500 archived, anchors, schema, balance, targets, grading');
+console.log('PASS speaking bank: 1000 active, archive removed, anchors, schema, balance, targets, grading');
 
 const factoryTargets = PRACTICE_TENSES.filter(t=>t.id.startsWith('sp_'));
 assert.equal(factoryTargets.length,12);

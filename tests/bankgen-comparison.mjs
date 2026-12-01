@@ -15,7 +15,7 @@ const bySource = new Map(source.map(r=>[r.id,r]));
 const mapping = read('content/bankgen/comparison/id-map.json');
 assert.equal(source.length,1000);
 assert.equal(active.length,1000);
-assert.equal(all.filter(i=>i.retired).length,1000);
+assert.equal(all.filter(i=>i.retired).length,0);
 assert.equal(index.sections.comparison,all.length);
 assert.equal(index.content_versions.comparison,'comparison-2026-12-01.1');
 let variants = 0;
@@ -63,4 +63,4 @@ for(const item of active.filter(i=>i.bankgen_format==='transform')){
   context.item=item;assert(vm.runInContext('answerControls(item)',context).includes('<textarea'));
   assert(!vm.runInContext('needsReview(item)',context));
 }
-console.log(`Comparison bank: 1000 active, 1000 archived, 31 selectable targets, ${variants} accepted variants, six formats.`);
+console.log(`Comparison bank: 1000 active, archive removed, 31 selectable targets, ${variants} accepted variants, six formats.`);

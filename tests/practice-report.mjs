@@ -7,7 +7,7 @@ vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(new URL('../app.js',import.meta.url),'utf8').replace(/initialise\(\);/,''),ctx);
 vm.runInContext(fs.readFileSync(new URL('../practice-report.js',import.meta.url),'utf8'),ctx);
 vm.runInContext("account.user={id:'student',role:'student'}",ctx);
-const bank=JSON.parse(fs.readFileSync(new URL('../data/exercises/part-13.json',import.meta.url),'utf8'));
+const bank=JSON.parse(fs.readFileSync(new URL('../data/exercises/part-02.json',import.meta.url),'utf8'));
 const item=bank[0];
 const attempt={date:'2026-10-28T12:00:00Z',total:3,answers:[
  {item,fields:[{submitted:'taller',correct:true,verified:true}]},

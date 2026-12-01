@@ -35,7 +35,6 @@ const cases = [
   ['src-u07-092', 'were waiting', undefined],
   ['src-u08-010', '<img src=x onerror=alert(1)>', undefined],
   ['src-u07-071', 'combine', undefined],
-  ['pv5-s006', 'was being cooked', undefined],
 ];
 for (const [id, value, code] of cases) {
   const item = byId(id), submitted = item.blanks.map(b => b.answer); submitted[0] = value;

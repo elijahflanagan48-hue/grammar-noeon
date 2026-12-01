@@ -15,7 +15,7 @@ for(const path of ['pwa.js','passive.js','passive.css','sw.js','content/theory/0
  const response=await get('/'+path);assert.equal(response.status,200,path);
  assert.equal(await response.text(),fs.readFileSync(new URL(path,root),'utf8'),path+': published file differs');
 }
-for(const path of ['/data/exercises/part-01.json','/data/exercises/part-13.json','/data/exercises/part-56.json','/data/exercises/part-65.json','/api/notifications','/api/teacher/reviews','/api/teacher/students/missing/reports/missing/review'])assert.equal((await get(path)).status,401,path);
+for(const path of ['/data/exercises/part-01.json','/data/exercises/part-02.json','/data/exercises/part-56.json','/data/exercises/part-65.json','/api/notifications','/api/teacher/reviews','/api/teacher/students/missing/reports/missing/review'])assert.equal((await get(path)).status,401,path);
 for(const path of ['/docs/review/PASSIVE-THREE-FORMATS-2026-11-03/REPORT.md','/docs/reports/NOTIFICATIONS-2026-10-28.md','/docs/review/TENSE-CLARITY-2026-10-28.md','/server/app.py','/cloudflare/generated/bank.json','/cloudflare/migrations/0005_notification_reads.sql'])assert.equal((await get(path)).status,404,path);
 const manifest=await (await get('/data/exercises/index.json')).json();
 assert.equal((await get('/api/attempts/missing')).status,401,'Private work details require authentication');

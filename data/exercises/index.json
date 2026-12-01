@@ -2,35 +2,34 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
-  "total_items": 17984,
-  "answer_slots": 23746,
+  "total_items": 12732,
+  "answer_slots": 17069,
   "excluded_non_publishable": 62,
   "levels": {
-    "A1": 51,
-    "A2": 925,
-    "B1": 1165,
+    "A2": 791,
+    "B1": 741,
     "B1+": 442,
-    "B2": 1701,
-    "C1": 784,
-    "C2": 311,
-    "unrated": 12605
+    "B2": 1402,
+    "C1": 712,
+    "C2": 291,
+    "unrated": 8353
   },
   "types": {
-    "active_to_passive": 100,
+    "active_to_passive": 50,
     "bank": 15,
-    "context_cloze": 557,
-    "direct_to_reported": 837,
-    "error_fix": 943,
+    "context_cloze": 406,
+    "direct_to_reported": 55,
+    "error_fix": 860,
     "hunt": 23,
     "match": 19,
     "modal_fix": 50,
     "modal_gap": 700,
     "modal_meaning": 50,
-    "multiple_choice": 2895,
-    "open_brackets": 11147,
+    "multiple_choice": 2267,
+    "open_brackets": 7786,
     "sort": 27,
     "transformation": 300,
-    "translation_ru_en": 297,
+    "translation_ru_en": 100,
     "word_order": 24
   },
   "parts": [
@@ -261,27 +260,6 @@
         "advanced": 4,
         "medium": 3
       }
-    },
-    {
-      "file": "data/exercises/part-13.json",
-      "count": 100,
-      "levels": {
-        "A1": 30,
-        "A2": 32,
-        "B1": 28,
-        "B2": 3,
-        "C1": 4,
-        "C2": 3
-      },
-      "types": {
-        "open_brackets": 96,
-        "multiple_choice": 4
-      },
-      "levels3": {
-        "medium": 15,
-        "basic": 85
-      },
-      "section": "comparison"
     },
     {
       "file": "data/exercises/part-14.json",
@@ -930,298 +908,147 @@
       }
     },
     {
-      "file": "data/exercises/part-48.json",
-      "count": 100,
-      "levels": {
-        "A1": 18,
-        "A2": 23,
-        "B1": 23,
-        "B2": 19,
-        "C1": 10,
-        "C2": 7
-      },
-      "types": {
-        "open_brackets": 95,
-        "multiple_choice": 4,
-        "context_cloze": 1
-      },
-      "levels3": {
-        "basic": 79,
-        "medium": 21
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-49.json",
-      "count": 100,
-      "levels": {
-        "C1": 36,
-        "A2": 9,
-        "B1": 13,
-        "B2": 29,
-        "C2": 10,
-        "A1": 3
-      },
-      "types": {
-        "open_brackets": 89,
-        "multiple_choice": 8,
-        "context_cloze": 3
-      },
-      "levels3": {
-        "basic": 66,
-        "medium": 4,
-        "advanced": 30
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-50.json",
-      "count": 100,
-      "levels": {
-        "C1": 22,
-        "B2": 8,
-        "B1": 70
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "advanced": 30,
-        "medium": 70
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-51.json",
-      "count": 100,
-      "levels": {
-        "B1": 100
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "medium": 100
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-52.json",
-      "count": 100,
-      "levels": {
-        "B1": 90,
-        "B2": 10
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "medium": 90,
-        "advanced": 10
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-53.json",
-      "count": 100,
-      "levels": {
-        "B2": 100
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "advanced": 100
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-54.json",
-      "count": 100,
-      "levels": {
-        "B2": 100
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "advanced": 100
-      },
-      "section": "comparison"
-    },
-    {
-      "file": "data/exercises/part-55.json",
-      "count": 100,
-      "levels": {
-        "B2": 30,
-        "A2": 70
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "advanced": 30,
-        "basic": 70
-      },
-      "section": "comparison"
-    },
-    {
       "file": "data/exercises/part-56.json",
-      "count": 100,
+      "count": 18,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 18
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 18
       },
       "levels3": {
-        "basic": 86,
+        "basic": 4,
         "medium": 7,
         "advanced": 7
       }
     },
     {
       "file": "data/exercises/part-57.json",
-      "count": 100,
+      "count": 21,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 21
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 21
       },
       "levels3": {
+        "basic": 6,
         "medium": 10,
-        "basic": 85,
         "advanced": 5
       }
     },
     {
       "file": "data/exercises/part-58.json",
-      "count": 100,
+      "count": 30,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 30
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 30
       },
       "levels3": {
-        "medium": 88,
-        "advanced": 10,
-        "basic": 2
+        "basic": 2,
+        "medium": 18,
+        "advanced": 10
       }
     },
     {
       "file": "data/exercises/part-59.json",
-      "count": 100,
+      "count": 36,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 36
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 36
       },
       "levels3": {
-        "medium": 86,
-        "advanced": 12,
-        "basic": 2
+        "basic": 2,
+        "medium": 22,
+        "advanced": 12
       }
     },
     {
       "file": "data/exercises/part-60.json",
-      "count": 100,
+      "count": 23,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 23
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 23
       },
       "levels3": {
-        "medium": 17,
-        "advanced": 81,
-        "basic": 2
+        "basic": 2,
+        "medium": 13,
+        "advanced": 8
       }
     },
     {
       "file": "data/exercises/part-61.json",
-      "count": 100,
+      "count": 15,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 15
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 15
       },
       "levels3": {
-        "advanced": 92,
-        "medium": 8
+        "basic": 0,
+        "medium": 8,
+        "advanced": 7
       }
     },
     {
       "file": "data/exercises/part-62.json",
-      "count": 100,
+      "count": 2,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 2
       },
       "types": {
-        "open_brackets": 100
+        "open_brackets": 2
       },
       "levels3": {
-        "basic": 35,
-        "medium": 59,
-        "advanced": 6
-      }
-    },
-    {
-      "file": "data/exercises/part-63.json",
-      "count": 100,
-      "section": "passive",
-      "levels": {
-        "unrated": 100
-      },
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "basic": 15,
-        "medium": 15,
-        "advanced": 70
+        "basic": 1,
+        "medium": 0,
+        "advanced": 1
       }
     },
     {
       "file": "data/exercises/part-64.json",
-      "count": 100,
+      "count": 50,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 50
       },
       "types": {
-        "translation_ru_en": 100
+        "translation_ru_en": 50
       },
       "levels3": {
-        "basic": 44,
-        "medium": 36,
-        "advanced": 20
+        "basic": 18,
+        "medium": 20,
+        "advanced": 12
       }
     },
     {
       "file": "data/exercises/part-65.json",
-      "count": 100,
+      "count": 50,
       "section": "passive",
       "levels": {
-        "unrated": 100
+        "unrated": 50
       },
       "types": {
-        "active_to_passive": 100
+        "active_to_passive": 50
       },
       "levels3": {
-        "basic": 23,
-        "advanced": 43,
-        "medium": 34
+        "basic": 15,
+        "medium": 20,
+        "advanced": 15
       }
     },
     {
@@ -1429,600 +1256,21 @@
       }
     },
     {
-      "file": "data/exercises/part-77.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 38,
-        "translation_ru_en": 8,
-        "open_brackets": 54
-      },
-      "levels3": {
-        "basic": 80,
-        "medium": 20
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-78.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "open_brackets": 44,
-        "direct_to_reported": 44,
-        "translation_ru_en": 12
-      },
-      "levels3": {
-        "medium": 60,
-        "basic": 40
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-79.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 92,
-        "translation_ru_en": 8
-      },
-      "levels3": {
-        "medium": 100
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-80.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 88,
-        "translation_ru_en": 12
-      },
-      "levels3": {
-        "medium": 100
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-81.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 100
-      },
-      "levels3": {
-        "basic": 100
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-82.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 100
-      },
-      "levels3": {
-        "basic": 8,
-        "medium": 92
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-83.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 100
-      },
-      "levels3": {
-        "medium": 88,
-        "advanced": 12
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-84.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 60,
-        "translation_ru_en": 40
-      },
-      "levels3": {
-        "advanced": 68,
-        "medium": 32
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-85.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 100
-      },
-      "levels3": {
-        "medium": 67,
-        "advanced": 33
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-86.json",
-      "section": "reported",
-      "count": 100,
-      "types": {
-        "direct_to_reported": 60,
-        "open_brackets": 20,
-        "translation_ru_en": 20
-      },
-      "levels3": {
-        "medium": 67,
-        "advanced": 33
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-87.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "multiple_choice": 41,
-        "open_brackets": 53,
-        "translation_ru_en": 6
-      },
-      "levels3": {
-        "advanced": 30,
-        "medium": 46,
-        "basic": 24
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-88.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "open_brackets": 88,
-        "multiple_choice": 12
-      },
-      "levels3": {
-        "basic": 59,
-        "medium": 28,
-        "advanced": 13
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-89.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "open_brackets": 84,
-        "multiple_choice": 16
-      },
-      "levels3": {
-        "basic": 46,
-        "medium": 42,
-        "advanced": 12
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-90.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "open_brackets": 84,
-        "multiple_choice": 16
-      },
-      "levels3": {
-        "basic": 43,
-        "medium": 47,
-        "advanced": 10
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-91.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "multiple_choice": 47,
-        "translation_ru_en": 10,
-        "open_brackets": 43
-      },
-      "levels3": {
-        "medium": 53,
-        "basic": 29,
-        "advanced": 18
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-92.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "open_brackets": 75,
-        "multiple_choice": 19,
-        "translation_ru_en": 6
-      },
-      "levels3": {
-        "basic": 48,
-        "medium": 36,
-        "advanced": 16
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-93.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "open_brackets": 76,
-        "multiple_choice": 19,
-        "translation_ru_en": 5
-      },
-      "levels3": {
-        "basic": 58,
-        "advanced": 11,
-        "medium": 31
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-94.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "multiple_choice": 43,
-        "open_brackets": 57
-      },
-      "levels3": {
-        "basic": 35,
-        "medium": 43,
-        "advanced": 22
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-95.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "multiple_choice": 37,
-        "open_brackets": 56,
-        "context_cloze": 7
-      },
-      "levels3": {
-        "medium": 34,
-        "advanced": 48,
-        "basic": 18
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-96.json",
-      "section": "nouns",
-      "count": 100,
-      "types": {
-        "context_cloze": 100
-      },
-      "levels3": {
-        "basic": 45,
-        "medium": 43,
-        "advanced": 12
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-97.json",
-      "count": 100,
-      "section": "speaking",
-      "types": {
-        "open_brackets": 70,
-        "multiple_choice": 30
-      },
-      "levels3": {
-        "basic": 36,
-        "medium": 41,
-        "advanced": 23
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-98.json",
-      "count": 100,
-      "section": "speaking",
-      "types": {
-        "open_brackets": 70,
-        "multiple_choice": 30
-      },
-      "levels3": {
-        "medium": 49,
-        "advanced": 22,
-        "basic": 29
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-99.json",
-      "count": 100,
-      "section": "speaking",
-      "types": {
-        "open_brackets": 60,
-        "multiple_choice": 40
-      },
-      "levels3": {
-        "medium": 45,
-        "advanced": 31,
-        "basic": 24
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-100.json",
-      "count": 100,
-      "section": "speaking",
-      "types": {
-        "open_brackets": 70,
-        "multiple_choice": 30
-      },
-      "levels3": {
-        "medium": 46,
-        "basic": 29,
-        "advanced": 25
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-101.json",
-      "count": 100,
-      "section": "speaking",
-      "types": {
-        "open_brackets": 20,
-        "multiple_choice": 20,
-        "context_cloze": 40,
-        "translation_ru_en": 20
-      },
-      "levels3": {
-        "basic": 31,
-        "advanced": 20,
-        "medium": 49
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-112.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 80,
-        "multiple_choice": 14,
-        "error_fix": 6
-      },
-      "levels3": {
-        "basic": 34,
-        "medium": 38,
-        "advanced": 28
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-113.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 72,
-        "multiple_choice": 20,
-        "error_fix": 8
-      },
-      "levels3": {
-        "medium": 40,
-        "advanced": 32,
-        "basic": 28
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-114.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 72,
-        "multiple_choice": 20,
-        "error_fix": 8
-      },
-      "levels3": {
-        "basic": 29,
-        "medium": 42,
-        "advanced": 29
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-115.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 71,
-        "multiple_choice": 22,
-        "error_fix": 7
-      },
-      "levels3": {
-        "medium": 41,
-        "advanced": 29,
-        "basic": 30
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-116.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "error_fix": 8,
-        "multiple_choice": 17,
-        "open_brackets": 75
-      },
-      "levels3": {
-        "basic": 30,
-        "medium": 40,
-        "advanced": 30
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-117.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 78,
-        "multiple_choice": 15,
-        "error_fix": 7
-      },
-      "levels3": {
-        "basic": 28,
-        "medium": 42,
-        "advanced": 30
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-118.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 69,
-        "multiple_choice": 23,
-        "error_fix": 8
-      },
-      "levels3": {
-        "advanced": 27,
-        "medium": 43,
-        "basic": 30
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-119.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "multiple_choice": 45,
-        "error_fix": 17,
-        "open_brackets": 38
-      },
-      "levels3": {
-        "medium": 39,
-        "advanced": 28,
-        "basic": 33
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
-      "file": "data/exercises/part-120.json",
-      "section": "passive",
-      "count": 100,
-      "types": {
-        "open_brackets": 76,
-        "multiple_choice": 18,
-        "error_fix": 6
-      },
-      "levels3": {
-        "medium": 42,
-        "advanced": 33,
-        "basic": 25
-      },
-      "levels": {
-        "unrated": 100
-      }
-    },
-    {
       "file": "data/exercises/part-121.json",
       "section": "passive",
-      "count": 100,
+      "count": 65,
       "types": {
-        "error_fix": 8,
-        "multiple_choice": 22,
-        "open_brackets": 70
+        "open_brackets": 48,
+        "error_fix": 3,
+        "multiple_choice": 14
       },
       "levels3": {
-        "basic": 75,
-        "medium": 14,
-        "advanced": 11
+        "basic": 65,
+        "medium": 0,
+        "advanced": 0
       },
       "levels": {
-        "unrated": 100
+        "unrated": 65
       }
     },
     {
@@ -2657,20 +1905,6 @@
       }
     },
     {
-      "file": "data/exercises/part-153.json",
-      "section": "comparison",
-      "count": 100,
-      "types": {
-        "open_brackets": 100
-      },
-      "levels3": {
-        "medium": 100
-      },
-      "levels": {
-        "B1": 100
-      }
-    },
-    {
       "file": "data/exercises/part-154.json",
       "section": "comparison",
       "count": 100,
@@ -3051,143 +2285,145 @@
     {
       "file": "data/exercises/part-174.json",
       "section": "passive",
-      "count": 100,
+      "count": 98,
       "types": {
-        "open_brackets": 76,
+        "open_brackets": 74,
         "multiple_choice": 20,
         "error_fix": 4
       },
       "levels3": {
-        "basic": 86,
-        "medium": 14
+        "basic": 84,
+        "medium": 14,
+        "advanced": 0
       },
       "levels": {
-        "unrated": 100
+        "unrated": 98
       }
     },
     {
       "file": "data/exercises/part-175.json",
       "section": "passive",
-      "count": 100,
+      "count": 97,
       "types": {
-        "open_brackets": 68,
+        "open_brackets": 65,
         "error_fix": 9,
         "multiple_choice": 23
       },
       "levels3": {
         "basic": 58,
-        "medium": 39,
+        "medium": 36,
         "advanced": 3
       },
       "levels": {
-        "unrated": 100
+        "unrated": 97
       }
     },
     {
       "file": "data/exercises/part-176.json",
       "section": "passive",
-      "count": 100,
+      "count": 99,
       "types": {
-        "open_brackets": 67,
+        "open_brackets": 66,
         "multiple_choice": 24,
         "error_fix": 9
       },
       "levels3": {
-        "medium": 70,
         "basic": 9,
-        "advanced": 21
+        "medium": 70,
+        "advanced": 20
       },
       "levels": {
-        "unrated": 100
+        "unrated": 99
       }
     },
     {
       "file": "data/exercises/part-177.json",
       "section": "passive",
-      "count": 100,
+      "count": 89,
       "types": {
-        "open_brackets": 60,
+        "open_brackets": 49,
         "error_fix": 12,
         "multiple_choice": 28
       },
       "levels3": {
-        "basic": 18,
-        "medium": 56,
-        "advanced": 26
+        "basic": 14,
+        "medium": 50,
+        "advanced": 25
       },
       "levels": {
-        "unrated": 100
+        "unrated": 89
       }
     },
     {
       "file": "data/exercises/part-178.json",
       "section": "passive",
-      "count": 100,
+      "count": 94,
       "types": {
-        "open_brackets": 56,
+        "open_brackets": 50,
         "error_fix": 15,
         "multiple_choice": 29
       },
       "levels3": {
-        "advanced": 39,
-        "medium": 61
+        "basic": 0,
+        "medium": 55,
+        "advanced": 39
       },
       "levels": {
-        "unrated": 100
+        "unrated": 94
       }
     },
     {
       "file": "data/exercises/part-179.json",
       "section": "passive",
-      "count": 100,
+      "count": 97,
       "types": {
-        "open_brackets": 43,
+        "open_brackets": 40,
         "multiple_choice": 49,
         "error_fix": 8
       },
       "levels3": {
-        "advanced": 5,
-        "medium": 65,
-        "basic": 30
+        "basic": 28,
+        "medium": 64,
+        "advanced": 5
       },
       "levels": {
-        "unrated": 100
+        "unrated": 97
       }
     },
     {
       "file": "data/exercises/part-180.json",
       "section": "passive",
-      "count": 100,
+      "count": 90,
       "types": {
-        "open_brackets": 66,
-        "multiple_choice": 22,
+        "open_brackets": 60,
+        "multiple_choice": 18,
         "error_fix": 12
       },
       "levels3": {
         "basic": 36,
         "medium": 15,
-        "advanced": 49
+        "advanced": 39
       },
       "levels": {
-        "unrated": 100
+        "unrated": 90
       }
     },
     {
       "file": "data/exercises/part-181.json",
       "section": "passive",
-      "count": 100,
+      "count": 74,
       "types": {
-        "open_brackets": 59,
-        "multiple_choice": 26,
-        "error_fix": 15
+        "open_brackets": 42,
+        "multiple_choice": 20,
+        "error_fix": 12
       },
       "levels3": {
         "basic": 17,
-        "advanced": 57,
-        "medium": 26
+        "medium": 25,
+        "advanced": 32
       },
       "levels": {
-        "unrated": 100
+        "unrated": 74
       }
     },
     {
@@ -3416,13 +2652,13 @@
     }
   ],
   "sections": {
-    "comparison": 2000,
+    "comparison": 1000,
     "tenses": 4379,
-    "passive": 2880,
+    "passive": 1128,
     "modals": 1040,
-    "reported": 2000,
-    "nouns": 2000,
-    "speaking": 1500,
+    "reported": 1000,
+    "nouns": 1000,
+    "speaking": 1000,
     "infinitive": 1179,
     "conditionals": 1006
   },
@@ -3438,9 +2674,9 @@
     "conditionals": "conditionals-2026-11-23.3"
   },
   "levels3": {
-    "advanced": 4744,
-    "medium": 7653,
-    "basic": 5587
+    "advanced": 3402,
+    "basic": 3976,
+    "medium": 5354
   },
   "section_types": {
     "comparison": {

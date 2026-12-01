@@ -14,7 +14,7 @@ for(const auth of [fixtures.teacher,fixtures['anna-fixture']]) {
   assert.match(me.user.email,/@example\.test$/);
 }
 for(const [auth,status] of [[null,401],[fixtures['anna-fixture'],403],[fixtures.teacher,200]]) {
-  const response = await fetch(origin+'/data/exercises/part-13.json',{headers:auth?{Cookie:auth.cookie}:{},cache:'no-store'});
+  const response = await fetch(origin+'/data/exercises/part-02.json',{headers:auth?{Cookie:auth.cookie}:{},cache:'no-store'});
   assert.equal(response.status,status);
   if(status===200) {
     const bank = await response.json();
@@ -24,7 +24,7 @@ for(const [auth,status] of [[null,401],[fixtures['anna-fixture'],403],[fixtures.
 }
 for(const path of ['/docs/review/COMPARISON-SOURCES-2026-10-27.md','/server/grading.py','/cloudflare/generated/bank.json'])
   assert.equal((await fetch(origin+path)).status,404,path);
-const bank = JSON.parse(fs.readFileSync(new URL('../data/exercises/part-13.json',import.meta.url),'utf8'));
+const bank = JSON.parse(fs.readFileSync(new URL('../data/exercises/part-02.json',import.meta.url),'utf8'));
 const cosy = bank.find(item=>item.blanks?.[0]?.base_adjective==='cosy'&&item.blanks[0].answer==='cosier');
 const bound = bank.find(item=>item.id==='cmp-0158');
 const rewrite = bank.find(item=>item.id==='cmp-0145');
