@@ -25,7 +25,7 @@ def main() -> None:
     passive = [item for item in items if item.get('topic')=='passive']
     tenses = [item for item in items if not item['id'].startswith('cmp-') and item.get('topic') not in {'passive','modals','reported','nouns','speaking','infinitive','conditionals','comparison'}]
     modals = [item for item in items if item.get('topic') == 'modals']
-    assert len(modals) == manifest['sections']['modals'] == 1040
+    assert len(modals) == manifest['sections']['modals'] == 1140
     if (SOURCE / 'data/modal-verbs.exercises.jsonl').exists():
         assert modals == [adapt(row) for row in read_source()], 'Modal adapter changed author content or ordering'
     else:

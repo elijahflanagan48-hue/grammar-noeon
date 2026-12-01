@@ -6,7 +6,7 @@ const require=createRequire(import.meta.url),{evaluate}=require('../app.js');
 const root=new URL('../',import.meta.url);
 const index=JSON.parse(fs.readFileSync(new URL('data/exercises/index.json',root),'utf8'));
 const modals=index.parts.flatMap(part=>JSON.parse(fs.readFileSync(new URL(part.file,root),'utf8'))).filter(item=>item.topic==='modals');
-assert.equal(modals.length,1040);
+assert.equal(modals.length,1140);
 const normalize=value=>value.replace(/[\u2019\u2018\u02bc]/g,"'").trim().toLowerCase().replace(/\s+/g,' ').replace(/[.!?]+$/,'').trim();
 const variants=value=>[value,value.toUpperCase(),value.toLowerCase(),' \t'+value+'\n ',value.replace(/'/g,'’'),value.replace(/'/g,'‘'),value.replace(/'/g,'ʼ'),value.replace(/ /g,' \t '),value+'.!?'];
 let accepted=0,rejected=0,choices=0,fixes=0;
@@ -48,7 +48,7 @@ for(const item of modals) {
     fixes++;
   }
 }
-assert.equal(fixes,50);
-assert.equal(choices,1000);
+assert.equal(fixes,58);
+assert.equal(choices,1112);
 assert(accepted>10000 && rejected>2000);
-console.log(`Modal checker: all 1040 records, ${accepted} accepted normalization/answer variants, ${rejected} field distractors, ${choices} choice positions and ${fixes} uncorrected sentences verified in server and browser checkers.`);
+console.log(`Modal checker: all 1140 records, ${accepted} accepted normalization/answer variants, ${rejected} field distractors, ${choices} choice positions and ${fixes} uncorrected sentences verified in server and browser checkers.`);

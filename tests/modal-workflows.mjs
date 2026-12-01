@@ -124,5 +124,5 @@ try {
  }
  const stats=await student.ok('statistics');const section=stats.kinds.practice.sections.find(s=>s.id==='modals');assert(section.checked>0&&section.topics.every(t=>t.id.startsWith('mv_S')));checks++;
  for(const bad of [{...filters,tenses:['present_simple']},{...filters,types:['open_brackets']},{...filters,levels:['C2']}])equal((await student.call('practice/start',bad)).status,400,'Other section filter rejected');
- console.log(JSON.stringify({checks,modals:1040,subrules:31,formats:5,privacy:true,drafts:true,partialTextScore:true,storedReports:true,assignment:true,statistics:true}));
+ console.log(JSON.stringify({checks,modals:1140,subrules:31,formats:5,privacy:true,drafts:true,partialTextScore:true,storedReports:true,assignment:true,statistics:true}));
 } finally {await runtime.dispose();fs.rmSync(temporary,{recursive:true,force:true});}

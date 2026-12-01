@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
-  "total_items": 13431,
-  "answer_slots": 17727,
+  "total_items": 13531,
+  "answer_slots": 17827,
   "excluded_non_publishable": 62,
   "levels": {
     "B1+": 442,
@@ -12,16 +12,16 @@
     "B2": 1402,
     "C1": 712,
     "C2": 291,
-    "unrated": 9052
+    "unrated": 9152
   },
   "types": {
     "open_brackets": 8090,
-    "multiple_choice": 2527,
+    "multiple_choice": 2555,
     "context_cloze": 406,
     "translation_ru_en": 100,
     "active_to_passive": 50,
-    "modal_gap": 700,
-    "modal_fix": 50,
+    "modal_gap": 764,
+    "modal_fix": 58,
     "modal_meaning": 50,
     "error_fix": 995,
     "sort": 27,
@@ -2753,13 +2753,29 @@
       "levels": {
         "unrated": 100
       }
+    },
+    {
+      "file": "data/exercises/part-192.json",
+      "count": 100,
+      "section": "modals",
+      "types": {
+        "modal_gap": 64,
+        "multiple_choice": 28,
+        "modal_fix": 8
+      },
+      "levels3": {
+        "basic": 100
+      },
+      "levels": {
+        "unrated": 100
+      }
     }
   ],
   "sections": {
     "comparison": 1100,
     "tenses": 4379,
     "passive": 1228,
-    "modals": 1040,
+    "modals": 1140,
     "reported": 1099,
     "nouns": 1102,
     "speaking": 1099,
@@ -2770,7 +2786,7 @@
     "tenses": "tenses-2026-11-30.5",
     "comparison": "comparison-2026-12-02.1",
     "passive": "passive-2026-12-02.1",
-    "modals": "modals-2026-12-01.1",
+    "modals": "modals-2026-12-02.1",
     "reported": "reported-2026-12-02.1",
     "nouns": "nouns-2026-12-02.1",
     "speaking": "speaking-2026-12-02.1",
@@ -2780,7 +2796,7 @@
   "levels3": {
     "advanced": 3800,
     "medium": 5350,
-    "basic": 4281
+    "basic": 4381
   },
   "section_types": {
     "comparison": {
@@ -2803,10 +2819,10 @@
     },
     "modals": {
       "context_cloze": 40,
-      "modal_fix": 50,
-      "modal_gap": 700,
+      "modal_fix": 58,
+      "modal_gap": 764,
       "modal_meaning": 50,
-      "multiple_choice": 200
+      "multiple_choice": 228
     },
     "reported": {
       "direct_to_reported": 55,
@@ -2925,6 +2941,18 @@
       "pv_question": 7,
       "pv_negative": 1,
       "pv_agent": 6
+    },
+    "modals": {
+      "mv_R11": 10,
+      "mv_R1": 6,
+      "mv_R2": 4,
+      "mv_R3": 15,
+      "mv_R4": 6,
+      "mv_R5": 16,
+      "mv_R6": 6,
+      "mv_R7": 10,
+      "mv_R8": 15,
+      "mv_R9": 12
     }
   }
 }
