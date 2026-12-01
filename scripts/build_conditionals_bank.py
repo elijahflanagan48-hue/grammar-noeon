@@ -10,9 +10,9 @@ from bankgen_specs import SPECS
 ROOT = Path(__file__).resolve().parents[1]
 import sys as _sys
 if '--force' not in _sys.argv:
-    raise SystemExit('Conditionals bank was rewritten by NOEON QA (conditionals-2026-12-01.1); rebuilding from content/bankgen would discard those edits. Use --force only to deliberately regenerate.')
+    raise SystemExit('Conditionals bank was rewritten by NOEON QA (conditionals-2026-12-01.2); rebuilding from content/bankgen would discard those edits. Use --force only to deliberately regenerate.')
 
-VERSION = 'conditionals-2026-12-01.1'
+VERSION = 'conditionals-2026-12-01.2'
 TARGETS = dict(zip((f'C{n}' for n in range(1, 12)), (
     'cd_zero', 'cd_first', 'cd_conj', 'cd_second', 'cd_third', 'cd_mixed',
     'cd_implied', 'cd_inversion', 'cd_wish', 'cd_unreal', 'cd_all')))

@@ -13,10 +13,10 @@ const bank=index.parts.flatMap(p=>JSON.parse(read(p.file))).filter(i=>i.topic===
 const raw=Array.from({length:30},(_,n)=>read('content/bankgen/conditionals/final/CD'+String(n+1).padStart(2,'0')+'.jsonl'));
 const source=raw.flatMap(text=>text.split('\n').filter(l=>l.trim()&&!l.startsWith('#')).map(l=>JSON.parse(l)));
 const byId=new Map(source.map(i=>[i.id,i]));
-const expected={gap:228,mini:114,mc:187,fix:118,which:86,transform:98,fact:67,match:19,sort:27,bank:15,hunt:23,order:24};
-assert.equal(bank.length,1006);assert.equal(index.sections.conditionals,1006);
-assert.equal(index.content_versions.conditionals,'conditionals-2026-12-01.1');
-assert.equal(new Set(bank.map(i=>i.id)).size,1006);
+const expected={gap:271,mini:114,mc:232,fix:130,which:86,transform:98,fact:67,match:19,sort:27,bank:15,hunt:23,order:24};
+assert.equal(bank.length,1106);assert.equal(index.sections.conditionals,1106);
+assert.equal(index.content_versions.conditionals,'conditionals-2026-12-01.2');
+assert.equal(new Set(bank.map(i=>i.id)).size,1106);
 assert.deepEqual(Object.fromEntries(Object.keys(expected).map(f=>[f,bank.filter(i=>i.source_format===f).length])),expected);
 const ctx={document:{querySelector(){}},localStorage:{getItem(){return null}},module:{exports:{}}};
 vm.createContext(ctx);vm.runInContext(read('app.js'),ctx);
@@ -73,4 +73,4 @@ const counts={},levels={};for(const item of bank){const t=item.practice_tenses[0
 assert.equal(Object.keys(counts).length,11);
 assert(Object.entries(counts).every(([c,n])=>n>=(c.startsWith('cd_inversion')?4:8)),'every construction has enough items');
 assert.deepEqual([...levels.cd_inversion],['advanced']);
-console.log(`Conditionals: 1006 items, 12 source formats, ${variants} exact accepted variants, ${negatives} negative submissions, map filters, NOEON QA bank (no longer rebuilt from authoring sources) passed.`);
+console.log(`Conditionals: 1106 items, 12 source formats, ${variants} exact accepted variants, ${negatives} negative submissions, map filters, NOEON QA bank (no longer rebuilt from authoring sources) passed.`);

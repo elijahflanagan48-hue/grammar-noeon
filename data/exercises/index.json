@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
-  "total_items": 12732,
-  "answer_slots": 17018,
+  "total_items": 12832,
+  "answer_slots": 17118,
   "excluded_non_publishable": 62,
   "levels": {
     "B1+": 442,
@@ -12,18 +12,18 @@
     "B2": 1402,
     "C1": 712,
     "C2": 291,
-    "unrated": 8353
+    "unrated": 8453
   },
   "types": {
-    "open_brackets": 7790,
-    "multiple_choice": 2263,
+    "open_brackets": 7833,
+    "multiple_choice": 2308,
     "context_cloze": 406,
     "translation_ru_en": 100,
     "active_to_passive": 50,
     "modal_gap": 700,
     "modal_fix": 50,
     "modal_meaning": 50,
-    "error_fix": 860,
+    "error_fix": 872,
     "sort": 27,
     "match": 19,
     "transformation": 300,
@@ -2641,6 +2641,22 @@
       "levels": {
         "unrated": 79
       }
+    },
+    {
+      "file": "data/exercises/part-185.json",
+      "count": 100,
+      "section": "conditionals",
+      "types": {
+        "open_brackets": 43,
+        "multiple_choice": 45,
+        "error_fix": 12
+      },
+      "levels3": {
+        "basic": 100
+      },
+      "levels": {
+        "unrated": 100
+      }
     }
   ],
   "sections": {
@@ -2652,7 +2668,7 @@
     "nouns": 1000,
     "speaking": 1000,
     "infinitive": 1179,
-    "conditionals": 1006
+    "conditionals": 1106
   },
   "content_versions": {
     "tenses": "tenses-2026-11-30.5",
@@ -2663,12 +2679,12 @@
     "nouns": "nouns-2026-12-01.1",
     "speaking": "speaking-2026-12-01.1",
     "infinitive": "infinitive-2026-12-01.1",
-    "conditionals": "conditionals-2026-12-01.1"
+    "conditionals": "conditionals-2026-12-01.2"
   },
   "levels3": {
     "advanced": 3800,
     "medium": 5350,
-    "basic": 3582
+    "basic": 3682
   },
   "section_types": {
     "comparison": {
@@ -2723,9 +2739,9 @@
       "translation_ru_en": 50
     },
     "conditionals": {
-      "open_brackets": 228,
-      "multiple_choice": 340,
-      "error_fix": 118,
+      "open_brackets": 271,
+      "multiple_choice": 385,
+      "error_fix": 130,
       "sort": 27,
       "match": 19,
       "context_cloze": 114,
@@ -2737,65 +2753,65 @@
   },
   "construction_counts": {
     "conditionals": {
-      "cd_as_if": 17,
-      "cd_conj_as_long_as": 14,
+      "cd_as_if": 18,
+      "cd_conj_as_long_as": 16,
       "cd_conj_even_if": 10,
-      "cd_conj_in_case": 14,
+      "cd_conj_in_case": 17,
       "cd_conj_on_condition": 11,
       "cd_conj_only_if": 11,
-      "cd_conj_provided": 15,
+      "cd_conj_provided": 17,
       "cd_conj_suppose": 8,
-      "cd_conj_unless": 19,
+      "cd_conj_unless": 24,
       "cd_conj_whether": 12,
       "cd_first_imperative": 13,
       "cd_first_modal": 13,
-      "cd_first_no_will_after_if": 49,
+      "cd_first_no_will_after_if": 58,
       "cd_first_vs_zero": 11,
-      "cd_first_when_if": 15,
-      "cd_first_will": 46,
+      "cd_first_when_if": 16,
+      "cd_first_will": 51,
       "cd_id_prefer": 14,
-      "cd_if_only": 19,
+      "cd_if_only": 21,
       "cd_if_when": 12,
       "cd_implied_but_for": 13,
       "cd_implied_if_it_werent": 11,
       "cd_implied_if_so": 12,
-      "cd_implied_imperative": 14,
-      "cd_implied_in_that_case": 12,
-      "cd_implied_otherwise": 20,
-      "cd_implied_without": 18,
+      "cd_implied_imperative": 15,
+      "cd_implied_in_that_case": 13,
+      "cd_implied_otherwise": 24,
+      "cd_implied_without": 20,
       "cd_inversion_had": 6,
       "cd_inversion_negative": 6,
       "cd_inversion_should": 5,
       "cd_inversion_were": 6,
-      "cd_its_time": 17,
+      "cd_its_time": 20,
       "cd_mixed_choose": 13,
-      "cd_mixed_past_present": 72,
-      "cd_mixed_present_past": 43,
+      "cd_mixed_past_present": 76,
+      "cd_mixed_present_past": 45,
       "cd_real_or_unreal": 20,
       "cd_second_could_might": 13,
-      "cd_second_if_i_were_you": 12,
+      "cd_second_if_i_were_you": 13,
       "cd_second_polite_would": 11,
-      "cd_second_question": 15,
-      "cd_second_were": 13,
+      "cd_second_question": 16,
+      "cd_second_were": 14,
       "cd_second_were_to": 12,
-      "cd_second_would": 60,
+      "cd_second_would": 72,
       "cd_third_contracted": 13,
       "cd_third_could_might": 25,
-      "cd_third_form": 70,
-      "cd_third_negative": 51,
+      "cd_third_form": 79,
+      "cd_third_negative": 52,
       "cd_third_question": 16,
-      "cd_trap_will_after_if": 21,
-      "cd_trap_would_after_if": 28,
+      "cd_trap_will_after_if": 22,
+      "cd_trap_would_after_if": 29,
       "cd_type_choice": 17,
       "cd_what_if": 12,
-      "cd_wish_could": 15,
-      "cd_wish_past": 29,
-      "cd_wish_past_perfect": 31,
-      "cd_wish_would": 27,
-      "cd_would_rather": 14,
-      "cd_zero_fact": 13,
-      "cd_zero_habit": 21,
-      "cd_zero_if_when": 16,
+      "cd_wish_could": 17,
+      "cd_wish_past": 34,
+      "cd_wish_past_perfect": 33,
+      "cd_wish_would": 28,
+      "cd_would_rather": 18,
+      "cd_zero_fact": 17,
+      "cd_zero_habit": 24,
+      "cd_zero_if_when": 21,
       "cd_zero_imperative": 12
     }
   }
