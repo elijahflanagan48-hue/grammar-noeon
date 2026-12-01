@@ -1,3 +1,7 @@
+# 1 декабря 2026 (вечер). Conditionals — проверка фильтром NOEON QA
+
+Живой банк Conditionals (1006 заданий) прошёл фильтр NOEON QA: PASS 1006, REVIEW 0, REJECT 0 (сначала 750 PASS). Фильтр расширен на специальные форматы (bank, match, sort, word_order, hunt). Сокращены слишком длинные предложения и тексты, заменены редкие слова, исправлены «a extra» и лишние пробелы. Для advanced-текстов Conditionals лимит поднят с 60 до 70 слов (в text-форматах неизбежно 3–4 условных конструкции). Уровни пересчитаны: basic 277→197, medium 436→431, advanced 293→378. Версия контента: conditionals-2026-12-01.1; PWA: grammar-v127-conditionals.
+
 # 1 декабря 2026 (вечер). Speaking — проверка фильтром NOEON QA
 
 Живой банк Speaking (1000 заданий) прошёл фильтр NOEON QA: PASS 1000, REVIEW 0, REJECT 0 (сначала 503 PASS). Американское написание заменено британским (neighbour, favourite, Mum, colour, lift, underground, travelled, centre, theatre), сокращены слишком длинные предложения и мини-тексты, заменены слова не по уровню, разнообразны инструкции в перефразированиях. Уровни пересчитаны: basic 305→142, medium 401→386, advanced 294→472. Версия контента: speaking-2026-12-01.1; PWA: grammar-v126-speaking.

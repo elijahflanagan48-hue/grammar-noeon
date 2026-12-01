@@ -6,31 +6,31 @@
   "answer_slots": 17018,
   "excluded_non_publishable": 62,
   "levels": {
+    "B1+": 442,
     "A2": 791,
     "B1": 741,
-    "B1+": 442,
     "B2": 1402,
     "C1": 712,
     "C2": 291,
     "unrated": 8353
   },
   "types": {
-    "active_to_passive": 50,
-    "bank": 15,
-    "context_cloze": 406,
-    "direct_to_reported": 55,
-    "error_fix": 860,
-    "hunt": 23,
-    "match": 19,
-    "modal_fix": 50,
-    "modal_gap": 700,
-    "modal_meaning": 50,
-    "multiple_choice": 2263,
     "open_brackets": 7790,
-    "sort": 27,
-    "transformation": 300,
+    "multiple_choice": 2263,
+    "context_cloze": 406,
     "translation_ru_en": 100,
-    "word_order": 24
+    "active_to_passive": 50,
+    "modal_gap": 700,
+    "modal_fix": 50,
+    "modal_meaning": 50,
+    "error_fix": 860,
+    "sort": 27,
+    "match": 19,
+    "transformation": 300,
+    "word_order": 24,
+    "bank": 15,
+    "hunt": 23,
+    "direct_to_reported": 55
   },
   "parts": [
     {
@@ -1273,19 +1273,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 10,
-        "error_fix": 12,
-        "match": 5,
-        "multiple_choice": 28,
         "open_brackets": 35,
+        "multiple_choice": 28,
+        "error_fix": 12,
         "sort": 4,
+        "match": 5,
+        "context_cloze": 10,
         "transformation": 4,
         "word_order": 2
       },
       "levels3": {
-        "advanced": 8,
-        "basic": 55,
-        "medium": 37
+        "basic": 43,
+        "medium": 49,
+        "advanced": 8
       },
       "levels": {
         "unrated": 100
@@ -1296,20 +1296,20 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "bank": 10,
+        "open_brackets": 28,
         "context_cloze": 9,
+        "multiple_choice": 29,
         "error_fix": 11,
         "match": 1,
-        "multiple_choice": 29,
-        "open_brackets": 28,
         "sort": 1,
+        "word_order": 1,
         "transformation": 10,
-        "word_order": 1
+        "bank": 10
       },
       "levels3": {
-        "advanced": 23,
-        "basic": 28,
-        "medium": 49
+        "medium": 41,
+        "basic": 20,
+        "advanced": 39
       },
       "levels": {
         "unrated": 100
@@ -1320,19 +1320,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 15,
-        "error_fix": 12,
-        "match": 4,
-        "multiple_choice": 32,
         "open_brackets": 26,
-        "sort": 3,
+        "context_cloze": 15,
+        "multiple_choice": 32,
+        "error_fix": 12,
         "transformation": 5,
-        "word_order": 3
+        "match": 4,
+        "word_order": 3,
+        "sort": 3
       },
       "levels3": {
-        "advanced": 18,
-        "basic": 39,
-        "medium": 43
+        "medium": 48,
+        "advanced": 26,
+        "basic": 26
       },
       "levels": {
         "unrated": 100
@@ -1343,19 +1343,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 19,
-        "error_fix": 12,
-        "hunt": 3,
-        "match": 3,
         "multiple_choice": 32,
-        "open_brackets": 19,
+        "error_fix": 12,
         "transformation": 9,
-        "word_order": 3
+        "match": 3,
+        "hunt": 3,
+        "word_order": 3,
+        "open_brackets": 19,
+        "context_cloze": 19
       },
       "levels3": {
-        "advanced": 33,
-        "basic": 15,
-        "medium": 52
+        "medium": 47,
+        "advanced": 44,
+        "basic": 9
       },
       "levels": {
         "unrated": 100
@@ -1366,19 +1366,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "bank": 2,
         "context_cloze": 13,
+        "open_brackets": 20,
+        "multiple_choice": 39,
         "error_fix": 9,
         "hunt": 4,
-        "multiple_choice": 39,
-        "open_brackets": 20,
         "transformation": 11,
-        "word_order": 2
+        "word_order": 2,
+        "bank": 2
       },
       "levels3": {
-        "advanced": 56,
-        "basic": 10,
-        "medium": 34
+        "advanced": 72,
+        "medium": 22,
+        "basic": 6
       },
       "levels": {
         "unrated": 100
@@ -1389,19 +1389,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "bank": 2,
-        "context_cloze": 9,
-        "error_fix": 13,
-        "match": 2,
-        "multiple_choice": 29,
         "open_brackets": 20,
         "transformation": 20,
-        "word_order": 5
+        "multiple_choice": 29,
+        "error_fix": 13,
+        "context_cloze": 9,
+        "word_order": 5,
+        "bank": 2,
+        "match": 2
       },
       "levels3": {
-        "advanced": 43,
-        "basic": 18,
-        "medium": 39
+        "medium": 33,
+        "advanced": 53,
+        "basic": 14
       },
       "levels": {
         "unrated": 100
@@ -1412,19 +1412,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 13,
-        "error_fix": 10,
-        "hunt": 4,
-        "match": 2,
         "multiple_choice": 37,
+        "match": 2,
+        "context_cloze": 13,
         "open_brackets": 19,
+        "transformation": 6,
+        "error_fix": 10,
         "sort": 9,
-        "transformation": 6
+        "hunt": 4
       },
       "levels3": {
-        "advanced": 29,
-        "basic": 28,
-        "medium": 43
+        "basic": 20,
+        "medium": 42,
+        "advanced": 38
       },
       "levels": {
         "unrated": 100
@@ -1435,19 +1435,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 10,
-        "error_fix": 12,
-        "hunt": 6,
         "multiple_choice": 37,
-        "open_brackets": 17,
+        "context_cloze": 10,
         "sort": 5,
+        "hunt": 6,
+        "open_brackets": 17,
+        "error_fix": 12,
         "transformation": 9,
         "word_order": 4
       },
       "levels3": {
-        "advanced": 25,
-        "basic": 29,
-        "medium": 46
+        "basic": 19,
+        "advanced": 32,
+        "medium": 49
       },
       "levels": {
         "unrated": 100
@@ -1458,19 +1458,19 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 8,
-        "error_fix": 14,
-        "hunt": 3,
         "multiple_choice": 37,
         "open_brackets": 22,
+        "context_cloze": 8,
+        "error_fix": 14,
         "sort": 3,
         "transformation": 11,
+        "hunt": 3,
         "word_order": 2
       },
       "levels3": {
         "advanced": 28,
-        "basic": 26,
-        "medium": 46
+        "basic": 20,
+        "medium": 52
       },
       "levels": {
         "unrated": 100
@@ -1481,20 +1481,20 @@
       "count": 100,
       "section": "conditionals",
       "types": {
-        "context_cloze": 8,
-        "error_fix": 11,
-        "hunt": 3,
-        "match": 2,
-        "multiple_choice": 39,
         "open_brackets": 22,
-        "sort": 2,
+        "multiple_choice": 39,
+        "context_cloze": 8,
         "transformation": 11,
-        "word_order": 2
+        "hunt": 3,
+        "error_fix": 11,
+        "word_order": 2,
+        "sort": 2,
+        "match": 2
       },
       "levels3": {
-        "advanced": 29,
-        "basic": 28,
-        "medium": 43
+        "basic": 20,
+        "medium": 44,
+        "advanced": 36
       },
       "levels": {
         "unrated": 100
@@ -1505,15 +1505,14 @@
       "count": 6,
       "section": "conditionals",
       "types": {
-        "bank": 1,
+        "transformation": 2,
         "error_fix": 2,
-        "multiple_choice": 1,
-        "transformation": 2
+        "bank": 1,
+        "multiple_choice": 1
       },
       "levels3": {
-        "advanced": 1,
-        "basic": 1,
-        "medium": 4
+        "medium": 4,
+        "advanced": 2
       },
       "levels": {
         "unrated": 6
@@ -2664,12 +2663,12 @@
     "nouns": "nouns-2026-12-01.1",
     "speaking": "speaking-2026-12-01.1",
     "infinitive": "infinitive-2026-12-01.1",
-    "conditionals": "conditionals-2026-11-23.3"
+    "conditionals": "conditionals-2026-12-01.1"
   },
   "levels3": {
-    "advanced": 3715,
-    "basic": 3662,
-    "medium": 5355
+    "advanced": 3800,
+    "medium": 5350,
+    "basic": 3582
   },
   "section_types": {
     "comparison": {
@@ -2724,16 +2723,16 @@
       "translation_ru_en": 50
     },
     "conditionals": {
-      "bank": 15,
-      "context_cloze": 114,
-      "error_fix": 118,
-      "hunt": 23,
-      "match": 19,
-      "multiple_choice": 340,
       "open_brackets": 228,
+      "multiple_choice": 340,
+      "error_fix": 118,
       "sort": 27,
+      "match": 19,
+      "context_cloze": 114,
       "transformation": 98,
-      "word_order": 24
+      "word_order": 24,
+      "bank": 15,
+      "hunt": 23
     }
   },
   "construction_counts": {
