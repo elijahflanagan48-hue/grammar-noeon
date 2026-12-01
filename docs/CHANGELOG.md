@@ -1,3 +1,7 @@
+# 1 декабря 2026 (день). Infinitive — проверка фильтром NOEON QA
+
+Живой банк Infinitive (1179 заданий) прошёл фильтр NOEON QA: PASS 1179, REVIEW 0, REJECT 0 (сначала PASS 1118, REVIEW 61). Заменены слова не по уровню (thankfully, camper, dough, apologise, fond, pottery, sour, crisp, attach, lid), сокращены 13 длинных предложений и 12 мини-текстов, 24 мини-текста получили уровень по длине и числу пропусков. В вариантах тестов исправлены два написания (wraped, spined) и убран спорный вариант «sitting» после «I'd prefer». В фильтр добавлен профиль Infinitive (лимиты 13 / 20 / 27 слов, правила «после enjoy/avoid/finish… нужен -ing», «после hope/decide/agree… нужен to do»), эталон из 8 хороших и 7 плохих заданий. Версия банка `infinitive-2026-12-01.1`, кэш PWA `grammar-v121-infinitive`. Исходники docs/infinitive-gerund/source не менялись: банк правился напрямую в data/exercises.
+
 # 1 декабря 2026. Modals — проверка фильтром NOEON QA
 
 Живой банк Modals (1040 заданий) прошёл фильтр NOEON QA: PASS 1040, REVIEW 0, REJECT 0 (сначала PASS 767, REVIEW 32, REJECT 1). Сокращены 18 слишком длинных предложений уровня basic и заменены слова не по уровню (seventeen, penguins, dolphins, vase, apologised, obey, calculators, hygiene, vegetarian, violin, usher). Убраны 4 дубликата и 2 набора вариантов с формами не из набора подпункта (S10, S13). 40 мини-текстов с пропусками получили уровень по длине и числу пропусков. В фильтр добавлен профиль Modals. Версия банка `modals-2026-12-01.1`, кэш PWA `grammar-v120-modals`.
