@@ -4,7 +4,7 @@ import { handleTaskIssues } from './task-issues.mjs';
 import { assessmentTitle } from './generated/assessment-config.mjs';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { BANK_CHUNKS, preloaded } from './generated/bank-source.mjs';
-import bankKeyIndex from './generated/bank-keys.json';
+import bankKeyIndex from './generated/bank-keys.json' with { type: 'json' };
 import assessments from './generated/assessments.json' with {type:'json'};
 import { updatedPracticeSettings, balancedPractice, exerciseTenses, PRACTICE_TENSES, exerciseSection, targetSection, supportedResponseContract } from './generated/selection.mjs';
 import { grade } from './generated/checker.mjs';

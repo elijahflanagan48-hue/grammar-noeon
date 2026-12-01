@@ -67,7 +67,7 @@ export function grade(item, submitted) {
             (target / f'worker-bank-{number:02d}.json').write_text(json.dumps(chunk, ensure_ascii=False))
         bank_source = f'export const BANK_CHUNKS = {len(chunks)};\nexport const preloaded = null;\n'
     else:
-        bank_source = "import bank from './bank.json';\nexport const BANK_CHUNKS = 0;\nexport const preloaded = bank;\n"
+        bank_source = "import bank from './bank.json' with {type:'json'};\nexport const BANK_CHUNKS = 0;\nexport const preloaded = bank;\n"
     (GENERATED / 'bank-source.mjs').write_text(bank_source)
     subprocess.run(['node', str(ROOT / 'scripts/build_bank_key_index.mjs')], check=True)
     assessment_source=(ROOT/'assessments.js').read_text()
