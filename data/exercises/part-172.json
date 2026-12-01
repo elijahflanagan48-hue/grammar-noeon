@@ -3,12 +3,12 @@
     "id": "sp-S2-175",
     "topic": "speaking",
     "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-18",
     "bankgen_format": "mc",
-    "prompt": "When his soup turned bright purple from the red cabbage, the flatmate called his mom to ___ about the kitchen disaster.",
+    "prompt": "The flatmate called his mum to ___ about the kitchen disaster.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Глагол talk сочетается с предлогом about (talk about something) для описания неформального разговора.",
     "rule_refs": [
@@ -38,14 +38,14 @@
       1
     ],
     "answer": "talk",
-    "summary": "When his soup turned bright purple from the red cabbage, the flatmate called his mom to talk about the kitchen disaster.",
-    "answer_text": "When his soup turned bright purple from the red cabbage, the flatmate called his mom to talk about the kitchen disaster."
+    "summary": "The flatmate called his mum to talk about the kitchen disaster.",
+    "answer_text": "The flatmate called his mum to talk about the kitchen disaster."
   },
   {
     "id": "sp-S2-176",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-19",
@@ -80,8 +80,8 @@
   {
     "id": "sp-S2-177",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-20",
@@ -118,13 +118,13 @@
   {
     "id": "sp-S2-178",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-21",
     "bankgen_format": "fix",
-    "prompt": "After the toy show, the artist spoke the children about how thin strings make the dragon fly.",
+    "prompt": "The artist spoke the children about how thin strings make the dragon fly.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "После глагола speak перед адресатом речи обязательно ставится предлог to или with (spoke to the children).",
     "rule_refs": [
@@ -143,26 +143,26 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "After the toy show, the artist spoke to the children about how thin strings make the dragon fly.",
+    "answer": "The artist spoke to the children about how thin strings make the dragon fly.",
     "accepted_answers": [
-      "After the toy show, the artist spoke to the children about how thin strings make the dragon fly.",
-      "After the toy show, the artist spoke with the children about how thin strings make the dragon fly.",
-      "After the toy show, the artist talked to the children about how thin strings make the dragon fly.",
-      "After the toy show, the artist talked with the children about how thin strings make the dragon fly."
+      "The artist spoke to the children about how thin strings make the dragon fly.",
+      "The artist spoke with the children about how thin strings make the dragon fly.",
+      "The artist talked to the children about how thin strings make the dragon fly.",
+      "The artist talked with the children about how thin strings make the dragon fly."
     ],
-    "answer_text": "After the toy show, the artist spoke to the children about how thin strings make the dragon fly.",
+    "answer_text": "The artist spoke to the children about how thin strings make the dragon fly.",
     "has_error": true
   },
   {
     "id": "sp-S2-179",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-22",
     "bankgen_format": "which",
-    "prompt": "A tourist in Rome tries to order a cheese-free pizza using the local language, which shocks the waiter. Which sentence describes this best?",
+    "prompt": "A tourist in Rome tries to order a cheese-free pizza using the local language. Which sentence describes this best?",
     "instruction_ru": "Выберите предложение, которое подходит к ситуации.",
     "explanation_ru": "Для обозначения речи на иностранном языке используется только глагол speak (spoke Italian).",
     "rule_refs": [
@@ -198,13 +198,13 @@
   {
     "id": "sp-S2-180",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP30-23",
     "bankgen_format": "transform",
-    "prompt": "Rewrite the sentence using 'speak' instead of 'talk': The groom called the bakery to talk to the manager about the missing wedding cake.",
+    "prompt": "Use 'speak' instead of 'talk': Tom called the bakery to talk to the manager about the cake.",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "Глагол talk to в официальном контексте легко заменяется на более формальный синоним speak to.",
     "rule_refs": [
@@ -223,14 +223,14 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "transformation",
-    "answer_text": "The groom called the bakery to speak to the manager about the missing wedding cake.",
+    "answer_text": "Tom called the bakery to speak to the manager about the cake.",
     "blanks": [
       {
         "id": "sp-S2-180-b1",
-        "answer": "The groom called the bakery to speak to the manager about the missing wedding cake.",
+        "answer": "Tom called the bakery to speak to the manager about the cake.",
         "accepted_answers": [
-          "The groom called the bakery to speak to the manager about the missing wedding cake.",
-          "The groom called the bakery to speak with the manager about the missing wedding cake."
+          "Tom called the bakery to speak to the manager about the cake.",
+          "Tom called the bakery to speak with the manager about the cake."
         ],
         "tense_or_construction": "sp_speak_talk",
         "explanation_ru": "Глагол talk to в официальном контексте легко заменяется на более формальный синоним speak to.",
@@ -243,8 +243,8 @@
   {
     "id": "sp-S3-126",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-01",
@@ -295,7 +295,7 @@
     "id": "sp-S3-127",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-02",
@@ -345,7 +345,7 @@
     "id": "sp-S3-128",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-03",
@@ -395,12 +395,12 @@
     "id": "sp-S3-129",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-04",
     "bankgen_format": "gap",
-    "prompt": "During the interview, the gardener (say / tell) the police officer that a white van had been parked outside her neighbor's gate all afternoon.",
+    "prompt": "During the interview, the gardener (say / tell) the police officer that a white van had been parked outside her neighbour's gate all afternoon.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Когда сразу после глагола речи указан адресат (the police officer), используется глагол tell, а не say.",
     "rule_refs": [
@@ -439,13 +439,13 @@
         ]
       }
     ],
-    "answer_text": "During the interview, the gardener told the police officer that a white van had been parked outside her neighbor's gate all afternoon."
+    "answer_text": "During the interview, the gardener told the police officer that a white van had been parked outside her neighbour's gate all afternoon."
   },
   {
     "id": "sp-S3-130",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-05",
@@ -495,7 +495,7 @@
     "id": "sp-S3-131",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-06",
@@ -545,7 +545,7 @@
     "id": "sp-S3-132",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-07",
@@ -595,7 +595,7 @@
     "id": "sp-S3-133",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-08",
@@ -644,13 +644,13 @@
   {
     "id": "sp-S3-134",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-09",
     "bankgen_format": "gap",
-    "prompt": "With only ten minutes before the graduation dinner, Leo texted and (say / tell) me which exit to take from the subway station.",
+    "prompt": "With only ten minutes before the graduation dinner, Leo texted and (say / tell) me.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "После tell следует прямое дополнение (me) и придаточное с союзным словом which.",
     "rule_refs": [
@@ -689,13 +689,13 @@
         ]
       }
     ],
-    "answer_text": "With only ten minutes before the graduation dinner, Leo texted and told me which exit to take from the subway station."
+    "answer_text": "With only ten minutes before the graduation dinner, Leo texted and told me."
   },
   {
     "id": "sp-S3-135",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-10",
@@ -744,13 +744,13 @@
   {
     "id": "sp-S3-136",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-11",
     "bankgen_format": "mini",
-    "prompt": "Ahead of next week's archive workshop, the local historian sent an email to all participants. First, she (say / tell) everyone to wear cotton gloves when touching the nineteenth-century family albums. She also (say / tell) that direct sunlight could fade the ink within minutes, so guests should keep the folders closed until scanning.",
+    "prompt": "Ahead of next week's archive workshop, the local historian sent an email to all participants. First, she (say / tell) everyone to wear cotton gloves. She also (say / tell) that direct sunlight could fade the ink within minutes, so guests should keep the folders closed.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом пропуске есть адресат и инфинитив (told everyone to wear), во втором адресат не указан и сразу идет придаточное с that (said that).",
     "rule_refs": [
@@ -808,13 +808,13 @@
         ]
       }
     ],
-    "answer_text": "Ahead of next week's archive workshop, the local historian sent an email to all participants. First, she told everyone to wear cotton gloves when touching the nineteenth-century family albums. She also said that direct sunlight could fade the ink within minutes, so guests should keep the folders closed until scanning."
+    "answer_text": "Ahead of next week's archive workshop, the local historian sent an email to all participants. First, she told everyone to wear cotton gloves. She also said that direct sunlight could fade the ink within minutes, so guests should keep the folders closed."
   },
   {
     "id": "sp-S3-137",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-12",
@@ -882,13 +882,13 @@
   {
     "id": "sp-S3-138",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-13",
     "bankgen_format": "mini",
-    "prompt": "During the morning test shift, the head cook checked whether the new worker could handle the busy time. He (say / tell) the young cook how to roll the cold pastry into tight shapes without warming the butter. After watching the first pan, he (say / tell) that the speed was great for a beginner.",
+    "prompt": "The head cook checked whether the new worker could handle the busy time. He (say / tell) the young cook how to roll the cold pastry into tight shapes without warming the butter. He (say / tell) that the speed was great for a beginner.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом случае после глагола стоит дополнение (told the young cook how to roll), а во втором сразу следует придаточное предложение (said that).",
     "rule_refs": [
@@ -946,18 +946,18 @@
         ]
       }
     ],
-    "answer_text": "During the morning test shift, the head cook checked whether the new worker could handle the busy time. He told the young cook how to roll the cold pastry into tight shapes without warming the butter. After watching the first pan, he said that the speed was great for a beginner."
+    "answer_text": "The head cook checked whether the new worker could handle the busy time. He told the young cook how to roll the cold pastry into tight shapes without warming the butter. He said that the speed was great for a beginner."
   },
   {
     "id": "sp-S3-139",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-14",
     "bankgen_format": "mini",
-    "prompt": "Mistaking a stacked cardboard installation for a bench, a tired tourist sat right down on the corner of it. A security guard rushed over and (say / tell) him to stand up immediately. When the visitor apologized, the guard (say / tell) that the piece was actually worth forty thousand euros.",
+    "prompt": "A tired tourist sat right down on the corner of it. A security guard rushed over and (say / tell) him to stand up immediately. The guard (say / tell) that the piece was actually worth forty thousand euros.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом пропуске используется tell + him + to-infinitive для команды; во втором после глагола нет адресата, поэтому нужен глагол said.",
     "rule_refs": [
@@ -1015,18 +1015,18 @@
         ]
       }
     ],
-    "answer_text": "Mistaking a stacked cardboard installation for a bench, a tired tourist sat right down on the corner of it. A security guard rushed over and told him to stand up immediately. When the visitor apologized, the guard said that the piece was actually worth forty thousand euros."
+    "answer_text": "A tired tourist sat right down on the corner of it. A security guard rushed over and told him to stand up immediately. The guard said that the piece was actually worth forty thousand euros."
   },
   {
     "id": "sp-S3-140",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-15",
     "bankgen_format": "mini",
-    "prompt": "A tourist picked up a rare 1962 jazz LP from behind the counter and asked for the price. The shop owner (speak / talk) in slow, simple English so the customer could follow easily. He (say / tell) the buyer that a regular collector had already reserved the record by phone that morning.",
+    "prompt": "A tourist asked for the price of an old record. The shop owner (speak / talk) in slow, simple words so the customer could follow easily. He (say / tell) the buyer that a collector had already reserved it.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Для обозначения языка общения используется глагол speak (spoke in simple English), а для передачи информации конкретному собеседнику — told the buyer that.",
     "rule_refs": [
@@ -1084,13 +1084,13 @@
         ]
       }
     ],
-    "answer_text": "A tourist picked up a rare 1962 jazz LP from behind the counter and asked for the price. The shop owner spoke in slow, simple English so the customer could follow easily. He told the buyer that a regular collector had already reserved the record by phone that morning."
+    "answer_text": "A tourist asked for the price of an old record. The shop owner spoke in slow, simple words so the customer could follow easily. He told the buyer that a collector had already reserved it."
   },
   {
     "id": "sp-S3-141",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-16",
@@ -1131,8 +1131,8 @@
   {
     "id": "sp-S3-142",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-17",
@@ -1174,7 +1174,7 @@
     "id": "sp-S3-143",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-18",
@@ -1215,13 +1215,13 @@
   {
     "id": "sp-S3-144",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-19",
     "bankgen_format": "mc",
-    "prompt": "Before the race started, the cycling judge ___ the repair worker that the rider's bike bars were a little too wide.",
+    "prompt": "The cycling judge ___ the repair worker that the rider's bike bars were a little too wide.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Поскольку сразу после глагола указан получатель сообщения (the repair worker), правильный вариант — told.",
     "rule_refs": [
@@ -1251,19 +1251,19 @@
       3
     ],
     "answer": "told",
-    "summary": "Before the race started, the cycling judge told the repair worker that the rider's bike bars were a little too wide.",
-    "answer_text": "Before the race started, the cycling judge told the repair worker that the rider's bike bars were a little too wide."
+    "summary": "The cycling judge told the repair worker that the rider's bike bars were a little too wide.",
+    "answer_text": "The cycling judge told the repair worker that the rider's bike bars were a little too wide."
   },
   {
     "id": "sp-S3-145",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-20",
     "bankgen_format": "fix",
-    "prompt": "During lunch, Dan said his work friends that the new chat app makes a loud sound even when his phone is on silent.",
+    "prompt": "During lunch, Dan said his work friends that the new chat app makes a loud sound even.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "После глагола say нельзя ставить личное дополнение без предлога to; правильно использовать told his work friends или said to his work friends.",
     "rule_refs": [
@@ -1282,19 +1282,19 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "During lunch, Dan told his work friends that the new chat app makes a loud sound even when his phone is on silent.",
+    "answer": "During lunch, Dan told his work friends that the new chat app makes a loud sound even.",
     "accepted_answers": [
-      "During lunch, Dan told his work friends that the new chat app makes a loud sound even when his phone is on silent.",
-      "During lunch, Dan said to his work friends that the new chat app makes a loud sound even when his phone is on silent."
+      "During lunch, Dan told his work friends that the new chat app makes a loud sound even.",
+      "During lunch, Dan said to his work friends that the new chat app makes a loud sound even."
     ],
-    "answer_text": "During lunch, Dan told his work friends that the new chat app makes a loud sound even when his phone is on silent.",
+    "answer_text": "During lunch, Dan told his work friends that the new chat app makes a loud sound even.",
     "has_error": true
   },
   {
     "id": "sp-S3-146",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-21",
@@ -1328,13 +1328,13 @@
   {
     "id": "sp-S3-147",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-22",
     "bankgen_format": "fix",
-    "prompt": "Hearing a strange noise under the floor, a passenger called a worker on the plane, who calmly said him what the engine was doing.",
+    "prompt": "A passenger called a worker on the plane.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Глагол say не сочетается с прямым личным дополнением (him); для передачи объяснения конкретному человеку нужен глагол told.",
     "rule_refs": [
@@ -1353,18 +1353,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "Hearing a strange noise under the floor, a passenger called a worker on the plane, who calmly told him what the engine was doing.",
+    "answer": "A passenger called a worker on the plane, who calmly told him what the engine was doing.",
     "accepted_answers": [
-      "Hearing a strange noise under the floor, a passenger called a worker on the plane, who calmly told him what the engine was doing."
+      "A passenger called a worker on the plane, who calmly told him what the engine was doing."
     ],
-    "answer_text": "Hearing a strange noise under the floor, a passenger called a worker on the plane, who calmly told him what the engine was doing.",
+    "answer_text": "A passenger called a worker on the plane, who calmly told him what the engine was doing.",
     "has_error": true
   },
   {
     "id": "sp-S3-148",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-23",
@@ -1405,13 +1405,13 @@
   {
     "id": "sp-S3-149",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP31-24",
     "bankgen_format": "transform",
-    "prompt": "Rewrite the sentence using 'said' instead of 'told me': As heavy rain began to fall, Mark told me that the morning forecast had promised clear skies.",
+    "prompt": "Use 'said' instead of 'told me': Mark told me that the morning forecast had promised clear skies.",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При замене told me на said личное дополнение убирается (или присоединяется через предлог to), и после глагола сразу следует придаточное предложение.",
     "rule_refs": [
@@ -1430,15 +1430,15 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "transformation",
-    "answer_text": "As heavy rain began to fall, Mark said that the morning forecast had promised clear skies.",
+    "answer_text": "Mark said that the morning forecast had promised clear skies.",
     "blanks": [
       {
         "id": "sp-S3-149-b1",
-        "answer": "As heavy rain began to fall, Mark said that the morning forecast had promised clear skies.",
+        "answer": "Mark said that the morning forecast had promised clear skies.",
         "accepted_answers": [
-          "As heavy rain began to fall, Mark said that the morning forecast had promised clear skies.",
-          "As heavy rain began to fall, Mark said the morning forecast had promised clear skies.",
-          "As heavy rain began to fall, Mark said to me that the morning forecast had promised clear skies."
+          "Mark said that the morning forecast had promised clear skies.",
+          "Mark said the morning forecast had promised clear skies.",
+          "Mark said to me that the morning forecast had promised clear skies."
         ],
         "tense_or_construction": "sp_say_that",
         "explanation_ru": "При замене told me на said личное дополнение убирается (или присоединяется через предлог to), и после глагола сразу следует придаточное предложение.",
@@ -1451,13 +1451,13 @@
   {
     "id": "sp-S3-150",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-01",
     "bankgen_format": "gap",
-    "prompt": "The note on the door (says / tells) that the driver could not leave the box because a big dog was standing by the gate.",
+    "prompt": "The note on the door (says / tells) that the driver could not leave the box.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "После глагола say не нужно прямое дополнение-адресат перед придаточным с that (say that...), тогда как tell требует указания, кому именно сообщается информация.",
     "rule_refs": [
@@ -1496,13 +1496,13 @@
         ]
       }
     ],
-    "answer_text": "The note on the door says that the driver could not leave the box because a big dog was standing by the gate."
+    "answer_text": "The note on the door says that the driver could not leave the box."
   },
   {
     "id": "sp-S3-151",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-02",
@@ -1552,7 +1552,7 @@
     "id": "sp-S3-152",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-03",
@@ -1602,12 +1602,12 @@
     "id": "sp-S3-153",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-04",
     "bankgen_format": "gap",
-    "prompt": "While their dogs played, the two neighbors (said / told) each other that garden gnomes had been disappearing from yards across town.",
+    "prompt": "While their dogs played, the two neighbours (said / told) each other that garden gnomes had been disappearing from yards across town.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "После глагола tell сразу ставится прямое дополнение-адресат (each other) без предлога перед придаточным с that.",
     "rule_refs": [
@@ -1646,13 +1646,13 @@
         ]
       }
     ],
-    "answer_text": "While their dogs played, the two neighbors told each other that garden gnomes had been disappearing from yards across town."
+    "answer_text": "While their dogs played, the two neighbours told each other that garden gnomes had been disappearing from yards across town."
   },
   {
     "id": "sp-S3-154",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-05",
@@ -1702,7 +1702,7 @@
     "id": "sp-S3-155",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-06",
@@ -1752,7 +1752,7 @@
     "id": "sp-S3-156",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-07",
@@ -1802,7 +1802,7 @@
     "id": "sp-S3-157",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-08",
@@ -1852,12 +1852,12 @@
     "id": "sp-S3-158",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-09",
     "bankgen_format": "gap",
-    "prompt": "During the family dinner, Mark (said / told) us that Aunt Clara had promised to pay for everyone's late-night taxi rides home.",
+    "prompt": "Mark (said / told) us that Aunt Clara had promised to pay for everyone's late-night taxi rides home.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "После глагола стоит прямое дополнение us без предлога, поэтому необходимо выбрать told.",
     "rule_refs": [
@@ -1896,18 +1896,18 @@
         ]
       }
     ],
-    "answer_text": "During the family dinner, Mark told us that Aunt Clara had promised to pay for everyone's late-night taxi rides home."
+    "answer_text": "Mark told us that Aunt Clara had promised to pay for everyone's late-night taxi rides home."
   },
   {
     "id": "sp-S3-159",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-10",
     "bankgen_format": "gap",
-    "prompt": "A printed sign on the clinic's main door (says / tells) patients that the elevator is under repair and stair assistance is available at reception.",
+    "prompt": "A printed sign on the clinic's main door (says / tells) patients that the lift is under repair and stair assistance is available at reception.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Объявление обращается непосредственно к адресату (patients), поэтому используется переходный глагол tells (tell someone that...).",
     "rule_refs": [
@@ -1946,13 +1946,13 @@
         ]
       }
     ],
-    "answer_text": "A printed sign on the clinic's main door tells patients that the elevator is under repair and stair assistance is available at reception."
+    "answer_text": "A printed sign on the clinic's main door tells patients that the lift is under repair and stair assistance is available at reception."
   },
   {
     "id": "sp-S3-160",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-11",
@@ -2021,7 +2021,7 @@
     "id": "sp-S3-161",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-12",
@@ -2090,7 +2090,7 @@
     "id": "sp-S3-162",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-13",
@@ -2159,7 +2159,7 @@
     "id": "sp-S3-163",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-14",
@@ -2225,13 +2225,13 @@
   {
     "id": "sp-S3-164",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-15",
     "bankgen_format": "mini",
-    "prompt": "The biologist reviewed the overnight footage from the forest trail. In her field report, she (said / told) that a camera trap had captured a wild cat crossing a stream on a fallen tree. She later (spoke / talked) with her research team about moving two more cameras upstream.",
+    "prompt": "The biologist reviewed the overnight footage from the forest trail. She (said / told) that a camera trap had captured a wild cat crossing a stream on a fallen tree. She later (spoke / talked) with her research team about moving two more cameras upstream.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Для передачи содержания отчета без указания адресата используется said that. Для обсуждения планов с коллегами подходит talked with (или spoke with).",
     "rule_refs": [
@@ -2290,13 +2290,13 @@
         ]
       }
     ],
-    "answer_text": "The biologist reviewed the overnight footage from the forest trail. In her field report, she said that a camera trap had captured a wild cat crossing a stream on a fallen tree. She later talked with her research team about moving two more cameras upstream."
+    "answer_text": "The biologist reviewed the overnight footage from the forest trail. She said that a camera trap had captured a wild cat crossing a stream on a fallen tree. She later talked with her research team about moving two more cameras upstream."
   },
   {
     "id": "sp-S3-165",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-16",
@@ -2338,12 +2338,12 @@
     "id": "sp-S3-166",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-17",
     "bankgen_format": "mc",
-    "prompt": "When the team captain politely questioned the low score, the judge ___ that stepping out of bounds carried an automatic deduction.",
+    "prompt": "The judge ___ that stepping out of bounds carried an automatic deduction.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Глагол say требует предлога to перед адресатом (said to him), тогда как tell используется без предлога (told him).",
     "rule_refs": [
@@ -2373,14 +2373,14 @@
       0
     ],
     "answer": "said to him",
-    "summary": "When the team captain politely questioned the low score, the judge said to him that stepping out of bounds carried an automatic deduction.",
-    "answer_text": "When the team captain politely questioned the low score, the judge said to him that stepping out of bounds carried an automatic deduction."
+    "summary": "The judge said to him that stepping out of bounds carried an automatic deduction.",
+    "answer_text": "The judge said to him that stepping out of bounds carried an automatic deduction."
   },
   {
     "id": "sp-S3-167",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-18",
@@ -2421,13 +2421,13 @@
   {
     "id": "sp-S3-168",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-19",
     "bankgen_format": "mc",
-    "prompt": "The passenger claimed the desk worker ___ that his guitar could go on the plane with him, so the gate worker called her manager to check.",
+    "prompt": "The passenger claimed the desk worker ___ that his guitar could go on the plane, so the gate worker called her manager.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "В конструкции с прямым дополнением him и придаточным с that правильным выбором является глагол tell (had told him).",
     "rule_refs": [
@@ -2457,14 +2457,14 @@
       3
     ],
     "answer": "had told him",
-    "summary": "The passenger claimed the desk worker had told him that his guitar could go on the plane with him, so the gate worker called her manager to check.",
-    "answer_text": "The passenger claimed the desk worker had told him that his guitar could go on the plane with him, so the gate worker called her manager to check."
+    "summary": "The passenger claimed the desk worker had told him that his guitar could go on the plane, so the gate worker called her manager.",
+    "answer_text": "The passenger claimed the desk worker had told him that his guitar could go on the plane, so the gate worker called her manager."
   },
   {
     "id": "sp-S3-169",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-20",
@@ -2499,12 +2499,12 @@
     "id": "sp-S3-170",
     "topic": "speaking",
     "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-21",
     "bankgen_format": "fix",
-    "prompt": "The strict history tutor told to each student when the final research essay was due.",
+    "prompt": "The strict history tutor told to each student.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "После глагола tell предлог to перед адресатом не ставится (told each student, а не told to each student).",
     "rule_refs": [
@@ -2523,23 +2523,23 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "The strict history tutor told each student when the final research essay was due.",
+    "answer": "The strict history tutor told each student.",
     "accepted_answers": [
-      "The strict history tutor told each student when the final research essay was due."
+      "The strict history tutor told each student."
     ],
-    "answer_text": "The strict history tutor told each student when the final research essay was due.",
+    "answer_text": "The strict history tutor told each student.",
     "has_error": true
   },
   {
     "id": "sp-S3-171",
     "topic": "speaking",
     "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-22",
     "bankgen_format": "fix",
-    "prompt": "As thick fog rolled down the mountain, the ranger told us which trail to take back to the lodge.",
+    "prompt": "The ranger told us which trail to take back to the lodge.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Предложение построено верно: использована правильная модель tell + прямое дополнение (us) + вопросительное слово с инфинитивом (which trail to take).",
     "rule_refs": [
@@ -2558,18 +2558,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "As thick fog rolled down the mountain, the ranger told us which trail to take back to the lodge.",
+    "answer": "The ranger told us which trail to take back to the lodge.",
     "accepted_answers": [
-      "As thick fog rolled down the mountain, the ranger told us which trail to take back to the lodge."
+      "The ranger told us which trail to take back to the lodge."
     ],
-    "answer_text": "As thick fog rolled down the mountain, the ranger told us which trail to take back to the lodge.",
+    "answer_text": "The ranger told us which trail to take back to the lodge.",
     "has_error": false
   },
   {
     "id": "sp-S3-172",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-23",
@@ -2610,13 +2610,13 @@
   {
     "id": "sp-S3-173",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP32-24",
     "bankgen_format": "transform",
-    "prompt": "Rewrite the sentence using 'told' instead of 'explained to': The librarian explained to the new visitor how to get a free library card and use the printers.",
+    "prompt": "Use 'told' instead of 'explained to': The librarian explained to the new visitor how to get a library card.",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При замене explained to на told предлог to опускается, так как глагол tell присоединяет прямое дополнение (the new visitor) напрямую.",
     "rule_refs": [
@@ -2635,13 +2635,13 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "transformation",
-    "answer_text": "The librarian told the new visitor how to get a free library card and use the printers.",
+    "answer_text": "The librarian told the new visitor how to get a library card.",
     "blanks": [
       {
         "id": "sp-S3-173-b1",
-        "answer": "The librarian told the new visitor how to get a free library card and use the printers.",
+        "answer": "The librarian told the new visitor how to get a library card.",
         "accepted_answers": [
-          "The librarian told the new visitor how to get a free library card and use the printers."
+          "The librarian told the new visitor how to get a library card."
         ],
         "tense_or_construction": "sp_tell_pattern",
         "explanation_ru": "При замене explained to на told предлог to опускается, так как глагол tell присоединяет прямое дополнение (the new visitor) напрямую.",
@@ -2654,8 +2654,8 @@
   {
     "id": "sp-S3-174",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-01",
@@ -2705,7 +2705,7 @@
     "id": "sp-S3-175",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-02",
@@ -2756,7 +2756,7 @@
     "id": "sp-S3-176",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-03",
@@ -2806,7 +2806,7 @@
     "id": "sp-S3-177",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-04",
@@ -2856,7 +2856,7 @@
     "id": "sp-S3-178",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-05",
@@ -2906,7 +2906,7 @@
     "id": "sp-S3-179",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-06",
@@ -2957,7 +2957,7 @@
     "id": "sp-S3-180",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-07",
@@ -3007,7 +3007,7 @@
     "id": "sp-S3-181",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-08",
@@ -3057,7 +3057,7 @@
     "id": "sp-S3-182",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-09",
@@ -3107,12 +3107,12 @@
     "id": "sp-S3-183",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-10",
     "bankgen_format": "mini",
-    "prompt": "I bought three postcards in the museum gift shop yesterday. My review (say / tell) that the printed colors look nothing like the real paintings upstairs. I even (speak / talk) to the manager about the poor print quality before leaving.",
+    "prompt": "I bought three postcards in the museum gift shop yesterday. My review (say / tell) that the printed colours look nothing like the real paintings upstairs. I even (speak / talk) to the manager about the poor print quality before leaving.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом пропуске содержание текста передается через say (says that...) без адресата. Во втором — для разговора с человеком с предлогом to подходят глаголы speak и talk.",
     "rule_refs": [
@@ -3172,18 +3172,18 @@
         ]
       }
     ],
-    "answer_text": "I bought three postcards in the museum gift shop yesterday. My review says that the printed colors look nothing like the real paintings upstairs. I even spoke to the manager about the poor print quality before leaving."
+    "answer_text": "I bought three postcards in the museum gift shop yesterday. My review says that the printed colours look nothing like the real paintings upstairs. I even spoke to the manager about the poor print quality before leaving."
   },
   {
     "id": "sp-S3-184",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-11",
     "bankgen_format": "mini",
-    "prompt": "Before lighting the Bunsen burners, the chemistry teacher (say / tell) us to put on our safety glasses. He also (say / tell) that loose hair must be tied back near an open flame. Everyone listened carefully because safety rules in the lab are strict.",
+    "prompt": "Before lighting the Bunsen burners, the chemistry teacher (say / tell) us to put on our safety glasses. He also (say / tell) that loose hair must be tied back near an open flame.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом предложении есть прямое дополнение и инфинитив (told us to put on), поэтому нужен глагол tell. Во втором сразу идет придаточное that без адресата, поэтому используется said.",
     "rule_refs": [
@@ -3241,18 +3241,18 @@
         ]
       }
     ],
-    "answer_text": "Before lighting the Bunsen burners, the chemistry teacher told us to put on our safety glasses. He also said that loose hair must be tied back near an open flame. Everyone listened carefully because safety rules in the lab are strict."
+    "answer_text": "Before lighting the Bunsen burners, the chemistry teacher told us to put on our safety glasses. He also said that loose hair must be tied back near an open flame."
   },
   {
     "id": "sp-S3-185",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-12",
     "bankgen_format": "mini",
-    "prompt": "During the lab experiment, Leo noticed the liquid in their beaker had turned bright pink instead of clear. He quickly (say / tell) his lab partner not to panic before the professor walked over. Then Leo (say / tell) to the professor that they had added one extra drop of indicator.",
+    "prompt": "Leo noticed the liquid in their beaker had turned bright pink instead of clear. He quickly (say / tell) his lab partner not to panic. Then Leo (say / tell) to the professor that they had added one extra drop of indicator.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "С прямым дополнением и инфинитивом (told his lab partner not to panic) ставится tell, а с предлогом to перед адресатом (said to the professor) используется say.",
     "rule_refs": [
@@ -3310,13 +3310,13 @@
         ]
       }
     ],
-    "answer_text": "During the lab experiment, Leo noticed the liquid in their beaker had turned bright pink instead of clear. He quickly told his lab partner not to panic before the professor walked over. Then Leo said to the professor that they had added one extra drop of indicator."
+    "answer_text": "Leo noticed the liquid in their beaker had turned bright pink instead of clear. He quickly told his lab partner not to panic. Then Leo said to the professor that they had added one extra drop of indicator."
   },
   {
     "id": "sp-S3-186",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-13",
@@ -3387,7 +3387,7 @@
     "id": "sp-S3-187",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-14",
@@ -3455,8 +3455,8 @@
   {
     "id": "sp-S3-188",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-15",
@@ -3498,12 +3498,12 @@
     "id": "sp-S3-189",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-16",
     "bankgen_format": "mc",
-    "prompt": "The wooden sign near the park entrance ___ that the river path is closed because a fallen oak tree blocks the bridge.",
+    "prompt": "The wooden sign near the park entrance ___ that the river path is closed.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Для передачи содержания надписи или объявления (the sign says that...) используется глагол say.",
     "rule_refs": [
@@ -3533,19 +3533,19 @@
       1
     ],
     "answer": "says",
-    "summary": "The wooden sign near the park entrance says that the river path is closed because a fallen oak tree blocks the bridge.",
-    "answer_text": "The wooden sign near the park entrance says that the river path is closed because a fallen oak tree blocks the bridge."
+    "summary": "The wooden sign near the park entrance says that the river path is closed.",
+    "answer_text": "The wooden sign near the park entrance says that the river path is closed."
   },
   {
     "id": "sp-S3-190",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-17",
     "bankgen_format": "mc",
-    "prompt": "In his morning email, the client ___ the contractor to change the roof color back to the original grey.",
+    "prompt": "In his morning email, the client ___ the contractor to change the roof colour back to the original grey.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Конструкция с прямым дополнением и инфинитивом (told the contractor to change) требует глагола tell.",
     "rule_refs": [
@@ -3575,14 +3575,14 @@
       2
     ],
     "answer": "told",
-    "summary": "In his morning email, the client told the contractor to change the roof color back to the original grey.",
-    "answer_text": "In his morning email, the client told the contractor to change the roof color back to the original grey."
+    "summary": "In his morning email, the client told the contractor to change the roof colour back to the original grey.",
+    "answer_text": "In his morning email, the client told the contractor to change the roof colour back to the original grey."
   },
   {
     "id": "sp-S3-191",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-18",
@@ -3623,13 +3623,13 @@
   {
     "id": "sp-S3-192",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-19",
     "bankgen_format": "fix",
-    "prompt": "At midnight, the tired parents talked quietly about what the doctor had said them to do about the baby's sleep.",
+    "prompt": "The tired parents talked quietly about what the doctor had said them to do about the baby's sleep.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Ошибка в выборе глагола: перед прямым дополнением и инфинитивом (them to do) вместо said используется told.",
     "rule_refs": [
@@ -3648,23 +3648,23 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "At midnight, the tired parents talked quietly about what the doctor had told them to do about the baby's sleep.",
+    "answer": "The tired parents talked quietly about what the doctor had told them to do about the baby's sleep.",
     "accepted_answers": [
-      "At midnight, the tired parents talked quietly about what the doctor had told them to do about the baby's sleep."
+      "The tired parents talked quietly about what the doctor had told them to do about the baby's sleep."
     ],
-    "answer_text": "At midnight, the tired parents talked quietly about what the doctor had told them to do about the baby's sleep.",
+    "answer_text": "The tired parents talked quietly about what the doctor had told them to do about the baby's sleep.",
     "has_error": true
   },
   {
     "id": "sp-S3-193",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-20",
     "bankgen_format": "fix",
-    "prompt": "The office manager sent an email that told to all staff members to label their lunch boxes before Friday evening.",
+    "prompt": "The office manager sent an email that told to all staff members to label their lunch boxes.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "После глагола tell предлог to перед адресатом не ставится: правильно told all staff members to label.",
     "rule_refs": [
@@ -3683,18 +3683,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "The office manager sent an email that told all staff members to label their lunch boxes before Friday evening.",
+    "answer": "The office manager sent an email that told all staff members to label their lunch boxes.",
     "accepted_answers": [
-      "The office manager sent an email that told all staff members to label their lunch boxes before Friday evening."
+      "The office manager sent an email that told all staff members to label their lunch boxes."
     ],
-    "answer_text": "The office manager sent an email that told all staff members to label their lunch boxes before Friday evening.",
+    "answer_text": "The office manager sent an email that told all staff members to label their lunch boxes.",
     "has_error": true
   },
   {
     "id": "sp-S3-194",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-21",
@@ -3728,8 +3728,8 @@
   {
     "id": "sp-S3-195",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-22",
@@ -3770,8 +3770,8 @@
   {
     "id": "sp-S3-196",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP33-23",
@@ -3814,13 +3814,13 @@
   {
     "id": "sp-S4-113",
     "topic": "speaking",
-    "level": "basic",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "medium",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-01",
     "bankgen_format": "mc",
-    "prompt": "I knocked on my neighbor's door to ___ him that his loud bird wakes me up at six every morning.",
+    "prompt": "I knocked on my neighbour's door to ___ him that his loud bird wakes me up at six every morning.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "После глагола tell сразу идет прямое дополнение (him), обозначающее собеседника.",
     "rule_refs": [
@@ -3850,14 +3850,14 @@
       1
     ],
     "answer": "tell",
-    "summary": "I knocked on my neighbor's door to tell him that his loud bird wakes me up at six every morning.",
-    "answer_text": "I knocked on my neighbor's door to tell him that his loud bird wakes me up at six every morning."
+    "summary": "I knocked on my neighbour's door to tell him that his loud bird wakes me up at six every morning.",
+    "answer_text": "I knocked on my neighbour's door to tell him that his loud bird wakes me up at six every morning."
   },
   {
     "id": "sp-S4-114",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-02",
@@ -3899,12 +3899,12 @@
     "id": "sp-S4-115",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-03",
     "bankgen_format": "mc",
-    "prompt": "While decorating cinnamon buns, we ___ about our weekend plans and favorite childhood sweets.",
+    "prompt": "While decorating cinnamon buns, we ___ about our weekend plans and favourite childhood sweets.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Talk about something передает непринужденную дружескую беседу на разные темы.",
     "rule_refs": [
@@ -3934,14 +3934,14 @@
       2
     ],
     "answer": "talked",
-    "summary": "While decorating cinnamon buns, we talked about our weekend plans and favorite childhood sweets.",
-    "answer_text": "While decorating cinnamon buns, we talked about our weekend plans and favorite childhood sweets."
+    "summary": "While decorating cinnamon buns, we talked about our weekend plans and favourite childhood sweets.",
+    "answer_text": "While decorating cinnamon buns, we talked about our weekend plans and favourite childhood sweets."
   },
   {
     "id": "sp-S4-116",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-04",
@@ -3983,7 +3983,7 @@
     "id": "sp-S4-117",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-05",
@@ -4025,12 +4025,12 @@
     "id": "sp-S4-118",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-06",
     "bankgen_format": "mc",
-    "prompt": "Mom ___ us to take out the recycling before she got home, so stop arguing whose turn it is.",
+    "prompt": "Mum ___ us to take out the recycling before she got home, so stop arguing whose turn it is.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Конструкция tell someone to do something используется для передачи просьбы или указания.",
     "rule_refs": [
@@ -4060,14 +4060,14 @@
       2
     ],
     "answer": "told",
-    "summary": "Mom told us to take out the recycling before she got home, so stop arguing whose turn it is.",
-    "answer_text": "Mom told us to take out the recycling before she got home, so stop arguing whose turn it is."
+    "summary": "Mum told us to take out the recycling before she got home, so stop arguing whose turn it is.",
+    "answer_text": "Mum told us to take out the recycling before she got home, so stop arguing whose turn it is."
   },
   {
     "id": "sp-S4-119",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-07",
@@ -4109,7 +4109,7 @@
     "id": "sp-S4-120",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-08",
@@ -4151,7 +4151,7 @@
     "id": "sp-S4-121",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-09",
@@ -4193,7 +4193,7 @@
     "id": "sp-S4-122",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-10",
@@ -4235,7 +4235,7 @@
     "id": "sp-S4-123",
     "topic": "speaking",
     "level": "advanced",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-11",
@@ -4276,13 +4276,13 @@
   {
     "id": "sp-S4-124",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-12",
     "bankgen_format": "mc",
-    "prompt": "When the cowbells woke them at dawn, she ___ that pitching the tent in the dark had been his idea.",
+    "prompt": "She ___ that pitching the tent in the dark had been his idea.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Глагол say используется перед придаточным с that, когда собеседник не указан сразу после глагола.",
     "rule_refs": [
@@ -4312,14 +4312,14 @@
       1
     ],
     "answer": "said",
-    "summary": "When the cowbells woke them at dawn, she said that pitching the tent in the dark had been his idea.",
-    "answer_text": "When the cowbells woke them at dawn, she said that pitching the tent in the dark had been his idea."
+    "summary": "She said that pitching the tent in the dark had been his idea.",
+    "answer_text": "She said that pitching the tent in the dark had been his idea."
   },
   {
     "id": "sp-S4-125",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-13",
@@ -4361,12 +4361,12 @@
     "id": "sp-S4-126",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-14",
     "bankgen_format": "mc",
-    "prompt": "Looking at the old street photo, she couldn't ___ for sure whether the man in the background was their former neighbor.",
+    "prompt": "She couldn't ___ for sure whether the man in the background was their former neighbour.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "Глагол tell в сочетании can't tell означает «не мочь определить / понять наверняка».",
     "rule_refs": [
@@ -4396,14 +4396,14 @@
       1
     ],
     "answer": "tell",
-    "summary": "Looking at the old street photo, she couldn't tell for sure whether the man in the background was their former neighbor.",
-    "answer_text": "Looking at the old street photo, she couldn't tell for sure whether the man in the background was their former neighbor."
+    "summary": "She couldn't tell for sure whether the man in the background was their former neighbour.",
+    "answer_text": "She couldn't tell for sure whether the man in the background was their former neighbour."
   },
   {
     "id": "sp-S4-127",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-15",
@@ -4438,13 +4438,13 @@
   {
     "id": "sp-S4-128",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-16",
     "bankgen_format": "fix",
-    "prompt": "Over lunch, the teachers talked about their summer holiday plans while watching students queue for pizza.",
+    "prompt": "Over lunch, the teachers talked about their summer holiday plans.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Ошибки нет: talked about правильно передает непринужденный разговор о планах.",
     "rule_refs": [
@@ -4463,18 +4463,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "Over lunch, the teachers talked about their summer holiday plans while watching students queue for pizza.",
+    "answer": "Over lunch, the teachers talked about their summer holiday plans.",
     "accepted_answers": [
-      "Over lunch, the teachers talked about their summer holiday plans while watching students queue for pizza."
+      "Over lunch, the teachers talked about their summer holiday plans."
     ],
-    "answer_text": "Over lunch, the teachers talked about their summer holiday plans while watching students queue for pizza.",
+    "answer_text": "Over lunch, the teachers talked about their summer holiday plans.",
     "has_error": false
   },
   {
     "id": "sp-S4-129",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-17",
@@ -4509,13 +4509,13 @@
   {
     "id": "sp-S4-130",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-18",
     "bankgen_format": "fix",
-    "prompt": "The customer told that the warranty covered a cracked screen, but the clerk pointed to the receipt.",
+    "prompt": "The customer told that the warranty covered a cracked screen.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Глагол tell требует указания собеседника; без него перед придаточным с that используется said.",
     "rule_refs": [
@@ -4534,18 +4534,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "The customer said that the warranty covered a cracked screen, but the clerk pointed to the receipt.",
+    "answer": "The customer said that the warranty covered a cracked screen.",
     "accepted_answers": [
-      "The customer said that the warranty covered a cracked screen, but the clerk pointed to the receipt."
+      "The customer said that the warranty covered a cracked screen."
     ],
-    "answer_text": "The customer said that the warranty covered a cracked screen, but the clerk pointed to the receipt.",
+    "answer_text": "The customer said that the warranty covered a cracked screen.",
     "has_error": true
   },
   {
     "id": "sp-S4-131",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-19",
@@ -4579,8 +4579,8 @@
   {
     "id": "sp-S4-132",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "advanced",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-20",
@@ -4614,13 +4614,13 @@
   {
     "id": "sp-S4-133",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-21",
     "bankgen_format": "fix",
-    "prompt": "Standing by the ferry railing, the passengers talked about how their pets handle sea travel.",
+    "prompt": "The passengers talked about how their pets handle sea travel.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Ошибки нет: talked about естественно звучит для беседы попутчиков.",
     "rule_refs": [
@@ -4639,18 +4639,18 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "Standing by the ferry railing, the passengers talked about how their pets handle sea travel.",
+    "answer": "The passengers talked about how their pets handle sea travel.",
     "accepted_answers": [
-      "Standing by the ferry railing, the passengers talked about how their pets handle sea travel."
+      "The passengers talked about how their pets handle sea travel."
     ],
-    "answer_text": "Standing by the ferry railing, the passengers talked about how their pets handle sea travel.",
+    "answer_text": "The passengers talked about how their pets handle sea travel.",
     "has_error": false
   },
   {
     "id": "sp-S4-134",
     "topic": "speaking",
     "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-22",
@@ -4685,13 +4685,13 @@
   {
     "id": "sp-S4-135",
     "topic": "speaking",
-    "level": "medium",
-    "content_version": "speaking-2026-11-25.1",
+    "level": "basic",
+    "content_version": "speaking-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "SP34-23",
     "bankgen_format": "fix",
-    "prompt": "Outside the oral exam room, the nervous students talked their weekend plans to stay calm.",
+    "prompt": "The nervous students talked their weekend plans to stay calm.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "Глагол talk непереходный: перед темой разговора (their weekend plans) нужен предлог about.",
     "rule_refs": [
@@ -4710,11 +4710,11 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "Outside the oral exam room, the nervous students talked about their weekend plans to stay calm.",
+    "answer": "The nervous students talked about their weekend plans to stay calm.",
     "accepted_answers": [
-      "Outside the oral exam room, the nervous students talked about their weekend plans to stay calm."
+      "The nervous students talked about their weekend plans to stay calm."
     ],
-    "answer_text": "Outside the oral exam room, the nervous students talked about their weekend plans to stay calm.",
+    "answer_text": "The nervous students talked about their weekend plans to stay calm.",
     "has_error": true
   }
 ]

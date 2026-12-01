@@ -6,28 +6,28 @@
 
 | Формат | Название | Заданий |
 |---|---|---|
-| `active_to_passive` | Active → Passive | 50 |
-| `bank` | Слова из банка | 15 |
-| `context_cloze` | Пропуски в контекстном тексте | 406 |
-| `direct_to_reported` | Direct → Reported | 55 |
-| `error_fix` | Исправить ошибку | 860 |
-| `hunt` | Найти неверные предложения | 23 |
-| `match` | Соединить половинки | 19 |
-| `modal_fix` | Исправление предложения | 50 |
-| `modal_gap` | Пропуск: модальная форма | 700 |
-| `modal_meaning` | Выбор значения в контексте | 50 |
-| `multiple_choice` | Выбор формы / предложения | 2263 |
 | `open_brackets` | Раскрытие скобок | 7790 |
-| `sort` | Распределить по группам | 27 |
-| `transformation` | Перефразирование | 300 |
+| `multiple_choice` | Выбор формы / предложения | 2263 |
+| `context_cloze` | Пропуски в контекстном тексте | 406 |
 | `translation_ru_en` | Перевод | 100 |
+| `active_to_passive` | Active → Passive | 50 |
+| `modal_gap` | Пропуск: модальная форма | 700 |
+| `modal_fix` | Исправление предложения | 50 |
+| `modal_meaning` | Выбор значения в контексте | 50 |
+| `error_fix` | Исправить ошибку | 860 |
+| `sort` | Распределить по группам | 27 |
+| `match` | Соединить половинки | 19 |
+| `transformation` | Перефразирование | 300 |
 | `word_order` | Сборка цепочки | 24 |
+| `bank` | Слова из банка | 15 |
+| `hunt` | Найти неверные предложения | 23 |
+| `direct_to_reported` | Direct → Reported | 55 |
 
-Сложность: basic — 3825, medium — 5370, advanced — 3537.
+Сложность: basic — 3662, medium — 5355, advanced — 3715.
 
 Разделы: comparison — 1000, tenses — 4379, passive — 1128, modals — 1040, reported — 1000, nouns — 1000, speaking — 1000, infinitive — 1179, conditionals — 1006.
 
-Версии: `tenses-2026-11-30.5`, `comparison-2026-12-01.1`, `passive-2026-11-30.1`, `modals-2026-12-01.1`, `reported-2026-12-01.1`, `nouns-2026-12-01.1`, `speaking-2026-11-25.1`, `infinitive-2026-12-01.1`, `conditionals-2026-11-23.3`.
+Версии: `tenses-2026-11-30.5`, `comparison-2026-12-01.1`, `passive-2026-11-30.1`, `modals-2026-12-01.1`, `reported-2026-12-01.1`, `nouns-2026-12-01.1`, `speaking-2026-12-01.1`, `infinitive-2026-12-01.1`, `conditionals-2026-11-23.3`.
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 
