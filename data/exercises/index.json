@@ -3,7 +3,7 @@
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
   "total_items": 12732,
-  "answer_slots": 17069,
+  "answer_slots": 17018,
   "excluded_non_publishable": 62,
   "levels": {
     "A2": 791,
@@ -25,8 +25,8 @@
     "modal_fix": 50,
     "modal_gap": 700,
     "modal_meaning": 50,
-    "multiple_choice": 2267,
-    "open_brackets": 7786,
+    "multiple_choice": 2263,
+    "open_brackets": 7790,
     "sort": 27,
     "transformation": 300,
     "translation_ru_en": 100,
@@ -37,14 +37,14 @@
       "file": "data/exercises/part-01.json",
       "count": 100,
       "levels": {
+        "B1+": 20,
         "A2": 53,
         "B1": 13,
-        "B1+": 20,
         "B2": 14
       },
       "types": {
-        "multiple_choice": 4,
-        "open_brackets": 96
+        "open_brackets": 96,
+        "multiple_choice": 4
       },
       "levels3": {
         "advanced": 14,
@@ -56,10 +56,10 @@
       "file": "data/exercises/part-02.json",
       "count": 100,
       "levels": {
-        "A2": 44,
-        "B1": 29,
+        "B2": 12,
         "B1+": 15,
-        "B2": 12
+        "A2": 44,
+        "B1": 29
       },
       "types": {
         "open_brackets": 100
@@ -74,14 +74,14 @@
       "file": "data/exercises/part-03.json",
       "count": 100,
       "levels": {
+        "B1+": 16,
         "A2": 55,
         "B1": 21,
-        "B1+": 16,
         "B2": 8
       },
       "types": {
-        "multiple_choice": 2,
-        "open_brackets": 98
+        "open_brackets": 98,
+        "multiple_choice": 2
       },
       "levels3": {
         "medium": 33,
@@ -94,9 +94,9 @@
       "count": 100,
       "levels": {
         "A2": 50,
+        "B2": 8,
         "B1": 30,
-        "B1+": 12,
-        "B2": 8
+        "B1+": 12
       },
       "types": {
         "open_brackets": 100
@@ -112,9 +112,9 @@
       "count": 100,
       "levels": {
         "A2": 53,
-        "B1": 31,
-        "B1+": 13,
         "B2": 1,
+        "B1+": 13,
+        "B1": 31,
         "C1": 2
       },
       "types": {
@@ -131,8 +131,8 @@
       "count": 100,
       "levels": {
         "A2": 48,
-        "B1": 41,
         "B1+": 8,
+        "B1": 41,
         "B2": 3
       },
       "types": {
@@ -148,15 +148,15 @@
       "file": "data/exercises/part-07.json",
       "count": 100,
       "levels": {
-        "A2": 50,
         "B1": 23,
+        "A2": 50,
+        "C1": 3,
         "B1+": 16,
-        "B2": 8,
-        "C1": 3
+        "B2": 8
       },
       "types": {
-        "multiple_choice": 1,
-        "open_brackets": 99
+        "open_brackets": 99,
+        "multiple_choice": 1
       },
       "levels3": {
         "medium": 36,
@@ -168,10 +168,10 @@
       "file": "data/exercises/part-08.json",
       "count": 100,
       "levels": {
-        "A2": 51,
         "B1": 33,
-        "B1+": 6,
         "B2": 5,
+        "A2": 51,
+        "B1+": 6,
         "C1": 5
       },
       "types": {
@@ -187,11 +187,11 @@
       "file": "data/exercises/part-09.json",
       "count": 100,
       "levels": {
-        "A2": 43,
-        "B1": 39,
         "B1+": 10,
-        "B2": 3,
-        "C1": 5
+        "B1": 39,
+        "C1": 5,
+        "A2": 43,
+        "B2": 3
       },
       "types": {
         "open_brackets": 100
@@ -206,15 +206,15 @@
       "file": "data/exercises/part-10.json",
       "count": 100,
       "levels": {
-        "A2": 44,
         "B1": 42,
         "B1+": 9,
+        "A2": 44,
         "B2": 3,
         "C1": 2
       },
       "types": {
-        "multiple_choice": 9,
-        "open_brackets": 91
+        "open_brackets": 91,
+        "multiple_choice": 9
       },
       "levels3": {
         "basic": 55,
@@ -226,16 +226,16 @@
       "file": "data/exercises/part-11.json",
       "count": 72,
       "levels": {
-        "A2": 4,
         "B1": 17,
-        "B1+": 7,
         "B2": 27,
+        "B1+": 7,
+        "A2": 4,
         "C1": 16,
         "C2": 1
       },
       "types": {
-        "context_cloze": 4,
-        "multiple_choice": 68
+        "multiple_choice": 68,
+        "context_cloze": 4
       },
       "levels3": {
         "basic": 45,
@@ -252,8 +252,8 @@
         "C2": 3
       },
       "types": {
-        "context_cloze": 6,
-        "multiple_choice": 3
+        "multiple_choice": 3,
+        "context_cloze": 6
       },
       "levels3": {
         "basic": 2,
@@ -282,11 +282,11 @@
       "file": "data/exercises/part-15.json",
       "count": 100,
       "levels": {
-        "A2": 31,
-        "B1": 18,
         "B2": 17,
         "C1": 23,
-        "C2": 11
+        "C2": 11,
+        "B1": 18,
+        "A2": 31
       },
       "types": {
         "open_brackets": 100
@@ -301,11 +301,11 @@
       "file": "data/exercises/part-16.json",
       "count": 100,
       "levels": {
-        "A2": 2,
         "B1": 35,
         "B2": 32,
         "C1": 21,
-        "C2": 10
+        "C2": 10,
+        "A2": 2
       },
       "types": {
         "open_brackets": 100
@@ -320,11 +320,11 @@
       "file": "data/exercises/part-17.json",
       "count": 100,
       "levels": {
+        "C2": 3,
         "B1": 4,
-        "B1+": 55,
         "B2": 28,
         "C1": 10,
-        "C2": 3
+        "B1+": 55
       },
       "types": {
         "open_brackets": 100
@@ -339,10 +339,10 @@
       "file": "data/exercises/part-18.json",
       "count": 100,
       "levels": {
-        "B1+": 18,
         "B2": 43,
         "C1": 28,
-        "C2": 11
+        "C2": 11,
+        "B1+": 18
       },
       "types": {
         "open_brackets": 100
@@ -357,11 +357,11 @@
       "file": "data/exercises/part-19.json",
       "count": 100,
       "levels": {
-        "A2": 17,
-        "B1": 25,
         "B2": 29,
         "C1": 19,
-        "C2": 10
+        "C2": 10,
+        "A2": 17,
+        "B1": 25
       },
       "types": {
         "open_brackets": 100
@@ -376,11 +376,11 @@
       "file": "data/exercises/part-20.json",
       "count": 100,
       "levels": {
-        "A2": 20,
-        "B1": 36,
         "B2": 32,
+        "B1": 36,
         "C1": 11,
-        "C2": 1
+        "C2": 1,
+        "A2": 20
       },
       "types": {
         "open_brackets": 100
@@ -395,12 +395,12 @@
       "file": "data/exercises/part-21.json",
       "count": 100,
       "levels": {
+        "C1": 28,
+        "C2": 11,
         "A2": 8,
         "B1": 15,
-        "B1+": 10,
         "B2": 28,
-        "C1": 28,
-        "C2": 11
+        "B1+": 10
       },
       "types": {
         "open_brackets": 100
@@ -415,10 +415,10 @@
       "file": "data/exercises/part-22.json",
       "count": 100,
       "levels": {
+        "C2": 4,
         "B1+": 40,
         "B2": 43,
-        "C1": 13,
-        "C2": 4
+        "C1": 13
       },
       "types": {
         "open_brackets": 100
@@ -433,10 +433,10 @@
       "file": "data/exercises/part-23.json",
       "count": 100,
       "levels": {
-        "B1+": 21,
-        "B2": 38,
         "C1": 26,
-        "C2": 15
+        "C2": 15,
+        "B1+": 21,
+        "B2": 38
       },
       "types": {
         "open_brackets": 100
@@ -485,11 +485,11 @@
       "file": "data/exercises/part-26.json",
       "count": 100,
       "levels": {
-        "A2": 34,
-        "B1": 17,
         "B2": 26,
         "C1": 18,
-        "C2": 5
+        "C2": 5,
+        "A2": 34,
+        "B1": 17
       },
       "types": {
         "open_brackets": 100
@@ -504,11 +504,11 @@
       "file": "data/exercises/part-27.json",
       "count": 100,
       "levels": {
-        "A2": 2,
         "B1": 34,
         "B2": 36,
         "C1": 20,
-        "C2": 8
+        "C2": 8,
+        "A2": 2
       },
       "types": {
         "open_brackets": 100
@@ -525,10 +525,10 @@
       "levels": {
         "A2": 11,
         "B1": 15,
-        "B1+": 15,
         "B2": 35,
         "C1": 20,
-        "C2": 4
+        "C2": 4,
+        "B1+": 15
       },
       "types": {
         "open_brackets": 100
@@ -543,10 +543,10 @@
       "file": "data/exercises/part-29.json",
       "count": 100,
       "levels": {
+        "C2": 5,
         "B1+": 46,
         "B2": 42,
-        "C1": 7,
-        "C2": 5
+        "C1": 7
       },
       "types": {
         "open_brackets": 100
@@ -561,10 +561,10 @@
       "file": "data/exercises/part-30.json",
       "count": 100,
       "levels": {
-        "B1+": 20,
-        "B2": 41,
         "C1": 28,
-        "C2": 11
+        "C2": 11,
+        "B1+": 20,
+        "B2": 41
       },
       "types": {
         "open_brackets": 100
@@ -613,9 +613,9 @@
       "file": "data/exercises/part-33.json",
       "count": 100,
       "levels": {
-        "B2": 64,
         "C1": 28,
-        "C2": 8
+        "C2": 8,
+        "B2": 64
       },
       "types": {
         "open_brackets": 100
@@ -671,9 +671,9 @@
         "C2": 7
       },
       "types": {
-        "context_cloze": 16,
+        "open_brackets": 65,
         "multiple_choice": 19,
-        "open_brackets": 65
+        "context_cloze": 16
       },
       "levels3": {
         "basic": 63,
@@ -685,16 +685,16 @@
       "file": "data/exercises/part-37.json",
       "count": 100,
       "levels": {
+        "C2": 9,
         "A2": 27,
         "B1": 28,
         "B2": 22,
-        "C1": 14,
-        "C2": 9
+        "C1": 14
       },
       "types": {
         "context_cloze": 18,
-        "multiple_choice": 17,
-        "open_brackets": 65
+        "open_brackets": 65,
+        "multiple_choice": 17
       },
       "levels3": {
         "medium": 30,
@@ -706,16 +706,16 @@
       "file": "data/exercises/part-38.json",
       "count": 100,
       "levels": {
+        "C2": 11,
         "B1": 39,
-        "B1+": 8,
         "B2": 27,
         "C1": 15,
-        "C2": 11
+        "B1+": 8
       },
       "types": {
         "context_cloze": 2,
-        "multiple_choice": 25,
-        "open_brackets": 73
+        "open_brackets": 73,
+        "multiple_choice": 25
       },
       "levels3": {
         "advanced": 2,
@@ -727,16 +727,16 @@
       "file": "data/exercises/part-39.json",
       "count": 100,
       "levels": {
-        "A2": 13,
-        "B1": 5,
         "B1+": 19,
         "B2": 32,
         "C1": 20,
-        "C2": 11
+        "C2": 11,
+        "A2": 13,
+        "B1": 5
       },
       "types": {
-        "multiple_choice": 25,
-        "open_brackets": 75
+        "open_brackets": 75,
+        "multiple_choice": 25
       },
       "levels3": {
         "basic": 37,
@@ -748,16 +748,16 @@
       "file": "data/exercises/part-40.json",
       "count": 100,
       "levels": {
-        "A2": 23,
         "B1": 24,
         "B2": 25,
         "C1": 16,
-        "C2": 12
+        "C2": 12,
+        "A2": 23
       },
       "types": {
-        "context_cloze": 18,
+        "open_brackets": 54,
         "multiple_choice": 28,
-        "open_brackets": 54
+        "context_cloze": 18
       },
       "levels3": {
         "basic": 65,
@@ -771,15 +771,15 @@
       "levels": {
         "A2": 15,
         "B1": 24,
-        "B1+": 13,
         "B2": 27,
         "C1": 13,
-        "C2": 8
+        "C2": 8,
+        "B1+": 13
       },
       "types": {
-        "context_cloze": 18,
+        "open_brackets": 76,
         "multiple_choice": 6,
-        "open_brackets": 76
+        "context_cloze": 18
       },
       "levels3": {
         "medium": 70,
@@ -791,14 +791,14 @@
       "file": "data/exercises/part-42.json",
       "count": 100,
       "levels": {
-        "B1+": 12,
         "B2": 51,
         "C1": 27,
-        "C2": 10
+        "C2": 10,
+        "B1+": 12
       },
       "types": {
-        "multiple_choice": 17,
-        "open_brackets": 83
+        "open_brackets": 83,
+        "multiple_choice": 17
       },
       "levels3": {
         "medium": 70,
@@ -810,15 +810,15 @@
       "file": "data/exercises/part-43.json",
       "count": 100,
       "levels": {
-        "A2": 16,
-        "B1": 17,
-        "B2": 33,
         "C1": 19,
-        "C2": 15
+        "C2": 15,
+        "B2": 33,
+        "A2": 16,
+        "B1": 17
       },
       "types": {
-        "multiple_choice": 14,
-        "open_brackets": 86
+        "open_brackets": 86,
+        "multiple_choice": 14
       },
       "levels3": {
         "medium": 52,
@@ -830,17 +830,17 @@
       "file": "data/exercises/part-44.json",
       "count": 100,
       "levels": {
-        "A2": 11,
-        "B1": 7,
-        "B1+": 19,
         "B2": 32,
         "C1": 21,
-        "C2": 10
+        "C2": 10,
+        "B1": 7,
+        "A2": 11,
+        "B1+": 19
       },
       "types": {
-        "context_cloze": 18,
+        "open_brackets": 69,
         "multiple_choice": 13,
-        "open_brackets": 69
+        "context_cloze": 18
       },
       "levels3": {
         "basic": 51,
@@ -852,15 +852,15 @@
       "file": "data/exercises/part-45.json",
       "count": 100,
       "levels": {
-        "B1+": 14,
-        "B2": 50,
         "C1": 23,
-        "C2": 13
+        "C2": 13,
+        "B2": 50,
+        "B1+": 14
       },
       "types": {
-        "context_cloze": 18,
+        "open_brackets": 69,
         "multiple_choice": 13,
-        "open_brackets": 69
+        "context_cloze": 18
       },
       "levels3": {
         "medium": 53,
@@ -877,8 +877,8 @@
         "C2": 14
       },
       "types": {
-        "context_cloze": 18,
         "multiple_choice": 17,
+        "context_cloze": 18,
         "open_brackets": 65
       },
       "levels3": {
@@ -891,15 +891,15 @@
       "file": "data/exercises/part-47.json",
       "count": 54,
       "levels": {
-        "A2": 1,
-        "B1": 9,
         "B2": 26,
         "C1": 15,
-        "C2": 3
+        "C2": 3,
+        "B1": 9,
+        "A2": 1
       },
       "types": {
-        "context_cloze": 46,
-        "multiple_choice": 8
+        "multiple_choice": 8,
+        "context_cloze": 46
       },
       "levels3": {
         "medium": 36,
@@ -918,9 +918,9 @@
         "open_brackets": 18
       },
       "levels3": {
-        "basic": 4,
         "medium": 7,
-        "advanced": 7
+        "advanced": 7,
+        "basic": 4
       }
     },
     {
@@ -934,9 +934,9 @@
         "open_brackets": 21
       },
       "levels3": {
-        "basic": 6,
         "medium": 10,
-        "advanced": 5
+        "advanced": 5,
+        "basic": 6
       }
     },
     {
@@ -950,9 +950,9 @@
         "open_brackets": 30
       },
       "levels3": {
-        "basic": 2,
+        "advanced": 10,
         "medium": 18,
-        "advanced": 10
+        "basic": 2
       }
     },
     {
@@ -966,9 +966,9 @@
         "open_brackets": 36
       },
       "levels3": {
-        "basic": 2,
+        "advanced": 12,
         "medium": 22,
-        "advanced": 12
+        "basic": 2
       }
     },
     {
@@ -998,7 +998,6 @@
         "open_brackets": 15
       },
       "levels3": {
-        "basic": 0,
         "medium": 8,
         "advanced": 7
       }
@@ -1015,7 +1014,6 @@
       },
       "levels3": {
         "basic": 1,
-        "medium": 0,
         "advanced": 1
       }
     },
@@ -1047,8 +1045,8 @@
       },
       "levels3": {
         "basic": 15,
-        "medium": 20,
-        "advanced": 15
+        "advanced": 15,
+        "medium": 20
       }
     },
     {
@@ -1063,9 +1061,9 @@
         "multiple_choice": 16
       },
       "levels3": {
-        "advanced": 22,
         "basic": 36,
-        "medium": 42
+        "medium": 42,
+        "advanced": 22
       }
     },
     {
@@ -1076,15 +1074,15 @@
         "unrated": 100
       },
       "types": {
+        "multiple_choice": 24,
         "modal_fix": 9,
-        "modal_gap": 58,
         "modal_meaning": 9,
-        "multiple_choice": 24
+        "modal_gap": 58
       },
       "levels3": {
+        "medium": 41,
         "advanced": 33,
-        "basic": 26,
-        "medium": 41
+        "basic": 26
       }
     },
     {
@@ -1095,15 +1093,15 @@
         "unrated": 100
       },
       "types": {
-        "modal_fix": 4,
         "modal_gap": 76,
-        "modal_meaning": 4,
-        "multiple_choice": 16
+        "multiple_choice": 16,
+        "modal_fix": 4,
+        "modal_meaning": 4
       },
       "levels3": {
-        "advanced": 28,
         "basic": 32,
-        "medium": 40
+        "medium": 40,
+        "advanced": 28
       }
     },
     {
@@ -1114,15 +1112,15 @@
         "unrated": 100
       },
       "types": {
+        "multiple_choice": 18,
         "modal_fix": 5,
-        "modal_gap": 72,
         "modal_meaning": 5,
-        "multiple_choice": 18
+        "modal_gap": 72
       },
       "levels3": {
+        "medium": 44,
         "advanced": 28,
-        "basic": 28,
-        "medium": 44
+        "basic": 28
       }
     },
     {
@@ -1133,10 +1131,10 @@
         "unrated": 100
       },
       "types": {
-        "modal_fix": 6,
         "modal_gap": 64,
-        "modal_meaning": 5,
-        "multiple_choice": 25
+        "multiple_choice": 25,
+        "modal_fix": 6,
+        "modal_meaning": 5
       },
       "levels3": {
         "advanced": 33,
@@ -1152,15 +1150,15 @@
         "unrated": 100
       },
       "types": {
+        "multiple_choice": 21,
         "modal_fix": 5,
-        "modal_gap": 68,
         "modal_meaning": 6,
-        "multiple_choice": 21
+        "modal_gap": 68
       },
       "levels3": {
         "advanced": 27,
-        "basic": 30,
-        "medium": 43
+        "medium": 43,
+        "basic": 30
       }
     },
     {
@@ -1171,15 +1169,15 @@
         "unrated": 100
       },
       "types": {
+        "multiple_choice": 17,
         "modal_fix": 6,
-        "modal_gap": 71,
         "modal_meaning": 6,
-        "multiple_choice": 17
+        "modal_gap": 71
       },
       "levels3": {
         "advanced": 27,
-        "basic": 28,
-        "medium": 45
+        "medium": 45,
+        "basic": 28
       }
     },
     {
@@ -1190,10 +1188,10 @@
         "unrated": 100
       },
       "types": {
-        "modal_fix": 5,
         "modal_gap": 69,
-        "modal_meaning": 5,
-        "multiple_choice": 21
+        "multiple_choice": 21,
+        "modal_fix": 5,
+        "modal_meaning": 5
       },
       "levels3": {
         "advanced": 34,
@@ -1209,15 +1207,15 @@
         "unrated": 100
       },
       "types": {
+        "multiple_choice": 20,
         "modal_fix": 5,
-        "modal_gap": 70,
         "modal_meaning": 5,
-        "multiple_choice": 20
+        "modal_gap": 70
       },
       "levels3": {
+        "medium": 48,
         "advanced": 22,
-        "basic": 30,
-        "medium": 48
+        "basic": 30
       }
     },
     {
@@ -1228,10 +1226,10 @@
         "unrated": 100
       },
       "types": {
-        "modal_fix": 5,
         "modal_gap": 68,
-        "modal_meaning": 5,
-        "multiple_choice": 22
+        "multiple_choice": 22,
+        "modal_fix": 5,
+        "modal_meaning": 5
       },
       "levels3": {
         "advanced": 32,
@@ -1251,7 +1249,6 @@
       },
       "levels3": {
         "advanced": 17,
-        "basic": 0,
         "medium": 23
       }
     },
@@ -1265,9 +1262,7 @@
         "multiple_choice": 14
       },
       "levels3": {
-        "basic": 65,
-        "medium": 0,
-        "advanced": 0
+        "basic": 65
       },
       "levels": {
         "unrated": 65
@@ -1535,8 +1530,8 @@
         "direct_to_reported": 5
       },
       "levels3": {
-        "basic": 25,
         "medium": 34,
+        "basic": 25,
         "advanced": 41
       },
       "levels": {
@@ -1573,9 +1568,9 @@
         "direct_to_reported": 5
       },
       "levels3": {
-        "basic": 15,
         "medium": 34,
-        "advanced": 51
+        "advanced": 51,
+        "basic": 15
       },
       "levels": {
         "unrated": 100
@@ -1593,8 +1588,8 @@
       },
       "levels3": {
         "basic": 20,
-        "medium": 36,
-        "advanced": 44
+        "advanced": 44,
+        "medium": 36
       },
       "levels": {
         "unrated": 100
@@ -1611,9 +1606,9 @@
         "open_brackets": 53
       },
       "levels3": {
+        "advanced": 44,
         "basic": 29,
-        "medium": 27,
-        "advanced": 44
+        "medium": 27
       },
       "levels": {
         "unrated": 100
@@ -1649,9 +1644,9 @@
         "direct_to_reported": 12
       },
       "levels3": {
-        "basic": 9,
+        "advanced": 58,
         "medium": 33,
-        "advanced": 58
+        "basic": 9
       },
       "levels": {
         "unrated": 100
@@ -1687,8 +1682,8 @@
         "direct_to_reported": 5
       },
       "levels3": {
-        "basic": 25,
         "medium": 35,
+        "basic": 25,
         "advanced": 40
       },
       "levels": {
@@ -1725,9 +1720,9 @@
         "transformation": 4
       },
       "levels3": {
-        "basic": 31,
-        "medium": 41,
-        "advanced": 28
+        "medium": 44,
+        "basic": 12,
+        "advanced": 44
       },
       "levels": {
         "unrated": 100
@@ -1738,15 +1733,15 @@
       "section": "nouns",
       "count": 100,
       "types": {
-        "open_brackets": 59,
-        "multiple_choice": 23,
+        "open_brackets": 63,
+        "multiple_choice": 19,
         "error_fix": 12,
         "transformation": 6
       },
       "levels3": {
-        "advanced": 29,
-        "basic": 31,
-        "medium": 40
+        "advanced": 39,
+        "medium": 45,
+        "basic": 16
       },
       "levels": {
         "unrated": 100
@@ -1763,9 +1758,9 @@
         "transformation": 5
       },
       "levels3": {
-        "advanced": 29,
-        "basic": 35,
-        "medium": 36
+        "advanced": 43,
+        "medium": 45,
+        "basic": 12
       },
       "levels": {
         "unrated": 100
@@ -1782,9 +1777,9 @@
         "multiple_choice": 17
       },
       "levels3": {
-        "medium": 44,
-        "advanced": 29,
-        "basic": 27
+        "advanced": 49,
+        "medium": 45,
+        "basic": 6
       },
       "levels": {
         "unrated": 100
@@ -1801,9 +1796,9 @@
         "transformation": 2
       },
       "levels3": {
-        "medium": 39,
-        "advanced": 32,
-        "basic": 29
+        "medium": 34,
+        "advanced": 55,
+        "basic": 11
       },
       "levels": {
         "unrated": 100
@@ -1820,9 +1815,9 @@
         "transformation": 3
       },
       "levels3": {
-        "basic": 32,
-        "medium": 39,
-        "advanced": 29
+        "basic": 25,
+        "medium": 42,
+        "advanced": 33
       },
       "levels": {
         "unrated": 100
@@ -1839,9 +1834,9 @@
         "open_brackets": 66
       },
       "levels3": {
-        "medium": 41,
-        "advanced": 29,
-        "basic": 30
+        "medium": 45,
+        "advanced": 38,
+        "basic": 17
       },
       "levels": {
         "unrated": 100
@@ -1858,9 +1853,9 @@
         "open_brackets": 55
       },
       "levels3": {
-        "basic": 32,
-        "medium": 40,
-        "advanced": 28
+        "medium": 45,
+        "advanced": 36,
+        "basic": 19
       },
       "levels": {
         "unrated": 100
@@ -1877,9 +1872,9 @@
         "transformation": 4
       },
       "levels3": {
-        "basic": 31,
-        "medium": 40,
-        "advanced": 29
+        "basic": 24,
+        "medium": 34,
+        "advanced": 42
       },
       "levels": {
         "unrated": 100
@@ -1896,9 +1891,9 @@
         "transformation": 1
       },
       "levels3": {
-        "medium": 40,
-        "advanced": 30,
-        "basic": 30
+        "advanced": 48,
+        "medium": 37,
+        "basic": 15
       },
       "levels": {
         "unrated": 100
@@ -1915,8 +1910,8 @@
         "transformation": 4
       },
       "levels3": {
-        "basic": 22,
         "medium": 39,
+        "basic": 22,
         "advanced": 39
       },
       "levels": {
@@ -1935,8 +1930,8 @@
       },
       "levels3": {
         "advanced": 45,
-        "basic": 16,
-        "medium": 39
+        "medium": 39,
+        "basic": 16
       },
       "levels": {
         "unrated": 100
@@ -1954,8 +1949,8 @@
       },
       "levels3": {
         "advanced": 50,
-        "basic": 16,
-        "medium": 34
+        "medium": 34,
+        "basic": 16
       },
       "levels": {
         "unrated": 100
@@ -2048,8 +2043,8 @@
         "transformation": 5
       },
       "levels3": {
-        "basic": 24,
         "medium": 31,
+        "basic": 24,
         "advanced": 45
       },
       "levels": {
@@ -2067,8 +2062,8 @@
         "error_fix": 12
       },
       "levels3": {
-        "medium": 30,
         "advanced": 46,
+        "medium": 30,
         "basic": 24
       },
       "levels": {
@@ -2293,8 +2288,7 @@
       },
       "levels3": {
         "basic": 84,
-        "medium": 14,
-        "advanced": 0
+        "medium": 14
       },
       "levels": {
         "unrated": 98
@@ -2328,8 +2322,8 @@
         "error_fix": 9
       },
       "levels3": {
-        "basic": 9,
         "medium": 70,
+        "basic": 9,
         "advanced": 20
       },
       "levels": {
@@ -2346,8 +2340,8 @@
         "multiple_choice": 28
       },
       "levels3": {
-        "basic": 14,
         "medium": 50,
+        "basic": 14,
         "advanced": 25
       },
       "levels": {
@@ -2364,9 +2358,8 @@
         "multiple_choice": 29
       },
       "levels3": {
-        "basic": 0,
-        "medium": 55,
-        "advanced": 39
+        "advanced": 39,
+        "medium": 55
       },
       "levels": {
         "unrated": 94
@@ -2382,9 +2375,9 @@
         "error_fix": 8
       },
       "levels3": {
-        "basic": 28,
+        "advanced": 5,
         "medium": 64,
-        "advanced": 5
+        "basic": 28
       },
       "levels": {
         "unrated": 97
@@ -2419,8 +2412,8 @@
       },
       "levels3": {
         "basic": 17,
-        "medium": 25,
-        "advanced": 32
+        "advanced": 32,
+        "medium": 25
       },
       "levels": {
         "unrated": 74
@@ -2448,13 +2441,13 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
+        "open_brackets": 73,
+        "multiple_choice": 27
       },
       "levels3": {
-        "advanced": 23,
         "basic": 32,
-        "medium": 45
+        "medium": 45,
+        "advanced": 23
       },
       "levels": {
         "unrated": 100
@@ -2469,9 +2462,9 @@
         "open_brackets": 70
       },
       "levels3": {
+        "medium": 47,
         "advanced": 25,
-        "basic": 28,
-        "medium": 47
+        "basic": 28
       },
       "levels": {
         "unrated": 100
@@ -2482,13 +2475,13 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "multiple_choice": 28,
-        "open_brackets": 72
+        "open_brackets": 72,
+        "multiple_choice": 28
       },
       "levels3": {
-        "advanced": 25,
         "basic": 30,
-        "medium": 45
+        "medium": 45,
+        "advanced": 25
       },
       "levels": {
         "unrated": 100
@@ -2499,13 +2492,13 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
+        "open_brackets": 73,
+        "multiple_choice": 27
       },
       "levels3": {
-        "advanced": 23,
         "basic": 33,
-        "medium": 44
+        "medium": 44,
+        "advanced": 23
       },
       "levels": {
         "unrated": 100
@@ -2520,9 +2513,9 @@
         "open_brackets": 79
       },
       "levels3": {
-        "advanced": 22,
+        "medium": 47,
         "basic": 31,
-        "medium": 47
+        "advanced": 22
       },
       "levels": {
         "unrated": 100
@@ -2533,13 +2526,13 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "multiple_choice": 30,
-        "open_brackets": 70
+        "open_brackets": 70,
+        "multiple_choice": 30
       },
       "levels3": {
-        "advanced": 1,
+        "medium": 75,
         "basic": 24,
-        "medium": 75
+        "advanced": 1
       },
       "levels": {
         "unrated": 100
@@ -2554,9 +2547,9 @@
         "open_brackets": 70
       },
       "levels3": {
-        "advanced": 59,
         "basic": 19,
-        "medium": 22
+        "medium": 22,
+        "advanced": 59
       },
       "levels": {
         "unrated": 100
@@ -2567,15 +2560,15 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "context_cloze": 40,
-        "multiple_choice": 20,
         "open_brackets": 20,
+        "multiple_choice": 20,
+        "context_cloze": 40,
         "translation_ru_en": 20
       },
       "levels3": {
-        "advanced": 40,
         "basic": 44,
-        "medium": 16
+        "medium": 16,
+        "advanced": 40
       },
       "levels": {
         "unrated": 100
@@ -2586,13 +2579,13 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "multiple_choice": 27,
-        "open_brackets": 73
+        "open_brackets": 73,
+        "multiple_choice": 27
       },
       "levels3": {
-        "advanced": 26,
         "basic": 23,
-        "medium": 51
+        "medium": 51,
+        "advanced": 26
       },
       "levels": {
         "unrated": 100
@@ -2603,14 +2596,14 @@
       "count": 100,
       "section": "infinitive",
       "types": {
-        "context_cloze": 30,
+        "open_brackets": 43,
         "multiple_choice": 27,
-        "open_brackets": 43
+        "context_cloze": 30
       },
       "levels3": {
-        "advanced": 42,
+        "medium": 40,
         "basic": 18,
-        "medium": 40
+        "advanced": 42
       },
       "levels": {
         "unrated": 100
@@ -2625,8 +2618,8 @@
         "transformation": 11
       },
       "levels3": {
-        "advanced": 32,
         "basic": 32,
+        "advanced": 32,
         "medium": 36
       },
       "levels": {
@@ -2642,9 +2635,9 @@
         "translation_ru_en": 30
       },
       "levels3": {
-        "advanced": 24,
         "basic": 23,
-        "medium": 32
+        "medium": 32,
+        "advanced": 24
       },
       "levels": {
         "unrated": 79
@@ -2668,15 +2661,15 @@
     "passive": "passive-2026-11-30.1",
     "modals": "modals-2026-12-01.1",
     "reported": "reported-2026-12-01.1",
-    "nouns": "nouns-2026-11-23.1",
+    "nouns": "nouns-2026-12-01.1",
     "speaking": "speaking-2026-11-25.1",
     "infinitive": "infinitive-2026-12-01.1",
     "conditionals": "conditionals-2026-11-23.3"
   },
   "levels3": {
-    "advanced": 3402,
-    "basic": 3976,
-    "medium": 5354
+    "advanced": 3537,
+    "basic": 3825,
+    "medium": 5370
   },
   "section_types": {
     "comparison": {
@@ -2711,9 +2704,9 @@
       "open_brackets": 587
     },
     "nouns": {
+      "open_brackets": 599,
+      "multiple_choice": 222,
       "error_fix": 137,
-      "multiple_choice": 226,
-      "open_brackets": 595,
       "transformation": 42
     },
     "speaking": {
