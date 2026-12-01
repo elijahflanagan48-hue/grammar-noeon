@@ -27,7 +27,7 @@
 
 Разделы: comparison — 2000, tenses — 4379, passive — 2880, modals — 1040, reported — 2000, nouns — 2000, speaking — 1500, infinitive — 1179, conditionals — 1006.
 
-Версии: `tenses-2026-11-30.5`, `comparison-2026-11-24.1`, `passive-2026-11-30.1`, `modals-2026-11-05.1`, `reported-2026-11-23.1`, `nouns-2026-11-23.1`, `speaking-2026-11-25.1`, `infinitive-2026-11-29.1`, `conditionals-2026-11-23.3`.
+Версии: `tenses-2026-11-30.5`, `comparison-2026-11-24.1`, `passive-2026-11-30.1`, `modals-2026-12-01.1`, `reported-2026-11-23.1`, `nouns-2026-11-23.1`, `speaking-2026-11-25.1`, `infinitive-2026-11-29.1`, `conditionals-2026-11-23.3`.
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 
