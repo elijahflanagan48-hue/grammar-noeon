@@ -3,12 +3,12 @@
     "id": "rp-R8-027",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-27",
     "bankgen_format": "mini",
-    "prompt": "During dinner at a farm stay in Tuscany, Marco brought out bowls of hot pasta. He told us that a wild pig (to destroy) all the pumpkins in his garden the night before, which explained the change in menu. Another guest wondered why he (not / to put) up a taller fence around the vegetable patch. Marco shrugged and replied that he (may / to need) stronger wire before autumn arrived.",
+    "prompt": "During dinner at a farm stay in Tuscany, Marco brought out bowls of hot pasta. He told us that a wild pig (to destroy) all the pumpkins in his garden the night before, which explained the change in menu. Another guest wondered why he (not / to put) up a taller fence around the vegetable patch.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Происшествие накануне передаётся через Past Perfect (или Past Simple), отрицательный косвенный вопрос с why сохраняет прямой порядок слов, а модальный глагол may после replied переходит в might.",
     "rule_refs": [
@@ -66,36 +66,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-027-b3",
-        "answer": "might need",
-        "accepted_answers": [
-          "might need"
-        ],
-        "base_verb": "may / to need",
-        "supplied_words": [
-          "may"
-        ],
-        "tense_or_construction": "rp_modal_change",
-        "explanation_ru": "Происшествие накануне передаётся через Past Perfect (или Past Simple), отрицательный косвенный вопрос с why сохраняет прямой порядок слов, а модальный глагол may после replied переходит в might.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "During dinner at a farm stay in Tuscany, Marco brought out bowls of hot pasta. He told us that a wild pig had destroyed all the pumpkins in his garden the night before, which explained the change in menu. Another guest wondered why he had not put up a taller fence around the vegetable patch. Marco shrugged and replied that he might need stronger wire before autumn arrived."
+    "answer_text": "During dinner at a farm stay in Tuscany, Marco brought out bowls of hot pasta. He told us that a wild pig had destroyed all the pumpkins in his garden the night before, which explained the change in menu. Another guest wondered why he had not put up a taller fence around the vegetable patch."
   },
   {
     "id": "rp-R8-028",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-28",
     "bankgen_format": "mini",
-    "prompt": "Cleaning up after the village festival in Romania, Radu chatted with the sound crew. He recalled that a sudden storm (to cut) the power right as the last band began, so the crowd had lit the square with their phones. A young helper asked how the singer (to finish) the song without microphones. Radu smiled and insisted that the organisers (should / to include) an acoustic finale the following year.",
+    "prompt": "Cleaning up after the village festival in Romania, Radu chatted with the sound crew. He recalled that a sudden storm (to cut) the power right as the last band began, so the crowd had lit the square with their phones. A young helper asked how the singer (to finish) the song without microphones.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Событие до момента рассказа и вопрос с how требуют сдвига времени назад без did. Модальный глагол should после insisted остаётся без изменений.",
     "rule_refs": [
@@ -149,36 +133,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-028-b3",
-        "answer": "should include",
-        "accepted_answers": [
-          "should include"
-        ],
-        "base_verb": "should / to include",
-        "supplied_words": [
-          "should"
-        ],
-        "tense_or_construction": "rp_modal_unchanged",
-        "explanation_ru": "Событие до момента рассказа и вопрос с how требуют сдвига времени назад без did. Модальный глагол should после insisted остаётся без изменений.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Cleaning up after the village festival in Romania, Radu chatted with the sound crew. He recalled that a sudden storm had cut the power right as the last band began, so the crowd had lit the square with their phones. A young helper asked how the singer had finished the song without microphones. Radu smiled and insisted that the organisers should include an acoustic finale the following year."
+    "answer_text": "Cleaning up after the village festival in Romania, Radu chatted with the sound crew. He recalled that a sudden storm had cut the power right as the last band began, so the crowd had lit the square with their phones. A young helper asked how the singer had finished the song without microphones."
   },
   {
     "id": "rp-R8-029",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-29",
     "bankgen_format": "mini",
-    "prompt": "Washing mud off his boots in Wales, Gareth retold the story of the village match. He boasted that his team (to pull) so hard that the thick rope had snapped right down the middle. His neighbour asked (anyone / to break) a bone when both sides fell into the wet grass. Gareth laughed and denied (to fall) first, even though his jacket was completely brown.",
+    "prompt": "Washing mud off his boots in Wales, Gareth retold the story of the village match. He boasted that his team (to pull) so hard that the thick rope had snapped right down the middle. His neighbour asked (anyone / to break) a bone when both sides fell into the wet grass.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В первом пропуске сдвигается прошедшее действие, во втором строится общий вопрос с if/whether и прямым порядком слов, а после deny нужен герундий (falling / having fallen), а не инфинитив.",
     "rule_refs": [
@@ -237,35 +205,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-029-b3",
-        "answer": "falling",
-        "accepted_answers": [
-          "falling",
-          "having fallen"
-        ],
-        "base_verb": "to fall",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_ing",
-        "explanation_ru": "В первом пропуске сдвигается прошедшее действие, во втором строится общий вопрос с if/whether и прямым порядком слов, а после deny нужен герундий (falling / having fallen), а не инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Washing mud off his boots in Wales, Gareth retold the story of the village match. He boasted that his team had pulled so hard that the thick rope had snapped right down the middle. His neighbour asked if anyone had broken a bone when both sides fell into the wet grass. Gareth laughed and denied falling first, even though his jacket was completely brown."
+    "answer_text": "Washing mud off his boots in Wales, Gareth retold the story of the village match. He boasted that his team had pulled so hard that the thick rope had snapped right down the middle. His neighbour asked if anyone had broken a bone when both sides fell into the wet grass."
   },
   {
     "id": "rp-R8-030",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-30",
     "bankgen_format": "mini",
-    "prompt": "Safely back on shore in Uganda, our teacher Grace told the bus driver about our boat trip. She explained that the engine (to stop) halfway across the lake, forcing us to paddle back with our hands. The driver asked how long it (to take) us to reach the beach. Grace laughed and promised (to buy) us all cold drinks once we reached town.",
+    "prompt": "Safely back on shore in Uganda, our teacher Grace told the bus driver about our boat trip. She explained that the engine (to stop) halfway across the lake, forcing us to paddle back with our hands. The driver asked how long it (to take) us to reach the beach.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Поломка двигателя и вопрос с how long передаются со сдвигом времени назад и прямым порядком слов без did. После глагола promise требуется инфинитив с частицей to.",
     "rule_refs": [
@@ -319,34 +272,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-030-b3",
-        "answer": "to buy",
-        "accepted_answers": [
-          "to buy"
-        ],
-        "base_verb": "to buy",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_to_inf",
-        "explanation_ru": "Поломка двигателя и вопрос с how long передаются со сдвигом времени назад и прямым порядком слов без did. После глагола promise требуется инфинитив с частицей to.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Safely back on shore in Uganda, our teacher Grace told the bus driver about our boat trip. She explained that the engine had stopped halfway across the lake, forcing us to paddle back with our hands. The driver asked how long it had taken us to reach the beach. Grace laughed and promised to buy us all cold drinks once we reached town."
+    "answer_text": "Safely back on shore in Uganda, our teacher Grace told the bus driver about our boat trip. She explained that the engine had stopped halfway across the lake, forcing us to paddle back with our hands. The driver asked how long it had taken us to reach the beach."
   },
   {
     "id": "rp-R8-031",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-31",
     "bankgen_format": "mc",
-    "prompt": "Standing outside a library in Copenhagen, Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked ___.",
+    "prompt": "Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked ___.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "После ask дополнение ставится без предлога to, а косвенный вопрос вводится через whether/if с прямым порядком слов (asked him whether he remembered). В остальных вариантах допущены инверсия или лишний предлог to.",
     "rule_refs": [
@@ -376,19 +315,19 @@
       2
     ],
     "answer": "him whether he remembered the colour of the frame",
-    "summary": "Standing outside a library in Copenhagen, Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked him whether he remembered the colour of the frame.",
-    "answer_text": "Standing outside a library in Copenhagen, Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked him whether he remembered the colour of the frame."
+    "summary": "Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked him whether he remembered the colour of the frame.",
+    "answer_text": "Mikkel admitted he had left his bicycle unlocked for two minutes, and the security guard asked him whether he remembered the colour of the frame."
   },
   {
     "id": "rp-R8-032",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-32",
     "bankgen_format": "which",
-    "prompt": "Before the supply truck left the field station in the Andes, Dr Elena told her assistant, 'Label all the leaf samples carefully, and don't forget to check the date on each bag.'",
+    "prompt": "Before the truck left, Dr Elena told her assistant, 'Label all the samples carefully, and don't forget to check the date on each bag.'",
     "instruction_ru": "Выберите предложение, которое подходит к ситуации.",
     "explanation_ru": "Напоминание и запрет верно переданы схемой remind + дополнение + to-инфинитив / not to-инфинитив. В других вариантах нарушено управление глаголов said/remind или искажён смысл приказа на вопрос.",
     "rule_refs": [
@@ -408,29 +347,29 @@
     "practice_weight": 20,
     "type": "multiple_choice",
     "options": [
-      "Dr Elena reminded her assistant to label all the leaf samples carefully and not to forget to check the date on each bag.",
-      "Dr Elena reminded her assistant that he labels all the leaf samples carefully and didn't forget checking the date on each bag.",
-      "Dr Elena said her assistant to label all the leaf samples carefully and not forget to check the date on each bag.",
-      "Dr Elena asked her assistant if he had labelled all the leaf samples carefully and checked the date on each bag."
+      "Dr Elena reminded her assistant to label all the samples carefully and not to forget to check the date on each bag.",
+      "Dr Elena reminded her assistant that he labels all the samples carefully and didn't forget checking the date on each bag.",
+      "Dr Elena said her assistant to label all the samples carefully and not forget to check the date on each bag.",
+      "Dr Elena asked her assistant if he had labelled all the samples carefully and checked the date on each bag."
     ],
     "correct_option_index": 0,
     "accepted_option_indices": [
       0
     ],
-    "answer": "Dr Elena reminded her assistant to label all the leaf samples carefully and not to forget to check the date on each bag.",
-    "summary": "Dr Elena reminded her assistant to label all the leaf samples carefully and not to forget to check the date on each bag.",
-    "answer_text": "Dr Elena reminded her assistant to label all the leaf samples carefully and not to forget to check the date on each bag."
+    "answer": "Dr Elena reminded her assistant to label all the samples carefully and not to forget to check the date on each bag.",
+    "summary": "Dr Elena reminded her assistant to label all the samples carefully and not to forget to check the date on each bag.",
+    "answer_text": "Dr Elena reminded her assistant to label all the samples carefully and not to forget to check the date on each bag."
   },
   {
     "id": "rp-R8-033",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-33",
     "bankgen_format": "mini",
-    "prompt": "Returning from a canal trip in the Netherlands, Grandma told the whole family what had happened on the water. She laughed and said little Bram (to steer) their boat straight into a floating flower shop. Her daughter gasped and asked (the owner / to shout) at them. Grandma added that she had apologised for (to break) two flower pots, and the kind man had even offered (to help) them push away from the bank.",
+    "prompt": "Returning from a canal trip in the Netherlands, Grandma told the whole family what had happened on the water. She laughed and said little Bram (to steer) their boat straight into a floating flower shop. Her daughter gasped and asked (the owner / to shout) at them.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "История объединяет четыре конструкции: сдвиг времени назад (had steered), общий вопрос с if/whether, герундий после предлога в apologise for (breaking) и инфинитив с to после offer.",
     "rule_refs": [
@@ -490,49 +429,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-033-b3",
-        "answer": "breaking",
-        "accepted_answers": [
-          "breaking",
-          "having broken"
-        ],
-        "base_verb": "to break",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_prep_ing",
-        "explanation_ru": "История объединяет четыре конструкции: сдвиг времени назад (had steered), общий вопрос с if/whether, герундий после предлога в apologise for (breaking) и инфинитив с to после offer.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-033-b4",
-        "answer": "to help",
-        "accepted_answers": [
-          "to help"
-        ],
-        "base_verb": "to help",
-        "supplied_words": [],
-        "tense_or_construction": "rp_offer_invitation",
-        "explanation_ru": "История объединяет четыре конструкции: сдвиг времени назад (had steered), общий вопрос с if/whether, герундий после предлога в apologise for (breaking) и инфинитив с to после offer.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Returning from a canal trip in the Netherlands, Grandma told the whole family what had happened on the water. She laughed and said little Bram had steered their boat straight into a floating flower shop. Her daughter gasped and asked if the owner had shouted at them. Grandma added that she had apologised for breaking two flower pots, and the kind man had even offered to help them push away from the bank."
+    "answer_text": "Returning from a canal trip in the Netherlands, Grandma told the whole family what had happened on the water. She laughed and said little Bram had steered their boat straight into a floating flower shop. Her daughter gasped and asked if the owner had shouted at them."
   },
   {
     "id": "rp-R8-034",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-34",
     "bankgen_format": "mini",
-    "prompt": "Halfway through a training workshop in Osaka, Yumi made the whole room clap. She confessed that she (to enter) the wrong office for her job interview and still got hired. A surprised colleague asked why the manager (not / to notice) her mistake straight away. Yumi explained that the team had needed someone with her exact skills, so they had refused (to let) her go.",
+    "prompt": "Halfway through a training workshop in Osaka, Yumi made the whole room clap. She confessed that she (to enter) the wrong office for her job interview and still got hired. A surprised colleague asked why the manager (not / to notice) her mistake straight away.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После confessed прошлое событие передаётся через Past Perfect (или Past Simple), отрицательный вопрос с why строится с прямым порядком слов, а после refuse всегда идёт инфинитив с to.",
     "rule_refs": [
@@ -590,34 +500,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-034-b3",
-        "answer": "to let",
-        "accepted_answers": [
-          "to let"
-        ],
-        "base_verb": "to let",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_to_inf",
-        "explanation_ru": "После confessed прошлое событие передаётся через Past Perfect (или Past Simple), отрицательный вопрос с why строится с прямым порядком слов, а после refuse всегда идёт инфинитив с to.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Halfway through a training workshop in Osaka, Yumi made the whole room clap. She confessed that she had entered the wrong office for her job interview and still got hired. A surprised colleague asked why the manager had not noticed her mistake straight away. Yumi explained that the team had needed someone with her exact skills, so they had refused to let her go."
+    "answer_text": "Halfway through a training workshop in Osaka, Yumi made the whole room clap. She confessed that she had entered the wrong office for her job interview and still got hired. A surprised colleague asked why the manager had not noticed her mistake straight away."
   },
   {
     "id": "rp-R8-035",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP18-35",
     "bankgen_format": "mini",
-    "prompt": "Near the marathon finish line in Athens, I ran over to hug my friend Aisha. Breathless, she told me that another runner (to step) on her heel at the start, making her lose one shoe. I asked why she (not / to stop) after the first kilometre. She grinned and warned me (not / to copy) her trick, adding that she (will / to tie) a double knot next time.",
+    "prompt": "Near the marathon finish line in Athens, I ran over to hug my friend Aisha. Breathless, she told me that another runner (to step) on her heel at the start, making her lose one shoe. I asked why she (not / to stop) after the first kilometre.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Здесь сочетаются сдвиг прошлого события (had stepped), отрицательный вопрос с why и прямым порядком слов, запрет после warn (not to copy) и переход will в would в будущем намерении.",
     "rule_refs": [
@@ -677,52 +573,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-035-b3",
-        "answer": "not to copy",
-        "accepted_answers": [
-          "not to copy"
-        ],
-        "base_verb": "not / to copy",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_warning",
-        "explanation_ru": "Здесь сочетаются сдвиг прошлого события (had stepped), отрицательный вопрос с why и прямым порядком слов, запрет после warn (not to copy) и переход will в would в будущем намерении.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-035-b4",
-        "answer": "would tie",
-        "accepted_answers": [
-          "would tie"
-        ],
-        "base_verb": "will / to tie",
-        "supplied_words": [
-          "will"
-        ],
-        "tense_or_construction": "rp_backshift_future",
-        "explanation_ru": "Здесь сочетаются сдвиг прошлого события (had stepped), отрицательный вопрос с why и прямым порядком слов, запрет после warn (not to copy) и переход will в would в будущем намерении.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Near the marathon finish line in Athens, I ran over to hug my friend Aisha. Breathless, she told me that another runner had stepped on her heel at the start, making her lose one shoe. I asked why she had not stopped after the first kilometre. She grinned and warned me not to copy her trick, adding that she would tie a double knot next time."
+    "answer_text": "Near the marathon finish line in Athens, I ran over to hug my friend Aisha. Breathless, she told me that another runner had stepped on her heel at the start, making her lose one shoe. I asked why she had not stopped after the first kilometre."
   },
   {
     "id": "rp-R8-036",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-01",
     "bankgen_format": "mini",
-    "prompt": "We stayed at a lake cabin in Finland in August. Mikko, a local fisherman, told me he (to be) surprised by a friendly seal near his boat. Then he asked me (to pass) him my camera.",
+    "prompt": "We stayed at a lake cabin in Finland in August. Mikko, a local man, told me he (to be) surprised by a friendly seal near his boat.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После глагола told в прошедшем времени глагол be сдвигается в was (или had been). Просьба после ask + дополнение оформляется инфинитивом с to (asked me to pass).",
     "rule_refs": [
@@ -759,34 +623,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-036-b2",
-        "answer": "to pass",
-        "accepted_answers": [
-          "to pass"
-        ],
-        "base_verb": "to pass",
-        "supplied_words": [],
-        "tense_or_construction": "rp_request",
-        "explanation_ru": "После глагола told в прошедшем времени глагол be сдвигается в was (или had been). Просьба после ask + дополнение оформляется инфинитивом с to (asked me to pass).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "We stayed at a lake cabin in Finland in August. Mikko, a local fisherman, told me he was surprised by a friendly seal near his boat. Then he asked me to pass him my camera."
+    "answer_text": "We stayed at a lake cabin in Finland in August. Mikko, a local man, told me he was surprised by a friendly seal near his boat."
   },
   {
     "id": "rp-R8-037",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-02",
     "bankgen_format": "mini",
-    "prompt": "During an open day at a fire station in Vienna, a firefighter spoke to our class. He told us that his team (to save) a small duck from a street drain. Then he warned the youngest children (not / to stand) near the big red lorry. Everyone clapped at the end.",
+    "prompt": "During an open day at a fire station in Vienna, a worker spoke to our class. He told us that his team (to save) a small duck from a street drain.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Действие в прошлом до момента рассказа передаётся через Past Perfect (had saved, в разговорной речи допустимо saved). Запрет после warn строится с частицей not перед to: not to stand.",
     "rule_refs": [
@@ -823,31 +673,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-037-b2",
-        "answer": "not to stand",
-        "accepted_answers": [
-          "not to stand"
-        ],
-        "base_verb": "not / to stand",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_warning",
-        "explanation_ru": "Действие в прошлом до момента рассказа передаётся через Past Perfect (had saved, в разговорной речи допустимо saved). Запрет после warn строится с частицей not перед to: not to stand.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "During an open day at a fire station in Vienna, a firefighter spoke to our class. He told us that his team had saved a small duck from a street drain. Then he warned the youngest children not to stand near the big red lorry. Everyone clapped at the end."
+    "answer_text": "During an open day at a fire station in Vienna, a worker spoke to our class. He told us that his team had saved a small duck from a street drain."
   },
   {
     "id": "rp-R8-038",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-03",
@@ -930,8 +764,8 @@
   {
     "id": "rp-R8-039",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-04",
@@ -1016,12 +850,12 @@
     "id": "rp-R8-040",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-05",
     "bankgen_format": "mini",
-    "prompt": "Early in the morning, a journalist visited Hamish's dairy farm in New Zealand to write a local feature. Over tea, Hamish mentioned that one clever cow (to unlock) the wooden gate before sunrise and led the whole herd onto the main road. The reporter wondered (how long / it / to take) to bring all the animals back. Laughing, the farmer warned her (not / to drop) her lunch bag near the fence, because the brown cow (will / to steal) it if it got the chance.",
+    "prompt": "Early in the morning, a journalist visited Hamish's dairy farm in New Zealand to write a local feature. Over tea, Hamish mentioned that one clever cow (to unlock) the wooden gate before sunrise and led the whole herd onto the main road. The reporter wondered (how long / it / to take) to bring all the animals back.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Для прошлых событий до момента разговора используется Past Perfect, а в косвенном вопросе — прямой порядок слов (how long it had taken). После warn ставится not to-инфинитив, а will в условном предложении переходит в would.",
     "rule_refs": [
@@ -1080,53 +914,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-040-b3",
-        "answer": "not to drop",
-        "accepted_answers": [
-          "not to drop"
-        ],
-        "base_verb": "not / to drop",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_warning",
-        "explanation_ru": "Для прошлых событий до момента разговора используется Past Perfect, а в косвенном вопросе — прямой порядок слов (how long it had taken). После warn ставится not to-инфинитив, а will в условном предложении переходит в would.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-040-b4",
-        "answer": "would steal",
-        "accepted_answers": [
-          "would steal",
-          "'d steal"
-        ],
-        "base_verb": "will / to steal",
-        "supplied_words": [
-          "will"
-        ],
-        "tense_or_construction": "rp_conditional",
-        "explanation_ru": "Для прошлых событий до момента разговора используется Past Perfect, а в косвенном вопросе — прямой порядок слов (how long it had taken). После warn ставится not to-инфинитив, а will в условном предложении переходит в would.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Early in the morning, a journalist visited Hamish's dairy farm in New Zealand to write a local feature. Over tea, Hamish mentioned that one clever cow had unlocked the wooden gate before sunrise and led the whole herd onto the main road. The reporter wondered how long it had taken to bring all the animals back. Laughing, the farmer warned her not to drop her lunch bag near the fence, because the brown cow would steal it if it got the chance."
+    "answer_text": "Early in the morning, a journalist visited Hamish's dairy farm in New Zealand to write a local feature. Over tea, Hamish mentioned that one clever cow had unlocked the wooden gate before sunrise and led the whole herd onto the main road. The reporter wondered how long it had taken to bring all the animals back."
   },
   {
     "id": "rp-R8-041",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-06",
     "bankgen_format": "mini",
-    "prompt": "Before her trip out of Buenos Aires, my aunt called my cousin Sofia. She reminded Sofia (to water) the plants on the balcony. She also told her that the spare key (will / to be) in the kitchen drawer. Sofia wrote both things down on a yellow note.",
+    "prompt": "Before her trip out of Buenos Aires, my aunt called my cousin Sofia. She reminded Sofia (to water) the plants on the balcony. She also told her that the spare key (will / to be) in the kitchen drawer.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Глагол remind с дополнением требует инфинитива с to (reminded Sofia to water). Будущее время с will после told в прошедшем сдвигается в would be.",
     "rule_refs": [
@@ -1181,18 +982,18 @@
         ]
       }
     ],
-    "answer_text": "Before her trip out of Buenos Aires, my aunt called my cousin Sofia. She reminded Sofia to water the plants on the balcony. She also told her that the spare key would be in the kitchen drawer. Sofia wrote both things down on a yellow note."
+    "answer_text": "Before her trip out of Buenos Aires, my aunt called my cousin Sofia. She reminded Sofia to water the plants on the balcony. She also told her that the spare key would be in the kitchen drawer."
   },
   {
     "id": "rp-R8-042",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-07",
     "bankgen_format": "mini",
-    "prompt": "Minutes before the evening film ended in Lagos, the whole cinema went completely dark. Tunde, who ran the equipment room, explained to the manager that a sudden power cut (to stop) the screen right at the final kiss. The manager asked him (the lights / will / to come) back on soon. Tunde replied that he (can / not / to promise) anything, so they handed out free tickets to use the following weekend.",
+    "prompt": "Minutes before the evening film ended in Lagos, the whole cinema went completely dark. Tunde, who ran the equipment room, explained to the manager that a sudden power cut (to stop) the screen right at the final kiss. The manager asked him (the lights / will / to come) back on soon.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Событие до объяснения передаётся Past Perfect (had stopped). Общий вопрос строится с if/whether и переходом will в would, а can not в прошедшем плане становится couldn't.",
     "rule_refs": [
@@ -1249,38 +1050,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-042-b3",
-        "answer": "couldn't promise",
-        "accepted_answers": [
-          "couldn't promise",
-          "could not promise"
-        ],
-        "base_verb": "can / not / to promise",
-        "supplied_words": [
-          "can",
-          "not"
-        ],
-        "tense_or_construction": "rp_backshift_modal",
-        "explanation_ru": "Событие до объяснения передаётся Past Perfect (had stopped). Общий вопрос строится с if/whether и переходом will в would, а can not в прошедшем плане становится couldn't.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Minutes before the evening film ended in Lagos, the whole cinema went completely dark. Tunde, who ran the equipment room, explained to the manager that a sudden power cut had stopped the screen right at the final kiss. The manager asked him if the lights would come back on soon. Tunde replied that he couldn't promise anything, so they handed out free tickets to use the following weekend."
+    "answer_text": "Minutes before the evening film ended in Lagos, the whole cinema went completely dark. Tunde, who ran the equipment room, explained to the manager that a sudden power cut had stopped the screen right at the final kiss. The manager asked him if the lights would come back on soon."
   },
   {
     "id": "rp-R8-043",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-08",
     "bankgen_format": "mini",
-    "prompt": "On my first shift at a small café in Milan, I felt quite nervous. The manager, Giulia, told me (to wash) all the white cups before seven o'clock. She also explained that the coffee machine (to need) five minutes to get hot. I finished everything in time for the first customers.",
+    "prompt": "On my first shift at a small café in Milan, I felt quite nervous. The manager, Giulia, told me (to wash) all the white cups before seven o'clock. She also explained that the coffee machine (to need) five minutes to get hot.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Поручение после tell + дополнение оформляется инфинитивом с to (told me to wash). Постоянное свойство машины можно передать со сдвигом (needed) или без него (needs).",
     "rule_refs": [
@@ -1333,18 +1116,18 @@
         ]
       }
     ],
-    "answer_text": "On my first shift at a small café in Milan, I felt quite nervous. The manager, Giulia, told me to wash all the white cups before seven o'clock. She also explained that the coffee machine needed five minutes to get hot. I finished everything in time for the first customers."
+    "answer_text": "On my first shift at a small café in Milan, I felt quite nervous. The manager, Giulia, told me to wash all the white cups before seven o'clock. She also explained that the coffee machine needed five minutes to get hot."
   },
   {
     "id": "rp-R8-044",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-09",
     "bankgen_format": "mini",
-    "prompt": "Ten minutes before our friend's birthday surprise in Cape Town, Thabo sent a message to our group chat. He told everyone (to hide) behind the big sofa as soon as the lift opened. He also warned us (not / to speak) until the living-room lights came on. I asked him (what / we / should / to do) with the huge bag of balloons, and he laughed.",
+    "prompt": "Ten minutes before our friend's birthday surprise in Cape Town, Thabo sent a message to our group chat. He told everyone (to hide) behind the big sofa as soon as the lift opened. He also warned us (not / to speak) until the living-room lights came on.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Команда и запрет требуют инфинитива (to hide, not to speak). Модальный глагол should в косвенной речи не меняется, а в вопросе сохраняется прямой порядок слов (what we should do).",
     "rule_refs": [
@@ -1398,38 +1181,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-044-b3",
-        "answer": "what we should do",
-        "accepted_answers": [
-          "what we should do"
-        ],
-        "base_verb": "what / we / should / to do",
-        "supplied_words": [
-          "what",
-          "we",
-          "should"
-        ],
-        "tense_or_construction": "rp_modal_unchanged",
-        "explanation_ru": "Команда и запрет требуют инфинитива (to hide, not to speak). Модальный глагол should в косвенной речи не меняется, а в вопросе сохраняется прямой порядок слов (what we should do).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Ten minutes before our friend's birthday surprise in Cape Town, Thabo sent a message to our group chat. He told everyone to hide behind the big sofa as soon as the lift opened. He also warned us not to speak until the living-room lights came on. I asked him what we should do with the huge bag of balloons, and he laughed."
+    "answer_text": "Ten minutes before our friend's birthday surprise in Cape Town, Thabo sent a message to our group chat. He told everyone to hide behind the big sofa as soon as the lift opened. He also warned us not to speak until the living-room lights came on."
   },
   {
     "id": "rp-R8-045",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-10",
     "bankgen_format": "mini",
-    "prompt": "After the morning check-up at a children's clinic in Helsinki, Nurse Aino smiled at my sister. She said that a cheeky little boy (to hide) his blue sock inside her desk drawer earlier in the week. When my sister asked (she / to find) it right away, Aino laughed and admitted (to search) the whole room before opening the top drawer. My nephew thought the story was hilarious.",
+    "prompt": "After the morning check-up at a children's clinic in Helsinki, Nurse Aino smiled at my sister. She said that a cheeky little boy (to hide) his blue sock inside her desk drawer earlier in the week.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "О произошедшем ранее событии сообщают через Past Perfect (had hidden). Общий вопрос вводится через if/whether с прямым порядком слов, а после admit нужен герундий (searching).",
     "rule_refs": [
@@ -1468,54 +1233,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-045-b2",
-        "answer": "if she had found",
-        "accepted_answers": [
-          "if she had found",
-          "whether she had found",
-          "if she found",
-          "whether she found"
-        ],
-        "base_verb": "she / to find",
-        "supplied_words": [
-          "she"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "О произошедшем ранее событии сообщают через Past Perfect (had hidden). Общий вопрос вводится через if/whether с прямым порядком слов, а после admit нужен герундий (searching).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-045-b3",
-        "answer": "searching",
-        "accepted_answers": [
-          "searching",
-          "having searched"
-        ],
-        "base_verb": "to search",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_ing",
-        "explanation_ru": "О произошедшем ранее событии сообщают через Past Perfect (had hidden). Общий вопрос вводится через if/whether с прямым порядком слов, а после admit нужен герундий (searching).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "After the morning check-up at a children's clinic in Helsinki, Nurse Aino smiled at my sister. She said that a cheeky little boy had hidden his blue sock inside her desk drawer earlier in the week. When my sister asked if she had found it right away, Aino laughed and admitted searching the whole room before opening the top drawer. My nephew thought the story was hilarious."
+    "answer_text": "After the morning check-up at a children's clinic in Helsinki, Nurse Aino smiled at my sister. She said that a cheeky little boy had hidden his blue sock inside her desk drawer earlier in the week."
   },
   {
     "id": "rp-R8-046",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-11",
     "bankgen_format": "mini",
-    "prompt": "During our summer internship at a castle library in Edinburgh, we helped sort old maps. The head librarian, Fiona, told us we (must / to wear) white cotton gloves before opening the cabinet. She also reminded us (not / to use) camera flashes, explaining that bright light (to damage) old paper. Before leaving, she asked (we / will / to lock) the tall drawer when we finished.",
+    "prompt": "During our summer internship at a castle library in Edinburgh, we helped sort old maps. The head librarian, Fiona, told us we (must / to wear) white cotton gloves before opening the cabinet. She also reminded us (not / to use) camera flashes, explaining that bright light (to damage) old paper.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Обязанность must в прошедшем контексте переходит в had to, а запрет после remind строится через not to use. Общеизвестный факт может оставаться в Present Simple (damages), а общий вопрос с will использует if/whether и would.",
     "rule_refs": [
@@ -1588,38 +1319,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-046-b4",
-        "answer": "if we would lock",
-        "accepted_answers": [
-          "if we would lock",
-          "whether we would lock"
-        ],
-        "base_verb": "we / will / to lock",
-        "supplied_words": [
-          "we",
-          "will"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "Обязанность must в прошедшем контексте переходит в had to, а запрет после remind строится через not to use. Общеизвестный факт может оставаться в Present Simple (damages), а общий вопрос с will использует if/whether и would.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "During our summer internship at a castle library in Edinburgh, we helped sort old maps. The head librarian, Fiona, told us we had to wear white cotton gloves before opening the cabinet. She also reminded us not to use camera flashes, explaining that bright light damages old paper. Before leaving, she asked if we would lock the tall drawer when we finished."
+    "answer_text": "During our summer internship at a castle library in Edinburgh, we helped sort old maps. The head librarian, Fiona, told us we had to wear white cotton gloves before opening the cabinet. She also reminded us not to use camera flashes, explaining that bright light damages old paper."
   },
   {
     "id": "rp-R8-047",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-12",
     "bankgen_format": "mini",
-    "prompt": "Around the glowing campsite fire in southern Morocco, our guide Tariq entertained everyone with stories from previous tours. He recalled that a curious camel (to walk) straight into the kitchen tent one evening and eaten all the sweet dates. When a tourist wondered (what / the cook / to do) upon discovering the empty shelves, Tariq laughed and suggested (to keep) our own snacks zipped inside our backpacks overnight. Naturally, nobody left even a biscuit outside their tent after that.",
+    "prompt": "Around the glowing campsite fire in southern Morocco, our guide Tariq entertained everyone with stories from previous tours. He recalled that a curious camel (to walk) straight into the kitchen tent one evening and eaten all the sweet dates.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Однородное сказуемое and eaten требует Past Perfect в первой части (had walked). Косвенный вопрос строится без инверсии и без did, а глагол suggest управляет герундием (keeping), а не инфинитивом.",
     "rule_refs": [
@@ -1657,47 +1370,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-047-b2",
-        "answer": "what the cook had done",
-        "accepted_answers": [
-          "what the cook had done",
-          "what the cook did"
-        ],
-        "base_verb": "what / the cook / to do",
-        "supplied_words": [
-          "what",
-          "the cook"
-        ],
-        "tense_or_construction": "rp_question_wh",
-        "explanation_ru": "Однородное сказуемое and eaten требует Past Perfect в первой части (had walked). Косвенный вопрос строится без инверсии и без did, а глагол suggest управляет герундием (keeping), а не инфинитивом.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-047-b3",
-        "answer": "keeping",
-        "accepted_answers": [
-          "keeping"
-        ],
-        "base_verb": "to keep",
-        "supplied_words": [],
-        "tense_or_construction": "rp_suggest",
-        "explanation_ru": "Однородное сказуемое and eaten требует Past Perfect в первой части (had walked). Косвенный вопрос строится без инверсии и без did, а глагол suggest управляет герундием (keeping), а не инфинитивом.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Around the glowing campsite fire in southern Morocco, our guide Tariq entertained everyone with stories from previous tours. He recalled that a curious camel had walked straight into the kitchen tent one evening and eaten all the sweet dates. When a tourist wondered what the cook had done upon discovering the empty shelves, Tariq laughed and suggested keeping our own snacks zipped inside our backpacks overnight. Naturally, nobody left even a biscuit outside their tent after that."
+    "answer_text": "Around the glowing campsite fire in southern Morocco, our guide Tariq entertained everyone with stories from previous tours. He recalled that a curious camel had walked straight into the kitchen tent one evening and eaten all the sweet dates."
   },
   {
     "id": "rp-R8-048",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-13",
@@ -1738,8 +1419,8 @@
   {
     "id": "rp-R8-049",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-14",
@@ -1820,13 +1501,13 @@
   {
     "id": "rp-R8-050",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-15",
     "bankgen_format": "mini",
-    "prompt": "In a warm village hall in northern Scotland, Mateo played a slow violin tune. After the song, he told the crowd that his grandmother (to teach) him that melody years before. Then he asked us (we / to know) the name of the tune. Everyone smiled and asked for one more song.",
+    "prompt": "In a village hall in Scotland, Mateo played a slow guitar tune. After the song, he told the crowd that his grandmother (to teach) him the song years before.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Событие, случившееся задолго до концерта, передаётся через Past Perfect (had taught). Общий вопрос в косвенной речи вводится союзом if/whether с прямым порядком слов и сдвигом know в knew.",
     "rule_refs": [
@@ -1863,39 +1544,22 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-050-b2",
-        "answer": "if we knew",
-        "accepted_answers": [
-          "if we knew",
-          "whether we knew"
-        ],
-        "base_verb": "we / to know",
-        "supplied_words": [
-          "we"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "Событие, случившееся задолго до концерта, передаётся через Past Perfect (had taught). Общий вопрос в косвенной речи вводится союзом if/whether с прямым порядком слов и сдвигом know в knew.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "In a warm village hall in northern Scotland, Mateo played a slow violin tune. After the song, he told the crowd that his grandmother had taught him that melody years before. Then he asked us if we knew the name of the tune. Everyone smiled and asked for one more song."
+    "answer_text": "In a village hall in Scotland, Mateo played a slow guitar tune. After the song, he told the crowd that his grandmother had taught him the song years before."
   },
   {
     "id": "rp-R8-051",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-16",
     "bankgen_format": "mini",
-    "prompt": "Twenty minutes before our school concert in Busan, everyone met in the music room. Our teacher, Min-ji, asked the choir (to sing) a few soft notes to warm up. She also said the first group (will / to begin) at six o'clock. We took a deep breath and walked out together.",
+    "prompt": "Twenty minutes before our school concert in Busan, everyone met in the music room. Our teacher, Min-ji, asked the band (to sing) a few soft notes to warm up.",
     "instruction_ru": "Раскройте скобки в тексте.",
-    "explanation_ru": "Просьба после ask + дополнение оформляется через to-инфинитив (asked the choir to sing). После said в прошедшем времени глагол will сдвигается в would.",
+    "explanation_ru": "Просьба после ask + дополнение оформляется через to-инфинитив (asked the band to sing). После said в прошедшем времени глагол will сдвигается в would.",
     "rule_refs": [
       "content/theory/08-reported.md#rs-check"
     ],
@@ -1925,41 +1589,24 @@
         "base_verb": "to sing",
         "supplied_words": [],
         "tense_or_construction": "rp_request",
-        "explanation_ru": "Просьба после ask + дополнение оформляется через to-инфинитив (asked the choir to sing). После said в прошедшем времени глагол will сдвигается в would.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-051-b2",
-        "answer": "would begin",
-        "accepted_answers": [
-          "would begin",
-          "'d begin"
-        ],
-        "base_verb": "will / to begin",
-        "supplied_words": [
-          "will"
-        ],
-        "tense_or_construction": "rp_backshift_future",
-        "explanation_ru": "Просьба после ask + дополнение оформляется через to-инфинитив (asked the choir to sing). После said в прошедшем времени глагол will сдвигается в would.",
+        "explanation_ru": "Просьба после ask + дополнение оформляется через to-инфинитив (asked the band to sing). После said в прошедшем времени глагол will сдвигается в would.",
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
       }
     ],
-    "answer_text": "Twenty minutes before our school concert in Busan, everyone met in the music room. Our teacher, Min-ji, asked the choir to sing a few soft notes to warm up. She also said the first group would begin at six o'clock. We took a deep breath and walked out together."
+    "answer_text": "Twenty minutes before our school concert in Busan, everyone met in the music room. Our teacher, Min-ji, asked the band to sing a few soft notes to warm up."
   },
   {
     "id": "rp-R8-052",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-17",
     "bankgen_format": "mini",
-    "prompt": "Over hot coffee at our windy campsite in Patagonia, Valeria is telling me about her early hike. She says that a massive block of ice (to break) off the glacier at six o'clock with a noise like thunder. When I ask her (she / to manage) to film it, she admits (to drop) her phone into the snow in shock. Thankfully, the screen survived without a scratch.",
+    "prompt": "Over hot coffee at our windy campsite in Patagonia, Valeria is telling me about her early hike. She says that a massive block of ice (to break) off the glacier at six o'clock with a noise like thunder. When I ask her (she / to manage) to film it, she admits (to drop) her phone into the snow in shock.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Глаголы речи стоят в настоящем времени (is telling, says, ask, admits), поэтому сдвиг времён не нужен — остаётся Past Simple (broke, managed). После admit требуется герундий (dropping).",
     "rule_refs": [
@@ -2031,13 +1678,13 @@
         ]
       }
     ],
-    "answer_text": "Over hot coffee at our windy campsite in Patagonia, Valeria is telling me about her early hike. She says that a massive block of ice broke off the glacier at six o'clock with a noise like thunder. When I ask her if she managed to film it, she admits dropping her phone into the snow in shock. Thankfully, the screen survived without a scratch."
+    "answer_text": "Over hot coffee at our windy campsite in Patagonia, Valeria is telling me about her early hike. She says that a massive block of ice broke off the glacier at six o'clock with a noise like thunder. When I ask her if she managed to film it, she admits dropping her phone into the snow in shock."
   },
   {
     "id": "rp-R8-053",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-18",
@@ -2078,13 +1725,13 @@
   {
     "id": "rp-R8-054",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-19",
     "bankgen_format": "mini",
-    "prompt": "Before the youth race in Addis Ababa, the running track was very busy. Coach Dawit told the younger runners (to stay) in the outside lane during warm-up. He also explained that the main race (will / to start) ten minutes later. Everyone nodded and stretched their legs.",
+    "prompt": "Before the youth race in Addis Ababa, the running track was very busy. Coach Dawit told the younger runners (to stay) in the outside lane during warm-up. He also explained that the main race (will / to start) ten minutes later.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Указание после tell + дополнение передаётся инфинитивом с to (told them to stay). Будущее время с will после explained в прошедшем переходит в would.",
     "rule_refs": [
@@ -2139,13 +1786,13 @@
         ]
       }
     ],
-    "answer_text": "Before the youth race in Addis Ababa, the running track was very busy. Coach Dawit told the younger runners to stay in the outside lane during warm-up. He also explained that the main race would start ten minutes later. Everyone nodded and stretched their legs."
+    "answer_text": "Before the youth race in Addis Ababa, the running track was very busy. Coach Dawit told the younger runners to stay in the outside lane during warm-up. He also explained that the main race would start ten minutes later."
   },
   {
     "id": "rp-R8-055",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-20",
@@ -2229,8 +1876,8 @@
   {
     "id": "rp-R8-056",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-21",
@@ -2271,13 +1918,13 @@
   {
     "id": "rp-R8-057",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-22",
     "bankgen_format": "mini",
-    "prompt": "Everyone in the hostel lounge in Cusco was swapping funny travel disasters over tea. Priya told us that she (to miss) a flight to Madrid because of one lost trainer. When somebody asked her (where / she / to find) it in the end, she laughed and confessed it had been inside her own pillowcase. She advised all of us (to check) our beds before packing.",
+    "prompt": "Everyone in the hostel lounge in Cusco was swapping funny travel disasters over tea. Priya told us that she (to miss) a flight to Madrid because of one lost trainer. When somebody asked her (where / she / to find) it in the end, she laughed and confessed it had been inside her own pillowcase.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Прошлые события в рассказе переходят в Past Perfect (had missed, had found). В косвенном вопросе нет did и сохраняется прямой порядок слов, а после advise ставится to-инфинитив.",
     "rule_refs": [
@@ -2334,34 +1981,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-057-b3",
-        "answer": "to check",
-        "accepted_answers": [
-          "to check"
-        ],
-        "base_verb": "to check",
-        "supplied_words": [],
-        "tense_or_construction": "rp_advice",
-        "explanation_ru": "Прошлые события в рассказе переходят в Past Perfect (had missed, had found). В косвенном вопросе нет did и сохраняется прямой порядок слов, а после advise ставится to-инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Everyone in the hostel lounge in Cusco was swapping funny travel disasters over tea. Priya told us that she had missed a flight to Madrid because of one lost trainer. When somebody asked her where she had found it in the end, she laughed and confessed it had been inside her own pillowcase. She advised all of us to check our beds before packing."
+    "answer_text": "Everyone in the hostel lounge in Cusco was swapping funny travel disasters over tea. Priya told us that she had missed a flight to Madrid because of one lost trainer. When somebody asked her where she had found it in the end, she laughed and confessed it had been inside her own pillowcase."
   },
   {
     "id": "rp-R8-058",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-23",
     "bankgen_format": "mini",
-    "prompt": "Right after the graduation ceremony in Seoul, Ji-hoon made his family laugh with a story from his first year. He admitted (to fail) a big practice test in autumn, yet somehow he had still received a passing mark. When his uncle asked him (how / that / to happen), Ji-hoon explained that the computer system (to add) his points twice by mistake. Laughing, he promised (not / to count) on a computer error at his new job.",
+    "prompt": "Right after the graduation ceremony in Seoul, Ji-hoon made his family laugh with a story. He admitted (to fail) a big practice test in autumn, yet he still passed. When his uncle asked him (how / that / to happen), Ji-hoon explained that the computer system (to add) his points twice.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После admit нужен герундий (failing), а после promise — отрицательный инфинитив not to count. Косвенный вопрос и объяснение причины используют прямой порядок слов и Past Perfect.",
     "rule_refs": [
@@ -2435,36 +2068,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-058-b4",
-        "answer": "not to count",
-        "accepted_answers": [
-          "not to count"
-        ],
-        "base_verb": "not / to count",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_verb_to_inf",
-        "explanation_ru": "После admit нужен герундий (failing), а после promise — отрицательный инфинитив not to count. Косвенный вопрос и объяснение причины используют прямой порядок слов и Past Perfect.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Right after the graduation ceremony in Seoul, Ji-hoon made his family laugh with a story from his first year. He admitted failing a big practice test in autumn, yet somehow he had still received a passing mark. When his uncle asked him how that had happened, Ji-hoon explained that the computer system had added his points twice by mistake. Laughing, he promised not to count on a computer error at his new job."
+    "answer_text": "Right after the graduation ceremony in Seoul, Ji-hoon made his family laugh with a story. He admitted failing a big practice test in autumn, yet he still passed. When his uncle asked him how that had happened, Ji-hoon explained that the computer system had added his points twice."
   },
   {
     "id": "rp-R8-059",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-24",
     "bankgen_format": "mini",
-    "prompt": "Last Saturday, we chatted with Tiago, the local lifeguard, at a small beach café in Portugal. He told us that a huge wave (to pull) a man's umbrella straight out to sea during a storm. One customer asked him (the owner / to run) after it, and Tiago laughed before warning us (not / to sit) too close to the water at high tide. Everyone smiled and moved their chairs back.",
+    "prompt": "Last Saturday, we chatted with Tiago, the local lifeguard, at a small beach café in Portugal. He told us that a huge wave (to pull) a man's umbrella straight out to sea during a storm.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Событие из прошлого передаётся через Past Perfect (had pulled). Общий вопрос вводится союзом if/whether без did, а предупреждение после warn строится через not to sit.",
     "rule_refs": [
@@ -2503,55 +2120,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-059-b2",
-        "answer": "if the owner had run",
-        "accepted_answers": [
-          "if the owner had run",
-          "whether the owner had run",
-          "if the owner ran",
-          "whether the owner ran"
-        ],
-        "base_verb": "the owner / to run",
-        "supplied_words": [
-          "the owner"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "Событие из прошлого передаётся через Past Perfect (had pulled). Общий вопрос вводится союзом if/whether без did, а предупреждение после warn строится через not to sit.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-059-b3",
-        "answer": "not to sit",
-        "accepted_answers": [
-          "not to sit"
-        ],
-        "base_verb": "not / to sit",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_warning",
-        "explanation_ru": "Событие из прошлого передаётся через Past Perfect (had pulled). Общий вопрос вводится союзом if/whether без did, а предупреждение после warn строится через not to sit.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Last Saturday, we chatted with Tiago, the local lifeguard, at a small beach café in Portugal. He told us that a huge wave had pulled a man's umbrella straight out to sea during a storm. One customer asked him if the owner had run after it, and Tiago laughed before warning us not to sit too close to the water at high tide. Everyone smiled and moved their chairs back."
+    "answer_text": "Last Saturday, we chatted with Tiago, the local lifeguard, at a small beach café in Portugal. He told us that a huge wave had pulled a man's umbrella straight out to sea during a storm."
   },
   {
     "id": "rp-R8-060",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-25",
     "bankgen_format": "mini",
-    "prompt": "Near the end of the office party in Sydney, our sales director Lachlan picked up the microphone for a short speech. He revealed that the office cat (to send) a line of random letters to a major client while walking across his keyboard. When someone asked (the client / to complain), Lachlan grinned and said she had actually suggested (to hire) the cat as his assistant. The whole room cheered and raised their glasses to the sleeping pet.",
+    "prompt": "Near the end of the office party in Sydney, our sales director Lachlan picked up the microphone for a short speech. He revealed that the office cat (to send) a line of random letters to a major client while walking across his keyboard.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После глагола revealed в прошедшем времени используется Past Perfect (had sent), а в общем вопросе — союз if/whether с прямым порядком слов. После suggest ставится герундий (hiring), а не инфинитив.",
     "rule_refs": [
@@ -2590,53 +2172,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-060-b2",
-        "answer": "if the client had complained",
-        "accepted_answers": [
-          "if the client had complained",
-          "whether the client had complained",
-          "if the client complained",
-          "whether the client complained"
-        ],
-        "base_verb": "the client / to complain",
-        "supplied_words": [
-          "the client"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "После глагола revealed в прошедшем времени используется Past Perfect (had sent), а в общем вопросе — союз if/whether с прямым порядком слов. После suggest ставится герундий (hiring), а не инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-060-b3",
-        "answer": "hiring",
-        "accepted_answers": [
-          "hiring"
-        ],
-        "base_verb": "to hire",
-        "supplied_words": [],
-        "tense_or_construction": "rp_suggest",
-        "explanation_ru": "После глагола revealed в прошедшем времени используется Past Perfect (had sent), а в общем вопросе — союз if/whether с прямым порядком слов. После suggest ставится герундий (hiring), а не инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Near the end of the office party in Sydney, our sales director Lachlan picked up the microphone for a short speech. He revealed that the office cat had sent a line of random letters to a major client while walking across his keyboard. When someone asked if the client had complained, Lachlan grinned and said she had actually suggested hiring the cat as his assistant. The whole room cheered and raised their glasses to the sleeping pet."
+    "answer_text": "Near the end of the office party in Sydney, our sales director Lachlan picked up the microphone for a short speech. He revealed that the office cat had sent a line of random letters to a major client while walking across his keyboard."
   },
   {
     "id": "rp-R8-061",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-26",
     "bankgen_format": "mini",
-    "prompt": "Walking through a narrow market street in Marrakesh, Nadia stopped to buy oranges. The stall owner politely asked her (to move) her bicycle off the path. He explained that a delivery cart (can / not / to get) past it. Nadia smiled and parked the bike beside the wall.",
+    "prompt": "Walking through a narrow market street in Marrakesh, Nadia stopped to buy oranges. The shop owner kindly asked her (to move) her bicycle off the path.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Вежливая просьба после ask + дополнение оформляется инфинитивом с to (asked her to move). После explained в прошедшем времени отрицание с can сдвигается в couldn't get.",
     "rule_refs": [
@@ -2672,33 +2221,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-061-b2",
-        "answer": "couldn't get",
-        "accepted_answers": [
-          "couldn't get",
-          "could not get"
-        ],
-        "base_verb": "can / not / to get",
-        "supplied_words": [
-          "can",
-          "not"
-        ],
-        "tense_or_construction": "rp_backshift_modal",
-        "explanation_ru": "Вежливая просьба после ask + дополнение оформляется инфинитивом с to (asked her to move). После explained в прошедшем времени отрицание с can сдвигается в couldn't get.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Walking through a narrow market street in Marrakesh, Nadia stopped to buy oranges. The stall owner politely asked her to move her bicycle off the path. He explained that a delivery cart couldn't get past it. Nadia smiled and parked the bike beside the wall."
+    "answer_text": "Walking through a narrow market street in Marrakesh, Nadia stopped to buy oranges. The shop owner kindly asked her to move her bicycle off the path."
   },
   {
     "id": "rp-R8-062",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-27",
@@ -2739,8 +2270,8 @@
   {
     "id": "rp-R8-063",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-28",
@@ -2818,13 +2349,13 @@
   {
     "id": "rp-R8-064",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-29",
     "bankgen_format": "mini",
-    "prompt": "Sitting out in the warm backyard in Brisbane, Grandpa Colin loved telling stories to his grandchildren. He told them that a bright green parrot (to fly) through the kitchen window one morning and taken his silver spoon. When my little sister asked him (he / to catch) the thief, he laughed and added that the bird had simply refused (to give) it back from the top of the mango tree.",
+    "prompt": "Sitting out in the warm backyard in Brisbane, Grandpa Colin loved telling stories to his grandchildren. He told them that a bright green parrot (to fly) through the kitchen window one morning and taken his silver spoon.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Второе причастие and taken требует Past Perfect в первом глаголе (had flown). Общий вопрос строится через if/whether без did, а после refuse всегда идёт инфинитив с to (to give).",
     "rule_refs": [
@@ -2862,53 +2393,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-064-b2",
-        "answer": "if he had caught",
-        "accepted_answers": [
-          "if he had caught",
-          "whether he had caught",
-          "if he caught",
-          "whether he caught"
-        ],
-        "base_verb": "he / to catch",
-        "supplied_words": [
-          "he"
-        ],
-        "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "Второе причастие and taken требует Past Perfect в первом глаголе (had flown). Общий вопрос строится через if/whether без did, а после refuse всегда идёт инфинитив с to (to give).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-064-b3",
-        "answer": "to give",
-        "accepted_answers": [
-          "to give"
-        ],
-        "base_verb": "to give",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_to_inf",
-        "explanation_ru": "Второе причастие and taken требует Past Perfect в первом глаголе (had flown). Общий вопрос строится через if/whether без did, а после refuse всегда идёт инфинитив с to (to give).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Sitting out in the warm backyard in Brisbane, Grandpa Colin loved telling stories to his grandchildren. He told them that a bright green parrot had flown through the kitchen window one morning and taken his silver spoon. When my little sister asked him if he had caught the thief, he laughed and added that the bird had simply refused to give it back from the top of the mango tree."
+    "answer_text": "Sitting out in the warm backyard in Brisbane, Grandpa Colin loved telling stories to his grandchildren. He told them that a bright green parrot had flown through the kitchen window one morning and taken his silver spoon."
   },
   {
     "id": "rp-R8-065",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-30",
     "bankgen_format": "which",
-    "prompt": "Once the street food festival in Thessaloniki ended, Nikos told a friend, \"My cheese stall sold out in two hours! Next year I will bring twice as much.\" Which sentence reports this accurately?",
+    "prompt": "After a food festival, Nikos told a friend, \"My cheese stall sold out in two hours! Next year I will bring twice as much.\" Which sentence reports this accurately?",
     "instruction_ru": "Выберите предложение, которое подходит к ситуации.",
     "explanation_ru": "В верном варианте соблюдены сдвиги времён (sold out -> had sold out, will -> would), замена местоимения (my -> his) и указателя времени (next year -> the following year). В других вариантах допущены типичные ошибки: told to, said his friend или отсутствие сдвига.",
     "rule_refs": [
@@ -2945,12 +2443,12 @@
     "id": "rp-R8-066",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-31",
     "bankgen_format": "mini",
-    "prompt": "Showing us around her new flat in Kuala Lumpur, Aisha paused beside a sunny spare bedroom. She explained that before she moved in, a stray cat (to live) quietly inside that room for weeks. When I asked her (why / she / not / to call) an animal shelter, she laughed and admitted (to fall) in love with the cat on the very first evening. A minute later, a fat ginger cat wandered out and curled up on my shoes.",
+    "prompt": "Showing us around her new flat in Kuala Lumpur, Aisha paused beside a sunny spare bedroom. She explained that before she moved in, a stray cat (to live) quietly inside that room for weeks.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Длительное действие до переезда передаётся через Past Perfect Continuous (had been living) или Past Perfect. В отрицательном косвенном вопросе сохраняется прямой порядок слов, а после admit нужен герундий (falling).",
     "rule_refs": [
@@ -2989,56 +2487,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-066-b2",
-        "answer": "why she hadn't called",
-        "accepted_answers": [
-          "why she hadn't called",
-          "why she had not called",
-          "why she didn't call",
-          "why she did not call"
-        ],
-        "base_verb": "why / she / not / to call",
-        "supplied_words": [
-          "why",
-          "she",
-          "not"
-        ],
-        "tense_or_construction": "rp_question_wh",
-        "explanation_ru": "Длительное действие до переезда передаётся через Past Perfect Continuous (had been living) или Past Perfect. В отрицательном косвенном вопросе сохраняется прямой порядок слов, а после admit нужен герундий (falling).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
-      },
-      {
-        "id": "rp-R8-066-b3",
-        "answer": "falling",
-        "accepted_answers": [
-          "falling",
-          "having fallen"
-        ],
-        "base_verb": "to fall",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_ing",
-        "explanation_ru": "Длительное действие до переезда передаётся через Past Perfect Continuous (had been living) или Past Perfect. В отрицательном косвенном вопросе сохраняется прямой порядок слов, а после admit нужен герундий (falling).",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Showing us around her new flat in Kuala Lumpur, Aisha paused beside a sunny spare bedroom. She explained that before she moved in, a stray cat had been living quietly inside that room for weeks. When I asked her why she hadn't called an animal shelter, she laughed and admitted falling in love with the cat on the very first evening. A minute later, a fat ginger cat wandered out and curled up on my shoes."
+    "answer_text": "Showing us around her new flat in Kuala Lumpur, Aisha paused beside a sunny spare bedroom. She explained that before she moved in, a stray cat had been living quietly inside that room for weeks."
   },
   {
     "id": "rp-R8-067",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-32",
     "bankgen_format": "mini",
-    "prompt": "When I arrived at the dental clinic in Lisbon, the waiting room was quiet. The receptionist politely asked me (to fill) in a short form with my address. She also told me that the doctor (will / to see) me in ten minutes. I sat down in one of the green chairs and picked up a magazine.",
+    "prompt": "When I arrived at the dental clinic in Lisbon, the waiting room was quiet. The clerk kindly asked me (to fill) in a short form with my address.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Просьба после ask + дополнение оформляется инфинитивом с to (asked me to fill). Будущее время с will после глагола told в прошедшем переходит в would see.",
     "rule_refs": [
@@ -3074,37 +2536,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-067-b2",
-        "answer": "would see",
-        "accepted_answers": [
-          "would see",
-          "'d see"
-        ],
-        "base_verb": "will / to see",
-        "supplied_words": [
-          "will"
-        ],
-        "tense_or_construction": "rp_backshift_future",
-        "explanation_ru": "Просьба после ask + дополнение оформляется инфинитивом с to (asked me to fill). Будущее время с will после глагола told в прошедшем переходит в would see.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "When I arrived at the dental clinic in Lisbon, the waiting room was quiet. The receptionist politely asked me to fill in a short form with my address. She also told me that the doctor would see me in ten minutes. I sat down in one of the green chairs and picked up a magazine."
+    "answer_text": "When I arrived at the dental clinic in Lisbon, the waiting room was quiet. The clerk kindly asked me to fill in a short form with my address."
   },
   {
     "id": "rp-R8-068",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-33",
     "bankgen_format": "mini",
-    "prompt": "Standing at the top of the lighthouse museum in Maine, retired keeper Arthur looked out over the rocky bay. He told our group that a fierce storm (to smash) the main lamp while his boat was still offshore. When a visitor asked (how / they / to reach) the harbour in complete darkness, Arthur explained that a passing ship had guided them back with its horn. Before we walked down the stairs, he advised us (never / to ignore) a sudden change in the wind.",
+    "prompt": "In the lighthouse museum in Maine, retired keeper Arthur told our group that a fierce storm (to smash) the main lamp. When a visitor asked (how / they / to reach) the harbour in the dark, Arthur explained that a ship had guided them back.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Событие из прошлого передаётся через Past Perfect (had smashed), а косвенный вопрос требует прямого порядка слов без did (how they had reached). В отрицательном совете после advise наречие never ставится перед частицей to.",
     "rule_refs": [
@@ -3161,36 +2606,20 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-068-b3",
-        "answer": "never to ignore",
-        "accepted_answers": [
-          "never to ignore"
-        ],
-        "base_verb": "never / to ignore",
-        "supplied_words": [
-          "never"
-        ],
-        "tense_or_construction": "rp_advice",
-        "explanation_ru": "Событие из прошлого передаётся через Past Perfect (had smashed), а косвенный вопрос требует прямого порядка слов без did (how they had reached). В отрицательном совете после advise наречие never ставится перед частицей to.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Standing at the top of the lighthouse museum in Maine, retired keeper Arthur looked out over the rocky bay. He told our group that a fierce storm had smashed the main lamp while his boat was still offshore. When a visitor asked how they had reached the harbour in complete darkness, Arthur explained that a passing ship had guided them back with its horn. Before we walked down the stairs, he advised us never to ignore a sudden change in the wind."
+    "answer_text": "In the lighthouse museum in Maine, retired keeper Arthur told our group that a fierce storm had smashed the main lamp. When a visitor asked how they had reached the harbour in the dark, Arthur explained that a ship had guided them back."
   },
   {
     "id": "rp-R8-069",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-34",
     "bankgen_format": "mc",
-    "prompt": "Two days before we flew to Tokyo, our host Daiki sent a detailed welcome email. He reminded us to take off our shoes at the entrance, asked us to leave the flat key in a wooden bowl by the door, and politely suggested ___.",
+    "prompt": "Our host Daiki sent a welcome email. He asked us to leave the key in a bowl and politely suggested ___.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "После suggest используется герундий (messaging), а не инфинитив с to и не конструкция с дополнением us to do. В придаточном времени после as soon as не употребляется will.",
     "rule_refs": [
@@ -3220,21 +2649,21 @@
       0
     ],
     "answer": "messaging him as soon as our train arrived",
-    "summary": "Two days before we flew to Tokyo, our host Daiki sent a detailed welcome email. He reminded us to take off our shoes at the entrance, asked us to leave the flat key in a wooden bowl by the door, and politely suggested messaging him as soon as our train arrived.",
-    "answer_text": "Two days before we flew to Tokyo, our host Daiki sent a detailed welcome email. He reminded us to take off our shoes at the entrance, asked us to leave the flat key in a wooden bowl by the door, and politely suggested messaging him as soon as our train arrived."
+    "summary": "Our host Daiki sent a welcome email. He asked us to leave the key in a bowl and politely suggested messaging him as soon as our train arrived.",
+    "answer_text": "Our host Daiki sent a welcome email. He asked us to leave the key in a bowl and politely suggested messaging him as soon as our train arrived."
   },
   {
     "id": "rp-R8-070",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP19-35",
     "bankgen_format": "which",
-    "prompt": "Back in the Lagos taxi office, Chidi admitted to his boss, \"I took a passenger to the wrong street earlier, so I refused to charge him and offered to drive him back for free.\" Which sentence reports this accurately?",
+    "prompt": "Chidi admitted to his boss, \"I took a passenger to the wrong street, so I refused to charge him.\" Which sentence reports this accurately?",
     "instruction_ru": "Выберите предложение, которое подходит к ситуации.",
-    "explanation_ru": "Глагол admit требует герундия (admitted taking), тогда как refuse и offer требуют инфинитива с to (refused to charge, offered to drive). В остальных вариантах перепутаны модели управления этих глаголов.",
+    "explanation_ru": "Глагол admit требует герундия (admitted taking), тогда как refuse требует инфинитива с to (refused to charge). В остальных вариантах перепутаны модели управления этих глаголов.",
     "rule_refs": [
       "content/theory/08-reported.md#rs-check"
     ],
@@ -3253,7 +2682,7 @@
     "type": "multiple_choice",
     "options": [
       "Chidi admitted to take a passenger to the wrong street, adding that he had refused charging him and offered driving him back for free.",
-      "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him and offered to drive him back for free.",
+      "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him.",
       "Chidi admitted taking a passenger to the wrong street, adding that he had refused charging him and offered that he drove him back for free.",
       "Chidi admitted to have taken a passenger to the wrong street, adding that he refused to charge him and offered him driving back for free."
     ],
@@ -3261,15 +2690,15 @@
     "accepted_option_indices": [
       1
     ],
-    "answer": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him and offered to drive him back for free.",
-    "summary": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him and offered to drive him back for free.",
-    "answer_text": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him and offered to drive him back for free."
+    "answer": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him.",
+    "summary": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him.",
+    "answer_text": "Chidi admitted taking a passenger to the wrong street, adding that he had refused to charge him."
   },
   {
     "id": "rp-R9-001",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-01",
@@ -3307,7 +2736,7 @@
     "id": "rp-R9-002",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-02",
@@ -3348,13 +2777,13 @@
   {
     "id": "rp-R9-003",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-03",
     "bankgen_format": "transform",
-    "prompt": "On a Budapest tram, an old man said to the driver, \"My card isn't working.\" → The old man told the driver …",
+    "prompt": "An old man said to the driver, \"My card isn't working.\" → The old man told the driver …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "В косвенной речи после told местоимение my меняется на his, а Present Continuous (isn't working) сдвигается в Past Continuous (wasn't working).",
     "rule_refs": [
@@ -3396,7 +2825,7 @@
     "id": "rp-R9-004",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-04",
@@ -3431,8 +2860,8 @@
   {
     "id": "rp-R9-005",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-05",
@@ -3474,7 +2903,7 @@
     "id": "rp-R9-006",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-06",
@@ -3519,7 +2948,7 @@
     "id": "rp-R9-007",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-07",
@@ -3561,7 +2990,7 @@
     "id": "rp-R9-008",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-08",
@@ -3597,7 +3026,7 @@
     "id": "rp-R9-009",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-09",
@@ -3639,7 +3068,7 @@
     "id": "rp-R9-010",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-10",
@@ -3675,7 +3104,7 @@
     "id": "rp-R9-011",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-11",
@@ -3709,13 +3138,13 @@
   {
     "id": "rp-R9-012",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-12",
     "bankgen_format": "transform",
-    "prompt": "At Auckland airport, two travellers read the screen. One shouted, \"Our flight to Sydney is cancelled!\" → One traveller shouted that …",
+    "prompt": "At Auckland airport, two visitors read the screen. One shouted, \"Our flight to Sydney is cancelled!\" → One traveller shouted that …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При переводе в косвенную речь от третьего лица our меняется на their, а настоящее время is cancelled сдвигается в прошедшее was cancelled.",
     "rule_refs": [
@@ -3753,8 +3182,8 @@
   {
     "id": "rp-R9-013",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-13",
@@ -3796,7 +3225,7 @@
     "id": "rp-R9-014",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-14",
@@ -3830,8 +3259,8 @@
   {
     "id": "rp-R9-015",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-15",
@@ -3873,7 +3302,7 @@
     "id": "rp-R9-016",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-16",
@@ -3908,8 +3337,8 @@
   {
     "id": "rp-R9-017",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-17",
@@ -3951,7 +3380,7 @@
     "id": "rp-R9-018",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-18",
@@ -3986,7 +3415,7 @@
     "id": "rp-R9-019",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-19",
@@ -4030,8 +3459,8 @@
   {
     "id": "rp-R9-020",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-20",
@@ -4065,8 +3494,8 @@
   {
     "id": "rp-R9-021",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-21",
@@ -4108,7 +3537,7 @@
     "id": "rp-R9-022",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-22",
@@ -4150,7 +3579,7 @@
     "id": "rp-R9-023",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-23",
@@ -4190,7 +3619,7 @@
     "id": "rp-R9-024",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-24",
@@ -4237,12 +3666,12 @@
     "id": "rp-R9-025",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-25",
     "bankgen_format": "transform",
-    "prompt": "In Copenhagen, an airport assistant reminded the tired family that the train station was directly under that building and they did not need a taxi. → The assistant said to the family, …",
+    "prompt": "An assistant told the family the train station was under that building and they did not need a taxi. → The assistant said to the family, …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При возвращении в прямую речь меняются время (was → is, did not need → don't need), указательное слово (that building → this building) и местоимение (they → you).",
     "rule_refs": [
@@ -4261,16 +3690,16 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "The assistant said to the family, \"The train station is directly under this building, and you don't need a taxi.\"",
+    "answer_text": "The assistant said to the family, \"The train station is under this building, and you don't need a taxi.\"",
     "blanks": [
       {
         "id": "rp-R9-025-b1",
-        "answer": "The assistant said to the family, \"The train station is directly under this building, and you don't need a taxi.\"",
+        "answer": "The assistant said to the family, \"The train station is under this building, and you don't need a taxi.\"",
         "accepted_answers": [
-          "The assistant said to the family, \"The train station is directly under this building, and you don't need a taxi.\"",
-          "The assistant said to the family, \"The train station is directly under this building and you don't need a taxi.\"",
-          "The assistant said to the family, \"The train station is directly under this building, and you do not need a taxi.\"",
-          "The assistant said to the family, \"The train station is directly under this building and you do not need a taxi.\""
+          "The assistant said to the family, \"The train station is under this building, and you don't need a taxi.\"",
+          "The assistant said to the family, \"The train station is under this building and you don't need a taxi.\"",
+          "The assistant said to the family, \"The train station is under this building, and you do not need a taxi.\"",
+          "The assistant said to the family, \"The train station is under this building and you do not need a taxi.\""
         ],
         "tense_or_construction": "rp_place_words",
         "explanation_ru": "При возвращении в прямую речь меняются время (was → is, did not need → don't need), указательное слово (that building → this building) и местоимение (they → you).",
@@ -4284,7 +3713,7 @@
     "id": "rp-R9-026",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-26",
@@ -4322,7 +3751,7 @@
     "id": "rp-R9-027",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-27",
@@ -4363,8 +3792,8 @@
   {
     "id": "rp-R9-028",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP20-28",
@@ -4406,7 +3835,7 @@
     "id": "rp-R9-029",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-01",
@@ -4444,7 +3873,7 @@
     "id": "rp-R9-030",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-02",
@@ -4486,7 +3915,7 @@
     "id": "rp-R9-031",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-03",
@@ -4527,8 +3956,8 @@
   {
     "id": "rp-R9-032",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-04",
@@ -4562,13 +3991,13 @@
   {
     "id": "rp-R9-033",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-05",
     "bankgen_format": "transform",
-    "prompt": "In our garden in Japan, Grandmother told us that the old cherry tree had lost its biggest branch the night before. → Grandmother told us, \"The old cherry tree …",
+    "prompt": "Grandmother told us that the old cherry tree had lost its biggest branch the night before. → Grandmother told us, \"The old cherry tree …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При переводе обратно в прямую речь Past Perfect (had lost) с указанием на прошлое время возвращается в Past Simple (lost), а the night before — в last night.",
     "rule_refs": [
@@ -4607,8 +4036,8 @@
   {
     "id": "rp-R9-034",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-06",
@@ -4643,7 +4072,7 @@
     "id": "rp-R9-035",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-07",
@@ -4680,7 +4109,7 @@
     "id": "rp-R9-036",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-08",
@@ -4721,13 +4150,13 @@
   {
     "id": "rp-R9-037",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-09",
     "bankgen_format": "transform",
-    "prompt": "In Montreal, Émilie told Mum, \"I have found my best friend at college.\" → In Montreal, Émilie told Mum …",
+    "prompt": "Emma told Mum, \"I have found my best friend at college.\" → Emma told Mum …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "В косвенной речи Present Perfect (have found) сдвигается в Past Perfect (had found), а местоимения I и my меняются на she и her.",
     "rule_refs": [
@@ -4746,16 +4175,16 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "In Montreal, Émilie told Mum she had found her best friend at college.",
+    "answer_text": "Emma told Mum she had found her best friend at college.",
     "blanks": [
       {
         "id": "rp-R9-037-b1",
-        "answer": "In Montreal, Émilie told Mum she had found her best friend at college.",
+        "answer": "Emma told Mum she had found her best friend at college.",
         "accepted_answers": [
-          "In Montreal, Émilie told Mum she had found her best friend at college.",
-          "In Montreal, Émilie told Mum that she had found her best friend at college.",
-          "In Montreal, Émilie told Mum she'd found her best friend at college.",
-          "In Montreal, Émilie told Mum that she'd found her best friend at college."
+          "Emma told Mum she had found her best friend at college.",
+          "Emma told Mum that she had found her best friend at college.",
+          "Emma told Mum she'd found her best friend at college.",
+          "Emma told Mum that she'd found her best friend at college."
         ],
         "tense_or_construction": "rp_backshift_perfect",
         "explanation_ru": "В косвенной речи Present Perfect (have found) сдвигается в Past Perfect (had found), а местоимения I и my меняются на she и her.",
@@ -4769,7 +4198,7 @@
     "id": "rp-R9-038",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-10",
@@ -4810,8 +4239,8 @@
   {
     "id": "rp-R9-039",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-11",
@@ -4846,7 +4275,7 @@
     "id": "rp-R9-040",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-12",
@@ -4888,7 +4317,7 @@
     "id": "rp-R9-041",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-13",
@@ -4929,8 +4358,8 @@
   {
     "id": "rp-R9-042",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-14",
@@ -4975,7 +4404,7 @@
     "id": "rp-R9-043",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-15",
@@ -5011,7 +4440,7 @@
     "id": "rp-R9-044",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-16",
@@ -5053,7 +4482,7 @@
     "id": "rp-R9-045",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-17",
@@ -5088,7 +4517,7 @@
     "id": "rp-R9-046",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-18",
@@ -5130,7 +4559,7 @@
     "id": "rp-R9-047",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-19",
@@ -5165,8 +4594,8 @@
   {
     "id": "rp-R9-048",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-20",
@@ -5213,7 +4642,7 @@
     "id": "rp-R9-049",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-21",
@@ -5254,13 +4683,13 @@
   {
     "id": "rp-R9-050",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-22",
     "bankgen_format": "transform",
-    "prompt": "In Vietnam, the owner's daughter told us the beach was five minutes away. → The owner's daughter told us, \"The beach …",
+    "prompt": "Ben's sister told us the beach was five minutes away. → Ben's sister told us, \"The beach …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При переводе обратно в прямую речь форма прошедшего времени was возвращается в настоящее время is, так как речь идёт о расположении пляжа.",
     "rule_refs": [
@@ -5279,14 +4708,14 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "The owner's daughter told us, \"The beach is five minutes away.\"",
+    "answer_text": "Ben's sister told us, \"The beach is five minutes away.\"",
     "blanks": [
       {
         "id": "rp-R9-050-b1",
-        "answer": "The owner's daughter told us, \"The beach is five minutes away.\"",
+        "answer": "Ben's sister told us, \"The beach is five minutes away.\"",
         "accepted_answers": [
-          "The owner's daughter told us, \"The beach is five minutes away.\"",
-          "The owner's daughter told us, 'The beach is five minutes away.'"
+          "Ben's sister told us, \"The beach is five minutes away.\"",
+          "Ben's sister told us, 'The beach is five minutes away.'"
         ],
         "tense_or_construction": "rp_backshift_present",
         "explanation_ru": "При переводе обратно в прямую речь форма прошедшего времени was возвращается в настоящее время is, так как речь идёт о расположении пляжа.",
@@ -5300,7 +4729,7 @@
     "id": "rp-R9-051",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-23",
@@ -5342,7 +4771,7 @@
     "id": "rp-R9-052",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-24",
@@ -5384,7 +4813,7 @@
     "id": "rp-R9-053",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-25",
@@ -5419,12 +4848,12 @@
     "id": "rp-R9-054",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-26",
     "bankgen_format": "transform",
-    "prompt": "In Brazil, two volleyball players informed their captain, \"The final has been moved to the indoor hall, so we can't play outside.\" → Two volleyball players informed their captain …",
+    "prompt": "Two players told their captain, \"The final has been moved to the indoor hall, so we can't play outside.\" → Two volleyball players informed their captain …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "В косвенной речи Present Perfect Passive (has been moved) сдвигается в Past Perfect Passive (had been moved), we меняется на they, а can't — на couldn't.",
     "rule_refs": [
@@ -5466,7 +4895,7 @@
     "id": "rp-R9-055",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-27",
@@ -5501,7 +4930,7 @@
     "id": "rp-R9-056",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP21-28",

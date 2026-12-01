@@ -3,7 +3,7 @@
     "id": "rp-R6-122",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-03",
@@ -58,7 +58,7 @@
     "id": "rp-R6-123",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-04",
@@ -134,7 +134,7 @@
     "id": "rp-R6-124",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-05",
@@ -209,7 +209,7 @@
     "id": "rp-R6-125",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-06",
@@ -289,12 +289,12 @@
     "id": "rp-R6-126",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-07",
     "bankgen_format": "gap",
-    "prompt": "After I had waited five days for my winter coat, the seller finally apologised (to post) the parcel late, though I had already threatened (to cancel) the entire order.",
+    "prompt": "The seller apologised (to post) the parcel late, though I had already threatened (to cancel) the order.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Глагол apologise сочетается с предлогом for и герундием (for posting), тогда как threaten требует инфинитива с to (to cancel).",
     "rule_refs": [
@@ -359,13 +359,13 @@
         ]
       }
     ],
-    "answer_text": "After I had waited five days for my winter coat, the seller finally apologised for posting the parcel late, though I had already threatened to cancel the entire order."
+    "answer_text": "The seller apologised for posting the parcel late, though I had already threatened to cancel the order."
   },
   {
     "id": "rp-R6-127",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-08",
@@ -440,13 +440,13 @@
   {
     "id": "rp-R6-128",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-09",
     "bankgen_format": "mini",
-    "prompt": "Svetlana wanted to reach the island before the afternoon winds picked up. She suggested (to catch) the early ferry from the north pier. The ticket clerk advised us (to arrive) at least thirty minutes ahead because the queue grew fast. My brother promised (to wake) everyone up at six. Somehow we all made it onto the boat with hot coffee in hand.",
+    "prompt": "Svetlana wanted to reach the island before the afternoon winds picked up. She suggested (to catch) the early ferry from the north pier. The ticket clerk advised us (to arrive) at least thirty minutes ahead because the queue grew fast. My brother promised (to wake) everyone up at six.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После suggest ставится герундий (catching), а после advise + объект и promise — инфинитив с частицей to (to arrive, to wake).",
     "rule_refs": [
@@ -530,18 +530,18 @@
         ]
       }
     ],
-    "answer_text": "Svetlana wanted to reach the island before the afternoon winds picked up. She suggested catching the early ferry from the north pier. The ticket clerk advised us to arrive at least thirty minutes ahead because the queue grew fast. My brother promised to wake everyone up at six. Somehow we all made it onto the boat with hot coffee in hand."
+    "answer_text": "Svetlana wanted to reach the island before the afternoon winds picked up. She suggested catching the early ferry from the north pier. The ticket clerk advised us to arrive at least thirty minutes ahead because the queue grew fast. My brother promised to wake everyone up at six."
   },
   {
     "id": "rp-R6-129",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-10",
     "bankgen_format": "mini",
-    "prompt": "Dark clouds rolled over the park just as we unpacked the sandwiches. Siobhan suggested (to move) our picnic into the wooden shelter near the pond. Her cousin offered (to fold) the damp blankets while we grabbed the fruit bowls. Later, Siobhan apologised (to forget) the paper napkins in her car. None of us minded because the rain sounded lovely on the roof.",
+    "prompt": "Dark clouds rolled over the park just as we unpacked the sandwiches. Siobhan suggested (to move) our picnic into the wooden shelter near the pond. Her cousin offered (to fold) the damp blankets while we grabbed the fruit bowls.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Здесь проверены три разные модели: suggest + -ing, offer + to-infinitive и apologise + for + -ing.",
     "rule_refs": [
@@ -605,39 +605,20 @@
           "content/theory/08-reported.md#rs18",
           "content/theory/08-reported.md#rs19"
         ]
-      },
-      {
-        "id": "rp-R6-129-b3",
-        "answer": "for forgetting",
-        "accepted_answers": [
-          "for forgetting",
-          "for having forgotten"
-        ],
-        "base_verb": "to forget",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_prep_ing",
-        "explanation_ru": "Здесь проверены три разные модели: suggest + -ing, offer + to-infinitive и apologise + for + -ing.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs14",
-          "content/theory/08-reported.md#rs16",
-          "content/theory/08-reported.md#rs17",
-          "content/theory/08-reported.md#rs18",
-          "content/theory/08-reported.md#rs19"
-        ]
       }
     ],
-    "answer_text": "Dark clouds rolled over the park just as we unpacked the sandwiches. Siobhan suggested moving our picnic into the wooden shelter near the pond. Her cousin offered to fold the damp blankets while we grabbed the fruit bowls. Later, Siobhan apologised for forgetting the paper napkins in her car. None of us minded because the rain sounded lovely on the roof."
+    "answer_text": "Dark clouds rolled over the park just as we unpacked the sandwiches. Siobhan suggested moving our picnic into the wooden shelter near the pond. Her cousin offered to fold the damp blankets while we grabbed the fruit bowls."
   },
   {
     "id": "rp-R6-130",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-11",
     "bankgen_format": "mini",
-    "prompt": "Strange noises came from the office coffee maker all morning. Kenji explained (the pump / to require) a fresh filter before anyone made another cup. Because the spare parts were upstairs, the receptionist refused (to climb) three flights in her new shoes. Luckily, our new intern insisted (to fetch) the box from the storage room. Ten minutes later, the smell of fresh coffee filled the corridor.",
+    "prompt": "Strange noises came from the office coffee maker all morning. Kenji explained (the pump / to require) a fresh filter before anyone made another cup. Because the spare parts were upstairs, the receptionist refused (to climb) three flights in her new shoes. Luckily, our new intern insisted (to fetch) the box from the storage room.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После explain идёт придаточное с that и сдвигом в Past Simple, после refuse — инфинитив с to, а после insist — предлог on и герундий.",
     "rule_refs": [
@@ -724,18 +705,18 @@
         ]
       }
     ],
-    "answer_text": "Strange noises came from the office coffee maker all morning. Kenji explained that the pump required a fresh filter before anyone made another cup. Because the spare parts were upstairs, the receptionist refused to climb three flights in her new shoes. Luckily, our new intern insisted on fetching the box from the storage room. Ten minutes later, the smell of fresh coffee filled the corridor."
+    "answer_text": "Strange noises came from the office coffee maker all morning. Kenji explained that the pump required a fresh filter before anyone made another cup. Because the spare parts were upstairs, the receptionist refused to climb three flights in her new shoes. Luckily, our new intern insisted on fetching the box from the storage room."
   },
   {
     "id": "rp-R6-131",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-12",
     "bankgen_format": "mini",
-    "prompt": "Farah nearly signed a two-year mobile contract without checking the extra roaming charges. Her older sister advised her (to read) every line of the small print before handing over her card. She also warned Farah (not / to trust) verbal promises that were missing from the printed page. When the shop assistant noticed them hesitating, he denied (to hide) any monthly fees and mentioned (the discount / to apply) only to online orders. Farah thanked her sister and walked out to compare other networks.",
+    "prompt": "Farah nearly signed a two-year mobile contract without checking the extra roaming charges. Her older sister advised her (to read) every line of the small print before handing over her card. She also warned Farah (not / to trust) verbal promises that were missing from the printed page.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После advise/warn + дополнение ставится (not) to + инфинитив, после deny — герундий, а после mention — придаточное с союзом that.",
     "rule_refs": [
@@ -803,62 +784,20 @@
           "content/theory/08-reported.md#rs18",
           "content/theory/08-reported.md#rs19"
         ]
-      },
-      {
-        "id": "rp-R6-131-b3",
-        "answer": "hiding",
-        "accepted_answers": [
-          "hiding",
-          "having hidden"
-        ],
-        "base_verb": "to hide",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_ing",
-        "explanation_ru": "После advise/warn + дополнение ставится (not) to + инфинитив, после deny — герундий, а после mention — придаточное с союзом that.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs14",
-          "content/theory/08-reported.md#rs16",
-          "content/theory/08-reported.md#rs17",
-          "content/theory/08-reported.md#rs18",
-          "content/theory/08-reported.md#rs19"
-        ]
-      },
-      {
-        "id": "rp-R6-131-b4",
-        "answer": "that the discount applied",
-        "accepted_answers": [
-          "that the discount applied",
-          "the discount applied",
-          "that the discount applies",
-          "the discount applies"
-        ],
-        "base_verb": "the discount / to apply",
-        "supplied_words": [
-          "the discount"
-        ],
-        "tense_or_construction": "rp_verb_that",
-        "explanation_ru": "После advise/warn + дополнение ставится (not) to + инфинитив, после deny — герундий, а после mention — придаточное с союзом that.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs14",
-          "content/theory/08-reported.md#rs16",
-          "content/theory/08-reported.md#rs17",
-          "content/theory/08-reported.md#rs18",
-          "content/theory/08-reported.md#rs19"
-        ]
       }
     ],
-    "answer_text": "Farah nearly signed a two-year mobile contract without checking the extra roaming charges. Her older sister advised her to read every line of the small print before handing over her card. She also warned Farah not to trust verbal promises that were missing from the printed page. When the shop assistant noticed them hesitating, he denied hiding any monthly fees and mentioned that the discount applied only to online orders. Farah thanked her sister and walked out to compare other networks."
+    "answer_text": "Farah nearly signed a two-year mobile contract without checking the extra roaming charges. Her older sister advised her to read every line of the small print before handing over her card. She also warned Farah not to trust verbal promises that were missing from the printed page."
   },
   {
     "id": "rp-R6-132",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-13",
     "bankgen_format": "mini",
-    "prompt": "Waiters rarely see two friends argue so loudly over who gets to hold the bill. After our celebration dinner in Cardiff, Tomasz insisted (to pay) for the whole meal because he had just won a local design prize. Sofia accused him (to spoil) her turn to treat him and threatened (to grab) his wallet until he sat down. In the end, Tomasz admitted (to enjoy) the playful argument and let her buy the desserts instead. Even the waiter laughed as he handed over the card reader.",
+    "prompt": "Waiters rarely see two friends argue so loudly over who gets to hold the bill. After our celebration dinner in Cardiff, Tomasz insisted (to pay) for the whole meal because he had just won a local design prize. Sofia accused him (to spoil) her turn to treat him and threatened (to grab) his wallet until he sat down.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Конструкции различаются управлением: insist on + -ing, accuse somebody of + -ing, threaten + to-infinitive и admit + -ing.",
     "rule_refs": [
@@ -940,34 +879,15 @@
           "content/theory/08-reported.md#rs18",
           "content/theory/08-reported.md#rs19"
         ]
-      },
-      {
-        "id": "rp-R6-132-b4",
-        "answer": "enjoying",
-        "accepted_answers": [
-          "enjoying",
-          "having enjoyed"
-        ],
-        "base_verb": "to enjoy",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_ing",
-        "explanation_ru": "Конструкции различаются управлением: insist on + -ing, accuse somebody of + -ing, threaten + to-infinitive и admit + -ing.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs14",
-          "content/theory/08-reported.md#rs16",
-          "content/theory/08-reported.md#rs17",
-          "content/theory/08-reported.md#rs18",
-          "content/theory/08-reported.md#rs19"
-        ]
       }
     ],
-    "answer_text": "Waiters rarely see two friends argue so loudly over who gets to hold the bill. After our celebration dinner in Cardiff, Tomasz insisted on paying for the whole meal because he had just won a local design prize. Sofia accused him of spoiling her turn to treat him and threatened to grab his wallet until he sat down. In the end, Tomasz admitted enjoying the playful argument and let her buy the desserts instead. Even the waiter laughed as he handed over the card reader."
+    "answer_text": "Waiters rarely see two friends argue so loudly over who gets to hold the bill. After our celebration dinner in Cardiff, Tomasz insisted on paying for the whole meal because he had just won a local design prize. Sofia accused him of spoiling her turn to treat him and threatened to grab his wallet until he sat down."
   },
   {
     "id": "rp-R6-133",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-14",
@@ -1013,7 +933,7 @@
     "id": "rp-R6-134",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-15",
@@ -1059,7 +979,7 @@
     "id": "rp-R6-135",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-16",
@@ -1105,7 +1025,7 @@
     "id": "rp-R6-136",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-17",
@@ -1147,7 +1067,7 @@
     "id": "rp-R6-137",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-18",
@@ -1186,7 +1106,7 @@
     "id": "rp-R6-138",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-19",
@@ -1226,7 +1146,7 @@
     "id": "rp-R6-139",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-20",
@@ -1272,12 +1192,12 @@
     "id": "rp-R6-140",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP31-21",
     "bankgen_format": "transform",
-    "prompt": "The guide told us, “The stone path leads to the bay.” → The guide explained …",
+    "prompt": "Our guide said, “The stone path leads to the bay.” → Our guide explained …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "После глагола explain используется придаточное с союзом that (его можно опустить); глагол обычно сдвигается в Past Simple (led), но для постоянного факта допустимо и leads.",
     "rule_refs": [
@@ -1300,16 +1220,16 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "The guide explained that the stone path led to the bay.",
+    "answer_text": "Our guide explained that the stone path led to the bay.",
     "blanks": [
       {
         "id": "rp-R6-140-b1",
-        "answer": "The guide explained that the stone path led to the bay.",
+        "answer": "Our guide explained that the stone path led to the bay.",
         "accepted_answers": [
-          "The guide explained that the stone path led to the bay.",
-          "The guide explained the stone path led to the bay.",
-          "The guide explained that the stone path leads to the bay.",
-          "The guide explained the stone path leads to the bay."
+          "Our guide explained that the stone path led to the bay.",
+          "Our guide explained the stone path led to the bay.",
+          "Our guide explained that the stone path leads to the bay.",
+          "Our guide explained the stone path leads to the bay."
         ],
         "tense_or_construction": "rp_verb_that",
         "explanation_ru": "После глагола explain используется придаточное с союзом that (его можно опустить); глагол обычно сдвигается в Past Simple (led), но для постоянного факта допустимо и leads.",
@@ -1326,8 +1246,8 @@
   {
     "id": "rp-R7-064",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-01",
@@ -1378,7 +1298,7 @@
     "id": "rp-R7-065",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-02",
@@ -1429,8 +1349,8 @@
   {
     "id": "rp-R7-066",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-03",
@@ -1480,8 +1400,8 @@
   {
     "id": "rp-R7-067",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-04",
@@ -1532,12 +1452,12 @@
     "id": "rp-R7-068",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-05",
     "bankgen_format": "gap",
-    "prompt": "Priya whispered that she (could / to hear) a strange noise outside.",
+    "prompt": "Priya said that she (could / to hear) a strange noise outside.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Модальный глагол could не имеет более «прошлой» формы и в косвенной речи остаётся без изменений.",
     "rule_refs": [
@@ -1577,13 +1497,13 @@
         ]
       }
     ],
-    "answer_text": "Priya whispered that she could hear a strange noise outside."
+    "answer_text": "Priya said that she could hear a strange noise outside."
   },
   {
     "id": "rp-R7-069",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-06",
@@ -1634,7 +1554,7 @@
     "id": "rp-R7-070",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-07",
@@ -1687,7 +1607,7 @@
     "id": "rp-R7-071",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-08",
@@ -1754,7 +1674,7 @@
     "id": "rp-R7-072",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-09",
@@ -1807,7 +1727,7 @@
     "id": "rp-R7-073",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-10",
@@ -1875,7 +1795,7 @@
     "id": "rp-R7-074",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-11",
@@ -1924,13 +1844,13 @@
   {
     "id": "rp-R7-075",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-12",
     "bankgen_format": "mini",
-    "prompt": "A heavy shelf fell off our kitchen wall. My brother promised that he (can / to repair) it after dinner. He also told me he (will / to buy) stronger screws from the corner shop. In the end, the shelf looked as good as new.",
+    "prompt": "A heavy shelf fell off our kitchen wall. My brother promised that he (can / to repair) it after dinner. He also told me he (will / to buy) stronger screws from the corner shop.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После promised и told в прошедшем времени модальный глагол can переходит в could, а will — в would.",
     "rule_refs": [
@@ -1990,18 +1910,18 @@
         ]
       }
     ],
-    "answer_text": "A heavy shelf fell off our kitchen wall. My brother promised that he could repair it after dinner. He also told me he would buy stronger screws from the corner shop. In the end, the shelf looked as good as new."
+    "answer_text": "A heavy shelf fell off our kitchen wall. My brother promised that he could repair it after dinner. He also told me he would buy stronger screws from the corner shop."
   },
   {
     "id": "rp-R7-076",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-13",
     "bankgen_format": "mini",
-    "prompt": "My bike chain broke on the way to college. The mechanic said a small shop across town (may / to sell) the right part. However, he added that if it was out of stock, he (will / to order) one for me. Luckily, the shopkeeper had the exact piece.",
+    "prompt": "My bike chain broke on the way to college. The mechanic said a small shop across town (may / to sell) the right part. However, he added that if it was out of stock, he (will / to order) one for me.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В косвенной речи после said и added глагол may (вероятность) сдвигается в might, а will — в would.",
     "rule_refs": [
@@ -2061,18 +1981,18 @@
         ]
       }
     ],
-    "answer_text": "My bike chain broke on the way to college. The mechanic said a small shop across town might sell the right part. However, he added that if it was out of stock, he would order one for me. Luckily, the shopkeeper had the exact piece."
+    "answer_text": "My bike chain broke on the way to college. The mechanic said a small shop across town might sell the right part. However, he added that if it was out of stock, he would order one for me."
   },
   {
     "id": "rp-R7-077",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-14",
     "bankgen_format": "mini",
-    "prompt": "Traffic moved slowly along the main road all week. Watching cyclists pass us, Lukas remarked that if he (to own) a bike, he would use the river path instead. His colleague agreed and mentioned that she (might / to try) cycling in spring. Neither of them enjoyed sitting in queues.",
+    "prompt": "Traffic moved slowly along the main road all week. Watching cyclists pass us, Lukas remarked that if he (to own) a bike, he would use the river path instead. His colleague agreed and mentioned that she (might / to try) cycling in spring.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Условное предложение второго типа сохраняет Past Simple (owned), а модальный глагол might в косвенной речи не изменяется.",
     "rule_refs": [
@@ -2129,18 +2049,18 @@
         ]
       }
     ],
-    "answer_text": "Traffic moved slowly along the main road all week. Watching cyclists pass us, Lukas remarked that if he owned a bike, he would use the river path instead. His colleague agreed and mentioned that she might try cycling in spring. Neither of them enjoyed sitting in queues."
+    "answer_text": "Traffic moved slowly along the main road all week. Watching cyclists pass us, Lukas remarked that if he owned a bike, he would use the river path instead. His colleague agreed and mentioned that she might try cycling in spring."
   },
   {
     "id": "rp-R7-078",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-15",
     "bankgen_format": "mini",
-    "prompt": "An unsigned birthday card arrived at reception. Marta looked at the envelope and announced that she (could / to recognise) the neat handwriting immediately. She explained that she (to receive) three postcards in that exact style before. Moments later, our former manager phoned to wish us well.",
+    "prompt": "An unsigned birthday card arrived at reception. Marta looked at the envelope and announced that she (could / to recognise) the neat handwriting immediately. She explained that she (to receive) three postcards in that exact style before.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Глагол could в косвенной речи остаётся прежним, а действие, случившееся ранее, передаётся через Past Perfect (had received).",
     "rule_refs": [
@@ -2198,13 +2118,13 @@
         ]
       }
     ],
-    "answer_text": "An unsigned birthday card arrived at reception. Marta looked at the envelope and announced that she could recognise the neat handwriting immediately. She explained that she had received three postcards in that exact style before. Moments later, our former manager phoned to wish us well."
+    "answer_text": "An unsigned birthday card arrived at reception. Marta looked at the envelope and announced that she could recognise the neat handwriting immediately. She explained that she had received three postcards in that exact style before."
   },
   {
     "id": "rp-R7-079",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-16",
@@ -2290,12 +2210,12 @@
     "id": "rp-R7-080",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-17",
     "bankgen_format": "mini",
-    "prompt": "Our new electric kettle stopped boiling water after only three days. Viktor admitted that if he (to save) the paper receipt, he would have returned it for a refund. His flatmate pointed out that Viktor (to pay) by card, so the bank app proved the purchase. He reminded Viktor (to download) the statement, and two afternoons later they collected a replacement.",
+    "prompt": "Our new electric kettle stopped boiling water after only three days. Viktor admitted that if he (to save) the paper receipt, he would have returned it for a refund. His flatmate pointed out that Viktor (to pay) by card, so the bank app proved the purchase.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В третьем условном сохраняется had saved, предшествующее прошлое действие передаётся через had paid, а после remind ставится to-инфинитив.",
     "rule_refs": [
@@ -2352,30 +2272,15 @@
           "content/theory/08-reported.md#rs08",
           "content/theory/08-reported.md#rs20"
         ]
-      },
-      {
-        "id": "rp-R7-080-b3",
-        "answer": "to download",
-        "accepted_answers": [
-          "to download"
-        ],
-        "base_verb": "to download",
-        "supplied_words": [],
-        "tense_or_construction": "rp_verb_to_inf",
-        "explanation_ru": "В третьем условном сохраняется had saved, предшествующее прошлое действие передаётся через had paid, а после remind ставится to-инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs08",
-          "content/theory/08-reported.md#rs20"
-        ]
       }
     ],
-    "answer_text": "Our new electric kettle stopped boiling water after only three days. Viktor admitted that if he had saved the paper receipt, he would have returned it for a refund. His flatmate pointed out that Viktor had paid by card, so the bank app proved the purchase. He reminded Viktor to download the statement, and two afternoons later they collected a replacement."
+    "answer_text": "Our new electric kettle stopped boiling water after only three days. Viktor admitted that if he had saved the paper receipt, he would have returned it for a refund. His flatmate pointed out that Viktor had paid by card, so the bank app proved the purchase."
   },
   {
     "id": "rp-R7-081",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-18",
@@ -2417,8 +2322,8 @@
   {
     "id": "rp-R7-082",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-19",
@@ -2461,7 +2366,7 @@
     "id": "rp-R7-083",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-20",
@@ -2504,7 +2409,7 @@
     "id": "rp-R7-084",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-21",
@@ -2547,7 +2452,7 @@
     "id": "rp-R7-085",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-22",
@@ -2583,7 +2488,7 @@
     "id": "rp-R7-086",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-23",
@@ -2619,7 +2524,7 @@
     "id": "rp-R7-087",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-24",
@@ -2655,8 +2560,8 @@
   {
     "id": "rp-R7-088",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-25",
@@ -2699,7 +2604,7 @@
     "id": "rp-R7-089",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-26",
@@ -2742,7 +2647,7 @@
     "id": "rp-R7-090",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP32-27",
@@ -2788,8 +2693,8 @@
   {
     "id": "rp-R8-071",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-01",
@@ -2871,13 +2776,13 @@
   {
     "id": "rp-R8-072",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-02",
     "bankgen_format": "mini",
-    "prompt": "My mum called Ewan from the supermarket. She asked if he (to clean) the balcony at that moment. Ewan replied that he (will / to wash) the plastic chairs next. Mum thanked him and hung up.",
+    "prompt": "My mum called Ewan from the supermarket. She asked if he (to clean) the balcony at that moment. Ewan replied that he (will / to wash) the plastic chairs next.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Действие в момент речи (Present Continuous) сдвигается в Past Continuous (was cleaning), а will переходит в would.",
     "rule_refs": [
@@ -2932,13 +2837,13 @@
         ]
       }
     ],
-    "answer_text": "My mum called Ewan from the supermarket. She asked if he was cleaning the balcony at that moment. Ewan replied that he would wash the plastic chairs next. Mum thanked him and hung up."
+    "answer_text": "My mum called Ewan from the supermarket. She asked if he was cleaning the balcony at that moment. Ewan replied that he would wash the plastic chairs next."
   },
   {
     "id": "rp-R8-073",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-03",
@@ -3019,8 +2924,8 @@
   {
     "id": "rp-R8-074",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-04",
@@ -3101,13 +3006,13 @@
   {
     "id": "rp-R8-075",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-05",
     "bankgen_format": "mini",
-    "prompt": "A tired traveller stopped Jack at the train station. She asked if he (can / to carry) her large bag up the steps. Jack agreed (to lift) it to the top platform. She warned him (not / to hurt) his back.",
+    "prompt": "A tired visitor stopped Jack at the train station. She asked if he (can / to carry) her large bag up the steps. Jack agreed (to lift) it to the top platform.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "В вопросе can меняется на could, после agree нужен to-инфинитив, а после warn при запрете используется not to + глагол.",
     "rule_refs": [
@@ -3161,31 +3066,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-075-b3",
-        "answer": "not to hurt",
-        "accepted_answers": [
-          "not to hurt"
-        ],
-        "base_verb": "not / to hurt",
-        "supplied_words": [
-          "not"
-        ],
-        "tense_or_construction": "rp_warning",
-        "explanation_ru": "В вопросе can меняется на could, после agree нужен to-инфинитив, а после warn при запрете используется not to + глагол.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "A tired traveller stopped Jack at the train station. She asked if he could carry her large bag up the steps. Jack agreed to lift it to the top platform. She warned him not to hurt his back."
+    "answer_text": "A tired visitor stopped Jack at the train station. She asked if he could carry her large bag up the steps. Jack agreed to lift it to the top platform."
   },
   {
     "id": "rp-R8-076",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-06",
@@ -3263,8 +3152,8 @@
   {
     "id": "rp-R8-077",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-07",
@@ -3344,8 +3233,8 @@
   {
     "id": "rp-R8-078",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-08",
@@ -3425,12 +3314,12 @@
     "id": "rp-R8-079",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-09",
     "bankgen_format": "mini",
-    "prompt": "Packing for the weekend trip, Olga turned to Pavel with a worried look. She asked him if he (to book) the guesthouse room the day before. Pavel admitted (to forget) about it during a busy afternoon at work. Olga immediately told him (to phone) the guesthouse before all the rooms sold out.",
+    "prompt": "Packing for the weekend trip, Olga turned to Pavel with a worried look. She asked him if he (to book) the hotel room the day before. Pavel admitted (to forget) about it during a busy afternoon at work.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Past Simple переходит в Past Perfect (had booked), после admit нужен герундий (forgetting), а после tell someone — to-инфинитив.",
     "rule_refs": [
@@ -3484,29 +3373,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-079-b3",
-        "answer": "to phone",
-        "accepted_answers": [
-          "to phone"
-        ],
-        "base_verb": "to phone",
-        "supplied_words": [],
-        "tense_or_construction": "rp_command",
-        "explanation_ru": "Past Simple переходит в Past Perfect (had booked), после admit нужен герундий (forgetting), а после tell someone — to-инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Packing for the weekend trip, Olga turned to Pavel with a worried look. She asked him if he had booked the guesthouse room the day before. Pavel admitted forgetting about it during a busy afternoon at work. Olga immediately told him to phone the guesthouse before all the rooms sold out."
+    "answer_text": "Packing for the weekend trip, Olga turned to Pavel with a worried look. She asked him if he had booked the hotel room the day before. Pavel admitted forgetting about it during a busy afternoon at work."
   },
   {
     "id": "rp-R8-080",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-10",
@@ -3585,8 +3460,8 @@
   {
     "id": "rp-R8-081",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-11",
@@ -3666,12 +3541,12 @@
     "id": "rp-R8-082",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-12",
     "bankgen_format": "mini",
-    "prompt": "My phone battery died halfway to Edinburgh. Earlier, I had asked Oscar whether he (will / to pack) a spare power bank for the journey. He assured me that he (to charge) it fully the night before. Sadly, it was sitting neatly on his kitchen table.",
+    "prompt": "My phone battery died halfway to Edinburgh. Earlier, I had asked Oscar whether he (will / to pack) a spare power bank for the journey. He assured me that he (to charge) it fully the night before.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "После глаголов в прошедшем времени will сдвигается в would, а прошлое действие (the night before) передаётся через Past Perfect.",
     "rule_refs": [
@@ -3727,13 +3602,13 @@
         ]
       }
     ],
-    "answer_text": "My phone battery died halfway to Edinburgh. Earlier, I had asked Oscar whether he would pack a spare power bank for the journey. He assured me that he had charged it fully the night before. Sadly, it was sitting neatly on his kitchen table."
+    "answer_text": "My phone battery died halfway to Edinburgh. Earlier, I had asked Oscar whether he would pack a spare power bank for the journey. He assured me that he had charged it fully the night before."
   },
   {
     "id": "rp-R8-083",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-13",
@@ -3800,7 +3675,7 @@
     "id": "rp-R8-084",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-14",
@@ -3880,8 +3755,8 @@
   {
     "id": "rp-R8-085",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-15",
@@ -3964,8 +3839,8 @@
   {
     "id": "rp-R8-086",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-16",
@@ -4051,12 +3926,12 @@
     "id": "rp-R8-087",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-17",
     "bankgen_format": "mini",
-    "prompt": "Sitting in the bright studio lobby, Yara chatted with the receptionist. She mentioned that her older sister (to design) websites on the third floor. The receptionist smiled and asked if Yara (to visit) the building before. Then she invited her (to sit) by the window with a cup of tea.",
+    "prompt": "Sitting in the bright studio lobby, Yara chatted with the clerk. She mentioned that her older sister (to design) websites on the third floor. The clerk smiled and asked if Yara (to visit) the building before.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Постоянный факт после mentioned обычно сдвигается в designed (допустимо и designs), опыт до момента речи передаётся через had visited, а после invite стоит to-инфинитив.",
     "rule_refs": [
@@ -4110,29 +3985,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-087-b3",
-        "answer": "to sit",
-        "accepted_answers": [
-          "to sit"
-        ],
-        "base_verb": "to sit",
-        "supplied_words": [],
-        "tense_or_construction": "rp_offer_invitation",
-        "explanation_ru": "Постоянный факт после mentioned обычно сдвигается в designed (допустимо и designs), опыт до момента речи передаётся через had visited, а после invite стоит to-инфинитив.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Sitting in the bright studio lobby, Yara chatted with the receptionist. She mentioned that her older sister designed websites on the third floor. The receptionist smiled and asked if Yara had visited the building before. Then she invited her to sit by the window with a cup of tea."
+    "answer_text": "Sitting in the bright studio lobby, Yara chatted with the clerk. She mentioned that her older sister designed websites on the third floor. The clerk smiled and asked if Yara had visited the building before."
   },
   {
     "id": "rp-R8-088",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-18",
@@ -4215,12 +4076,12 @@
     "id": "rp-R8-089",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-19",
     "bankgen_format": "mini",
-    "prompt": "Pouring rain forced Imani back into the café where she had eaten lunch the day before. She asked the waiter whether anyone (to notice) a dark green umbrella beside the corner table. The waiter denied (to see) one near the window, though he remembered a green umbrella by the door. Before returning it, however, he asked her (to describe) the wooden handle.",
+    "prompt": "Pouring rain forced Imani back into the café where she had eaten lunch the day before. She asked the waiter whether anyone (to notice) a dark green umbrella beside the corner table. The waiter denied (to see) one near the window, though he remembered a green umbrella by the door.",
     "instruction_ru": "Раскройте скобки в тексте.",
     "explanation_ru": "Прошедшее событие в вопросе переходит в had noticed, глагол deny требует герундия (seeing), а просьба после ask someone — to-инфинитива.",
     "rule_refs": [
@@ -4274,29 +4135,15 @@
         "rule_refs": [
           "content/theory/08-reported.md#rs-check"
         ]
-      },
-      {
-        "id": "rp-R8-089-b3",
-        "answer": "to describe",
-        "accepted_answers": [
-          "to describe"
-        ],
-        "base_verb": "to describe",
-        "supplied_words": [],
-        "tense_or_construction": "rp_request",
-        "explanation_ru": "Прошедшее событие в вопросе переходит в had noticed, глагол deny требует герундия (seeing), а просьба после ask someone — to-инфинитива.",
-        "rule_refs": [
-          "content/theory/08-reported.md#rs-check"
-        ]
       }
     ],
-    "answer_text": "Pouring rain forced Imani back into the café where she had eaten lunch the day before. She asked the waiter whether anyone had noticed a dark green umbrella beside the corner table. The waiter denied seeing one near the window, though he remembered a green umbrella by the door. Before returning it, however, he asked her to describe the wooden handle."
+    "answer_text": "Pouring rain forced Imani back into the café where she had eaten lunch the day before. She asked the waiter whether anyone had noticed a dark green umbrella beside the corner table. The waiter denied seeing one near the window, though he remembered a green umbrella by the door."
   },
   {
     "id": "rp-R8-090",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-20",
@@ -4376,7 +4223,7 @@
     "id": "rp-R8-091",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-21",
@@ -4457,7 +4304,7 @@
     "id": "rp-R8-092",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-22",
@@ -4540,7 +4387,7 @@
     "id": "rp-R8-093",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-23",
@@ -4626,7 +4473,7 @@
     "id": "rp-R8-094",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-24",
@@ -4708,13 +4555,13 @@
   {
     "id": "rp-R8-095",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-25",
     "bankgen_format": "mc",
-    "prompt": "Malik wanted to brighten the living room. He said that he ___ those yellow curtains the next day.",
+    "prompt": "Malik wanted to brighten the living room. He said that he ___ those yellow blinds the next day.",
     "instruction_ru": "Выберите правильный вариант.",
     "explanation_ru": "После said глагол will переходит в would + начальная форма глагола (would hang); оставлять will или ставить прошедшую форму hung после would ошибочно.",
     "rule_refs": [
@@ -4744,14 +4591,14 @@
       1
     ],
     "answer": "would hang",
-    "summary": "Malik wanted to brighten the living room. He said that he would hang those yellow curtains the next day.",
-    "answer_text": "Malik wanted to brighten the living room. He said that he would hang those yellow curtains the next day."
+    "summary": "Malik wanted to brighten the living room. He said that he would hang those yellow blinds the next day.",
+    "answer_text": "Malik wanted to brighten the living room. He said that he would hang those yellow blinds the next day."
   },
   {
     "id": "rp-R8-096",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-26",
@@ -4793,7 +4640,7 @@
     "id": "rp-R8-097",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-27",
@@ -4834,8 +4681,8 @@
   {
     "id": "rp-R8-098",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-28",
@@ -4877,7 +4724,7 @@
     "id": "rp-R8-099",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-29",
@@ -4919,7 +4766,7 @@
     "id": "rp-R8-100",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP33-30",
@@ -4961,7 +4808,7 @@
     "id": "rp-R9-057",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-01",
@@ -4999,7 +4846,7 @@
     "id": "rp-R9-058",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-02",
@@ -5041,12 +4888,12 @@
     "id": "rp-R9-059",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-03",
     "bankgen_format": "transform",
-    "prompt": "Gareth reminds his team, \"The weekly meeting starts right after lunch.\" → Gareth reminds his team …",
+    "prompt": "Gareth reminds his team, \"Our meeting starts after lunch.\" → Gareth reminds his team …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "Вводный глагол «reminds» стоит в настоящем времени, поэтому сдвиг времён в косвенной речи не требуется и «starts» остаётся в Present Simple.",
     "rule_refs": [
@@ -5065,14 +4912,14 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "Gareth reminds his team that the weekly meeting starts right after lunch.",
+    "answer_text": "Gareth reminds his team that their meeting starts after lunch.",
     "blanks": [
       {
         "id": "rp-R9-059-b1",
-        "answer": "Gareth reminds his team that the weekly meeting starts right after lunch.",
+        "answer": "Gareth reminds his team that their meeting starts after lunch.",
         "accepted_answers": [
-          "Gareth reminds his team that the weekly meeting starts right after lunch.",
-          "Gareth reminds his team the weekly meeting starts right after lunch."
+          "Gareth reminds his team that their meeting starts after lunch.",
+          "Gareth reminds his team their meeting starts after lunch."
         ],
         "tense_or_construction": "rp_no_shift_present_verb",
         "explanation_ru": "Вводный глагол «reminds» стоит в настоящем времени, поэтому сдвиг времён в косвенной речи не требуется и «starts» остаётся в Present Simple.",
@@ -5086,7 +4933,7 @@
     "id": "rp-R9-060",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-04",
@@ -5124,7 +4971,7 @@
     "id": "rp-R9-061",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-05",
@@ -5166,7 +5013,7 @@
     "id": "rp-R9-062",
     "topic": "reported",
     "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-06",
@@ -5201,8 +5048,8 @@
   {
     "id": "rp-R9-063",
     "topic": "reported",
-    "level": "basic",
-    "content_version": "reported-2026-11-23.1",
+    "level": "medium",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-07",
@@ -5244,7 +5091,7 @@
     "id": "rp-R9-064",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-08",
@@ -5279,7 +5126,7 @@
     "id": "rp-R9-065",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-09",
@@ -5321,7 +5168,7 @@
     "id": "rp-R9-066",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-10",
@@ -5368,7 +5215,7 @@
     "id": "rp-R9-067",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-11",
@@ -5410,7 +5257,7 @@
     "id": "rp-R9-068",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-12",
@@ -5446,7 +5293,7 @@
     "id": "rp-R9-069",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-13",
@@ -5488,7 +5335,7 @@
     "id": "rp-R9-070",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-14",
@@ -5524,7 +5371,7 @@
     "id": "rp-R9-071",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-15",
@@ -5566,12 +5413,12 @@
     "id": "rp-R9-072",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-16",
     "bankgen_format": "transform",
-    "prompt": "Viktor complained to the hotel manager, \"I have paid extra for a bedroom facing the river, but my window overlooks a noisy alley.\" → Viktor complained to the hotel manager that …",
+    "prompt": "Viktor told the manager, \"I have paid extra for a river view, but my window overlooks an alley.\" → Viktor told the manager that …",
     "instruction_ru": "Преобразуйте исходное предложение. Напишите новое предложение целиком.",
     "explanation_ru": "При пересказе в прошлом меняются местоимения («I» → «he», «my» → «his») и времена: Present Perfect («have paid») переходит в Past Perfect («had paid»), а Present Simple («overlooks») — в Past Simple («overlooked»).",
     "rule_refs": [
@@ -5590,14 +5437,14 @@
     "practice_group": "transformation",
     "practice_weight": 5,
     "type": "direct_to_reported",
-    "answer_text": "Viktor complained to the hotel manager that he had paid extra for a bedroom facing the river, but his window overlooked a noisy alley.",
+    "answer_text": "Viktor told the manager that he had paid extra for a river view, but his window overlooked an alley.",
     "blanks": [
       {
         "id": "rp-R9-072-b1",
-        "answer": "Viktor complained to the hotel manager that he had paid extra for a bedroom facing the river, but his window overlooked a noisy alley.",
+        "answer": "Viktor told the manager that he had paid extra for a river view, but his window overlooked an alley.",
         "accepted_answers": [
-          "Viktor complained to the hotel manager that he had paid extra for a bedroom facing the river, but his window overlooked a noisy alley.",
-          "Viktor complained to the hotel manager that he'd paid extra for a bedroom facing the river, but his window overlooked a noisy alley."
+          "Viktor told the manager that he had paid extra for a river view, but his window overlooked an alley.",
+          "Viktor told the manager that he'd paid extra for a river view, but his window overlooked an alley."
         ],
         "tense_or_construction": "rp_backshift_perfect",
         "explanation_ru": "При пересказе в прошлом меняются местоимения («I» → «he», «my» → «his») и времена: Present Perfect («have paid») переходит в Past Perfect («had paid»), а Present Simple («overlooks») — в Past Simple («overlooked»).",
@@ -5611,7 +5458,7 @@
     "id": "rp-R9-073",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-17",
@@ -5646,8 +5493,8 @@
   {
     "id": "rp-R9-074",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-18",
@@ -5689,7 +5536,7 @@
     "id": "rp-R9-075",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-19",
@@ -5730,8 +5577,8 @@
   {
     "id": "rp-R9-076",
     "topic": "reported",
-    "level": "medium",
-    "content_version": "reported-2026-11-23.1",
+    "level": "advanced",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-20",
@@ -5776,7 +5623,7 @@
     "id": "rp-R9-077",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-21",
@@ -5812,7 +5659,7 @@
     "id": "rp-R9-078",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-22",
@@ -5854,7 +5701,7 @@
     "id": "rp-R9-079",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-23",
@@ -5889,7 +5736,7 @@
     "id": "rp-R9-080",
     "topic": "reported",
     "level": "advanced",
-    "content_version": "reported-2026-11-23.1",
+    "content_version": "reported-2026-12-01.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP34-24",
