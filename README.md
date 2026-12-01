@@ -2,19 +2,19 @@
 
 Веб-приложение для практики английской грамматики для русскоязычных учеников A1–C2. Интерфейс — русский, учебный контент — British English. [Рабочий сайт](https://grammar-noeon.grammar-noeon.workers.dev).
 
-Банк: **13331 задания / 17619 полей**, 16 форматов.
+Банк: **13431 задания / 17727 полей**, 16 форматов.
 
 | Формат | Название | Заданий |
 |---|---|---|
-| `open_brackets` | Раскрытие скобок | 8032 |
-| `multiple_choice` | Выбор формы / предложения | 2504 |
+| `open_brackets` | Раскрытие скобок | 8090 |
+| `multiple_choice` | Выбор формы / предложения | 2527 |
 | `context_cloze` | Пропуски в контекстном тексте | 406 |
 | `translation_ru_en` | Перевод | 100 |
 | `active_to_passive` | Active → Passive | 50 |
 | `modal_gap` | Пропуск: модальная форма | 700 |
 | `modal_fix` | Исправление предложения | 50 |
 | `modal_meaning` | Выбор значения в контексте | 50 |
-| `error_fix` | Исправить ошибку | 976 |
+| `error_fix` | Исправить ошибку | 995 |
 | `sort` | Распределить по группам | 27 |
 | `match` | Соединить половинки | 19 |
 | `transformation` | Перефразирование | 300 |
@@ -23,11 +23,11 @@
 | `hunt` | Найти неверные предложения | 23 |
 | `direct_to_reported` | Direct → Reported | 55 |
 
-Сложность: basic — 4181, medium — 5350, advanced — 3800.
+Сложность: basic — 4281, medium — 5350, advanced — 3800.
 
-Разделы: comparison — 1100, tenses — 4379, passive — 1128, modals — 1040, reported — 1099, nouns — 1102, speaking — 1099, infinitive — 1278, conditionals — 1106.
+Разделы: comparison — 1100, tenses — 4379, passive — 1228, modals — 1040, reported — 1099, nouns — 1102, speaking — 1099, infinitive — 1278, conditionals — 1106.
 
-Версии: `tenses-2026-11-30.5`, `comparison-2026-12-02.1`, `passive-2026-11-30.1`, `modals-2026-12-01.1`, `reported-2026-12-02.1`, `nouns-2026-12-02.1`, `speaking-2026-12-02.1`, `infinitive-2026-12-02.1`, `conditionals-2026-12-01.2`.
+Версии: `tenses-2026-11-30.5`, `comparison-2026-12-02.1`, `passive-2026-12-02.1`, `modals-2026-12-01.1`, `reported-2026-12-02.1`, `nouns-2026-12-02.1`, `speaking-2026-12-02.1`, `infinitive-2026-12-02.1`, `conditionals-2026-12-01.2`.
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 

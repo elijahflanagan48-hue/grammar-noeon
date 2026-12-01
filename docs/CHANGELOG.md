@@ -1,3 +1,7 @@
+# 2 декабря 2026. Passive — +100 заданий basic
+
+Добавлено 100 новых заданий уровня basic в Passive (раскройте скобки, выбор, исправьте ошибку) в ячейках D1, D2, D3, D10, D11; все прошли NOEON QA без замечаний и variety-gate. Всего в Passive 1228. Версия passive-2026-12-02.1; PWA: grammar-v131-pv-basic.
+
 # 2 декабря 2026. Reported, Comparison, Infinitive — +100 заданий basic
 
 Добавлено в Reported 99, в Comparison 100, в Infinitive 99 новых заданий уровня basic (раскройте скобки, выбор, исправьте ошибку); все прошли NOEON QA без замечаний. Всего: Reported 1099, Comparison 1100, Infinitive 1278. Версии: reported-2026-12-02.1, comparison-2026-12-02.1, infinitive-2026-12-02.1; PWA: grammar-v130-rp-cp-ig-basic.

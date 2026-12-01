@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-11-30.5",
   "editorial_language": "British English",
-  "total_items": 13331,
-  "answer_slots": 17619,
+  "total_items": 13431,
+  "answer_slots": 17727,
   "excluded_non_publishable": 62,
   "levels": {
     "B1+": 442,
@@ -12,18 +12,18 @@
     "B2": 1402,
     "C1": 712,
     "C2": 291,
-    "unrated": 8952
+    "unrated": 9052
   },
   "types": {
-    "open_brackets": 8032,
-    "multiple_choice": 2504,
+    "open_brackets": 8090,
+    "multiple_choice": 2527,
     "context_cloze": 406,
     "translation_ru_en": 100,
     "active_to_passive": 50,
     "modal_gap": 700,
     "modal_fix": 50,
     "modal_meaning": 50,
-    "error_fix": 976,
+    "error_fix": 995,
     "sort": 27,
     "match": 19,
     "transformation": 300,
@@ -2737,12 +2737,28 @@
       "levels": {
         "unrated": 99
       }
+    },
+    {
+      "file": "data/exercises/part-191.json",
+      "count": 100,
+      "section": "passive",
+      "types": {
+        "open_brackets": 58,
+        "multiple_choice": 23,
+        "error_fix": 19
+      },
+      "levels3": {
+        "basic": 100
+      },
+      "levels": {
+        "unrated": 100
+      }
     }
   ],
   "sections": {
     "comparison": 1100,
     "tenses": 4379,
-    "passive": 1128,
+    "passive": 1228,
     "modals": 1040,
     "reported": 1099,
     "nouns": 1102,
@@ -2753,7 +2769,7 @@
   "content_versions": {
     "tenses": "tenses-2026-11-30.5",
     "comparison": "comparison-2026-12-02.1",
-    "passive": "passive-2026-11-30.1",
+    "passive": "passive-2026-12-02.1",
     "modals": "modals-2026-12-01.1",
     "reported": "reported-2026-12-02.1",
     "nouns": "nouns-2026-12-02.1",
@@ -2764,7 +2780,7 @@
   "levels3": {
     "advanced": 3800,
     "medium": 5350,
-    "basic": 4181
+    "basic": 4281
   },
   "section_types": {
     "comparison": {
@@ -2780,9 +2796,9 @@
     },
     "passive": {
       "active_to_passive": 50,
-      "error_fix": 98,
-      "multiple_choice": 248,
-      "open_brackets": 682,
+      "error_fix": 117,
+      "multiple_choice": 271,
+      "open_brackets": 740,
       "translation_ru_en": 50
     },
     "modals": {
@@ -2898,6 +2914,17 @@
     "speaking": {},
     "reported": {},
     "comparison": {},
-    "infinitive": {}
+    "infinitive": {},
+    "passive": {
+      "pv_past_simple": 24,
+      "pv_present_simple": 24,
+      "pv_future_simple": 18,
+      "active_past_simple": 11,
+      "active_present_simple": 7,
+      "pv_modal": 10,
+      "pv_question": 7,
+      "pv_negative": 1,
+      "pv_agent": 6
+    }
   }
 }
