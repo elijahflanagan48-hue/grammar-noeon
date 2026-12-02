@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v133-tn-basic';
+const CACHE = 'grammar-v134-tenses-river';
 const FILES = [
   "./",
   "styles.css",
@@ -39,6 +39,9 @@ const FILES = [
   "conditionals-map.css",
   "content/theory/12-conditionals-rule.html",
   "tense-map.js",
+  "tenses-river-map-data.js",
+  "tenses-river-map.js",
+  "tenses-river-map.css",
   "tense-canvas.js",
   "theory-ui.js",
   "home-design.js",
