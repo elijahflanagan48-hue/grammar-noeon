@@ -175,3 +175,24 @@
 .conditionals-hunt [aria-pressed="true"] {border-color:var(--accent,#7962c9);box-shadow:inset 0 0 0 2px var(--accent,#7962c9)}
 .prompt .inline-blank select {max-width:100%;font:inherit;padding:.3rem;min-height:44px}
 .hunt-fixes {padding-inline-start:1.5rem;overflow-wrap:anywhere}
+
+/* Conditionals: match / sort */
+.conditionals-rows{gap:1.6rem}
+.conditionals-rows .field>label{font-size:clamp(1.3rem,2.8vw,1.75rem);line-height:1.3;font-weight:600;letter-spacing:0;text-transform:none;color:var(--tx);margin:0 0 .6rem}
+.conditionals-selected{display:none}
+.cs-native{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important;overflow:hidden}
+.cs-wrap{position:relative}
+.cs-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:56px;padding:12px 16px;border:1px solid var(--line2);border-radius:14px;background:var(--surf);color:var(--tx);font:inherit;font-size:1.05rem;text-align:left;cursor:pointer;box-shadow:var(--sh-sm);transition:border-color .15s,box-shadow .15s,background .15s}
+.cs-btn:hover:not(:disabled){border-color:var(--pri)}
+.cs-btn:focus-visible,.cs-btn[aria-expanded="true"]{outline:none;border-color:var(--pri);box-shadow:0 0 0 4px var(--pri-soft)}
+.cs-btn.is-empty .cs-text{color:var(--fade)}
+.cs-btn:disabled{cursor:default;opacity:.85;background:var(--surf2)}
+.cs-text{flex:1;min-width:0;overflow-wrap:anywhere}
+.cs-btn::after{content:"";flex:none;width:9px;height:9px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+.cs-btn[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
+.cs-list{position:fixed;z-index:1000;margin:0;padding:6px;list-style:none;overflow:auto;background:var(--surf);border:1px solid var(--line2);border-radius:16px;box-shadow:var(--sh)}
+.cs-opt{padding:12px 14px;border-radius:10px;font-size:1.05rem;line-height:1.35;color:var(--tx);cursor:pointer;overflow-wrap:anywhere}
+.cs-opt.is-placeholder{color:var(--fade)}
+.cs-opt.is-active,.cs-opt:hover{background:var(--surf2)}
+.cs-opt[aria-selected="true"]{background:var(--pri-soft);color:var(--pri-d);font-weight:650}
+:root[data-theme="dark"] .cs-opt[aria-selected="true"]{color:var(--tx)}

@@ -1423,9 +1423,12 @@ function initialiseWordOrder(form,item) {
     if(ix<0)break;chosen.push(ix);remaining=remaining.slice(item.blocks[ix].length).trimStart();
   }
   const sync=()=>form.querySelectorAll('[data-word-block]').forEach(b=>b.disabled=!!state.session?.checked||chosen.includes(Number(b.dataset.wordBlock)));
-  const update=()=>{input.value=chosen.map(i=>item.blocks[i]).join(' ');input.dispatchEvent(new Event('input',{bubbles:true}));sync();};
-  sync();form.querySelectorAll('[data-word-block]').forEach(b=>b.addEventListener('click',()=>{if(state.session?.checked)return;chosen.push(Number(b.dataset.wordBlock));update();}));
+  const box=form.querySelector('[data-word-chosen]'),undo=form.querySelector('[data-word-undo]');
+  const draw=()=>{const done=!!state.session?.checked;if(box){box.innerHTML=chosen.map((i,pos)=>`<button class="button word-chip" type="button" data-chosen-pos="${pos}" aria-label="Убрать слово ${escapeHtml(item.blocks[i])}" ${done?'disabled':''}>${escapeHtml(item.blocks[i])} ×</button>`).join('');box.querySelectorAll('[data-chosen-pos]').forEach(c=>c.addEventListener('click',()=>{if(state.session?.checked)return;chosen.splice(Number(c.dataset.chosenPos),1);update();}));}if(undo)undo.disabled=done||!chosen.length;};
+  const update=()=>{input.value=chosen.map(i=>item.blocks[i]).join(' ');input.dispatchEvent(new Event('input',{bubbles:true}));sync();draw();};
+  sync();draw();form.querySelectorAll('[data-word-block]').forEach(b=>b.addEventListener('click',()=>{if(state.session?.checked)return;chosen.push(Number(b.dataset.wordBlock));update();}));
   form.querySelector('[data-word-reset]').addEventListener('click',()=>{if(state.session?.checked)return;chosen.length=0;update();});
+  undo?.addEventListener('click',()=>{if(state.session?.checked||!chosen.length)return;chosen.pop();update();});
 }
 
 function resizeAnswerInput(input) {
@@ -1459,6 +1462,38 @@ function renderPrompt(item) {
   return escapeHtml(prompt);
 }
 
+function enhanceSelect(select){
+  if(select.dataset.csDone)return;select.dataset.csDone='1';
+  document.querySelectorAll('.cs-list').forEach(l=>{if(l._select&&!l._select.isConnected)l.remove();});
+  const wrap=document.createElement('div');wrap.className='cs-wrap';
+  const btn=document.createElement('button');btn.type='button';btn.className='cs-btn';btn.setAttribute('aria-haspopup','listbox');btn.setAttribute('aria-expanded','false');
+  const label=select.id&&document.querySelector(`label[for="${select.id}"]`);if(label&&label.id)btn.setAttribute('aria-labelledby',label.id);else btn.setAttribute('aria-label',select.getAttribute('aria-label')||'Выбор');
+  const text=document.createElement('span');text.className='cs-text';btn.append(text);
+  const list=document.createElement('ul');list.className='cs-list';list.setAttribute('role','listbox');list.hidden=true;
+  select.classList.add('cs-native');select.tabIndex=-1;select.setAttribute('aria-hidden','true');
+  select.after(wrap);wrap.append(btn);document.body.appendChild(list);
+  let active=-1;
+  const opts=()=>[...select.options];
+  const sync=()=>{const o=select.selectedOptions[0];const empty=!select.value;text.textContent=o?o.textContent:'';btn.classList.toggle('is-empty',empty);btn.disabled=select.disabled;};
+  const build=()=>{list.innerHTML='';opts().forEach((o,i)=>{const li=document.createElement('li');li.setAttribute('role','option');li.className='cs-opt'+(o.value?'':' is-placeholder');li.dataset.i=i;li.textContent=o.textContent;li.setAttribute('aria-selected',String(o.selected));li.addEventListener('mousedown',e=>e.preventDefault());li.addEventListener('click',()=>choose(i));list.append(li);});};
+  const place=()=>{const r=btn.getBoundingClientRect();const room=window.innerHeight-r.bottom,above=r.top;const h=Math.min(list.scrollHeight,300);const up=room<h+16&&above>room;list.style.left=r.left+'px';list.style.width=r.width+'px';list.style.maxHeight=Math.max(120,Math.min(300,(up?above:room)-16))+'px';if(up){list.style.top='auto';list.style.bottom=(window.innerHeight-r.top+6)+'px';}else{list.style.bottom='auto';list.style.top=(r.bottom+6)+'px';}};
+  const setActive=i=>{active=i;[...list.children].forEach((li,k)=>li.classList.toggle('is-active',k===i));list.children[i]?.scrollIntoView({block:'nearest'});};
+  const close=(focus)=>{if(list.hidden)return;list.hidden=true;btn.setAttribute('aria-expanded','false');window.removeEventListener('scroll',place,true);window.removeEventListener('resize',place);document.removeEventListener('mousedown',outside,true);if(focus)btn.focus();};
+  const outside=e=>{if(!list.contains(e.target)&&!btn.contains(e.target))close();};
+  const open=()=>{if(btn.disabled)return;document.querySelectorAll('.cs-list:not([hidden])').forEach(l=>{if(l!==list)l.dispatchEvent(new Event('cs-close'));});build();list.hidden=false;btn.setAttribute('aria-expanded','true');place();setActive(Math.max(0,select.selectedIndex));window.addEventListener('scroll',place,true);window.addEventListener('resize',place);document.addEventListener('mousedown',outside,true);};
+  const choose=i=>{const o=opts()[i];if(!o)return;select.value=o.value;sync();select.dispatchEvent(new Event('input',{bubbles:true}));select.dispatchEvent(new Event('change',{bubbles:true}));close(true);};
+  list.addEventListener('cs-close',()=>close());
+  btn.addEventListener('click',()=>list.hidden?open():close());
+  btn.addEventListener('keydown',e=>{
+    if(['ArrowDown','ArrowUp','Enter',' '].includes(e.key)){e.preventDefault();if(list.hidden){open();return;}if(e.key==='ArrowDown')setActive(Math.min(list.children.length-1,active+1));else if(e.key==='ArrowUp')setActive(Math.max(0,active-1));else choose(active);}
+    else if(e.key==='Escape'&&!list.hidden){e.preventDefault();close(true);}
+    else if(e.key==='Tab')close();
+  });
+  new MutationObserver(()=>{sync();if(select.disabled)close();}).observe(select,{attributes:true,attributeFilter:['disabled']});
+  list._select=select;if(label)label.addEventListener('click',()=>btn.click());
+  select.addEventListener('input',sync);select.addEventListener('change',sync);
+  sync();
+}
 function conditionalsSelect(item,n,values,inline=false){
   return `<span class="${inline?'inline-blank':'conditionals-select'}">${inline?`<label for="blank-${n}" class="blank-number">${n+1}</label>`:''}<select id="blank-${n}" data-answer-index="${n}" aria-label="${item.type==='match'?'Окончание':item.type==='sort'?'Группа':'Пропуск'} ${n+1}" lang="en"><option value="">Выберите…</option>${(item.type==='sort'?values:shuffled(values)).map(v=>`<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join('')}</select>${item.type==='match'?'<span class="conditionals-selected" aria-live="polite"></span>':''}<small class="field-correction" hidden></small></span>`;
 }
@@ -1477,7 +1512,7 @@ function answerControls(item) {
   if(item.type==='error_fix')return '<div class="field"><label for="answer">Ваше предложение</label><textarea class="answer-area" id="answer" rows="3" lang="en" autocomplete="off" spellcheck="false"></textarea><small class="field-correction" hidden></small></div>';
   if(item.type==='modal_fix')return '<div class="field"><label for="blank-0">Исправленное предложение</label><textarea class="answer-area" id="blank-0" data-answer-index="0" rows="3" lang="en" autocomplete="off" spellcheck="false"></textarea><small class="field-correction" hidden></small></div>';
   if((item.type==='active_to_passive'||item.type==='direct_to_reported'||item.type==='transformation')&&!item.prefix)return '<div class="field"><label for="blank-0">Ваше предложение</label><textarea class="answer-area" id="blank-0" data-answer-index="0" rows="3" lang="en" autocomplete="off" spellcheck="false"></textarea><small class="field-correction" hidden></small></div>';
-  if(item.type==='word_order')return `<div class="field"><div class="word-blocks" role="group" aria-label="Слова для сборки">${item.blocks.map((b,n)=>`<button class="button" type="button" data-word-block="${n}">${escapeHtml(b)}</button>`).join('')}</div><label for="blank-0">Ваш порядок</label><input class="answer-input" id="blank-0" data-answer-index="0" readonly placeholder="Нажимайте слова по порядку" lang="en"><small class="field-correction" hidden></small><button class="button" type="button" data-word-reset>Сбросить</button></div>`;
+  if(item.type==='word_order')return `<div class="field"><div class="word-blocks" role="group" aria-label="Слова для сборки">${item.blocks.map((b,n)=>`<button class="button" type="button" data-word-block="${n}">${escapeHtml(b)}</button>`).join('')}</div><label for="blank-0">Ваш порядок</label><input class="answer-input" id="blank-0" data-answer-index="0" readonly placeholder="Нажимайте слова по порядку" lang="en"><div class="word-chosen" data-word-chosen aria-live="polite"></div><small class="field-correction" hidden></small><button class="button" type="button" data-word-undo>Убрать последнее</button> <button class="button" type="button" data-word-reset>Сбросить</button></div>`;
   if(item.type==='translation_ru_en'&&item.blanks?.length)return '<div class="field"><label for="blank-0">Ваш перевод</label><textarea class="answer-area" id="blank-0" data-answer-index="0" rows="3" lang="en" autocomplete="off" spellcheck="false"></textarea><small class="field-correction" hidden></small></div>';
 
   if (item.options) {
@@ -1759,6 +1794,7 @@ function renderSession() {
   }
   initialiseAnswerSizing(form);
   initialiseWordOrder(form,item);
+  form.querySelectorAll('.conditionals-select select').forEach(enhanceSelect);
   form.querySelectorAll('.conditionals-select select').forEach(select=>{const show=()=>{const node=select.parentElement.querySelector('.conditionals-selected');if(node)node.textContent=select.value;};show();select.addEventListener('input',show);});
   form.querySelectorAll('[data-hunt]').forEach(button=>{
     const input=form.querySelector(`[data-answer-index="${button.dataset.hunt}"]`);button.setAttribute('aria-pressed',String(input.value==='1'));
@@ -1925,7 +1961,7 @@ async function labelRuleLinks(container, item) {
 function showFeedback(item, correct) {
   const session=state.session, feedback=document.querySelector('#feedback'), form=document.querySelector('#answer-form');
   const answer=session.answers[session.index], fields=answer.fields;
-  form.querySelectorAll('input, textarea, select, button[type="submit"], button[data-word-block], button[data-word-reset], button[data-hunt]').forEach(control=>control.disabled=true);
+  form.querySelectorAll('input, textarea, select, button[type="submit"], button[data-word-block], button[data-word-reset], button[data-word-undo], button[data-chosen-pos], button[data-hunt]').forEach(control=>control.disabled=true);
   form.querySelector('[type=submit]').hidden=true;
   fields.forEach((field,index)=>{
     if(item.options) {
