@@ -484,7 +484,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     return [{tests:assessments.map(({id,number,title,version,items})=>({id,number,title,version,count:items.length}))},{}];
   }
-  const testMatch=path.match(/^\/api\/tests\/((?:comparison|tenses|passive)-[1-5])(?:\/(start|assign))?$/);
+  const testMatch=path.match(/^\/api\/tests\/((?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign))?$/);
   if(testMatch) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     const test=assessments.find(t=>t.id===testMatch[1]);

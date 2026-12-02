@@ -1,0 +1,4439 @@
+[
+  {
+    "id": "reported-1",
+    "topic": "reported",
+    "number": 1,
+    "title": "Тест 1",
+    "version": "assessment-reported-2026-12-02.1",
+    "items": [
+      {
+        "id": "assess-rp-v1-t1-q01",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "At first, Anna said she (like) her school. Now she hates it.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q01-b1",
+            "base_verb": "like",
+            "answer": "liked",
+            "accepted_answers": [
+              "liked"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "Said — прошедшее время, поэтому Present Simple сдвигается в Past Simple: liked."
+          }
+        ],
+        "answer_text": "At first, Anna said she liked her school. Now she hates it.",
+        "explanation_ru": "Said — прошедшее время, поэтому Present Simple сдвигается в Past Simple: liked."
+      },
+      {
+        "id": "assess-rp-v1-t1-q02",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "When I phoned Mark, he said he (watch) a film.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q02-b1",
+            "base_verb": "watch",
+            "answer": "was watching",
+            "accepted_answers": [
+              "was watching"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "Действие шло в момент разговора: is watching → was watching."
+          }
+        ],
+        "answer_text": "When I phoned Mark, he said he was watching a film.",
+        "explanation_ru": "Действие шло в момент разговора: is watching → was watching."
+      },
+      {
+        "id": "assess-rp-v1-t1-q03",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence about Tom is correct?",
+        "practice_tenses": [
+          "rp_choose_report"
+        ],
+        "tags": [
+          "rp_choose_report"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs01"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Tom said me that he was tired.",
+          "Tom told me that he was tired.",
+          "Tom told that he was tired.",
+          "Tom spoke me that he was tired."
+        ],
+        "correct_option_index": 1,
+        "answer": "Tom told me that he was tired.",
+        "explanation_ru": "Tell требует адресата без предлога: told me. Say me — ошибка."
+      },
+      {
+        "id": "assess-rp-v1-t1-q04",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Lisa said she (call) me the next day.",
+        "practice_tenses": [
+          "rp_backshift_future"
+        ],
+        "tags": [
+          "rp_backshift_future"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q04-b1",
+            "base_verb": "call",
+            "answer": "would call",
+            "accepted_answers": [
+              "would call",
+              "'d call"
+            ],
+            "tense_or_construction": "rp_backshift_future",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "Будущее в прошлом: will → would."
+          }
+        ],
+        "answer_text": "Lisa said she would call me the next day.",
+        "explanation_ru": "Будущее в прошлом: will → would."
+      },
+      {
+        "id": "assess-rp-v1-t1-q05",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Ben said, \"I love my job.\" Choose the correct reported sentence.",
+        "practice_tenses": [
+          "rp_pronouns"
+        ],
+        "tags": [
+          "rp_pronouns"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs05"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Ben said he loved his job.",
+          "Ben said I loved my job.",
+          "Ben said he loved my job.",
+          "Ben said I love his job."
+        ],
+        "correct_option_index": 0,
+        "answer": "Ben said he loved his job.",
+        "explanation_ru": "Местоимения меняются по точке зрения: I → he, my → his."
+      },
+      {
+        "id": "assess-rp-v1-t1-q06",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "The teacher told us (not / talk) during the test.",
+        "practice_tenses": [
+          "rp_command"
+        ],
+        "tags": [
+          "rp_command"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs12"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q06-b1",
+            "base_verb": "not / talk",
+            "answer": "not to talk",
+            "accepted_answers": [
+              "not to talk"
+            ],
+            "tense_or_construction": "rp_command",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs12"
+            ],
+            "explanation_ru": "Запрет в пересказе: told sb not to + глагол.",
+            "supplied_words": [
+              "not",
+              "talk"
+            ]
+          }
+        ],
+        "answer_text": "The teacher told us not to talk during the test.",
+        "explanation_ru": "Запрет в пересказе: told sb not to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t1-q07",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "The waiter asked us if we (be) ready to order.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q07-b1",
+            "base_verb": "be",
+            "answer": "were",
+            "accepted_answers": [
+              "were"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "Вопрос «да/нет» → if + прямой порядок, are → were."
+          }
+        ],
+        "answer_text": "The waiter asked us if we were ready to order.",
+        "explanation_ru": "Вопрос «да/нет» → if + прямой порядок, are → were."
+      },
+      {
+        "id": "assess-rp-v1-t1-q08",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "\"Where do you live?\" asked Kim. Choose the correct report.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Kim asked me where did I live.",
+          "Kim asked me where do I live.",
+          "Kim asked me where I did live.",
+          "Kim asked me where I lived."
+        ],
+        "correct_option_index": 3,
+        "answer": "Kim asked me where I lived.",
+        "explanation_ru": "В косвенном вопросе прямой порядок слов и нет do/did: where I lived."
+      },
+      {
+        "id": "assess-rp-v1-t1-q09",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Maria said she (already / see) that film.",
+        "practice_tenses": [
+          "rp_backshift_perfect"
+        ],
+        "tags": [
+          "rp_backshift_perfect"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q09-b1",
+            "base_verb": "already / see",
+            "answer": "had already seen",
+            "accepted_answers": [
+              "had already seen",
+              "'d already seen"
+            ],
+            "tense_or_construction": "rp_backshift_perfect",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Present Perfect → Past Perfect: had already seen.",
+            "supplied_words": [
+              "already",
+              "see"
+            ]
+          }
+        ],
+        "answer_text": "Maria said she had already seen that film.",
+        "explanation_ru": "В пересказе: Present Perfect → Past Perfect: had already seen."
+      },
+      {
+        "id": "assess-rp-v1-t1-q10",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Jack said he (lose) his wallet on the bus the day before.",
+        "practice_tenses": [
+          "rp_backshift_past"
+        ],
+        "tags": [
+          "rp_backshift_past"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q10-b1",
+            "base_verb": "lose",
+            "answer": "had lost",
+            "accepted_answers": [
+              "had lost",
+              "lost",
+              "'d lost"
+            ],
+            "tense_or_construction": "rp_backshift_past",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Past Simple обычно сдвигается в Past Perfect; при ясной последовательности Past Simple тоже возможен."
+          }
+        ],
+        "answer_text": "Jack said he had lost his wallet on the bus the day before.",
+        "explanation_ru": "Past Simple обычно сдвигается в Past Perfect; при ясной последовательности Past Simple тоже возможен."
+      },
+      {
+        "id": "assess-rp-v1-t1-q11",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Sam said he (can / not / come) to the party, so we went without him.",
+        "practice_tenses": [
+          "rp_modal_change"
+        ],
+        "tags": [
+          "rp_modal_change"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q11-b1",
+            "base_verb": "can / not / come",
+            "answer": "couldn't come",
+            "accepted_answers": [
+              "couldn't come",
+              "could not come"
+            ],
+            "tense_or_construction": "rp_modal_change",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Can → could: couldn't come.",
+            "supplied_words": [
+              "can",
+              "not",
+              "come"
+            ]
+          }
+        ],
+        "answer_text": "Sam said he couldn't come to the party, so we went without him.",
+        "explanation_ru": "В пересказе: Can → could: couldn't come."
+      },
+      {
+        "id": "assess-rp-v1-t1-q12",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "On Monday, Eva said, \"I'll finish it tomorrow.\" On Wednesday you report: Eva said she would finish it ___.",
+        "practice_tenses": [
+          "rp_time_words"
+        ],
+        "tags": [
+          "rp_time_words"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs06"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "tomorrow",
+          "yesterday",
+          "the next day",
+          "the day before"
+        ],
+        "correct_option_index": 2,
+        "answer": "the next day",
+        "explanation_ru": "Пересказ позже: tomorrow → the next day."
+      },
+      {
+        "id": "assess-rp-v1-t1-q13",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "My brother promised (help) me with the move.",
+        "practice_tenses": [
+          "rp_verb_to_inf"
+        ],
+        "tags": [
+          "rp_verb_to_inf"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q13-b1",
+            "base_verb": "help",
+            "answer": "to help",
+            "accepted_answers": [
+              "to help"
+            ],
+            "tense_or_construction": "rp_verb_to_inf",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs16"
+            ],
+            "explanation_ru": "Promise + to + глагол."
+          }
+        ],
+        "answer_text": "My brother promised to help me with the move.",
+        "explanation_ru": "Promise + to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t1-q14",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Ella apologised for (forget) my birthday.",
+        "practice_tenses": [
+          "rp_verb_prep_ing"
+        ],
+        "tags": [
+          "rp_verb_prep_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q14-b1",
+            "base_verb": "forget",
+            "answer": "forgetting",
+            "accepted_answers": [
+              "forgetting",
+              "having forgotten"
+            ],
+            "tense_or_construction": "rp_verb_prep_ing",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs17"
+            ],
+            "explanation_ru": "После предлога for — форма -ing."
+          }
+        ],
+        "answer_text": "Ella apologised for forgetting my birthday.",
+        "explanation_ru": "После предлога for — форма -ing."
+      },
+      {
+        "id": "assess-rp-v1-t1-q15",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Excuse me, could you tell me ___?",
+        "practice_tenses": [
+          "rp_question_embedded"
+        ],
+        "tags": [
+          "rp_question_embedded"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "where is the station",
+          "where the station is",
+          "where the station does",
+          "where does the station is"
+        ],
+        "correct_option_index": 1,
+        "answer": "where the station is",
+        "explanation_ru": "В вежливом косвенном вопросе — прямой порядок слов: where the station is."
+      },
+      {
+        "id": "assess-rp-v1-t1-q16",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Look at this message: Kate says she (be) stuck in traffic.",
+        "practice_tenses": [
+          "rp_no_shift_present_verb"
+        ],
+        "tags": [
+          "rp_no_shift_present_verb"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q16-b1",
+            "base_verb": "be",
+            "answer": "is",
+            "accepted_answers": [
+              "is"
+            ],
+            "tense_or_construction": "rp_no_shift_present_verb",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Глагол сообщения в настоящем (says) — время не сдвигается."
+          }
+        ],
+        "answer_text": "Look at this message: Kate says she is stuck in traffic.",
+        "explanation_ru": "Глагол сообщения в настоящем (says) — время не сдвигается."
+      },
+      {
+        "id": "assess-rp-v1-t1-q17",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence reports the guide's idea correctly?",
+        "practice_tenses": [
+          "rp_suggest"
+        ],
+        "tags": [
+          "rp_suggest"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs18"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The guide suggested taking the early train.",
+          "The guide suggested to take the early train.",
+          "The guide suggested us to take the early train.",
+          "The guide suggested take the early train."
+        ],
+        "correct_option_index": 0,
+        "answer": "The guide suggested taking the early train.",
+        "explanation_ru": "Suggest + -ing или suggest that…; suggest to do / suggest sb to do — ошибка."
+      },
+      {
+        "id": "assess-rp-v1-t1-q18",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "The nurse asked me (wait) outside for a moment.",
+        "practice_tenses": [
+          "rp_request"
+        ],
+        "tags": [
+          "rp_request"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs13"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q18-b1",
+            "base_verb": "wait",
+            "answer": "to wait",
+            "accepted_answers": [
+              "to wait"
+            ],
+            "tense_or_construction": "rp_request",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs13"
+            ],
+            "explanation_ru": "Просьба: ask sb to + глагол."
+          }
+        ],
+        "answer_text": "The nurse asked me to wait outside for a moment.",
+        "explanation_ru": "Просьба: ask sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t1-q19",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "The lifeguard said, \"Don't swim here!\" Which report is correct?",
+        "practice_tenses": [
+          "rp_advice"
+        ],
+        "tags": [
+          "rp_advice"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The lifeguard warned us to not swim here.",
+          "The lifeguard warned us don't swim there.",
+          "The lifeguard warned that we not to swim there.",
+          "The lifeguard warned us not to swim there."
+        ],
+        "correct_option_index": 3,
+        "answer": "The lifeguard warned us not to swim there.",
+        "explanation_ru": "Warn sb not to + глагол; here → there."
+      },
+      {
+        "id": "assess-rp-v1-t1-q20",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "The officer asked me whether I (ever / be) to Canada before.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q20-b1",
+            "base_verb": "ever / be",
+            "answer": "had ever been",
+            "accepted_answers": [
+              "had ever been",
+              "'d ever been"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Have you ever been…? → whether I had ever been.",
+            "supplied_words": [
+              "ever",
+              "be"
+            ]
+          }
+        ],
+        "answer_text": "The officer asked me whether I had ever been to Canada before.",
+        "explanation_ru": "В пересказе: Have you ever been…? → whether I had ever been."
+      },
+      {
+        "id": "assess-rp-v1-t1-q21",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Our guide explained that the cathedral (be) over eight hundred years old.",
+        "practice_tenses": [
+          "rp_no_shift_true"
+        ],
+        "tags": [
+          "rp_no_shift_true"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q21-b1",
+            "base_verb": "be",
+            "answer": "is",
+            "accepted_answers": [
+              "is",
+              "was"
+            ],
+            "tense_or_construction": "rp_no_shift_true",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Факт остаётся верным, поэтому сдвиг не обязателен: is (или was)."
+          }
+        ],
+        "answer_text": "Our guide explained that the cathedral is over eight hundred years old.",
+        "explanation_ru": "Факт остаётся верным, поэтому сдвиг не обязателен: is (или was)."
+      },
+      {
+        "id": "assess-rp-v1-t1-q22",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Asked about the broken window, the boy denied ___ the ball at it.",
+        "practice_tenses": [
+          "rp_verb_ing"
+        ],
+        "tags": [
+          "rp_verb_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "to kick",
+          "that kick",
+          "kicking",
+          "to have kick"
+        ],
+        "correct_option_index": 2,
+        "answer": "kicking",
+        "explanation_ru": "В пересказе: Deny + -ing: denied kicking."
+      },
+      {
+        "id": "assess-rp-v1-t1-q23",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "Leo said that if he (have) more free time, he would learn the guitar.",
+        "practice_tenses": [
+          "rp_conditional"
+        ],
+        "tags": [
+          "rp_conditional"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q23-b1",
+            "base_verb": "have",
+            "answer": "had",
+            "accepted_answers": [
+              "had"
+            ],
+            "tense_or_construction": "rp_conditional",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Нереальное условие (Second Conditional) в пересказе не меняется: if he had."
+          }
+        ],
+        "answer_text": "Leo said that if he had more free time, he would learn the guitar.",
+        "explanation_ru": "Нереальное условие (Second Conditional) в пересказе не меняется: if he had."
+      },
+      {
+        "id": "assess-rp-v1-t1-q24",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "\"I'm meeting my sister here tomorrow,\" Kate said last week. Choose the correct report.",
+        "practice_tenses": [
+          "rp_mixed_story"
+        ],
+        "tags": [
+          "rp_mixed_story"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs-check"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Kate said she is meeting her sister here tomorrow.",
+          "Kate said she was meeting her sister there the next day.",
+          "Kate said she was meeting my sister there the next day.",
+          "Kate said she had met her sister there the next day."
+        ],
+        "correct_option_index": 1,
+        "answer": "Kate said she was meeting her sister there the next day.",
+        "explanation_ru": "Сдвиг времени, местоимения и слова места и времени: was meeting, her, there, the next day."
+      },
+      {
+        "id": "assess-rp-v1-t1-q25",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-1",
+        "response_contract": "bounded-v1",
+        "prompt": "When I finally arrived, Mum asked how long I (wait) at the station.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t1-q25-b1",
+            "base_verb": "wait",
+            "answer": "had been waiting",
+            "accepted_answers": [
+              "had been waiting",
+              "had waited",
+              "'d been waiting",
+              "'d waited"
+            ],
+            "tense_or_construction": "rp_question_wh",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs10"
+            ],
+            "explanation_ru": "В пересказе: How long have you been waiting? → how long I had been waiting."
+          }
+        ],
+        "answer_text": "When I finally arrived, Mum asked how long I had been waiting at the station.",
+        "explanation_ru": "В пересказе: How long have you been waiting? → how long I had been waiting."
+      }
+    ]
+  },
+  {
+    "id": "reported-2",
+    "topic": "reported",
+    "number": 2,
+    "title": "Тест 2",
+    "version": "assessment-reported-2026-12-02.1",
+    "items": [
+      {
+        "id": "assess-rp-v1-t2-q01",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Last year Mark said he (want) a new phone. He never bought one.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q01-b1",
+            "base_verb": "want",
+            "answer": "wanted",
+            "accepted_answers": [
+              "wanted"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "Said — прошедшее время: want → wanted."
+          }
+        ],
+        "answer_text": "Last year Mark said he wanted a new phone. He never bought one.",
+        "explanation_ru": "Said — прошедшее время: want → wanted."
+      },
+      {
+        "id": "assess-rp-v1-t2-q02",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Lena told me she (work) on her project that evening.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q02-b1",
+            "base_verb": "work",
+            "answer": "was working",
+            "accepted_answers": [
+              "was working"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: I'm working → she was working."
+          }
+        ],
+        "answer_text": "Lena told me she was working on her project that evening.",
+        "explanation_ru": "В пересказе: I'm working → she was working."
+      },
+      {
+        "id": "assess-rp-v1-t2-q03",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence about the news is correct?",
+        "practice_tenses": [
+          "rp_choose_report"
+        ],
+        "tags": [
+          "rp_choose_report"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs01"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "She said us the news.",
+          "She told to us the news.",
+          "She told us the news.",
+          "She spoke us the news."
+        ],
+        "correct_option_index": 2,
+        "answer": "She told us the news.",
+        "explanation_ru": "Tell sb sth — без предлога; say us — ошибка."
+      },
+      {
+        "id": "assess-rp-v1-t2-q04",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Tom promised he (be) on time, but he was late again.",
+        "practice_tenses": [
+          "rp_backshift_future"
+        ],
+        "tags": [
+          "rp_backshift_future"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q04-b1",
+            "base_verb": "be",
+            "answer": "would be",
+            "accepted_answers": [
+              "would be",
+              "'d be"
+            ],
+            "tense_or_construction": "rp_backshift_future",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Will be → would be."
+          }
+        ],
+        "answer_text": "Tom promised he would be on time, but he was late again.",
+        "explanation_ru": "В пересказе: Will be → would be."
+      },
+      {
+        "id": "assess-rp-v1-t2-q05",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Mia said, \"We are moving to a new flat.\" Choose the correct reported sentence.",
+        "practice_tenses": [
+          "rp_pronouns"
+        ],
+        "tags": [
+          "rp_pronouns"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs05"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Mia said we were moving to a new flat.",
+          "Mia said they were moving to a new flat.",
+          "Mia said they are moving to our new flat.",
+          "Mia said we are moving to a new flat."
+        ],
+        "correct_option_index": 1,
+        "answer": "Mia said they were moving to a new flat.",
+        "explanation_ru": "В пересказе: We → they; are → were."
+      },
+      {
+        "id": "assess-rp-v1-t2-q06",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Mum told me (tidy) my room before dinner.",
+        "practice_tenses": [
+          "rp_command"
+        ],
+        "tags": [
+          "rp_command"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs12"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q06-b1",
+            "base_verb": "tidy",
+            "answer": "to tidy",
+            "accepted_answers": [
+              "to tidy"
+            ],
+            "tense_or_construction": "rp_command",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs12"
+            ],
+            "explanation_ru": "Приказ: told sb to + глагол."
+          }
+        ],
+        "answer_text": "Mum told me to tidy my room before dinner.",
+        "explanation_ru": "Приказ: told sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t2-q07",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The doctor asked if I (sleep) well at night.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q07-b1",
+            "base_verb": "sleep",
+            "answer": "slept",
+            "accepted_answers": [
+              "slept",
+              "was sleeping"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "Do you sleep…? → if I slept (или was sleeping)."
+          }
+        ],
+        "answer_text": "The doctor asked if I slept well at night.",
+        "explanation_ru": "Do you sleep…? → if I slept (или was sleeping)."
+      },
+      {
+        "id": "assess-rp-v1-t2-q08",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "\"What time does the film start?\" asked Leo. Choose the correct report.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Leo asked what time the film started.",
+          "Leo asked what time did the film start.",
+          "Leo asked what time the film did start.",
+          "Leo asked what time does the film start."
+        ],
+        "correct_option_index": 0,
+        "answer": "Leo asked what time the film started.",
+        "explanation_ru": "Прямой порядок, без does: what time the film started."
+      },
+      {
+        "id": "assess-rp-v1-t2-q09",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Nick said he (never / try) sushi before that day.",
+        "practice_tenses": [
+          "rp_backshift_perfect"
+        ],
+        "tags": [
+          "rp_backshift_perfect"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q09-b1",
+            "base_verb": "never / try",
+            "answer": "had never tried",
+            "accepted_answers": [
+              "had never tried",
+              "'d never tried"
+            ],
+            "tense_or_construction": "rp_backshift_perfect",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Have never tried → had never tried.",
+            "supplied_words": [
+              "never",
+              "try"
+            ]
+          }
+        ],
+        "answer_text": "Nick said he had never tried sushi before that day.",
+        "explanation_ru": "В пересказе: Have never tried → had never tried."
+      },
+      {
+        "id": "assess-rp-v1-t2-q10",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Olga told me she (buy) the tickets the week before.",
+        "practice_tenses": [
+          "rp_backshift_past"
+        ],
+        "tags": [
+          "rp_backshift_past"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q10-b1",
+            "base_verb": "buy",
+            "answer": "had bought",
+            "accepted_answers": [
+              "had bought",
+              "bought",
+              "'d bought"
+            ],
+            "tense_or_construction": "rp_backshift_past",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+          }
+        ],
+        "answer_text": "Olga told me she had bought the tickets the week before.",
+        "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+      },
+      {
+        "id": "assess-rp-v1-t2-q11",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The man said we (must / pay) at the front desk.",
+        "practice_tenses": [
+          "rp_modal_change"
+        ],
+        "tags": [
+          "rp_modal_change"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q11-b1",
+            "base_verb": "must / pay",
+            "answer": "had to pay",
+            "accepted_answers": [
+              "had to pay",
+              "must pay",
+              "'d to pay"
+            ],
+            "tense_or_construction": "rp_modal_change",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Must → had to (must может остаться).",
+            "supplied_words": [
+              "must",
+              "pay"
+            ]
+          }
+        ],
+        "answer_text": "The man said we had to pay at the front desk.",
+        "explanation_ru": "Must → had to (must может остаться)."
+      },
+      {
+        "id": "assess-rp-v1-t2-q12",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Last month, Tim said, \"I'm leaving next week.\" Now you report: Tim said he was leaving ___.",
+        "practice_tenses": [
+          "rp_time_words"
+        ],
+        "tags": [
+          "rp_time_words"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs06"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "next week",
+          "last week",
+          "the week before",
+          "the following week"
+        ],
+        "correct_option_index": 3,
+        "answer": "the following week",
+        "explanation_ru": "Next week → the following week, если пересказ позже."
+      },
+      {
+        "id": "assess-rp-v1-t2-q13",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Paul agreed (lend) me his bike for the weekend.",
+        "practice_tenses": [
+          "rp_verb_to_inf"
+        ],
+        "tags": [
+          "rp_verb_to_inf"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q13-b1",
+            "base_verb": "lend",
+            "answer": "to lend",
+            "accepted_answers": [
+              "to lend"
+            ],
+            "tense_or_construction": "rp_verb_to_inf",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs16"
+            ],
+            "explanation_ru": "Agree + to + глагол."
+          }
+        ],
+        "answer_text": "Paul agreed to lend me his bike for the weekend.",
+        "explanation_ru": "Agree + to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t2-q14",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The kids thanked us for (bring) the cake.",
+        "practice_tenses": [
+          "rp_verb_prep_ing"
+        ],
+        "tags": [
+          "rp_verb_prep_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q14-b1",
+            "base_verb": "bring",
+            "answer": "bringing",
+            "accepted_answers": [
+              "bringing"
+            ],
+            "tense_or_construction": "rp_verb_prep_ing",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs17"
+            ],
+            "explanation_ru": "В пересказе: Thank sb for + -ing."
+          }
+        ],
+        "answer_text": "The kids thanked us for bringing the cake.",
+        "explanation_ru": "В пересказе: Thank sb for + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t2-q15",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Do you know ___?",
+        "practice_tenses": [
+          "rp_question_embedded"
+        ],
+        "tags": [
+          "rp_question_embedded"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "what time does the bank open",
+          "what time opens the bank",
+          "what time the bank opens",
+          "what time the bank does open"
+        ],
+        "correct_option_index": 2,
+        "answer": "what time the bank opens",
+        "explanation_ru": "Косвенный вопрос: прямой порядок слов."
+      },
+      {
+        "id": "assess-rp-v1-t2-q16",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Anna says she (love) the new café on our street.",
+        "practice_tenses": [
+          "rp_no_shift_present_verb"
+        ],
+        "tags": [
+          "rp_no_shift_present_verb"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q16-b1",
+            "base_verb": "love",
+            "answer": "loves",
+            "accepted_answers": [
+              "loves"
+            ],
+            "tense_or_construction": "rp_no_shift_present_verb",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Says — настоящее время, сдвига нет."
+          }
+        ],
+        "answer_text": "Anna says she loves the new café on our street.",
+        "explanation_ru": "Says — настоящее время, сдвига нет."
+      },
+      {
+        "id": "assess-rp-v1-t2-q17",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence reports Ella's idea correctly?",
+        "practice_tenses": [
+          "rp_suggest"
+        ],
+        "tags": [
+          "rp_suggest"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs18"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Ella suggested us to eat outside.",
+          "Ella suggested that we eat outside.",
+          "Ella suggested to eat outside.",
+          "Ella suggested we eating outside."
+        ],
+        "correct_option_index": 1,
+        "answer": "Ella suggested that we eat outside.",
+        "explanation_ru": "Suggest that + подлежащее + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t2-q18",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The driver asked the passengers (move) to the back of the bus.",
+        "practice_tenses": [
+          "rp_request"
+        ],
+        "tags": [
+          "rp_request"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs13"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q18-b1",
+            "base_verb": "move",
+            "answer": "to move",
+            "accepted_answers": [
+              "to move"
+            ],
+            "tense_or_construction": "rp_request",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs13"
+            ],
+            "explanation_ru": "Ask sb to + глагол."
+          }
+        ],
+        "answer_text": "The driver asked the passengers to move to the back of the bus.",
+        "explanation_ru": "Ask sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t2-q19",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The doctor said, \"You should rest.\" Which report is correct?",
+        "practice_tenses": [
+          "rp_advice"
+        ],
+        "tags": [
+          "rp_advice"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The doctor advised me to rest.",
+          "The doctor advised me rest.",
+          "The doctor advised to me rest.",
+          "The doctor advised me resting."
+        ],
+        "correct_option_index": 0,
+        "answer": "The doctor advised me to rest.",
+        "explanation_ru": "Advise sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t2-q20",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Grandma asked whether we (ever / meet) her old friend Rita.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q20-b1",
+            "base_verb": "ever / meet",
+            "answer": "had ever met",
+            "accepted_answers": [
+              "had ever met",
+              "'d ever met"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Have you ever met…? → whether we had ever met.",
+            "supplied_words": [
+              "ever",
+              "meet"
+            ]
+          }
+        ],
+        "answer_text": "Grandma asked whether we had ever met her old friend Rita.",
+        "explanation_ru": "В пересказе: Have you ever met…? → whether we had ever met."
+      },
+      {
+        "id": "assess-rp-v1-t2-q21",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "The teacher reminded us that water (boil) at 100 degrees Celsius.",
+        "practice_tenses": [
+          "rp_no_shift_true"
+        ],
+        "tags": [
+          "rp_no_shift_true"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q21-b1",
+            "base_verb": "boil",
+            "answer": "boils",
+            "accepted_answers": [
+              "boils",
+              "boiled"
+            ],
+            "tense_or_construction": "rp_no_shift_true",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Общая истина: сдвиг не обязателен."
+          }
+        ],
+        "answer_text": "The teacher reminded us that water boils at 100 degrees Celsius.",
+        "explanation_ru": "Общая истина: сдвиг не обязателен."
+      },
+      {
+        "id": "assess-rp-v1-t2-q22",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "When the manager questioned her, the cashier admitted ___ a mistake with the change.",
+        "practice_tenses": [
+          "rp_verb_ing"
+        ],
+        "tags": [
+          "rp_verb_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "to make",
+          "that make",
+          "to making",
+          "making"
+        ],
+        "correct_option_index": 3,
+        "answer": "making",
+        "explanation_ru": "В пересказе: Admit + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t2-q23",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "Nina said that if it (rain), the match would be cancelled.",
+        "practice_tenses": [
+          "rp_conditional"
+        ],
+        "tags": [
+          "rp_conditional"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q23-b1",
+            "base_verb": "rain",
+            "answer": "rained",
+            "accepted_answers": [
+              "rained"
+            ],
+            "tense_or_construction": "rp_conditional",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: If it rains, … will → if it rained, … would."
+          }
+        ],
+        "answer_text": "Nina said that if it rained, the match would be cancelled.",
+        "explanation_ru": "В пересказе: If it rains, … will → if it rained, … would."
+      },
+      {
+        "id": "assess-rp-v1-t2-q24",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "\"We saw this film here yesterday,\" the boys told me last week. Choose the correct report.",
+        "practice_tenses": [
+          "rp_mixed_story"
+        ],
+        "tags": [
+          "rp_mixed_story"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs-check"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The boys told me we had seen this film here yesterday.",
+          "The boys told me they had seen this film here yesterday.",
+          "The boys told me they had seen that film there the day before.",
+          "The boys told me they have seen that film there the day before."
+        ],
+        "correct_option_index": 2,
+        "answer": "The boys told me they had seen that film there the day before.",
+        "explanation_ru": "В пересказе: Past Perfect, they, that, there, the day before."
+      },
+      {
+        "id": "assess-rp-v1-t2-q25",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-2",
+        "response_contract": "bounded-v1",
+        "prompt": "After the race, the coach asked how long we (train) for it.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t2-q25-b1",
+            "base_verb": "train",
+            "answer": "had been training",
+            "accepted_answers": [
+              "had been training",
+              "had trained",
+              "'d been training",
+              "'d trained"
+            ],
+            "tense_or_construction": "rp_question_wh",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs10"
+            ],
+            "explanation_ru": "В пересказе: How long have you been training? → how long we had been training."
+          }
+        ],
+        "answer_text": "After the race, the coach asked how long we had been training for it.",
+        "explanation_ru": "В пересказе: How long have you been training? → how long we had been training."
+      }
+    ]
+  },
+  {
+    "id": "reported-3",
+    "topic": "reported",
+    "number": 3,
+    "title": "Тест 3",
+    "version": "assessment-reported-2026-12-02.1",
+    "items": [
+      {
+        "id": "assess-rp-v1-t3-q01",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "In the game, Kate said she (know) the answer, but she was wrong.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q01-b1",
+            "base_verb": "know",
+            "answer": "knew",
+            "accepted_answers": [
+              "knew"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Know → knew."
+          }
+        ],
+        "answer_text": "In the game, Kate said she knew the answer, but she was wrong.",
+        "explanation_ru": "В пересказе: Know → knew."
+      },
+      {
+        "id": "assess-rp-v1-t3-q02",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "My friend said she (study) for an exam, so she couldn't talk.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q02-b1",
+            "base_verb": "study",
+            "answer": "was studying",
+            "accepted_answers": [
+              "was studying"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: I'm studying → she was studying."
+          }
+        ],
+        "answer_text": "My friend said she was studying for an exam, so she couldn't talk.",
+        "explanation_ru": "В пересказе: I'm studying → she was studying."
+      },
+      {
+        "id": "assess-rp-v1-t3-q03",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence about the joke is correct?",
+        "practice_tenses": [
+          "rp_choose_report"
+        ],
+        "tags": [
+          "rp_choose_report"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs01"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Dan said us a funny joke.",
+          "Dan told to us a funny joke.",
+          "Dan talked us a funny joke.",
+          "Dan told us a funny joke."
+        ],
+        "correct_option_index": 3,
+        "answer": "Dan told us a funny joke.",
+        "explanation_ru": "В пересказе: Tell a joke, tell sb sth."
+      },
+      {
+        "id": "assess-rp-v1-t3-q04",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The pilot said we (land) in ten minutes, and we did.",
+        "practice_tenses": [
+          "rp_backshift_future"
+        ],
+        "tags": [
+          "rp_backshift_future"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q04-b1",
+            "base_verb": "land",
+            "answer": "would land",
+            "accepted_answers": [
+              "would land",
+              "'d land"
+            ],
+            "tense_or_construction": "rp_backshift_future",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Will land → would land."
+          }
+        ],
+        "answer_text": "The pilot said we would land in ten minutes, and we did.",
+        "explanation_ru": "В пересказе: Will land → would land."
+      },
+      {
+        "id": "assess-rp-v1-t3-q05",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Sara said, \"My brother is ill.\" Choose the correct reported sentence.",
+        "practice_tenses": [
+          "rp_pronouns"
+        ],
+        "tags": [
+          "rp_pronouns"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs05"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Sara said my brother was ill.",
+          "Sara said she brother was ill.",
+          "Sara said her brother was ill.",
+          "Sara said his brother was ill."
+        ],
+        "correct_option_index": 2,
+        "answer": "Sara said her brother was ill.",
+        "explanation_ru": "My → her (Sara — она)."
+      },
+      {
+        "id": "assess-rp-v1-t3-q06",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The guard told the visitors (not / take) photos.",
+        "practice_tenses": [
+          "rp_command"
+        ],
+        "tags": [
+          "rp_command"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs12"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q06-b1",
+            "base_verb": "not / take",
+            "answer": "not to take",
+            "accepted_answers": [
+              "not to take"
+            ],
+            "tense_or_construction": "rp_command",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs12"
+            ],
+            "explanation_ru": "Запрет: told sb not to + глагол.",
+            "supplied_words": [
+              "not",
+              "take"
+            ]
+          }
+        ],
+        "answer_text": "The guard told the visitors not to take photos.",
+        "explanation_ru": "Запрет: told sb not to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t3-q07",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The girl asked if she (can / sit) next to me.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q07-b1",
+            "base_verb": "can / sit",
+            "answer": "could sit",
+            "accepted_answers": [
+              "could sit"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Can I sit…? → if she could sit.",
+            "supplied_words": [
+              "can",
+              "sit"
+            ]
+          }
+        ],
+        "answer_text": "The girl asked if she could sit next to me.",
+        "explanation_ru": "В пересказе: Can I sit…? → if she could sit."
+      },
+      {
+        "id": "assess-rp-v1-t3-q08",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "\"Why are you crying?\" Mum asked. Choose the correct report.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Mum asked why was I crying.",
+          "Mum asked why I was crying.",
+          "Mum asked why I am crying.",
+          "Mum asked why did I cry."
+        ],
+        "correct_option_index": 1,
+        "answer": "Mum asked why I was crying.",
+        "explanation_ru": "Прямой порядок и сдвиг: why I was crying."
+      },
+      {
+        "id": "assess-rp-v1-t3-q09",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Ivan said he (just / finish) his homework.",
+        "practice_tenses": [
+          "rp_backshift_perfect"
+        ],
+        "tags": [
+          "rp_backshift_perfect"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q09-b1",
+            "base_verb": "just / finish",
+            "answer": "had just finished",
+            "accepted_answers": [
+              "had just finished",
+              "'d just finished"
+            ],
+            "tense_or_construction": "rp_backshift_perfect",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Have just finished → had just finished.",
+            "supplied_words": [
+              "just",
+              "finish"
+            ]
+          }
+        ],
+        "answer_text": "Ivan said he had just finished his homework.",
+        "explanation_ru": "В пересказе: Have just finished → had just finished."
+      },
+      {
+        "id": "assess-rp-v1-t3-q10",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Lucy told me she (meet) Tom at the gym the day before.",
+        "practice_tenses": [
+          "rp_backshift_past"
+        ],
+        "tags": [
+          "rp_backshift_past"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q10-b1",
+            "base_verb": "meet",
+            "answer": "had met",
+            "accepted_answers": [
+              "had met",
+              "met",
+              "'d met"
+            ],
+            "tense_or_construction": "rp_backshift_past",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+          }
+        ],
+        "answer_text": "Lucy told me she had met Tom at the gym the day before.",
+        "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+      },
+      {
+        "id": "assess-rp-v1-t3-q11",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Last week Ben said he (will / not / be) at home on Friday, so I didn't visit.",
+        "practice_tenses": [
+          "rp_modal_change"
+        ],
+        "tags": [
+          "rp_modal_change"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q11-b1",
+            "base_verb": "will / not / be",
+            "answer": "wouldn't be",
+            "accepted_answers": [
+              "wouldn't be",
+              "would not be",
+              "'d not be"
+            ],
+            "tense_or_construction": "rp_modal_change",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Won't → wouldn't.",
+            "supplied_words": [
+              "will",
+              "not",
+              "be"
+            ]
+          }
+        ],
+        "answer_text": "Last week Ben said he wouldn't be at home on Friday, so I didn't visit.",
+        "explanation_ru": "В пересказе: Won't → wouldn't."
+      },
+      {
+        "id": "assess-rp-v1-t3-q12",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Yesterday, Ann said, \"I'm busy today.\" Today you report: Ann said she was busy ___.",
+        "practice_tenses": [
+          "rp_time_words"
+        ],
+        "tags": [
+          "rp_time_words"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs06"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "that day",
+          "today",
+          "the next day",
+          "tomorrow"
+        ],
+        "correct_option_index": 0,
+        "answer": "that day",
+        "explanation_ru": "Today → that day при пересказе позже."
+      },
+      {
+        "id": "assess-rp-v1-t3-q13",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The boy refused (eat) his vegetables.",
+        "practice_tenses": [
+          "rp_verb_to_inf"
+        ],
+        "tags": [
+          "rp_verb_to_inf"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q13-b1",
+            "base_verb": "eat",
+            "answer": "to eat",
+            "accepted_answers": [
+              "to eat"
+            ],
+            "tense_or_construction": "rp_verb_to_inf",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs16"
+            ],
+            "explanation_ru": "Refuse + to + глагол."
+          }
+        ],
+        "answer_text": "The boy refused to eat his vegetables.",
+        "explanation_ru": "Refuse + to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t3-q14",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The players complained about (have) no hot water.",
+        "practice_tenses": [
+          "rp_verb_prep_ing"
+        ],
+        "tags": [
+          "rp_verb_prep_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q14-b1",
+            "base_verb": "have",
+            "answer": "having",
+            "accepted_answers": [
+              "having"
+            ],
+            "tense_or_construction": "rp_verb_prep_ing",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs17"
+            ],
+            "explanation_ru": "В пересказе: Complain about + -ing."
+          }
+        ],
+        "answer_text": "The players complained about having no hot water.",
+        "explanation_ru": "В пересказе: Complain about + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t3-q15",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Can you tell me ___?",
+        "practice_tenses": [
+          "rp_question_embedded"
+        ],
+        "tags": [
+          "rp_question_embedded"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "how much does this jacket cost",
+          "how much costs this jacket",
+          "how much this jacket does cost",
+          "how much this jacket costs"
+        ],
+        "correct_option_index": 3,
+        "answer": "how much this jacket costs",
+        "explanation_ru": "Прямой порядок: how much this jacket costs."
+      },
+      {
+        "id": "assess-rp-v1-t3-q16",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The weather app says it (snow) in the mountains right now.",
+        "practice_tenses": [
+          "rp_no_shift_present_verb"
+        ],
+        "tags": [
+          "rp_no_shift_present_verb"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q16-b1",
+            "base_verb": "snow",
+            "answer": "is snowing",
+            "accepted_answers": [
+              "is snowing",
+              "'s snowing"
+            ],
+            "tense_or_construction": "rp_no_shift_present_verb",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Says — сдвига нет; right now → is snowing."
+          }
+        ],
+        "answer_text": "The weather app says it is snowing in the mountains right now.",
+        "explanation_ru": "Says — сдвига нет; right now → is snowing."
+      },
+      {
+        "id": "assess-rp-v1-t3-q17",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence reports Max's idea correctly?",
+        "practice_tenses": [
+          "rp_suggest"
+        ],
+        "tags": [
+          "rp_suggest"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs18"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Max suggested to go to the museum.",
+          "Max suggested us to go to the museum.",
+          "Max suggested going to the museum.",
+          "Max suggested go to the museum."
+        ],
+        "correct_option_index": 2,
+        "answer": "Max suggested going to the museum.",
+        "explanation_ru": "В пересказе: Suggest + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t3-q18",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "I asked my neighbour (turn) the music down.",
+        "practice_tenses": [
+          "rp_request"
+        ],
+        "tags": [
+          "rp_request"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs13"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q18-b1",
+            "base_verb": "turn",
+            "answer": "to turn",
+            "accepted_answers": [
+              "to turn"
+            ],
+            "tense_or_construction": "rp_request",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs13"
+            ],
+            "explanation_ru": "Ask sb to + глагол."
+          }
+        ],
+        "answer_text": "I asked my neighbour to turn the music down.",
+        "explanation_ru": "Ask sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t3-q19",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The teacher said, \"Remember to bring your books.\" Which report is correct?",
+        "practice_tenses": [
+          "rp_advice"
+        ],
+        "tags": [
+          "rp_advice"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The teacher reminded us bring our books.",
+          "The teacher reminded us to bring our books.",
+          "The teacher reminded to us to bring our books.",
+          "The teacher reminded us bringing our books."
+        ],
+        "correct_option_index": 1,
+        "answer": "The teacher reminded us to bring our books.",
+        "explanation_ru": "Remind sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t3-q20",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "The receptionist asked whether we (book) a room in advance.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q20-b1",
+            "base_verb": "book",
+            "answer": "had booked",
+            "accepted_answers": [
+              "had booked",
+              "booked",
+              "'d booked"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Did you book / Have you booked…? → whether we had booked."
+          }
+        ],
+        "answer_text": "The receptionist asked whether we had booked a room in advance.",
+        "explanation_ru": "В пересказе: Did you book / Have you booked…? → whether we had booked."
+      },
+      {
+        "id": "assess-rp-v1-t3-q21",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Our science teacher told us that the Earth (go) round the Sun.",
+        "practice_tenses": [
+          "rp_no_shift_true"
+        ],
+        "tags": [
+          "rp_no_shift_true"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q21-b1",
+            "base_verb": "go",
+            "answer": "goes",
+            "accepted_answers": [
+              "goes",
+              "went"
+            ],
+            "tense_or_construction": "rp_no_shift_true",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Общая истина: сдвиг не обязателен."
+          }
+        ],
+        "answer_text": "Our science teacher told us that the Earth goes round the Sun.",
+        "explanation_ru": "Общая истина: сдвиг не обязателен."
+      },
+      {
+        "id": "assess-rp-v1-t3-q22",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "Although there was a camera in the room, the man denied ___ the door open.",
+        "practice_tenses": [
+          "rp_verb_ing"
+        ],
+        "tags": [
+          "rp_verb_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "leaving",
+          "to leave",
+          "that left",
+          "to have leave"
+        ],
+        "correct_option_index": 0,
+        "answer": "leaving",
+        "explanation_ru": "В пересказе: Deny + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t3-q23",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "My cousin said that if she (be) taller, she would play basketball.",
+        "practice_tenses": [
+          "rp_conditional"
+        ],
+        "tags": [
+          "rp_conditional"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q23-b1",
+            "base_verb": "be",
+            "answer": "were",
+            "accepted_answers": [
+              "were",
+              "was"
+            ],
+            "tense_or_construction": "rp_conditional",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Нереальное условие в пересказе не меняется: if she were (was)."
+          }
+        ],
+        "answer_text": "My cousin said that if she were taller, she would play basketball.",
+        "explanation_ru": "Нереальное условие в пересказе не меняется: if she were (was)."
+      },
+      {
+        "id": "assess-rp-v1-t3-q24",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "\"I left my keys here this morning,\" Ann told me at lunch yesterday. Choose the correct report.",
+        "practice_tenses": [
+          "rp_mixed_story"
+        ],
+        "tags": [
+          "rp_mixed_story"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs-check"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Ann told me I had left my keys here this morning.",
+          "Ann told me she has left her keys there that morning.",
+          "Ann told me she had left her keys there the next morning.",
+          "Ann told me she had left her keys there that morning."
+        ],
+        "correct_option_index": 3,
+        "answer": "Ann told me she had left her keys there that morning.",
+        "explanation_ru": "В пересказе: Past Perfect, her, there, that morning."
+      },
+      {
+        "id": "assess-rp-v1-t3-q25",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-3",
+        "response_contract": "bounded-v1",
+        "prompt": "At the interview, the examiner asked how long I (learn) English.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t3-q25-b1",
+            "base_verb": "learn",
+            "answer": "had been learning",
+            "accepted_answers": [
+              "had been learning",
+              "had learnt",
+              "had learned",
+              "'d been learning",
+              "'d learnt",
+              "'d learned"
+            ],
+            "tense_or_construction": "rp_question_wh",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs10"
+            ],
+            "explanation_ru": "В пересказе: How long have you been learning…? → how long I had been learning."
+          }
+        ],
+        "answer_text": "At the interview, the examiner asked how long I had been learning English.",
+        "explanation_ru": "В пересказе: How long have you been learning…? → how long I had been learning."
+      }
+    ]
+  },
+  {
+    "id": "reported-4",
+    "topic": "reported",
+    "number": 4,
+    "title": "Тест 4",
+    "version": "assessment-reported-2026-12-02.1",
+    "items": [
+      {
+        "id": "assess-rp-v1-t4-q01",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Years ago, Dan told me he (live) near the station.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q01-b1",
+            "base_verb": "live",
+            "answer": "lived",
+            "accepted_answers": [
+              "lived"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Live → lived."
+          }
+        ],
+        "answer_text": "Years ago, Dan told me he lived near the station.",
+        "explanation_ru": "В пересказе: Live → lived."
+      },
+      {
+        "id": "assess-rp-v1-t4-q02",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Ruth said she (wait) for a bus when I texted her.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q02-b1",
+            "base_verb": "wait",
+            "answer": "was waiting",
+            "accepted_answers": [
+              "was waiting"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: I'm waiting → she was waiting."
+          }
+        ],
+        "answer_text": "Ruth said she was waiting for a bus when I texted her.",
+        "explanation_ru": "В пересказе: I'm waiting → she was waiting."
+      },
+      {
+        "id": "assess-rp-v1-t4-q03",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence about the meeting is correct?",
+        "practice_tenses": [
+          "rp_choose_report"
+        ],
+        "tags": [
+          "rp_choose_report"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs01"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Jo told me about the meeting.",
+          "Jo said me about the meeting.",
+          "Jo told about me the meeting.",
+          "Jo spoke me about the meeting."
+        ],
+        "correct_option_index": 0,
+        "answer": "Jo told me about the meeting.",
+        "explanation_ru": "В пересказе: Tell sb about sth."
+      },
+      {
+        "id": "assess-rp-v1-t4-q04",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Last month the seller said the phones (arrive) the next week.",
+        "practice_tenses": [
+          "rp_backshift_future"
+        ],
+        "tags": [
+          "rp_backshift_future"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q04-b1",
+            "base_verb": "arrive",
+            "answer": "would arrive",
+            "accepted_answers": [
+              "would arrive",
+              "'d arrive"
+            ],
+            "tense_or_construction": "rp_backshift_future",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Will arrive → would arrive."
+          }
+        ],
+        "answer_text": "Last month the seller said the phones would arrive the next week.",
+        "explanation_ru": "В пересказе: Will arrive → would arrive."
+      },
+      {
+        "id": "assess-rp-v1-t4-q05",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "My friends said, \"Our car is broken.\" Choose the correct reported sentence.",
+        "practice_tenses": [
+          "rp_pronouns"
+        ],
+        "tags": [
+          "rp_pronouns"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs05"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "My friends said our car was broken.",
+          "My friends said there car was broken.",
+          "My friends said they car was broken.",
+          "My friends said their car was broken."
+        ],
+        "correct_option_index": 3,
+        "answer": "My friends said their car was broken.",
+        "explanation_ru": "В пересказе: Our → their."
+      },
+      {
+        "id": "assess-rp-v1-t4-q06",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The coach told the players (run) three laps.",
+        "practice_tenses": [
+          "rp_command"
+        ],
+        "tags": [
+          "rp_command"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs12"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q06-b1",
+            "base_verb": "run",
+            "answer": "to run",
+            "accepted_answers": [
+              "to run"
+            ],
+            "tense_or_construction": "rp_command",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs12"
+            ],
+            "explanation_ru": "Told sb to + глагол."
+          }
+        ],
+        "answer_text": "The coach told the players to run three laps.",
+        "explanation_ru": "Told sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t4-q07",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The woman asked me if I (speak) Italian.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q07-b1",
+            "base_verb": "speak",
+            "answer": "spoke",
+            "accepted_answers": [
+              "spoke"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Do you speak…? → if I spoke."
+          }
+        ],
+        "answer_text": "The woman asked me if I spoke Italian.",
+        "explanation_ru": "В пересказе: Do you speak…? → if I spoke."
+      },
+      {
+        "id": "assess-rp-v1-t4-q08",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "\"Who did you see at the party?\" my sister asked. Choose the correct report.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "My sister asked me who had I seen at the party.",
+          "My sister asked me who did I see at the party.",
+          "My sister asked me who I had seen at the party.",
+          "My sister asked me who I did see at the party."
+        ],
+        "correct_option_index": 2,
+        "answer": "My sister asked me who I had seen at the party.",
+        "explanation_ru": "Прямой порядок, без did: who I had seen."
+      },
+      {
+        "id": "assess-rp-v1-t4-q09",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Alex said he (lose) his key, so he couldn't get in.",
+        "practice_tenses": [
+          "rp_backshift_perfect"
+        ],
+        "tags": [
+          "rp_backshift_perfect"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q09-b1",
+            "base_verb": "lose",
+            "answer": "had lost",
+            "accepted_answers": [
+              "had lost",
+              "lost",
+              "'d lost"
+            ],
+            "tense_or_construction": "rp_backshift_perfect",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: I've lost → he had lost."
+          }
+        ],
+        "answer_text": "Alex said he had lost his key, so he couldn't get in.",
+        "explanation_ru": "В пересказе: I've lost → he had lost."
+      },
+      {
+        "id": "assess-rp-v1-t4-q10",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Mia told me she (go) to Paris the summer before.",
+        "practice_tenses": [
+          "rp_backshift_past"
+        ],
+        "tags": [
+          "rp_backshift_past"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q10-b1",
+            "base_verb": "go",
+            "answer": "had gone",
+            "accepted_answers": [
+              "had gone",
+              "went",
+              "'d gone"
+            ],
+            "tense_or_construction": "rp_backshift_past",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+          }
+        ],
+        "answer_text": "Mia told me she had gone to Paris the summer before.",
+        "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+      },
+      {
+        "id": "assess-rp-v1-t4-q11",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Mum said I (must / be) home by ten.",
+        "practice_tenses": [
+          "rp_modal_change"
+        ],
+        "tags": [
+          "rp_modal_change"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q11-b1",
+            "base_verb": "must / be",
+            "answer": "had to be",
+            "accepted_answers": [
+              "had to be",
+              "must be",
+              "'d to be"
+            ],
+            "tense_or_construction": "rp_modal_change",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Must → had to (must может остаться).",
+            "supplied_words": [
+              "must",
+              "be"
+            ]
+          }
+        ],
+        "answer_text": "Mum said I had to be home by ten.",
+        "explanation_ru": "Must → had to (must может остаться)."
+      },
+      {
+        "id": "assess-rp-v1-t4-q12",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Two weeks ago, Rob said, \"I'll see you next week.\" You report it today: Rob said he would see me ___.",
+        "practice_tenses": [
+          "rp_time_words"
+        ],
+        "tags": [
+          "rp_time_words"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs06"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "next week",
+          "the following week",
+          "this week",
+          "the week before"
+        ],
+        "correct_option_index": 1,
+        "answer": "the following week",
+        "explanation_ru": "В пересказе: Next week → the following week."
+      },
+      {
+        "id": "assess-rp-v1-t4-q13",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Jess offered (drive) us to the airport.",
+        "practice_tenses": [
+          "rp_verb_to_inf"
+        ],
+        "tags": [
+          "rp_verb_to_inf"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q13-b1",
+            "base_verb": "drive",
+            "answer": "to drive",
+            "accepted_answers": [
+              "to drive"
+            ],
+            "tense_or_construction": "rp_verb_to_inf",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs16"
+            ],
+            "explanation_ru": "Offer + to + глагол."
+          }
+        ],
+        "answer_text": "Jess offered to drive us to the airport.",
+        "explanation_ru": "Offer + to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t4-q14",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "My uncle insisted on (pay) for everyone's lunch.",
+        "practice_tenses": [
+          "rp_verb_prep_ing"
+        ],
+        "tags": [
+          "rp_verb_prep_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q14-b1",
+            "base_verb": "pay",
+            "answer": "paying",
+            "accepted_answers": [
+              "paying"
+            ],
+            "tense_or_construction": "rp_verb_prep_ing",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs17"
+            ],
+            "explanation_ru": "В пересказе: Insist on + -ing."
+          }
+        ],
+        "answer_text": "My uncle insisted on paying for everyone's lunch.",
+        "explanation_ru": "В пересказе: Insist on + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t4-q15",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Could you tell me ___?",
+        "practice_tenses": [
+          "rp_question_embedded"
+        ],
+        "tags": [
+          "rp_question_embedded"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "when the next bus leaves",
+          "when does the next bus leave",
+          "when leaves the next bus",
+          "when the next bus does leave"
+        ],
+        "correct_option_index": 0,
+        "answer": "when the next bus leaves",
+        "explanation_ru": "Прямой порядок: when the next bus leaves."
+      },
+      {
+        "id": "assess-rp-v1-t4-q16",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Look, Grandma writes that she (feel) much better now.",
+        "practice_tenses": [
+          "rp_no_shift_present_verb"
+        ],
+        "tags": [
+          "rp_no_shift_present_verb"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q16-b1",
+            "base_verb": "feel",
+            "answer": "feels",
+            "accepted_answers": [
+              "feels",
+              "is feeling",
+              "'s feeling"
+            ],
+            "tense_or_construction": "rp_no_shift_present_verb",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Writes — настоящее время, сдвига нет."
+          }
+        ],
+        "answer_text": "Look, Grandma writes that she feels much better now.",
+        "explanation_ru": "Writes — настоящее время, сдвига нет."
+      },
+      {
+        "id": "assess-rp-v1-t4-q17",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence reports Ann's idea correctly?",
+        "practice_tenses": [
+          "rp_suggest"
+        ],
+        "tags": [
+          "rp_suggest"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs18"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Ann suggested us to take a taxi.",
+          "Ann suggested to take a taxi.",
+          "Ann suggested we taking a taxi.",
+          "Ann suggested that we should take a taxi."
+        ],
+        "correct_option_index": 3,
+        "answer": "Ann suggested that we should take a taxi.",
+        "explanation_ru": "В пересказе: Suggest that sb (should) do."
+      },
+      {
+        "id": "assess-rp-v1-t4-q18",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The teacher asked Tom (read) the first paragraph aloud.",
+        "practice_tenses": [
+          "rp_request"
+        ],
+        "tags": [
+          "rp_request"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs13"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q18-b1",
+            "base_verb": "read",
+            "answer": "to read",
+            "accepted_answers": [
+              "to read"
+            ],
+            "tense_or_construction": "rp_request",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs13"
+            ],
+            "explanation_ru": "Ask sb to + глагол."
+          }
+        ],
+        "answer_text": "The teacher asked Tom to read the first paragraph aloud.",
+        "explanation_ru": "Ask sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t4-q19",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The man said, \"Be careful, the floor is wet.\" Which report is correct?",
+        "practice_tenses": [
+          "rp_advice"
+        ],
+        "tags": [
+          "rp_advice"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The man warned that us the floor was wet.",
+          "The man warned to us that the floor was wet.",
+          "The man warned us that the floor was wet.",
+          "The man warned us the floor to be wet."
+        ],
+        "correct_option_index": 2,
+        "answer": "The man warned us that the floor was wet.",
+        "explanation_ru": "В пересказе: Warn sb that…; is → was."
+      },
+      {
+        "id": "assess-rp-v1-t4-q20",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The new student asked whether we (finish) the first unit yet.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q20-b1",
+            "base_verb": "finish",
+            "answer": "had finished",
+            "accepted_answers": [
+              "had finished",
+              "'d finished"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Have you finished…? → whether we had finished."
+          }
+        ],
+        "answer_text": "The new student asked whether we had finished the first unit yet.",
+        "explanation_ru": "В пересказе: Have you finished…? → whether we had finished."
+      },
+      {
+        "id": "assess-rp-v1-t4-q21",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "In the lesson, the teacher said that light (travel) faster than sound.",
+        "practice_tenses": [
+          "rp_no_shift_true"
+        ],
+        "tags": [
+          "rp_no_shift_true"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q21-b1",
+            "base_verb": "travel",
+            "answer": "travels",
+            "accepted_answers": [
+              "travels",
+              "travelled",
+              "traveled"
+            ],
+            "tense_or_construction": "rp_no_shift_true",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Общая истина: сдвиг не обязателен."
+          }
+        ],
+        "answer_text": "In the lesson, the teacher said that light travels faster than sound.",
+        "explanation_ru": "Общая истина: сдвиг не обязателен."
+      },
+      {
+        "id": "assess-rp-v1-t4-q22",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "At the end of the meeting, the director admitted ___ about the new rules.",
+        "practice_tenses": [
+          "rp_verb_ing"
+        ],
+        "tags": [
+          "rp_verb_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "to forget",
+          "forgetting",
+          "that forgot",
+          "to forgetting"
+        ],
+        "correct_option_index": 1,
+        "answer": "forgetting",
+        "explanation_ru": "В пересказе: Admit + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t4-q23",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "Kim said that if she (know) his number, she would call him.",
+        "practice_tenses": [
+          "rp_conditional"
+        ],
+        "tags": [
+          "rp_conditional"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q23-b1",
+            "base_verb": "know",
+            "answer": "knew",
+            "accepted_answers": [
+              "knew"
+            ],
+            "tense_or_construction": "rp_conditional",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Нереальное условие не меняется: if she knew."
+          }
+        ],
+        "answer_text": "Kim said that if she knew his number, she would call him.",
+        "explanation_ru": "Нереальное условие не меняется: if she knew."
+      },
+      {
+        "id": "assess-rp-v1-t4-q24",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "\"We will finish this job tomorrow,\" the builders told us on Monday. Choose the correct report.",
+        "practice_tenses": [
+          "rp_mixed_story"
+        ],
+        "tags": [
+          "rp_mixed_story"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs-check"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The builders told us they would finish that job the next day.",
+          "The builders told us we would finish this job tomorrow.",
+          "The builders told us they will finish that job the next day.",
+          "The builders told us they would finish that job the day before."
+        ],
+        "correct_option_index": 0,
+        "answer": "The builders told us they would finish that job the next day.",
+        "explanation_ru": "В пересказе: Would, they, that, the next day."
+      },
+      {
+        "id": "assess-rp-v1-t4-q25",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-4",
+        "response_contract": "bounded-v1",
+        "prompt": "The police officer asked where I (go) when the accident happened.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t4-q25-b1",
+            "base_verb": "go",
+            "answer": "was going",
+            "accepted_answers": [
+              "was going",
+              "had been going",
+              "'d been going"
+            ],
+            "tense_or_construction": "rp_question_wh",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs10"
+            ],
+            "explanation_ru": "Where were you going? → where I was going (или had been going)."
+          }
+        ],
+        "answer_text": "The police officer asked where I was going when the accident happened.",
+        "explanation_ru": "Where were you going? → where I was going (или had been going)."
+      }
+    ]
+  },
+  {
+    "id": "reported-5",
+    "topic": "reported",
+    "number": 5,
+    "title": "Тест 5",
+    "version": "assessment-reported-2026-12-02.1",
+    "items": [
+      {
+        "id": "assess-rp-v1-t5-q01",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "When we first met, Rosa said she (have) two cats.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q01-b1",
+            "base_verb": "have",
+            "answer": "had",
+            "accepted_answers": [
+              "had"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Have → had."
+          }
+        ],
+        "answer_text": "When we first met, Rosa said she had two cats.",
+        "explanation_ru": "В пересказе: Have → had."
+      },
+      {
+        "id": "assess-rp-v1-t5-q02",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Our neighbour said his son (sleep), so we spoke quietly.",
+        "practice_tenses": [
+          "rp_backshift_present"
+        ],
+        "tags": [
+          "rp_backshift_present"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q02-b1",
+            "base_verb": "sleep",
+            "answer": "was sleeping",
+            "accepted_answers": [
+              "was sleeping"
+            ],
+            "tense_or_construction": "rp_backshift_present",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: My son is sleeping → his son was sleeping."
+          }
+        ],
+        "answer_text": "Our neighbour said his son was sleeping, so we spoke quietly.",
+        "explanation_ru": "В пересказе: My son is sleeping → his son was sleeping."
+      },
+      {
+        "id": "assess-rp-v1-t5-q03",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence about the secret is correct?",
+        "practice_tenses": [
+          "rp_choose_report"
+        ],
+        "tags": [
+          "rp_choose_report"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs01"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Amy said her best friend a secret.",
+          "Amy told her best friend a secret.",
+          "Amy told to her best friend a secret.",
+          "Amy spoke her best friend a secret."
+        ],
+        "correct_option_index": 1,
+        "answer": "Amy told her best friend a secret.",
+        "explanation_ru": "В пересказе: Tell sb a secret."
+      },
+      {
+        "id": "assess-rp-v1-t5-q04",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "My sister said she (phone) me after work, but she forgot.",
+        "practice_tenses": [
+          "rp_backshift_future"
+        ],
+        "tags": [
+          "rp_backshift_future"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs03"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q04-b1",
+            "base_verb": "phone",
+            "answer": "would phone",
+            "accepted_answers": [
+              "would phone",
+              "'d phone"
+            ],
+            "tense_or_construction": "rp_backshift_future",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs03"
+            ],
+            "explanation_ru": "В пересказе: Will phone → would phone."
+          }
+        ],
+        "answer_text": "My sister said she would phone me after work, but she forgot.",
+        "explanation_ru": "В пересказе: Will phone → would phone."
+      },
+      {
+        "id": "assess-rp-v1-t5-q05",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Jack said to Ann, \"I will help you.\" Choose the correct reported sentence.",
+        "practice_tenses": [
+          "rp_pronouns"
+        ],
+        "tags": [
+          "rp_pronouns"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs05"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Jack told Ann he would help her.",
+          "Jack told Ann I would help you.",
+          "Jack told Ann he would help you.",
+          "Jack told Ann she would help him."
+        ],
+        "correct_option_index": 0,
+        "answer": "Jack told Ann he would help her.",
+        "explanation_ru": "В пересказе: I → he, you → her."
+      },
+      {
+        "id": "assess-rp-v1-t5-q06",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "The librarian told the boys (be) quiet.",
+        "practice_tenses": [
+          "rp_command"
+        ],
+        "tags": [
+          "rp_command"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs12"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q06-b1",
+            "base_verb": "be",
+            "answer": "to be",
+            "accepted_answers": [
+              "to be"
+            ],
+            "tense_or_construction": "rp_command",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs12"
+            ],
+            "explanation_ru": "Told sb to + глагол."
+          }
+        ],
+        "answer_text": "The librarian told the boys to be quiet.",
+        "explanation_ru": "Told sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t5-q07",
+        "type": "open_brackets",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "The man asked me if I (need) any help.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q07-b1",
+            "base_verb": "need",
+            "answer": "needed",
+            "accepted_answers": [
+              "needed"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Do you need…? → if I needed."
+          }
+        ],
+        "answer_text": "The man asked me if I needed any help.",
+        "explanation_ru": "В пересказе: Do you need…? → if I needed."
+      },
+      {
+        "id": "assess-rp-v1-t5-q08",
+        "type": "multiple_choice",
+        "level": "basic",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "\"How old is your brother?\" the teacher asked me. Choose the correct report.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "The teacher asked me how old was my brother.",
+          "The teacher asked me how old is my brother.",
+          "The teacher asked me how my brother was old.",
+          "The teacher asked me how old my brother was."
+        ],
+        "correct_option_index": 3,
+        "answer": "The teacher asked me how old my brother was.",
+        "explanation_ru": "Прямой порядок: how old my brother was."
+      },
+      {
+        "id": "assess-rp-v1-t5-q09",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Eva said she (not / finish) her essay yet.",
+        "practice_tenses": [
+          "rp_backshift_perfect"
+        ],
+        "tags": [
+          "rp_backshift_perfect"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q09-b1",
+            "base_verb": "not / finish",
+            "answer": "hadn't finished",
+            "accepted_answers": [
+              "hadn't finished",
+              "had not finished",
+              "'d not finished"
+            ],
+            "tense_or_construction": "rp_backshift_perfect",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: Haven't finished → hadn't finished.",
+            "supplied_words": [
+              "not",
+              "finish"
+            ]
+          }
+        ],
+        "answer_text": "Eva said she hadn't finished her essay yet.",
+        "explanation_ru": "В пересказе: Haven't finished → hadn't finished."
+      },
+      {
+        "id": "assess-rp-v1-t5-q10",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Max told us he (see) a whale on his holiday.",
+        "practice_tenses": [
+          "rp_backshift_past"
+        ],
+        "tags": [
+          "rp_backshift_past"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q10-b1",
+            "base_verb": "see",
+            "answer": "had seen",
+            "accepted_answers": [
+              "had seen",
+              "saw",
+              "'d seen"
+            ],
+            "tense_or_construction": "rp_backshift_past",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+          }
+        ],
+        "answer_text": "Max told us he had seen a whale on his holiday.",
+        "explanation_ru": "Past Simple → Past Perfect (Past Simple тоже возможен)."
+      },
+      {
+        "id": "assess-rp-v1-t5-q11",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "My friend said she (may / be) late for dinner.",
+        "practice_tenses": [
+          "rp_modal_change"
+        ],
+        "tags": [
+          "rp_modal_change"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q11-b1",
+            "base_verb": "may / be",
+            "answer": "might be",
+            "accepted_answers": [
+              "might be",
+              "may be"
+            ],
+            "tense_or_construction": "rp_modal_change",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "May → might (may может остаться).",
+            "supplied_words": [
+              "may",
+              "be"
+            ]
+          }
+        ],
+        "answer_text": "My friend said she might be late for dinner.",
+        "explanation_ru": "May → might (may может остаться)."
+      },
+      {
+        "id": "assess-rp-v1-t5-q12",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "On Friday, Kate said, \"I met Tom yesterday.\" On Sunday you report: Kate said she had met Tom ___.",
+        "practice_tenses": [
+          "rp_time_words"
+        ],
+        "tags": [
+          "rp_time_words"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs06"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "yesterday",
+          "the next day",
+          "the day before",
+          "tomorrow"
+        ],
+        "correct_option_index": 2,
+        "answer": "the day before",
+        "explanation_ru": "В пересказе: Yesterday → the day before."
+      },
+      {
+        "id": "assess-rp-v1-t5-q13",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "The workers threatened (stop) work if nothing changed.",
+        "practice_tenses": [
+          "rp_verb_to_inf"
+        ],
+        "tags": [
+          "rp_verb_to_inf"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q13-b1",
+            "base_verb": "stop",
+            "answer": "to stop",
+            "accepted_answers": [
+              "to stop"
+            ],
+            "tense_or_construction": "rp_verb_to_inf",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs16"
+            ],
+            "explanation_ru": "Threaten + to + глагол."
+          }
+        ],
+        "answer_text": "The workers threatened to stop work if nothing changed.",
+        "explanation_ru": "Threaten + to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t5-q14",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Sam blamed his sister for (break) the window.",
+        "practice_tenses": [
+          "rp_verb_prep_ing"
+        ],
+        "tags": [
+          "rp_verb_prep_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q14-b1",
+            "base_verb": "break",
+            "answer": "breaking",
+            "accepted_answers": [
+              "breaking",
+              "having broken"
+            ],
+            "tense_or_construction": "rp_verb_prep_ing",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs17"
+            ],
+            "explanation_ru": "В пересказе: Blame sb for + -ing."
+          }
+        ],
+        "answer_text": "Sam blamed his sister for breaking the window.",
+        "explanation_ru": "В пересказе: Blame sb for + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t5-q15",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Do you remember ___?",
+        "practice_tenses": [
+          "rp_question_embedded"
+        ],
+        "tags": [
+          "rp_question_embedded"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "where did we park the car",
+          "where we parked the car",
+          "where parked we the car",
+          "where we did park the car"
+        ],
+        "correct_option_index": 1,
+        "answer": "where we parked the car",
+        "explanation_ru": "Прямой порядок: where we parked."
+      },
+      {
+        "id": "assess-rp-v1-t5-q16",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "The sign on the door says the shop (open) at nine.",
+        "practice_tenses": [
+          "rp_no_shift_present_verb"
+        ],
+        "tags": [
+          "rp_no_shift_present_verb"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q16-b1",
+            "base_verb": "open",
+            "answer": "opens",
+            "accepted_answers": [
+              "opens"
+            ],
+            "tense_or_construction": "rp_no_shift_present_verb",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Says — сдвига нет."
+          }
+        ],
+        "answer_text": "The sign on the door says the shop opens at nine.",
+        "explanation_ru": "Says — сдвига нет."
+      },
+      {
+        "id": "assess-rp-v1-t5-q17",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Which sentence reports Leo's idea correctly?",
+        "practice_tenses": [
+          "rp_suggest"
+        ],
+        "tags": [
+          "rp_suggest"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs18"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Leo suggested having a picnic.",
+          "Leo suggested to have a picnic.",
+          "Leo suggested us to have a picnic.",
+          "Leo suggested have a picnic."
+        ],
+        "correct_option_index": 0,
+        "answer": "Leo suggested having a picnic.",
+        "explanation_ru": "В пересказе: Suggest + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t5-q18",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "We asked the waiter (bring) some more water.",
+        "practice_tenses": [
+          "rp_request"
+        ],
+        "tags": [
+          "rp_request"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs13"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q18-b1",
+            "base_verb": "bring",
+            "answer": "to bring",
+            "accepted_answers": [
+              "to bring"
+            ],
+            "tense_or_construction": "rp_request",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs13"
+            ],
+            "explanation_ru": "Ask sb to + глагол."
+          }
+        ],
+        "answer_text": "We asked the waiter to bring some more water.",
+        "explanation_ru": "Ask sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t5-q19",
+        "type": "multiple_choice",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "My mum said to me, \"You should wear a coat.\" Which report is correct?",
+        "practice_tenses": [
+          "rp_advice"
+        ],
+        "tags": [
+          "rp_advice"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs16"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "My mum advised me wear a coat.",
+          "My mum advised to me to wear a coat.",
+          "My mum advised me wearing a coat.",
+          "My mum advised me to wear a coat."
+        ],
+        "correct_option_index": 3,
+        "answer": "My mum advised me to wear a coat.",
+        "explanation_ru": "Advise sb to + глагол."
+      },
+      {
+        "id": "assess-rp-v1-t5-q20",
+        "type": "open_brackets",
+        "level": "medium",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "The interviewer asked whether I (ever / work) in a team before.",
+        "practice_tenses": [
+          "rp_question_yesno"
+        ],
+        "tags": [
+          "rp_question_yesno"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs09"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q20-b1",
+            "base_verb": "ever / work",
+            "answer": "had ever worked",
+            "accepted_answers": [
+              "had ever worked",
+              "'d ever worked"
+            ],
+            "tense_or_construction": "rp_question_yesno",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs09"
+            ],
+            "explanation_ru": "В пересказе: Have you ever worked…? → whether I had ever worked.",
+            "supplied_words": [
+              "ever",
+              "work"
+            ]
+          }
+        ],
+        "answer_text": "The interviewer asked whether I had ever worked in a team before.",
+        "explanation_ru": "В пересказе: Have you ever worked…? → whether I had ever worked."
+      },
+      {
+        "id": "assess-rp-v1-t5-q21",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Our geography teacher told us that the Nile (be) the longest river in Africa.",
+        "practice_tenses": [
+          "rp_no_shift_true"
+        ],
+        "tags": [
+          "rp_no_shift_true"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs08"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q21-b1",
+            "base_verb": "be",
+            "answer": "is",
+            "accepted_answers": [
+              "is",
+              "was"
+            ],
+            "tense_or_construction": "rp_no_shift_true",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs08"
+            ],
+            "explanation_ru": "Факт верен и сейчас: сдвиг не обязателен."
+          }
+        ],
+        "answer_text": "Our geography teacher told us that the Nile is the longest river in Africa.",
+        "explanation_ru": "Факт верен и сейчас: сдвиг не обязателен."
+      },
+      {
+        "id": "assess-rp-v1-t5-q22",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "When the teacher showed him the two tests, Ron admitted ___ his friend's answers.",
+        "practice_tenses": [
+          "rp_verb_ing"
+        ],
+        "tags": [
+          "rp_verb_ing"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs17"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "to copy",
+          "that copy",
+          "copying",
+          "to copying"
+        ],
+        "correct_option_index": 2,
+        "answer": "copying",
+        "explanation_ru": "В пересказе: Admit + -ing."
+      },
+      {
+        "id": "assess-rp-v1-t5-q23",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "Dad said that if we (leave) now, we would catch the last train.",
+        "practice_tenses": [
+          "rp_conditional"
+        ],
+        "tags": [
+          "rp_conditional"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs04"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q23-b1",
+            "base_verb": "leave",
+            "answer": "left",
+            "accepted_answers": [
+              "left"
+            ],
+            "tense_or_construction": "rp_conditional",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs04"
+            ],
+            "explanation_ru": "В пересказе: If we leave, we will → if we left, we would."
+          }
+        ],
+        "answer_text": "Dad said that if we left now, we would catch the last train.",
+        "explanation_ru": "В пересказе: If we leave, we will → if we left, we would."
+      },
+      {
+        "id": "assess-rp-v1-t5-q24",
+        "type": "multiple_choice",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "\"I can't come to your party next Saturday,\" Ella told me last month. Choose the correct report.",
+        "practice_tenses": [
+          "rp_mixed_story"
+        ],
+        "tags": [
+          "rp_mixed_story"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs-check"
+        ],
+        "title": "Выберите один правильный ответ.",
+        "options": [
+          "Ella told me I couldn't come to her party next Saturday.",
+          "Ella told me she couldn't come to my party the following Saturday.",
+          "Ella told me she can't come to my party the following Saturday.",
+          "Ella told me she couldn't come to her party the following Saturday."
+        ],
+        "correct_option_index": 1,
+        "answer": "Ella told me she couldn't come to my party the following Saturday.",
+        "explanation_ru": "В пересказе: Couldn't, she, my, the following Saturday."
+      },
+      {
+        "id": "assess-rp-v1-t5-q25",
+        "type": "open_brackets",
+        "level": "advanced",
+        "topic": "reported",
+        "content_version": "assessment-reported-2026-12-02.1",
+        "assessment_id": "reported-5",
+        "response_contract": "bounded-v1",
+        "prompt": "My new boss asked how long I (work) for my last company.",
+        "practice_tenses": [
+          "rp_question_wh"
+        ],
+        "tags": [
+          "rp_question_wh"
+        ],
+        "rule_refs": [
+          "content/theory/08-reported.md#rs10"
+        ],
+        "title": "Раскройте скобки.",
+        "blanks": [
+          {
+            "id": "assess-rp-v1-t5-q25-b1",
+            "base_verb": "work",
+            "answer": "had worked",
+            "accepted_answers": [
+              "had worked",
+              "had been working",
+              "'d worked",
+              "'d been working"
+            ],
+            "tense_or_construction": "rp_question_wh",
+            "rule_refs": [
+              "content/theory/08-reported.md#rs10"
+            ],
+            "explanation_ru": "В пересказе: How long did you work / have you worked…? → how long I had worked."
+          }
+        ],
+        "answer_text": "My new boss asked how long I had worked for my last company.",
+        "explanation_ru": "В пересказе: How long did you work / have you worked…? → how long I had worked."
+      }
+    ]
+  }
+]

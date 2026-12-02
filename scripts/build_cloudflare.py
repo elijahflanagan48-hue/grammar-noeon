@@ -74,7 +74,7 @@ export function grade(item, submitted) {
     config=assessment_source[assessment_source.index('const ASSESSMENT_SECTIONS ='):assessment_source.index('let disposeAssessment =')]
     (GENERATED/'assessment-config.mjs').write_text(config+'\nexport { ASSESSMENT_SECTIONS, assessmentSection, assessmentTitle };\n')
     assessments=[]
-    for section in ('comparison','tenses','passive'):
+    for section in ('comparison','tenses','passive','modals','reported','nouns','speaking','infinitive','conditionals'):
         assessments.extend(json.loads((ROOT / f'content/assessments/{section}.json').read_text()))
     (GENERATED/'assessments.json').write_text(json.dumps(assessments,ensure_ascii=False))
     shutil.copy2(ROOT / '_headers', PUBLIC / '_headers')

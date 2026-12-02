@@ -3,6 +3,12 @@ const ASSESSMENT_SECTIONS = {
   comparison:{title:'Степени сравнения',openBrackets:15,multipleChoice:10},
   tenses:{title:'Tenses',openBrackets:20,multipleChoice:5},
   passive:{title:'Passive Voice',openBrackets:20,multipleChoice:5},
+  modals:{title:'Modal Verbs',openBrackets:14,multipleChoice:11},
+  reported:{title:'Reported Speech',openBrackets:16,multipleChoice:9},
+  nouns:{title:'Nouns',openBrackets:15,multipleChoice:10},
+  speaking:{title:'Say · Tell · Speak · Talk',openBrackets:16,multipleChoice:9},
+  infinitive:{title:'to do · do · doing',openBrackets:20,multipleChoice:5},
+  conditionals:{title:'Conditionals',openBrackets:20,multipleChoice:5},
 };
 function assessmentSection(id){return Object.keys(ASSESSMENT_SECTIONS).find(topic=>String(id||'').startsWith(topic+'-'))||'comparison';}
 function assessmentTitle(id){return ASSESSMENT_SECTIONS[assessmentSection(id)].title+' — Тест '+String(id).split('-').at(-1);}
