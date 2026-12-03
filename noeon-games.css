@@ -70,3 +70,9 @@
 .ng-quick.ng-quick-s{display:inline-flex;width:auto;justify-content:center;border-width:1.5px;border-radius:999px;padding:6px 16px;min-height:40px;font-weight:700;color:var(--pri);margin-right:8px}
 .ng-host{max-height:calc(100% - 88px);overflow-y:auto;overscroll-behavior:contain}
 @media(max-width:700px){.ng-host{max-height:calc(100% - 110px)}}
+/* раздел на главной */
+.hgm{margin:24px 0;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--surf)}
+.hgm-head h2{margin:0 0 4px;font-size:20px}.hgm-head p{margin:0 0 12px;color:var(--mut)}
+.hgm .ng-host{max-height:none;overflow:visible;max-width:560px;margin:0 auto}
+.hgm .ng-miss{max-height:none}
+@media(max-width:700px){.hgm{padding:14px;margin:16px 0}}

@@ -95,7 +95,7 @@
     const hud = () => `<div class="ng-hud"><span class="ng-lives" aria-label="Жизни: ${state.lives}">${'❤️'.repeat(state.lives)}${'🖤'.repeat(3 - state.lives)}</span><span class="ng-pts"><b>${state.score}</b> очк.</span>${state.streak >= 3 ? `<span class="ng-combo">🔥 ×${state.streak}</span>` : ''}</div>`;
     const blitzDraw = () => { put(`${head(GBY.blitz, hud())}<div class="ng-time" role="timer"><i style="width:${state.left / 600}%"></i><span>${Math.ceil(state.left / 1000)} с</span></div><div class="ng-card" aria-live="polite">${state.body}</div>`); };
     const blitzTick = () => {
-      if (!state || state.lock) return; state.left -= 100;
+      if (!state) return; if (!el.isConnected) { menu(); return; } if (state.lock) return; state.left -= 100;
       const i = el.querySelector('.ng-time i'), sp = el.querySelector('.ng-time span'); if (i) i.style.width = Math.max(0, state.left / 600) + '%'; if (sp) sp.textContent = Math.max(0, Math.ceil(state.left / 1000)) + ' с';
       if (state.left <= 0) blitzEnd('time');
     };

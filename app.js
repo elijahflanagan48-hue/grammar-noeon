@@ -317,13 +317,14 @@ function writeTodayCache(owner, data) { try { localStorage.setItem("noeon-today-
 async function renderHome() {
   syncRouteNav();
   if(!account.user) {
-    app.innerHTML=guestHomeHtml();initialiseHomeDemo();
+    app.innerHTML=guestHomeHtml();initialiseHomeDemo();if(typeof mountHomeGames==='function')mountHomeGames(app,app.querySelector('.hg-hero'));
     return;
   }
   const owner=account.user.id,routeAtStart=location.hash;
   const paint=data=>{
     app.innerHTML='<h1 class="sr-only">Сегодня</h1><div class="today-account">'+(data.role==='student'?todayStudentMarkup(data):todayTeacherMarkup(data))+'</div>';
     bindAccountHistory();
+    if(typeof mountHomeGames==='function')mountHomeGames(app.querySelector('.today-account'));
     app.querySelectorAll('[data-today-completed]').forEach(link=>link.addEventListener('click',async event=>{
       event.preventDefault();const href=link.getAttribute('href');
       try{await accountRequest('notifications/read',{id:'completed:'+link.dataset.todayCompleted});}catch{toast('Не удалось отметить уведомление прочитанным');}
