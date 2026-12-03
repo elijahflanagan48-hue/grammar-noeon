@@ -258,8 +258,9 @@ function initialiseTensesRiver(root) {
       ask: c => { const m = c.check.match(/\[([^\]]+)\]/), o = m[1].split('|'); return { q: trmEsc(c.check.replace(m[0], '___')).replace('___', '<span class="trm-gap">___</span>'), opts: trmShuffle(o), right: o[0], why: `${c.name} — ${c.mean}`, open: c.id }; } },
   };
   const best = { get: k => { try { return +localStorage.getItem('trm-best-' + k) || 0; } catch { return 0; } }, set: (k, v) => { try { localStorage.setItem('trm-best-' + k, v); } catch {} } };
+  let ng = null; const quick = () => { if (ng) ng.destroy(); ng = window.NoeonGames ? window.NoeonGames.open(game, { topics: ['tenses'], title: 'Быстрая тренировка', exitLabel: '← К играм карты', onExit: () => { ng = null; menu(); } }) : null; };
   const menu = () => { game$.kind = null; close();
-    game.innerHTML = `<p class="trm-g-h">Игры на реке</p><div class="trm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="trm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="trm-g-end">Выйти из игр</button>`; };
+    game.innerHTML = `<p class="trm-g-h">Игры на реке</p><div class="trm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="trm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="ng-quick" data-ng-open><span class="ng-ic" aria-hidden="true">⚡</span><span><b>Быстрая тренировка</b><small>блиц 60 секунд, найди ошибку, пары, сортировка</small></span></button><button type="button" class="trm-g-end">Выйти из игр</button>`; };
   const ask = () => { const G = GAMES[game$.kind], q = G.ask(game$.list[game$.i]); game$.q = q; game$.answered = false;
     game.innerHTML = `<div class="trm-g-top"><p class="trm-g-h">${G.icon} ${G.title}</p><p class="trm-g-n">${game$.i + 1} / ${game$.list.length}</p></div><div class="trm-g-bar"><i style="width:${game$.i * 10}%"></i></div><p class="trm-g-q">${q.q}</p><div class="trm-g-o${q.wide ? ' trm-g-wide' : ''}">${q.opts.map(o => `<button type="button" data-g="${trmEsc(o)}">${trmEsc(o)}</button>`).join('')}</div>`;
     game.classList.remove('trm-shake', 'trm-pop'); };
@@ -268,6 +269,7 @@ function initialiseTensesRiver(root) {
     game.innerHTML = `<div class="trm-podium"><p class="trm-medal">${ok >= 9 ? '🏆' : ok >= 7 ? '🥈' : ok >= 5 ? '🥉' : '🌊'}</p><p class="trm-score"><b>${ok}</b> из 10</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="trm-miss">✗ ${trmEsc(r.why)}</p>`).join('')}</div><div class="trm-g-o"><button type="button" class="trm-g-again">Ещё раз</button><button type="button" class="trm-g-menu-b">Другая игра</button></div>`; };
   const startGame = k => { game$.kind = k; game$.list = trmShuffle(GAMES[k].pool()).slice(0, 10); game$.i = 0; game$.log = []; close(); ask(); };
   game.addEventListener('click', e => {
+    if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.trm-g-end')) { setMode('all'); return; }
     const pick = e.target.closest('[data-game]'); if (pick) { startGame(pick.dataset.game); return; }
     if (e.target.closest('.trm-g-again')) { startGame(game$.kind); return; }
@@ -394,7 +396,7 @@ function initialiseTensesRiver(root) {
     box.querySelectorAll('[data-trm-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.trmMode === m)));
     close(); hint.hidden = !HINTS[m]; if (HINTS[m]) hint.innerHTML = `<button type="button" class="trm-ex-x" aria-label="Свернуть">–</button><p class="trm-ex-h">${HINTS[m][0]}</p><p class="trm-ex-t">${HINTS[m][1]}</p>`;
     diag.hidden = m !== 'diag'; pathCard.hidden = m !== 'path'; svg.classList.toggle('trm-boat-on', m === 'path'); if (m !== 'path') pathStop(); if (m === 'path') { path$.i = 0; pathShow(); } if (m === 'diag') { diag.querySelector('input').focus({ preventScroll: true }); }
-    game$.on = m === 'game'; game.hidden = !game$.on; box.classList.toggle('trm-mode-game', game$.on);
+    game$.on = m === 'game'; game.hidden = !game$.on; if (!game$.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('trm-mode-game', game$.on);
     if (m === 'marks') api.flyTo(TRM.W / 2, TRM.MY + 280, Math.min(0.3, (box.clientWidth - 16) / (TRM.W - 400)));
     if (m === 'bridges') { const z = TRM.zones.find(x => x.key === 'bridges'); api.flyTo(z.x + z.w / 2, z.y + z.h / 2, Math.min(0.5, (box.clientWidth - 24) / (z.w + 120), (box.clientHeight - 24) / (z.h + 120))); }
     if (m === 'all') api.fit();

@@ -1,0 +1,72 @@
+/* NOEON Games: оформление общего движка быстрых игр (классы ng-*). Работает внутри любой оболочки (карта правил, отдельный раздел). */
+.ng-host{text-align:center}
+.ng-host .ng-in{display:grid;gap:10px;text-align:center}
+.ng-host .ng-in p{margin:0}
+.ng-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ng-h{font-size:12.5px;font-weight:800;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.ng-n{font-size:13px;font-weight:700;color:var(--mut)}
+.ng-menu{display:grid;gap:8px}
+.ng-menu button{display:flex;gap:12px;align-items:center;text-align:left;font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,var(--surf2),var(--surf));color:var(--tx);padding:11px 14px;min-height:56px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.ng-menu button:hover,.ng-menu button:focus-visible{border-color:var(--pri);box-shadow:0 4px 14px color-mix(in srgb,var(--pri) 18%,transparent);transform:translateY(-1px)}
+.ng-menu span:last-child{display:grid;gap:2px}.ng-menu small{color:var(--mut);font-size:12.5px}
+.ng-ic{font-size:28px;line-height:1;width:36px;text-align:center}
+.ng-none{color:var(--mut);padding:12px}
+.ng-chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.ng-chip{font:inherit;font-size:13px;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--surf2);color:var(--mut);border-radius:999px;padding:5px 11px;min-height:34px}
+.ng-chip.on{border-color:var(--pri);background:var(--pri-soft,var(--surf2));color:var(--pri)}
+.ng-bar{height:6px;border-radius:99px;background:var(--surf2);overflow:hidden}.ng-bar i{display:block;height:100%;background:var(--pri);transition:width .3s}
+.ng-hud{display:flex;gap:10px;align-items:center;font-size:14px}
+.ng-pts b{font-size:18px}
+.ng-combo{font-weight:800;color:#d9730d;animation:ng-bump .3s ease}
+.ng-lives{letter-spacing:1px}
+.ng-time{position:relative;height:22px;border-radius:99px;background:var(--surf2);overflow:hidden;border:1px solid var(--line)}
+.ng-time i{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--pri),color-mix(in srgb,var(--pri) 55%,#f59e0b));transition:width .1s linear}
+.ng-time span{position:relative;font-size:12px;font-weight:800;line-height:20px}
+.ng-card{display:grid;gap:10px;justify-items:center}
+.ng-tag{font-size:11.5px;font-weight:700;color:var(--mut);background:var(--surf2);border-radius:999px;padding:2px 9px}
+.ng-hint{font-size:13px;color:var(--mut)}
+.ng-q{font-size:19px;font-weight:700;line-height:1.35}
+.ng-q.ng-big{font-size:21px}
+.ng-gap{display:inline-block;min-width:54px;border-bottom:3px solid var(--pri);color:var(--pri)}
+.ng-opts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:100%}
+.ng-opts.ng-two{display:grid;grid-template-columns:1fr 1fr}
+.ng-opts.ng-cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}
+.ng-opts button,.ng-tok,.ng-pb{font:inherit;font-size:15.5px;font-weight:800;cursor:pointer;border:2px solid var(--pri);background:var(--pri-bg,var(--surf2));color:var(--pri);border-radius:12px;padding:8px 14px;min-height:46px;position:relative;transition:transform .12s,background .12s}
+.ng-opts button:hover:not(:disabled),.ng-tok:hover:not(:disabled),.ng-pb:hover:not(:disabled){transform:translateY(-1px)}
+.ng-opts button kbd{font:inherit;font-size:10.5px;font-weight:700;opacity:.55;margin-right:6px;border:1px solid currentColor;border-radius:4px;padding:0 4px}
+.ng-yes{border-color:var(--ok)!important;color:var(--ok)!important}.ng-no{border-color:var(--bad)!important;color:var(--bad)!important}
+.ng-opts button.right,.ng-tok.right,.ng-pb.done{border-color:var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
+.ng-opts button.wrong,.ng-tok.wrong,.ng-pb.wrong{border-color:var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+.ng-tok.reveal{border-color:var(--ok)!important;border-style:dashed;color:var(--ok)!important}
+.ng-opts button:disabled,.ng-tok:disabled,.ng-pb:disabled{cursor:default}
+.ng-toks{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:18px}
+.ng-tok{font-size:17px;font-weight:700;padding:6px 10px;min-height:42px;border-width:1.5px;border-color:var(--line);background:var(--surf2);color:var(--tx)}
+.ng-pairs{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}
+.ng-pairs>div{display:grid;gap:6px;align-content:start}
+.ng-pb{font-size:14px;font-weight:700;padding:7px 8px;border-color:var(--line);background:var(--surf2);color:var(--tx)}
+.ng-pb.sel{border-color:var(--pri);background:var(--pri-soft,var(--surf2));color:var(--pri)}
+.ng-pb.done{opacity:.75}
+.ng-fb{font-weight:700;line-height:1.35}.ng-fb.ok{color:var(--ok)}.ng-fb.bad{color:var(--bad)}
+.ng-pri,.ng-next,.ng-end,.ng-row button{font:inherit;cursor:pointer;border-radius:999px;padding:7px 18px;min-height:42px;border:1px solid var(--line);background:var(--surf2);color:var(--tx);justify-self:center}
+.ng-pri,.ng-next{background:var(--btn,var(--pri));border-color:var(--btn,var(--pri));color:var(--btn-fg,#fff);font-weight:700}
+.ng-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.ng-podium{display:grid;gap:6px}
+.ng-medal{font-size:60px;line-height:1;animation:ng-bump .5s ease}
+.ng-score{font-size:20px}.ng-score b{font-size:32px}
+.ng-verdict{color:var(--mut)}
+.ng-miss{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:5px;text-align:left;font-size:14px;max-height:34vh;overflow:auto}
+.ng-miss li{padding:6px 10px;border-radius:10px;background:var(--surf2);border:1px solid var(--line)}
+.ng-miss small{color:var(--mut)}
+.ng-in.ng-pop{animation:ng-pop .35s ease}.ng-in.ng-shake{animation:ng-shake .35s ease}
+@keyframes ng-pop{50%{transform:scale(1.025)}}
+@keyframes ng-shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+@keyframes ng-bump{0%{transform:scale(.6)}60%{transform:scale(1.18)}100%{transform:scale(1)}}
+@media(max-width:520px){.ng-q{font-size:17.5px}.ng-q.ng-big{font-size:19px}.ng-opts.ng-two{grid-template-columns:1fr 1fr}.ng-opts button kbd{display:none}}
+@media(prefers-reduced-motion:reduce){.ng-in.ng-pop,.ng-in.ng-shake,.ng-medal,.ng-combo{animation:none}.ng-bar i,.ng-time i{transition:none}}
+/* кнопка запуска из меню игр карты */
+.ng-quick{display:flex;gap:12px;align-items:center;text-align:left;font:inherit;cursor:pointer;width:100%;border:2px solid var(--pri);border-radius:14px;background:linear-gradient(135deg,var(--pri-soft,var(--surf2)),var(--surf));color:var(--tx);padding:11px 14px;min-height:56px}
+.ng-quick span:last-child{display:grid;gap:2px}.ng-quick small{color:var(--mut);font-size:12.5px}
+.ng-quick:hover,.ng-quick:focus-visible{box-shadow:0 4px 14px color-mix(in srgb,var(--pri) 22%,transparent)}
+.ng-quick.ng-quick-s{display:inline-flex;width:auto;justify-content:center;border-width:1.5px;border-radius:999px;padding:6px 16px;min-height:40px;font-weight:700;color:var(--pri);margin-right:8px}
+.ng-host{max-height:calc(100% - 88px);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:700px){.ng-host{max-height:calc(100% - 110px)}}

@@ -520,9 +520,10 @@ function initialiseNounsMap(root) {
         return { q: `<span class="nm-till">2 × <s>${nmEsc(w1)}</s></span><br>Как пробить правильно?`, opts: nmShuffle([right, w1 === right ? `two ${noun}` : `${nmArticle(noun)} ${noun}s`, w2]).map(t => ({ v: t, t, cls: 'nm-c-unc' })), right,
           why: `${noun} — на развес, считаем упаковками: ${right}`, open: it.id, label: right }; } },
   };
+  let ng = null; const quick = () => { if (ng) ng.destroy(); hud.hidden = true; ng = window.NoeonGames ? window.NoeonGames.open(game, { topics: ['nouns'], title: 'Быстрая тренировка', exitLabel: '← К играм карты', onExit: () => { ng = null; menu(); } }) : null; };
   const menu = () => {
     gameState.kind = null; hud.hidden = true; close();
-    game.innerHTML = `<p class="nm-g-h">Игры супермаркета</p><div class="nm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="nm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="nm-g-end">Выйти из игр</button>`;
+    game.innerHTML = `<p class="nm-g-h">Игры супермаркета</p><div class="nm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="nm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="ng-quick" data-ng-open><span class="ng-ic" aria-hidden="true">⚡</span><span><b>Быстрая тренировка</b><small>блиц 60 секунд, найди ошибку, пары, сортировка</small></span></button><button type="button" class="nm-g-end">Выйти из игр</button>`;
   };
   const ask = () => {
     const G = GAMES[gameState.kind], it = gameState.list[gameState.i], q = G.ask(it); gameState.q = q; gameState.answered = false;
@@ -555,6 +556,7 @@ function initialiseNounsMap(root) {
   };
   const startGame = kind => { gameState.kind = kind; gameState.list = nmShuffle(GAMES[kind].pool()).slice(0, 10); gameState.i = 0; gameState.log = []; gameState.streak = 0; close(); hud.hidden = false; renderHud(); ask(); };
   game.addEventListener('click', e => {
+    if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.nm-g-end')) { setMode('all'); return; }
     const pick = e.target.closest('[data-game]'); if (pick) { startGame(pick.dataset.game); return; }
     if (e.target.closest('.nm-g-again')) { startGame(gameState.kind); return; }
@@ -574,7 +576,7 @@ function initialiseNounsMap(root) {
   const setMode = m => {
     box.querySelectorAll('[data-nm-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.nmMode === m)));
     box.classList.toggle('nm-mode-trap', m === 'trap'); box.classList.toggle('nm-mode-price', m === 'price');
-    gameState.on = m === 'game'; game.hidden = !gameState.on; box.classList.toggle('nm-mode-game', gameState.on);
+    gameState.on = m === 'game'; game.hidden = !gameState.on; if (!gameState.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('nm-mode-game', gameState.on);
     if (gameState.on) menu(); else { gameState.answered = false; hud.hidden = true; }
     if (m === 'trap') api.fit();
   };

@@ -269,8 +269,9 @@ function initialiseConditionalsMap(root) {
       ask: it => { const m = it.check.match(/\[([^\]]+)\]/), o = m[1].split('|'); return { q: cdmEsc(it.check.replace(m[0], '___')).replace('___', '<span class="cdm-gap">___</span>'), opts: cdmShuffle(o), right: o[0], why: `${it.name} — ${it.mean}`, open: it.id }; } },
   };
   const best = { get: k => { try { return +localStorage.getItem('cdm-best-' + k) || 0; } catch { return 0; } }, set: (k, v) => { try { localStorage.setItem('cdm-best-' + k, v); } catch {} } };
+  let ng = null; const quick = () => { if (ng) ng.destroy(); ng = window.NoeonGames ? window.NoeonGames.open(game, { topics: ['conditionals'], title: 'Быстрая тренировка', exitLabel: '← К играм карты', onExit: () => { ng = null; menu(); } }) : null; };
   const menu = () => { game$.kind = null; close();
-    game.innerHTML = `<p class="cdm-g-h">Игры в Зазеркалье</p><div class="cdm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="cdm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="cdm-g-end">Выйти из игр</button>`; };
+    game.innerHTML = `<p class="cdm-g-h">Игры в Зазеркалье</p><div class="cdm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="cdm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="ng-quick" data-ng-open><span class="ng-ic" aria-hidden="true">⚡</span><span><b>Быстрая тренировка</b><small>блиц 60 секунд, найди ошибку, пары, сортировка</small></span></button><button type="button" class="cdm-g-end">Выйти из игр</button>`; };
   const ask = () => { const G = GAMES[game$.kind], q = G.ask(game$.list[game$.i]); game$.q = q; game$.answered = false;
     game.innerHTML = `<div class="cdm-g-top"><p class="cdm-g-h">${G.icon} ${G.title}</p><p class="cdm-g-n">${game$.i + 1} / ${game$.list.length}</p></div><div class="cdm-g-bar"><i style="width:${game$.i * 10}%"></i></div><p class="cdm-g-q">${q.q}</p><div class="cdm-g-o${q.wide ? ' cdm-g-wide' : ''}">${q.opts.map(o => `<button type="button" data-g="${cdmEsc(o)}">${cdmEsc(o)}</button>`).join('')}</div>`;
     game.classList.remove('cdm-shake', 'cdm-pop'); };
@@ -279,6 +280,7 @@ function initialiseConditionalsMap(root) {
     game.innerHTML = `<div class="cdm-podium"><p class="cdm-medal">${ok >= 9 ? '🏆' : ok >= 7 ? '🥈' : ok >= 5 ? '🥉' : '🪞'}</p><p class="cdm-score"><b>${ok}</b> из 10</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="cdm-miss">✗ ${cdmEsc(r.why)}</p>`).join('')}</div><div class="cdm-g-o"><button type="button" class="cdm-g-again">Ещё раз</button><button type="button" class="cdm-g-menu-b">Другая игра</button></div>`; };
   const startGame = k => { game$.kind = k; game$.list = cdmShuffle(GAMES[k].pool()).slice(0, 10); game$.i = 0; game$.log = []; close(); ask(); };
   game.addEventListener('click', e => {
+    if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.cdm-g-end')) { setMode('all'); return; }
     const pick = e.target.closest('[data-game]'); if (pick) { startGame(pick.dataset.game); return; }
     if (e.target.closest('.cdm-g-again')) { startGame(game$.kind); return; }
@@ -303,7 +305,7 @@ function initialiseConditionalsMap(root) {
     box.querySelectorAll('[data-cdm-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cdmMode === m)));
     box.classList.toggle('cdm-mode-lift', m === 'lift'); explain.hidden = m !== 'lift';
     if (m === 'lift') { close(); const l = CDM.lifts[mobile() ? 1 : 0]; if (mobile()) api.flyTo(l.x + l.w / 2, CDM.MY + CDM.MH / 2 + 260, 0.42); else api.flyTo(CDM.W / 2, CDM.MY + CDM.MH / 2, Math.min(0.32, (box.clientWidth - 16) / (CDM.W - 1200))); }
-    game$.on = m === 'game'; game.hidden = !game$.on; box.classList.toggle('cdm-mode-game', game$.on);
+    game$.on = m === 'game'; game.hidden = !game$.on; if (!game$.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('cdm-mode-game', game$.on);
     if (game$.on) menu(); else game$.answered = false;
   };
   box.addEventListener('click', e => { const m = e.target.closest('[data-cdm-mode]'); if (m) setMode(m.dataset.cdmMode); }, { signal });

@@ -434,11 +434,13 @@ function initialiseInfinitiveMap(root) {
   const gameState = { on: false, score: 0, total: 0, id: null };
   const pool = IM.S.filter(s => ['to', 'ing', 'bare', 'obj', 'ring'].includes(s.line) && !/[…·+:]|чтобы|Swimming/.test(s.name));
   const lineOf = s => s.line === 'obj' ? 'to' : s.line === 'ring' ? 'ing' : s.line;
+  let ng = null; const quick = () => { if (ng) ng.destroy(); ng = window.NoeonGames ? window.NoeonGames.open(game, { topics: ['infinitive'], title: 'Быстрая тренировка', exitLabel: '← К маршруту', onExit: () => { ng = null; gameState.score = 0; gameState.total = 0; nextQ(); } }) : null; };
   const nextQ = () => {
     const s = pool[Math.floor(Math.random() * pool.length)]; gameState.id = s.id;
-    game.innerHTML = `<p class="im-g-h">Игра «Маршрут» · ${gameState.score} из ${gameState.total}</p><p class="im-g-q">После <b>${imEsc(s.name)}</b> — какая линия?</p><div class="im-g-o"><button type="button" data-g="to" class="im-c-to">to do</button><button type="button" data-g="ing" class="im-c-ing">doing</button><button type="button" data-g="bare" class="im-c-bare">do</button></div><button type="button" class="im-g-end">Выйти из игры</button>`;
+    game.innerHTML = `<p class="im-g-h">Игра «Маршрут» · ${gameState.score} из ${gameState.total}</p><p class="im-g-q">После <b>${imEsc(s.name)}</b> — какая линия?</p><div class="im-g-o"><button type="button" data-g="to" class="im-c-to">to do</button><button type="button" data-g="ing" class="im-c-ing">doing</button><button type="button" data-g="bare" class="im-c-bare">do</button></div><button type="button" class="ng-quick ng-quick-s" data-ng-open>⚡ Быстрая тренировка</button><button type="button" class="im-g-end">Выйти из игры</button>`;
   };
   game.addEventListener('click', e => {
+    if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.im-g-end')) { setMode('all'); return; }
     if (e.target.closest('.im-g-next')) { close(); nextQ(); return; }
     const b = e.target.closest('[data-g]'); if (!b || game.classList.contains('answered')) return;
@@ -461,7 +463,7 @@ function initialiseInfinitiveMap(root) {
   const setMode = m => {
     box.querySelectorAll('[data-im-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.imMode === m)));
     box.classList.toggle('im-mode-pair', m === 'pair'); box.classList.toggle('im-mode-time', m === 'time'); explain.hidden = m !== 'time';
-    gameState.on = m === 'game'; game.hidden = !gameState.on; box.classList.toggle('im-mode-game', gameState.on);
+    gameState.on = m === 'game'; game.hidden = !gameState.on; if (!gameState.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('im-mode-game', gameState.on);
     if (gameState.on) { gameState.score = 0; gameState.total = 0; close(); nextQ(); }
     if (m === 'time') api.fit();
     if (m === 'pair') { const a = IM.pairs[0], b = IM.pairs.at(-1); api.flyTo((a.x + b.x) / 2 + IM_OFF, a.y, Math.min(box.clientWidth / (b.x - a.x + 300), 0.7)); }

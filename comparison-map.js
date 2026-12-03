@@ -442,8 +442,9 @@ function initialiseComparisonMap(root) {
         return { q: cmEsc(it.check.replace(m[0], '___')).replace('___', '<span class="cm-gap">___</span>'), opts: cmShuffle(opts), right: opts[0], why: `${it.name} — ${it.ru}`, open: it.id }; } },
   };
   const best = { get: k => { try { return +localStorage.getItem('cm-best-' + k) || 0; } catch { return 0; } }, set: (k, v) => { try { localStorage.setItem('cm-best-' + k, v); } catch {} } };
+  let ng = null; const quick = () => { if (ng) ng.destroy(); ng = window.NoeonGames ? window.NoeonGames.open(game, { topics: ['comparison'], title: 'Быстрая тренировка', exitLabel: '← К играм карты', onExit: () => { ng = null; menu(); } }) : null; };
   const menu = () => { game$.kind = null; close();
-    game.innerHTML = `<p class="cm-g-h">Игры на стадионе</p><div class="cm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="cm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="cm-g-end">Выйти из игр</button>`; };
+    game.innerHTML = `<p class="cm-g-h">Игры на стадионе</p><div class="cm-g-menu">${Object.entries(GAMES).map(([k, g]) => `<button type="button" data-game="${k}"><span class="cm-g-ic" aria-hidden="true">${g.icon}</span><span><b>${g.title}</b><small>${g.about}${best.get(k) ? ` · рекорд ${best.get(k)}/10` : ''}</small></span></button>`).join('')}</div><button type="button" class="ng-quick" data-ng-open><span class="ng-ic" aria-hidden="true">⚡</span><span><b>Быстрая тренировка</b><small>блиц 60 секунд, найди ошибку, пары, сортировка</small></span></button><button type="button" class="cm-g-end">Выйти из игр</button>`; };
   const okN = () => game$.log.filter(r => r.ok).length;
   const race = () => `<div class="cm-race" aria-hidden="true"><div class="cm-rl"><span>Вы</span><i><b style="left:${okN() * 10}%">🏃</b></i></div><div class="cm-rl cm-bot"><span>Бот</span><i><b style="left:${game$.bot * 10}%">🤖</b></i></div></div>`;
   const ask = () => { const G = GAMES[game$.kind], it = game$.list[game$.i], q = G.ask(it); game$.q = q; game$.answered = false;
@@ -456,6 +457,7 @@ function initialiseComparisonMap(root) {
     game.innerHTML = `<div class="cm-podium"><p class="cm-medal">${medal}</p><p class="cm-score"><b>${ok}</b> из 10</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="cm-miss">✗ ${cmEsc(r.why)}</p>`).join('')}</div><div class="cm-g-o"><button type="button" class="cm-g-again">Ещё раз</button><button type="button" class="cm-g-menu-b">Другая игра</button></div>`; };
   const startGame = k => { game$.kind = k; game$.list = cmShuffle(GAMES[k].pool()).slice(0, 10); game$.i = 0; game$.log = []; game$.bot = 0; close(); ask(); };
   game.addEventListener('click', e => {
+    if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.cm-g-end')) { setMode('all'); return; }
     const pick = e.target.closest('[data-game]'); if (pick) { startGame(pick.dataset.game); return; }
     if (e.target.closest('.cm-g-again')) { startGame(game$.kind); return; }
@@ -538,7 +540,7 @@ function initialiseComparisonMap(root) {
     box.classList.toggle('cm-mode-hide', m === 'hide'); box.classList.toggle('cm-mode-heat', m === 'heat');
     if (m === 'heat') showHeat(); else hideHeat();
     svg.querySelectorAll('.cm-shown').forEach(n => n.classList.remove('cm-shown'));
-    game$.on = m === 'game'; game.hidden = !game$.on; box.classList.toggle('cm-mode-game', game$.on);
+    game$.on = m === 'game'; game.hidden = !game$.on; if (!game$.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('cm-mode-game', game$.on);
     if (game$.on) menu(); else game$.answered = false;
     if (m === 'hide') api.say('Нажмите на забег, чтобы открыть финиш');
   };

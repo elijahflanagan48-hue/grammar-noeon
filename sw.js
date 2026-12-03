@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v135-topic-tests';
+const CACHE = 'grammar-v136-quick-games';
 const FILES = [
   "./",
   "styles.css",
@@ -24,6 +24,9 @@ const FILES = [
   "infinitive-gerund.js",
   "noeon-canvas.js",
   "noeon-canvas.css",
+  "noeon-games.css",
+  "noeon-games-data.js",
+  "noeon-games.js",
   "infinitive-map.js",
   "nouns-map.js",
   "nouns-map.css",
