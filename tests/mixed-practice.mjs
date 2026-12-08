@@ -30,4 +30,15 @@ assert.equal(ctx.mixedPractice(tiny,50).length,tiny.length);
 // Cross-section uniqueness holds after the shared pool dedupe used for assignments.
 const unique=ctx.uniqueAssignmentPool(live);const keys=new Set();
 for(const item of ctx.mixedPractice(unique,50))for(const key of ctx.assignmentSentenceKeys(item)){assert.ok(!keys.has(key),'duplicate sentence '+item.id);keys.add(key);}
-console.log('Mixed practice: even split across sections, pool-limited sections, subset of sections and sentence uniqueness verified.');
+
+// The mixed form lists every sub-topic once, and with everything ticked it reaches every live item.
+vm.runInContext('state.manifest={sections:{speaking:1500}}',ctx);
+const listed=new Map();
+for(const id of sections)for(const target of vm.runInContext(`mixTargets(${JSON.stringify(id)})`,ctx)){
+  assert.ok(!listed.has(target.id),'sub-topic listed twice: '+target.id);
+  assert.equal(ctx.targetSection(target.id),id,'sub-topic in the wrong section: '+target.id);
+  listed.set(target.id,id);
+}
+const unreachable=live.filter(item=>!ctx.exerciseTenses(item).every(target=>listed.has(target)));
+assert.deepEqual(unreachable.slice(0,5).map(item=>item.id),[],'items unreachable from the mixed form');
+console.log('Mixed practice: even split across sections, pool-limited sections, subset of sections and sentence uniqueness and full sub-topic coverage verified.');

@@ -958,8 +958,8 @@ function renderMixPractice(student=null){
   app.innerHTML=`
     <div class="eyebrow">Практика · смешанная</div>
     ${student?`<a class="button" href="#student/${escapeHtml(student.id)}">← К ученику</a>`:''}
-    <h1>${student?'Назначить задание':'Смешанная практика'}</h1>
-    ${student?`<p>Ученик: <strong>${escapeHtml(student.name)}</strong>. Только новые предложения: всё, что вы уже назначали этому ученику, исключено.</p>`:''}
+    <h1>${student?.assignmentEdit?'Изменить подборку':student?'Назначить задание':'Смешанная практика'}</h1>
+    ${student?`<p>Ученик: <strong>${escapeHtml(student.name)}</strong>. ${student.assignmentEdit?'Можно сохранить текущие упражнения или выбрать новые. Предложения из других назначений исключены.':'Только новые предложения: всё, что вы уже назначали этому ученику, исключено.'}</p>`:''}
     <p class="lead">Отметьте разделы, которые нужно смешать. По умолчанию выбраны все темы всех разделов; подтемы можно уточнить. Задания распределяются между выбранными разделами поровну.</p>
     <form id="practice-form" class="filters" data-mix="1">
       <input type="hidden" name="topic" value="mix">
@@ -973,6 +973,7 @@ function renderMixPractice(student=null){
     </form>`;
   const form=document.querySelector('#practice-form');
   if(student){form.dataset.assignmentStudent=student.id;form.assignmentAvailableIds=new Set(student.availableIds);}
+  let refreshTimer=0;const refresh=()=>{clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>{if(form.isConnected)updateAvailable();},150);};
   const syncHead=id=>{
     const boxes=[...form.querySelectorAll(`[data-mix-of="${id}"]`)],head=form.querySelector(`[data-mix-all="${id}"]`);
     const on=boxes.filter(box=>box.checked).length;head.checked=on===boxes.length;head.indeterminate=on>0&&on<boxes.length;
@@ -981,20 +982,30 @@ function renderMixPractice(student=null){
     const target=event.target;
     if(target.dataset.mixAll){form.querySelectorAll(`[data-mix-of="${target.dataset.mixAll}"]`).forEach(box=>box.checked=target.checked);target.indeterminate=false;}
     else if(target.dataset.mixOf)syncHead(target.dataset.mixOf);
-    if(target!==form.elements.count)updateAvailable();
+    if(target!==form.elements.count)refresh();
   });
   form.querySelectorAll('[data-mix-action]').forEach(button=>button.addEventListener('click',()=>{
-    form.querySelectorAll('[data-mix-all],[data-mix-of]').forEach(box=>{box.checked=button.dataset.mixAction==='all';box.indeterminate=false;});updateAvailable();
+    form.querySelectorAll('[data-mix-all],[data-mix-of]').forEach(box=>{box.checked=button.dataset.mixAction==='all';box.indeterminate=false;});refresh();
   }));
   form.querySelectorAll('[data-level-action]').forEach(button=>button.addEventListener('click',()=>{
-    form.querySelectorAll('input[name="level"]').forEach(input=>{input.checked=!input.disabled&&button.dataset.levelAction==='all';});updateAvailable();
+    form.querySelectorAll('input[name="level"]').forEach(input=>{input.checked=!input.disabled&&button.dataset.levelAction==='all';});refresh();
   }));
   form.querySelectorAll('[data-format-action]').forEach(button=>button.addEventListener('click',()=>{
-    setPracticeFormats(form,button.dataset.formatAction==='all'?'all':[]);updateAvailable();
+    setPracticeFormats(form,button.dataset.formatAction==='all'?'all':[]);refresh();
   }));
-  form.elements.count.addEventListener('input',updateAvailable);
+  if(student?.assignmentEdit){
+    const edit=student.assignmentEdit,used=new Set(edit.items.flatMap(exerciseTenses)),editLevels=new Set(edit.items.map(item=>item.level));
+    form.assignmentEdit=edit;
+    form.elements.title.value=edit.title;
+    form.querySelectorAll('[name="tense"]').forEach(input=>input.checked=used.has(input.value));
+    form.querySelectorAll('[name="level"]').forEach(input=>input.checked=editLevels.has(input.value));
+    setPracticeFormats(form,[...new Set(edit.items.map(item=>item.type))]);
+    form.elements.count.value=String(edit.items.length);
+    sections.forEach(syncHead);
+  }
+  form.elements.count.addEventListener('input',refresh);
   form.addEventListener('submit',startSession);
-  loadExercises().then(()=>{if(form.isConnected){updateAvailable();if(typeof restoreTeacherLibraryDraft==='function'&&student)return restoreTeacherLibraryDraft(form);}}).catch(error=>{if(form.isConnected)showError(error);});
+  loadExercises().then(async()=>{if(form.isConnected){updateAvailable();if(typeof restoreTeacherLibraryDraft==='function'&&student&&!student.assignmentEdit){await restoreTeacherLibraryDraft(form);sections.forEach(syncHead);updateAvailable();}}}).catch(error=>{if(form.isConnected)showError(error);});
 }
 
 function balancedPractice(pool, count, random = Math.random) {
@@ -1177,6 +1188,7 @@ function bindPracticePresets(form, topic) {
 const OFFLINE_PRACTICE_MESSAGE = 'Нет соединения. Тренировка откроется, когда появится интернет';
 function renderPractice(student = null, topic = location.hash.split("/")[1], studentAllowed = false) {
   if (!navigator.onLine) { syncRouteNav(); app.innerHTML = `<h1>Практика</h1><p role="status">${escapeHtml(OFFLINE_PRACTICE_MESSAGE)}</p><a class="button" href="#grammar">Изучить теорию</a>`; return; }
+  if (student?.assignmentEdit && new Set(student.assignmentEdit.items.map(exerciseSection)).size > 1) return renderMixPractice(student);
   if (student?.assignmentEdit) topic = exerciseSection(student.assignmentEdit.items[0]);
   if (!account.user) { syncRouteNav(); app.innerHTML='<h1>Практика</h1><p>Ученикам доступны задания, назначенные учителем. Войдите в свой кабинет.</p><a class="button primary" href="#profile">Войти в кабинет</a> <a class="button" href="#theory/foundations">Изучить теорию</a>'; return; }
   if (account.user.role === "student" && !studentAllowed) return renderStudentPractice(topic);

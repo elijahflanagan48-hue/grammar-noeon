@@ -231,6 +231,23 @@ try{
   assert.equal((await student.call(poolPath)).status,403);
   assert.ok(!(await teacher.ok(poolPath)).availableIds.includes(known.id));
   assert.equal((await teacher.call(assignPath,{title:'Duplicate',ids:[known.id]})).status,409);
+  // Mixed practice: one set may combine every grammar section.
+  {
+    const freeIds=new Set((await teacher.ok(poolPath)).availableIds),perSection=new Map(),taken=new Set();
+    for(const item of fixtures){
+      if(!freeIds.has(item.id)||item.retired||perSection.has(item.topic||'tenses'))continue;
+      const keys=assignmentSentenceKeys(item);if(keys.some(key=>taken.has(key)))continue;
+      keys.forEach(key=>taken.add(key));perSection.set(item.topic||'tenses',item.id);
+    }
+    assert.ok(perSection.size>=9,'fixtures cover every section: '+[...perSection.keys()]);
+    const mixedIds=[...perSection.values()];
+    const mixed=await teacher.ok(assignPath,{title:'Смешанная практика',ids:mixedIds});
+    const saved=await student.ok('practice/'+mixed.practiceId);
+    assert.deepEqual(saved.items.map(item=>item.id).sort(),[...mixedIds].sort());
+    assert.ok(new Set(saved.items.map(item=>item.topic||'tenses')).size>=9);
+    const row=(await teacher.ok('teacher/students/'+studentID)).assignments.find(a=>a.id===mixed.id);
+    assert.equal(row.total,mixedIds.length);
+  }
   // A different student has an independent history.
   await teacher.ok('teacher/students/'+otherID+'/assignments',{title:'Other student',ids:[known.id]});
   const allowed=new Set((await teacher.ok(poolPath)).availableIds);
