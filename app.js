@@ -1071,7 +1071,7 @@ function practiceSettings(topic = "tenses") {
 
 function selectedTenses(form) {
   const selected = [...form.querySelectorAll('input[name="tense"]:checked')].map(input => input.value);
-  if (form.dataset.mix || !form.elements.topic) return selected;
+  if (form.dataset?.mix || !form.elements.topic) return selected;
   return selected.filter(id => targetSection(id) === form.elements.topic.value);
 }
 function selectedFormats(form) {
