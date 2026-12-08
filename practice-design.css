@@ -196,3 +196,6 @@
 .cs-opt.is-active,.cs-opt:hover{background:var(--surf2)}
 .cs-opt[aria-selected="true"]{background:var(--pri-soft);color:var(--pri-d);font-weight:650}
 :root[data-theme="dark"] .cs-opt[aria-selected="true"]{color:var(--tx)}
+
+/* Inline blank cue: keep the sentence on one flow, no tall block after the input */
+.inline-blank .passive-cue{display:inline;flex:0 0 auto;font:inherit;font-size:.9em;color:var(--fade);white-space:nowrap}

@@ -1405,13 +1405,18 @@ function blankCue(item, index) {
   }
   return { verb, words, display: [...words, verb].join(" / ") };
 }
+function suppliedHintFor(item){
+  if(item.type!=='open_brackets'||item.instruction_ru&&item.instruction_ru.trim()!=='Раскройте скобки.'||['passive','reported','speaking'].includes(exerciseSection(item)))return '';
+  const w=[...new Set((item.blanks||[]).flatMap(b=>b.supplied_words||[]).map(x=>String(x).trim()).filter(Boolean))];
+  return w.length?` Слова в скобках (${w.join(', ')}) тоже впишите в ответ, не только глагол.`:'';
+}
 function blankControl(item, index, inline = false) {
   if(exerciseSection(item)==='modals'&&item.blanks[index]?.modal_options?.length) {
     const options=shuffled(item.blanks[index].modal_options);
     return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}</label><select class="modal-answer-select" id="blank-${index}" data-answer-index="${index}" aria-label="Пропуск ${index+1}" lang="en"><option value="">Выберите…</option>${options.map(option=>`<option value="${escapeHtml(option)}">${escapeHtml(option)}</option>`).join('')}</select><small class="field-correction" hidden></small></span>`;
   }
   const cue=blankCue(item,index), passive=['passive','reported'].includes(exerciseSection(item));
-  const hint=passive&&inline?`<small class="passive-cue">(${escapeHtml(cue.display)})</small>`:cue.words.length?`<small class="supplied-note">В скобках: ${escapeHtml(cue.words.join(' / '))}. Используйте по инструкции задания.</small>`:'';
+  const hint=(passive||cue.words.length)&&inline?`<small class="passive-cue">(${escapeHtml(cue.display)})</small>`:cue.words.length?`<small class="supplied-note">В скобках: ${escapeHtml(cue.words.join(' / '))}. Используйте по инструкции задания.</small>`:'';
   return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}${inline?'':`. ${escapeHtml(cue.display)}`}</label><input class="answer-input" id="blank-${index}" data-answer-index="${index}" placeholder="${escapeHtml(cue.verb)}" aria-label="${index+1}. ${escapeHtml(cue.display)}" size="12" lang="en" autocomplete="off" spellcheck="false">${hint}<small class="field-correction" hidden></small></span>`;
 }
 
@@ -1740,7 +1745,7 @@ function fieldResults(item, submitted) {
 function exerciseInstructionMarkup(item) {
   if(item.type==='error_fix')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Если есть ошибка, исправьте её. Если ошибки нет, перепишите предложение без изменений.')+'</p>';
   if(exerciseSection(item)==='reported')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Выполните задание.')+'</p>'+(item.context_ru?'<p class="reported-context" lang="ru">'+escapeHtml(item.context_ru)+'</p>':'');
-  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim();
+  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim()+suppliedHintFor(item);
   const sentences=instruction.split(/(?<=[.!?])\s+/),main=sentences.shift();
   const extra=sentences.join(' ');
   const guidance=item.type==='open_brackets'&&exerciseSection(item)==='tenses'?'Если подлежащее дано внутри скобок, включите его в ответ. Не повторяйте подлежащее, уже напечатанное вне скобок. Отрицание сохраняйте; наречия используйте по инструкции задания.':'';
