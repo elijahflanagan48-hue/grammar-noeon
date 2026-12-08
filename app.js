@@ -276,7 +276,7 @@ function grammarSectionForTheory(id) { return ["comparison","passive","modals","
 function renderGrammar(topic = "", practice = false, student = null) {
   syncRouteNav();
   const sections = GRAMMAR_SECTIONS[topic] ? [[topic, GRAMMAR_SECTIONS[topic]]] : Object.entries(GRAMMAR_SECTIONS);
-  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && !practice && !student && typeof topicSearchHtml === "function" ? topicSearchHtml() : ""}<div class="grammar-sections gs-grid">${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
+  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && !practice && !student && typeof topicSearchHtml === "function" ? topicSearchHtml() : ""}<div class="grammar-sections gs-grid">${(practice||student)&&!topic&&account.user?.role==='teacher'?mixCardHtml(student):''}${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
   document.title = `${student ? "Назначить задание" : practice ? "Практика" : GRAMMAR_SECTIONS[topic]?.title || "Грамматика"} — Grammar NOEON`;
 }
 function theoryCards() {
@@ -929,6 +929,74 @@ function diversifyOrder(items) {
 
 // Least-covered targets get the next turn. Multi-tense exercises count towards
 // every tested tense; exhausted pools never force repeats or unrelated tenses.
+/* ---- Смешанная практика: несколько разделов (или все) в одном наборе ---- */
+const MIX_SECTION_ORDER=['tenses','passive','modals','conditionals','reported','infinitive','nouns','comparison','speaking'];
+function mixCardHtml(student){
+  const href=student?`#assign/${encodeURIComponent(student.id)}/mix`:'#practice/mix';
+  return `<article class="card grammar-section gs gs-green" data-grammar-section="mix"><div class="gs-top"><span class="gs-tile" aria-hidden="true">+</span><span class="eyebrow">Несколько разделов сразу</span></div><h2>Смешанная практика</h2><p>Соберите набор из нескольких тем или из всех разделов сайта: задания распределяются между разделами поровну.</p><div class="comparison-shortcuts"><a class="button primary" href="${href}">${student?'Настроить задание':'Практика'} →</a></div></article>`;
+}
+function mixTargets(section){
+  if(section==='tenses')return [...TENSE_MAP.flatMap(row=>row.items.map(item=>({id:item.name.toLowerCase().replaceAll(' ','_'),label:item.name}))),{id:'other_constructions',label:'Другие конструкции: going to, future in the past, used to'}];
+  return {passive:PASSIVE_TARGETS,comparison:COMPARISON_TARGETS,modals:MODAL_TARGETS,reported:REPORTED_TARGETS,nouns:NOUN_TARGETS,speaking:state.manifest?.sections?.speaking>500?SPEAKING_FACTORY_TARGETS:SPEAKING_TARGETS,conditionals:CONDITIONALS_TARGETS,infinitive:INFINITIVE_TARGETS}[section]||[];
+}
+function mixedPractice(pool,count,random=Math.random){
+  const groups=MIX_SECTION_ORDER.map(key=>({key,pool:pool.filter(item=>exerciseSection(item)===key),quota:0})).filter(group=>group.pool.length);
+  const size=Math.min(count,pool.length);
+  let assigned=0;
+  while(assigned<size){
+    const open=groups.filter(group=>group.quota<group.pool.length);if(!open.length)break;
+    open.sort((a,b)=>a.quota-b.quota||random()-.5);open[0].quota++;assigned++;
+  }
+  return diversifyOrder(shuffled(groups.flatMap(group=>balancedPractice(group.pool,group.quota,random)),random),random);
+}
+function renderMixPractice(student=null){
+  syncRouteNav();
+  document.title=`${student?'Назначить задание':'Практика'}: смешанная — Grammar NOEON`;
+  const levels=Object.keys(LEVEL_LABELS).filter(level=>state.manifest.levels3?.[level]>0);
+  const sections=MIX_SECTION_ORDER.filter(id=>GRAMMAR_SECTIONS[id]&&!GRAMMAR_SECTIONS[id].soon);
+  const sectionBlocks=sections.map(id=>`<fieldset class="mix-section" data-mix-section="${id}"><legend class="visually-hidden">${escapeHtml(GRAMMAR_SECTIONS[id].title)}</legend><label class="mix-section-head"><input type="checkbox" data-mix-all="${id}" checked><span><b>${escapeHtml(GRAMMAR_SECTIONS[id].title)}</b> <small>${escapeHtml(GRAMMAR_SECTIONS[id].subtitle)}</small></span></label><details><summary>Выбрать подтемы</summary><div class="level-options">${mixTargets(id).map(target=>`<label><input type="checkbox" name="tense" value="${escapeHtml(target.id)}" data-mix-of="${id}" checked><span>${escapeHtml(target.label)}</span></label>`).join('')}</div></details></fieldset>`).join('');
+  app.innerHTML=`
+    <div class="eyebrow">Практика · смешанная</div>
+    ${student?`<a class="button" href="#student/${escapeHtml(student.id)}">← К ученику</a>`:''}
+    <h1>${student?'Назначить задание':'Смешанная практика'}</h1>
+    ${student?`<p>Ученик: <strong>${escapeHtml(student.name)}</strong>. Только новые предложения: всё, что вы уже назначали этому ученику, исключено.</p>`:''}
+    <p class="lead">Отметьте разделы, которые нужно смешать. По умолчанию выбраны все темы всех разделов; подтемы можно уточнить. Задания распределяются между выбранными разделами поровну.</p>
+    <form id="practice-form" class="filters" data-mix="1">
+      <input type="hidden" name="topic" value="mix">
+      ${student?'<div class="assignment-title field"><label for="assignment-title">Название задания</label><input id="assignment-title" name="title" required maxlength="160" value="Смешанная практика"></div>':''}
+      <fieldset class="practice-mix"><legend>Разделы</legend><div class="tense-actions"><button class="button" type="button" data-mix-action="all">Все разделы</button><button class="button" type="button" data-mix-action="none">Снять выбор</button></div>${sectionBlocks}</fieldset>
+      <fieldset class="practice-levels"><legend>Уровни сложности</legend><div class="tense-actions"><button class="button" type="button" data-level-action="all">Все уровни</button><button class="button" type="button" data-level-action="none">Снять выбор уровней</button></div><div class="level-options">${levels.map(level=>`<label><input type="checkbox" name="level" value="${escapeHtml(level)}" checked><span>${escapeHtml(levelLabel(level))}</span></label>`).join('')}</div></fieldset>
+      <fieldset class="practice-formats"><legend>Форматы заданий</legend><p>Можно выбрать несколько.</p><div class="tense-actions"><button class="button" type="button" data-format-action="all">Все форматы</button><button class="button" type="button" data-format-action="none">Снять выбор форматов</button></div><div class="level-options">${Object.entries(state.manifest.types).map(([type,count])=>`<label><input type="checkbox" name="format" value="${escapeHtml(type)}" checked><span>${escapeHtml(TYPE_LABELS[type]||type)} · ${count}</span></label>`).join('')}</div></fieldset>
+      <div class="field"><label for="count">Количество заданий</label><input id="count" name="count" type="number" inputmode="numeric" min="1" max="50" step="1" value="20" required aria-describedby="count-hint"><small id="count-hint">Введите число от 1 до 50.</small></div>
+      <div class="filter-summary"><div id="available" role="status" aria-live="polite">Загружаем задания…</div><button class="button primary" type="submit" disabled>${student?'Проверить набор':'Начать тренировку →'}</button></div>
+      <p id="practice-error" class="assignment-title" role="alert"></p>
+    </form>`;
+  const form=document.querySelector('#practice-form');
+  if(student){form.dataset.assignmentStudent=student.id;form.assignmentAvailableIds=new Set(student.availableIds);}
+  const syncHead=id=>{
+    const boxes=[...form.querySelectorAll(`[data-mix-of="${id}"]`)],head=form.querySelector(`[data-mix-all="${id}"]`);
+    const on=boxes.filter(box=>box.checked).length;head.checked=on===boxes.length;head.indeterminate=on>0&&on<boxes.length;
+  };
+  form.addEventListener('change',event=>{
+    const target=event.target;
+    if(target.dataset.mixAll){form.querySelectorAll(`[data-mix-of="${target.dataset.mixAll}"]`).forEach(box=>box.checked=target.checked);target.indeterminate=false;}
+    else if(target.dataset.mixOf)syncHead(target.dataset.mixOf);
+    if(target!==form.elements.count)updateAvailable();
+  });
+  form.querySelectorAll('[data-mix-action]').forEach(button=>button.addEventListener('click',()=>{
+    form.querySelectorAll('[data-mix-all],[data-mix-of]').forEach(box=>{box.checked=button.dataset.mixAction==='all';box.indeterminate=false;});updateAvailable();
+  }));
+  form.querySelectorAll('[data-level-action]').forEach(button=>button.addEventListener('click',()=>{
+    form.querySelectorAll('input[name="level"]').forEach(input=>{input.checked=!input.disabled&&button.dataset.levelAction==='all';});updateAvailable();
+  }));
+  form.querySelectorAll('[data-format-action]').forEach(button=>button.addEventListener('click',()=>{
+    setPracticeFormats(form,button.dataset.formatAction==='all'?'all':[]);updateAvailable();
+  }));
+  form.elements.count.addEventListener('input',updateAvailable);
+  form.addEventListener('submit',startSession);
+  loadExercises().then(()=>{if(form.isConnected){updateAvailable();if(typeof restoreTeacherLibraryDraft==='function'&&student)return restoreTeacherLibraryDraft(form);}}).catch(error=>{if(form.isConnected)showError(error);});
+}
+
 function balancedPractice(pool, count, random = Math.random) {
   pool=pool.filter(item=>!item.retired);
   if(pool.length&&pool.every(i=>i.practice_group&&Number.isFinite(i.practice_weight)&&i.practice_weight>0)){
@@ -992,7 +1060,7 @@ function practiceSettings(topic = "tenses") {
 
 function selectedTenses(form) {
   const selected = [...form.querySelectorAll('input[name="tense"]:checked')].map(input => input.value);
-  if (!form.elements.topic) return selected;
+  if (form.dataset.mix || !form.elements.topic) return selected;
   return selected.filter(id => targetSection(id) === form.elements.topic.value);
 }
 function selectedFormats(form) {
@@ -1112,6 +1180,7 @@ function renderPractice(student = null, topic = location.hash.split("/")[1], stu
   if (student?.assignmentEdit) topic = exerciseSection(student.assignmentEdit.items[0]);
   if (!account.user) { syncRouteNav(); app.innerHTML='<h1>Практика</h1><p>Ученикам доступны задания, назначенные учителем. Войдите в свой кабинет.</p><a class="button primary" href="#profile">Войти в кабинет</a> <a class="button" href="#theory/foundations">Изучить теорию</a>'; return; }
   if (account.user.role === "student" && !studentAllowed) return renderStudentPractice(topic);
+  if (topic === 'mix') return account.user.role === 'teacher' ? renderMixPractice(student) : renderStudentPractice('');
   if (!GRAMMAR_SECTIONS[topic] || GRAMMAR_SECTIONS[topic].soon) return renderGrammar("", true, student);
   syncRouteNav();
   const section = GRAMMAR_SECTIONS[topic];
@@ -1277,7 +1346,7 @@ function updateAvailable() {
   const tenses = selectedTenses(form);
   if(account.user?.role==='student') {void previewStudentPractice(form);return;}
   if (!state.exercises) return;
-  const sectionPool = state.exercises.filter(item => !item.retired && exerciseSection(item) === topic);
+  const sectionPool = state.exercises.filter(item => !item.retired && (topic === 'mix' || exerciseSection(item) === topic));
   form.querySelectorAll('input[name="format"]').forEach(input=>{
     const total=sectionPool.filter(item=>item.type===input.value).length;
     input.disabled=!total;if(!total)input.checked=false;
@@ -1336,7 +1405,7 @@ async function startSession(event) {
   const comparison = form.elements.topic?.value !== "tenses";
   if (!pool.length || (!comparison && selectedTenses(form).some(target => !covered.has(target)))) { button.textContent = defaultLabel; updateAvailable(); return; }
   const count = Math.min(comparison ? Number(form.elements.count.value) : Math.max(Number(form.elements.count.value), covered.size), pool.length);
-  const selected = balancedPractice(pool, count);
+  const selected = form.dataset.mix ? mixedPractice(pool, count) : balancedPractice(pool, count);
   if (form.dataset.assignmentStudent) {
     renderAssignmentPreview(form, selected);
     return;

@@ -506,7 +506,7 @@ function renderAssignmentPreview(form, selected) {
   const originalPool=filteredExercises(form).slice(), tried=items.map(item=>new Set([item.id]));
   const active=()=>account.user?.id===owner&&account.user?.role==='teacher'&&location.hash===route&&preview.isConnected;
   const focus=selector=>preview.querySelector(selector)?.focus();
-  const candidatePool=()=>acrossSection?uniqueAssignmentPool((state.exercises||[]).filter(i=>form.assignmentAvailableIds.has(i.id)&&exerciseTenses(i).length&&exerciseSection(i)===form.elements.topic.value)):filteredExercises(form);
+  const candidatePool=()=>acrossSection?uniqueAssignmentPool((state.exercises||[]).filter(i=>form.assignmentAvailableIds.has(i.id)&&exerciseTenses(i).length&&(form.dataset.mix||exerciseSection(i)===form.elements.topic.value))):filteredExercises(form);
   const candidates=()=>assignmentPreviewCandidates(candidatePool(),items,target).filter(i=>(i.prompt+' '+(i.title||'')+' '+i.id).toLocaleLowerCase().includes(search.toLocaleLowerCase()));
   const valid=()=>items.length>0&&items.length<=50&&items.every(i=>form.assignmentAvailableIds.has(i.id));
   function renderChooser(){

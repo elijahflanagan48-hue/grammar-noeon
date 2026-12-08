@@ -199,3 +199,13 @@
 
 /* Inline blank cue: keep the sentence on one flow, no tall block after the input */
 .inline-blank .passive-cue{display:inline;flex:0 0 auto;font:inherit;font-size:.9em;color:var(--fade);white-space:nowrap}
+
+/* Mixed practice */
+.practice-mix{display:grid;gap:10px}
+.mix-section{margin:0;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surf)}
+.mix-section-head{display:flex;gap:10px;align-items:center;cursor:pointer;margin:0}
+.mix-section-head b{font-size:1.05rem}
+.mix-section-head small{color:var(--fade)}
+.mix-section details{margin-top:8px}
+.mix-section summary{cursor:pointer;color:var(--pri);font-weight:650}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
