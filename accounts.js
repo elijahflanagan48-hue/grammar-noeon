@@ -75,7 +75,7 @@ function compactWorkCard(attempt,href,title='Тренировка',deletable=fal
   const date=when.toLocaleDateString('ru-RU',{day:'numeric',month:'short'})+', '+when.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
   const percent=attempt.maxScore?Math.round(attempt.score/attempt.maxScore*100):null,tone=percent===null?'':percent>=85?'ok':percent>=65?'warn':'bad';
   const kind=attempt.status==='completed'?'done':'open';
-  const card=`<a class="work-card" href="${escapeHtml(href)}"><div class="work-card-main"><strong>${escapeHtml(workCardTitle(attempt,title))}</strong>${attempt.source==='self'?'<span class="work-card-origin">самостоятельно</span>':''}<span class="work-card-meta"><span>${escapeHtml(date)}</span><span>Выполнено: ${attempt.index}/${attempt.total}</span></span></div>${percent===null?'':`<span class="wc-score ${tone}">${percent}%</span>`}<span class="work-card-status">${status}</span><span class="work-card-arrow">${attempt.status==='completed'?'Отчёт':'Открыть'}</span></a>`;
+  const card=`<a class="work-card" href="${escapeHtml(href)}"><div class="work-card-main"><strong>${escapeHtml(workCardTitle(attempt,title))}</strong>${attempt.source==='self'?'<span class="work-card-origin">самостоятельно</span>':''}<span class="work-card-meta"><span>${escapeHtml(date)}</span><span>Выполнено: ${attempt.index}/${attempt.total}</span>${(()=>{const chip=typeof dueChip==='function'?dueChip(attempt.due,attempt.status):null;return chip?`<span class="wc-due ${chip.tone}">${escapeHtml(chip.text)}</span>`:'';})()}</span></div>${percent===null?'':`<span class="wc-score ${tone}">${percent}%</span>`}<span class="work-card-status">${status}</span><span class="work-card-arrow">${attempt.status==='completed'?'Отчёт':'Открыть'}</span></a>`;
   return `<div class="wc-wrap" data-wc-kind="${kind}">${card}${deletable&&attempt.source==='self'?`<button type="button" class="wc-del" data-wc-delete="${escapeHtml(attempt.id)}" aria-label="Удалить тренировку" title="Удалить">✕</button>`:''}</div>`;
 }
 async function renderStudentPractice(topic) {
@@ -164,13 +164,32 @@ async function renderAssignmentEditor(studentId, assignmentId) {
   const endpoint=`teacher/students/${encodeURIComponent(studentId)}/assignments/${encodeURIComponent(assignmentId)}`;
   const [edit,data]=await Promise.all([accountRequest(endpoint),accountRequest(`teacher/students/${encodeURIComponent(studentId)}`)]);
   if(account.user?.id!==owner||location.hash!==routeAtStart)return;
-  if(edit.assessmentId){app.innerHTML=`<h1>Проверочный тест</h1><p>Состав теста фиксирован.</p><a class="button" href="#student/${encodeURIComponent(studentId)}">К ученику</a>`;return;}
+  const currentDue=(data.assignments||[]).find(a=>a.id===assignmentId)?.due??null;
+  const saveDue=async()=>{
+    const value=app.querySelector('#edit-due')?.value||'',due=dueFromInput(value);
+    if(due===currentDue||(due===null&&currentDue===null))return;
+    if(due!==null&&!(due>Date.now()/1000+300))throw new Error('Срок выполнения должен быть позже текущего времени.');
+    await accountRequest(endpoint+'/due',{due});
+  };
+  if(edit.assessmentId){
+    syncRouteNav();
+    app.innerHTML=`<a class="button" href="#student/${escapeHtml(studentId)}">← К ученику</a><h1>Проверочный тест</h1><p>Состав теста фиксирован. Можно изменить срок выполнения.</p><form id="assignment-due-form" class="account-section">${dueFieldMarkup('edit-due',currentDue)}<div class="assignment-actions"><button class="button primary" type="submit">Сохранить срок</button><a class="button" href="#student/${escapeHtml(studentId)}">Отмена</a></div><p id="edit-error" role="alert"></p></form>`;
+    bindDueClear(app);
+    app.querySelector('#assignment-due-form').addEventListener('submit',async event=>{
+      event.preventDefault();const button=event.currentTarget.querySelector('[type=submit]');button.disabled=true;
+      try{await saveDue();if(account.user?.id===owner&&location.hash===routeAtStart)location.hash=`student/${studentId}`;}
+      catch(error){button.disabled=false;showAccountError('#edit-error',error);}
+    });
+    return;
+  }
   syncRouteNav();
   app.innerHTML=`<a class="button" href="#student/${escapeHtml(studentId)}">← К ученику</a><h1>Редактировать задание</h1><p>Ученик: <strong>${escapeHtml(data.user.name)}</strong></p>
     <form id="assignment-edit-form" class="account-section"><div class="field"><label for="edit-title">Название задания</label><input id="edit-title" name="title" required maxlength="160" value="${escapeHtml(edit.title)}"></div>
+    ${dueFieldMarkup('edit-due',currentDue)}
     ${edit.editableContent ? `<p>Можно убрать отдельные упражнения или подобрать другой набор времён и уровней. Прежние ответы не затрагиваются.</p><details><summary>Упражнений в задании: ${edit.items.length}</summary><fieldset class="assignment-items"><legend>Оставьте нужные упражнения</legend>${edit.items.map((item,index)=>`<label><input type="checkbox" name="exercise" value="${escapeHtml(item.id)}" checked><span>${index+1}. ${escapeHtml(displayPrompt(item))}</span></label>`).join('')}</fieldset></details><button class="button" type="button" id="replace-assignment">Изменить подборку</button>` : '<p>Состав доступен для изменения только до начала работы. Ответы и прогресс сохраняются. Название можно изменить.</p>'}
     <div class="assignment-actions"><button class="button primary" type="submit">Сохранить изменения</button><a class="button" href="#student/${escapeHtml(studentId)}">Отмена</a></div><p id="edit-error" role="alert"></p></form>`;
   const form=app.querySelector('#assignment-edit-form');
+  bindDueClear(app);
   app.querySelector('#replace-assignment')?.addEventListener('click',()=>{
     edit.title=form.elements.title.value;
     renderPractice({...data.user,availableIds:edit.availableIds,assignmentEdit:edit});
@@ -183,7 +202,7 @@ async function renderAssignmentEditor(studentId, assignmentId) {
       if(!ids.length){showAccountMessage('#edit-error','Оставьте хотя бы одно упражнение.');button.disabled=false;return;}
       if(ids.length!==edit.items.length)payload.ids=ids;
     }
-    try {await accountRequest(endpoint+'/edit',payload);if(account.user?.id===owner&&location.hash===routeAtStart)location.hash=`student/${studentId}`;}
+    try {await saveDue();await accountRequest(endpoint+'/edit',payload);if(account.user?.id===owner&&location.hash===routeAtStart)location.hash=`student/${studentId}`;}
     catch(error){button.disabled=false;showAccountError('#edit-error',error);}
   });
 }
@@ -296,7 +315,7 @@ async function renderAccount() {
     if(user.role!=='teacher'&&typeof notificationEntry==='function')app.insertAdjacentHTML('afterbegin',notificationEntry());
     document.querySelector('#account-logout').addEventListener('click',async()=>{
       if(account.draftTimer){clearTimeout(account.draftTimer);account.draftTimer=null;}
-      try { await account.pending.catch(()=>{}); try { await accountRequest('auth/logout',{}); } catch(error) { if(error.status!==401)throw error; } account.user=null;account.csrf=null;state.exercises=null;state.session=restoreSession();clearTodayCache();writeAuthHint();localStorage.setItem('noeon-auth-event',String(Date.now()));await renderAccount(); }
+      try { await account.pending.catch(()=>{}); if(typeof pushLogoutCleanup==='function')await pushLogoutCleanup(); try { await accountRequest('auth/logout',{}); } catch(error) { if(error.status!==401)throw error; } account.user=null;account.csrf=null;state.exercises=null;state.session=restoreSession();clearTodayCache();writeAuthHint();localStorage.setItem('noeon-auth-event',String(Date.now()));await renderAccount(); }
       catch(error){toast(error.message);}
     });
     bindAccountHistory();
@@ -518,8 +537,10 @@ function renderAssignmentPreview(form, selected) {
     box.querySelector('[data-choice-prev]').disabled=page===0;box.querySelector('[data-choice-next]').disabled=(page+1)*10>=available.length;
   }
   function render(focusSelector){
-    preview.innerHTML=`<h1 tabindex="-1" id="assignment-preview-heading">Проверить набор</h1><p>${edit?'Изменения ещё не сохранены.':'Задания ещё не отправлены.'} Заменяйте и добавляйте упражнения из выбранных тем, уровней и форматов. Изменение настроек создаст новый набор.</p><div class="field"><label for="preview-title">Название задания</label><input id="preview-title" maxlength="160" required value="${escapeHtml(form.elements.title.value)}"></div><p id="assignment-preview-count" role="status">В наборе: ${items.length} из 50. Проверяемых полей: ${items.reduce((n,i)=>n+(i.blanks?.length||1),0)}.</p><div class="assignment-actions"><button type="button" class="button" id="preview-settings">Изменить настройки</button><button type="button" class="button" id="preview-add" ${items.length>=50?'disabled':''}>Добавить задание</button><button type="button" class="button primary" id="preview-send" ${!valid()?'disabled':''}>${edit?'Сохранить проверенный набор':'Отправить ученику'}</button></div><p id="assignment-preview-error" role="alert"></p><section id="assignment-choices" class="account-section" hidden aria-labelledby="assignment-choice-heading"><h3 id="assignment-choice-heading">${target===null?'Добавить задание':`Заменить задание ${target+1}`}</h3><div class="field"><label for="assignment-search">Поиск по тексту или номеру задания</label><input id="assignment-search" type="search" value="${escapeHtml(search)}"></div><label><input type="checkbox" id="assignment-search-section" ${acrossSection?'checked':''}> Искать по всему разделу, включая другие темы, уровни и форматы</label><p id="assignment-choice-count" role="status"></p><div id="assignment-choice-list"></div><div class="assignment-actions"><button type="button" class="button" data-choice-prev>Назад по списку</button><button type="button" class="button" data-choice-next>Далее по списку</button><button type="button" class="button" id="preview-close-choices">Закрыть выбор</button></div></section><div id="assignment-preview-items">${items.map((item,n)=>`${!form.assignmentAvailableIds.has(item.id)?`<p role="alert">Задание ${n+1} уже недоступно. Замените или уберите его.</p>`:''}${assignmentPreviewCard(item,n)}`).join('')||'<p>Набор пуст. Добавьте хотя бы одно задание.</p>'}</div><div class="assignment-actions"><button type="button" class="button primary" data-preview-submit ${!valid()?'disabled':''}>${edit?'Сохранить этот набор':'Отправить этот набор ученику'}</button></div>`;
+    preview.innerHTML=`<h1 tabindex="-1" id="assignment-preview-heading">Проверить набор</h1><p>${edit?'Изменения ещё не сохранены.':'Задания ещё не отправлены.'} Заменяйте и добавляйте упражнения из выбранных тем, уровней и форматов. Изменение настроек создаст новый набор.</p><div class="field"><label for="preview-title">Название задания</label><input id="preview-title" maxlength="160" required value="${escapeHtml(form.elements.title.value)}"></div>${edit?'':dueFieldMarkup('preview-due',form.assignmentDue)}<p id="assignment-preview-count" role="status">В наборе: ${items.length} из 50. Проверяемых полей: ${items.reduce((n,i)=>n+(i.blanks?.length||1),0)}.</p><div class="assignment-actions"><button type="button" class="button" id="preview-settings">Изменить настройки</button><button type="button" class="button" id="preview-add" ${items.length>=50?'disabled':''}>Добавить задание</button><button type="button" class="button primary" id="preview-send" ${!valid()?'disabled':''}>${edit?'Сохранить проверенный набор':'Отправить ученику'}</button></div><p id="assignment-preview-error" role="alert"></p><section id="assignment-choices" class="account-section" hidden aria-labelledby="assignment-choice-heading"><h3 id="assignment-choice-heading">${target===null?'Добавить задание':`Заменить задание ${target+1}`}</h3><div class="field"><label for="assignment-search">Поиск по тексту или номеру задания</label><input id="assignment-search" type="search" value="${escapeHtml(search)}"></div><label><input type="checkbox" id="assignment-search-section" ${acrossSection?'checked':''}> Искать по всему разделу, включая другие темы, уровни и форматы</label><p id="assignment-choice-count" role="status"></p><div id="assignment-choice-list"></div><div class="assignment-actions"><button type="button" class="button" data-choice-prev>Назад по списку</button><button type="button" class="button" data-choice-next>Далее по списку</button><button type="button" class="button" id="preview-close-choices">Закрыть выбор</button></div></section><div id="assignment-preview-items">${items.map((item,n)=>`${!form.assignmentAvailableIds.has(item.id)?`<p role="alert">Задание ${n+1} уже недоступно. Замените или уберите его.</p>`:''}${assignmentPreviewCard(item,n)}`).join('')||'<p>Набор пуст. Добавьте хотя бы одно задание.</p>'}</div><div class="assignment-actions"><button type="button" class="button primary" data-preview-submit ${!valid()?'disabled':''}>${edit?'Сохранить этот набор':'Отправить этот набор ученику'}</button></div>`;
     preview.querySelector('#preview-title').addEventListener('input',e=>{form.elements.title.value=e.target.value;});
+    preview.querySelector('#preview-due')?.addEventListener('input',e=>{const due=dueFromInput(e.target.value);form.assignmentDue=Number.isFinite(due)?due:null;});
+    bindDueClear(preview);
     preview.querySelector('#assignment-search').addEventListener('input',e=>{search=e.target.value;page=0;renderChooser();});
     preview.querySelector('#assignment-search-section').addEventListener('change',e=>{acrossSection=e.target.checked;page=0;renderChooser();});
     renderChooser();if(typeof mountTeacherLibrary==='function')mountTeacherLibrary(form,items,preview);if(focusSelector)focus(focusSelector);
@@ -556,10 +577,12 @@ function renderAssignmentPreview(form, selected) {
     }
     if((button.id!=='preview-send'&&!button.hasAttribute('data-preview-submit'))||!valid()||!preview.querySelector('#preview-title').reportValidity())return;
     if(!form.elements.title.value.trim()){preview.querySelector('#assignment-preview-error').textContent='Введите название задания.';focus('#preview-title');return;}
+    const dueInput=preview.querySelector('#preview-due'),due=dueInput?dueFromInput(dueInput.value):null;
+    if(due!==null&&!(due>Date.now()/1000+300)){preview.querySelector('#assignment-preview-error').textContent='Срок выполнения должен быть позже текущего времени.';focus('#preview-due');return;}
     sending=true;preview.querySelectorAll('button,input').forEach(node=>node.disabled=true);
     const ids=items.map(i=>i.id),endpoint=`teacher/students/${encodeURIComponent(studentId)}/assignments`;
     try{
-      await accountRequest(edit?`${endpoint}/${encodeURIComponent(edit.id)}/edit`:endpoint,{title:form.elements.title.value,ids,itemVersions:items.map(i=>i.content_version),...(edit?{version:edit.version}:{})});
+      await accountRequest(edit?`${endpoint}/${encodeURIComponent(edit.id)}/edit`:endpoint,{title:form.elements.title.value,ids,itemVersions:items.map(i=>i.content_version),...(edit?{version:edit.version}:{}),...(!edit&&due!==null?{due}:{})});
       if(typeof clearTeacherLibraryDraft==='function')await clearTeacherLibraryDraft(form).catch(()=>{});
       if(active())location.hash=`student/${encodeURIComponent(studentId)}`;
     }catch(error){

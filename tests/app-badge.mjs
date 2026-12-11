@@ -23,7 +23,7 @@ assert.ok(ctx.appBadgeHint().includes('id="enable-app-badge"'));
 ctx.Notification.permission='denied';
 assert.ok(!ctx.appBadgeHint().includes('id="enable-app-badge"'));
 assert.ok(ctx.appBadgeHint().includes('настройках устройства'));
-assert.ok(ctx.appBadgeHint().includes('фоновая push-доставка ещё не подключена'));
+assert.ok(ctx.appBadgeHint().includes('только при включённых уведомлениях'));
 let finishSet,started;
 const begin=new Promise(resolve=>started=resolve),order=[];
 ctx.navigator.setAppBadge=()=>{order.push('set-start');started();return new Promise(resolve=>finishSet=()=>{order.push('set-end');resolve();});};

@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v137-home-games';
+const CACHE = 'grammar-v138-push';
 const FILES = [
   "./",
   "styles.css",
@@ -163,5 +163,31 @@ self.addEventListener('fetch', event => {
       return response || await network;
     } catch { return await fallback() || Response.error(); }
     finally { clearTimeout(timer); }
+  })());
+});
+// Push: показать уведомление (даже когда сайт закрыт), обновить цифру на иконке, сообщить открытым вкладкам.
+self.addEventListener('push', event => {
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; } catch { data = { body: event.data?.text() || '' }; }
+  const title = data.title || 'Grammar NOEON';
+  event.waitUntil((async () => {
+    await self.registration.showNotification(title, {
+      body: data.body || '', tag: data.tag || undefined, renotify: !!data.tag,
+      icon: '/icons/icon-192.png', badge: '/icons/favicon-32.png', lang: 'ru', data: { url: data.url || '/#notifications' }
+    });
+    if (Number.isInteger(data.badge) && self.navigator?.setAppBadge) { try { if (data.badge > 0) await self.navigator.setAppBadge(data.badge); else await self.navigator.clearAppBadge?.(); } catch {} }
+    const list = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    list.forEach(client => client.postMessage({ type: 'PUSH_RECEIVED' }));
+  })());
+});
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const target = new URL(event.notification.data?.url || '/#notifications', self.location.origin);
+  if (target.origin !== self.location.origin) return;
+  event.waitUntil((async () => {
+    const list = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const open = list.find(client => new URL(client.url).origin === self.location.origin);
+    if (open) { try { await open.focus(); return await open.navigate(target.href); } catch {} }
+    return self.clients.openWindow(target.href);
   })());
 });

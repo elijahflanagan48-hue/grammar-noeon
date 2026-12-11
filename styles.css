@@ -800,3 +800,19 @@ input[type=checkbox],input[type=radio],progress { accent-color:var(--pri); }
 .show-password { display:flex; align-items:center; gap:8px; margin:-4px 0 12px; font-size:14px; color:var(--mut); cursor:pointer; }
 .show-password input { width:18px; height:18px; }
 .join-login { margin-top:18px; color:var(--mut); font-size:14px; }
+/* Push и сроки заданий */
+.push-panel {margin:18px 0;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--surf)}
+.push-panel h2 {font-size:1.15rem;margin:0 0 8px}
+.push-panel[data-push-state="on"] {border-color:color-mix(in srgb,var(--ok) 45%,var(--line))}
+.push-panel[data-push-state="off"] {border-left:5px solid var(--pri)}
+.push-panel .assignment-actions {display:flex;flex-wrap:wrap;gap:8px}
+.push-panel .button {max-width:100%;white-space:normal}
+.push-steps {margin:8px 0 4px;padding-left:1.3em;line-height:1.5}
+.push-steps li+li {margin-top:4px}
+.due-field small {display:block;margin-top:4px;color:var(--mut);font-size:.8rem}
+.due-row {display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.due-row input {flex:1 1 220px;min-width:0;max-width:320px}
+.wc-due {font-weight:600}
+.wc-due.soon {color:color-mix(in srgb,var(--warn) 75%,var(--tx))}
+.wc-due.overdue {color:var(--bad)}
+@media(max-width:600px){.push-panel {padding:14px}.push-panel .button {width:100%}.due-row input {max-width:none;flex-basis:100%}}

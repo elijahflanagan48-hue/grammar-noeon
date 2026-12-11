@@ -10,6 +10,7 @@ import { updatedPracticeSettings, balancedPractice, exerciseTenses, PRACTICE_TEN
 import { grade } from './generated/checker.mjs';
 import { reportFieldTopics, storedTopicSummary, reviewableTranslationField } from './generated/topics.mjs';
 import { assignmentSentenceKeys } from './generated/assignment-keys.mjs';
+import { vapidKeys, validSubscription, sendPush, pushMessage } from './push.mjs';
 
 // Банк либо вшит в сборку (тесты, локально), либо при первом запросе читается частями из ASSETS (боевой деплой, см. build_cloudflare.py).
 const exercises = preloaded ? preloaded : [];
@@ -205,17 +206,96 @@ function practiceFilters(data, excluded = new Set()) {
   return {pool,available:pool.length,size,missing,coverage:covered.size};
 }
 
+// Deadline notices are derived from assignment_due; the due time is part of the id, so a moved deadline is new news.
+const DUE_SOON=86400;
+async function deadlineNotices(db,user) {
+  const teacher=user.role==='teacher',time=now();
+  const rows=await all(db,`SELECT a.id,a.title,a.student_id,a.practice_id,a.created,d.due,d.set_at,p.total_items AS total,COALESCE(u.teacher_name,u.name) AS name,r1.read_at AS soon_read,r2.read_at AS over_read
+    FROM assignment_due d JOIN assignments a ON a.id=d.assignment_id JOIN practice p ON p.id=a.practice_id AND p.user_id=a.student_id
+    JOIN users u ON u.id=a.student_id AND u.teacher_id=a.teacher_id AND u.active=1 LEFT JOIN assignment_controls c ON c.assignment_id=a.id
+    LEFT JOIN notification_reads r1 ON r1.user_id=? AND r1.event_id='due_soon:'||a.id||':'||d.due
+    LEFT JOIN notification_reads r2 ON r2.user_id=? AND r2.event_id='overdue:'||a.id||':'||d.due
+    WHERE ${teacher?'a.teacher_id=?':'a.student_id=? AND a.teacher_id=u.teacher_id'} AND p.completed IS NULL AND COALESCE(c.cancelled,0)=0 AND d.due>? AND d.due<?`,
+    [user.id,user.id,user.id,time-30*86400,time+DUE_SOON]);
+  const out=[];
+  for(const row of rows){
+    const base={title:row.title,practiceId:row.practice_id,due:row.due,total:row.total,studentId:row.student_id,...(teacher?{studentName:row.name}:{})};
+    if(row.due<=time)out.push({...base,id:`overdue:${row.id}:${row.due}`,kind:'overdue',created:row.due,read:row.over_read!==null});
+    // A deadline that came with the assignment less than a day ahead is already in the "new assignment" notice.
+    else if(!teacher&&!(row.set_at<=row.created&&row.created>=row.due-DUE_SOON))out.push({...base,id:`due_soon:${row.id}:${row.due}`,kind:'due_soon',created:Math.max(row.due-DUE_SOON,row.set_at),read:row.soon_read!==null});
+  }
+  return out;
+}
+
+// Optional deadline from the client: unix seconds, at least 5 minutes ahead and within a year.
+function parseDue(value) {
+  if(value===undefined||value===null)return null;
+  if(typeof value!=='number'||!Number.isFinite(value)||value<now()+300||value>now()+366*86400)throw new Problem('Срок выполнения должен быть в будущем (не позже чем через год).');
+  return Math.round(value);
+}
+// Which accounts may receive pushes after a request: the teacher of the acting account and all of that teacher's students.
+const pushScope=new WeakMap();
+const PUSH_TRIGGER=/\/(?:assign|assignments|check|join|review|remediation|edit|restore|due)(?:\/|$)/;
+export function notificationUrl(n) {
+  const id=encodeURIComponent(n.id);
+  if(n.kind==='completed')return `/?read=${id}#report/${encodeURIComponent(n.studentId)}/${encodeURIComponent(n.practiceId)}`;
+  if(n.kind==='joined'||(n.kind==='overdue'&&n.studentName))return `/?read=${id}#student/${encodeURIComponent(n.studentId)}`;
+  if(n.kind==='reviewed')return `/?read=${id}#results/${encodeURIComponent(n.practiceId)}/answer/${Number(n.answerIndex)}/field/${Number(n.fieldIndex)}`;
+  return `/?read=${id}#notifications`;
+}
+// Sends every fresh unread notice of these accounts once to all of their devices. Safe to run concurrently (push_sent claims).
+export async function pushNotices(db,env,userIds,fetcher=fetch) {
+  const ids=[...new Set(userIds.filter(Boolean))];
+  if(!ids.length)return 0;
+  const subs=await all(db,'SELECT s.* FROM push_subscriptions s JOIN users u ON u.id=s.user_id AND u.active=1 WHERE s.user_id IN (SELECT value FROM json_each(?))',[JSON.stringify(ids)]);
+  if(!subs.length)return 0;
+  const keys=await vapidKeys(db),subject=env.PUBLIC_ORIGIN||'https://grammar.noeon.org',time=now();
+  let delivered=0;
+  for(const userId of new Set(subs.map(s=>s.user_id))){
+    const user=await one(db,'SELECT * FROM users WHERE id=? AND active=1',[userId]);
+    if(!user)continue;
+    const rows=await notificationRows(db,user),unread=rows.filter(r=>!r.read);
+    const fresh=unread.filter(r=>r.created>=time-2*86400&&r.created<=time+60);
+    if(!fresh.length)continue;
+    const claims=await db.batch(fresh.map(r=>prepare(db,'INSERT OR IGNORE INTO push_sent(user_id,event_id,sent) VALUES(?,?,?)',[userId,r.id,time])));
+    const todo=fresh.filter((r,i)=>claims[i].meta.changes);
+    if(!todo.length)continue;
+    const messages=todo.length>3?[{title:'Grammar NOEON',body:`Новых уведомлений: ${todo.length}`,url:'/#notifications',tag:'summary'}]
+      :todo.map(r=>({...pushMessage(r),url:notificationUrl(r),tag:r.id}));
+    for(const sub of subs.filter(s=>s.user_id===userId))for(const message of messages){
+      const result=await sendPush({endpoint:sub.endpoint,keys:{p256dh:sub.p256dh,auth:sub.auth}},{...message,badge:unread.length},keys,subject,fetcher);
+      if(result==='gone'){await run(db,'DELETE FROM push_subscriptions WHERE endpoint=?',[sub.endpoint]);break;}
+      if(result==='ok'){delivered++;if(sub.failures)await run(db,'UPDATE push_subscriptions SET failures=0 WHERE endpoint=?',[sub.endpoint]);}
+      else await run(db,'DELETE FROM push_subscriptions WHERE endpoint=? AND failures>=20',[sub.endpoint]).then(()=>run(db,'UPDATE push_subscriptions SET failures=failures+1 WHERE endpoint=?',[sub.endpoint]));
+    }
+  }
+  return delivered;
+}
+export async function pushForTeacher(db,env,teacherId,fetcher=fetch) {
+  if(!teacherId)return 0;
+  const rows=await all(db,'SELECT DISTINCT s.user_id FROM push_subscriptions s JOIN users u ON u.id=s.user_id WHERE u.id=? OR u.teacher_id=?',[teacherId,teacherId]);
+  return pushNotices(db,env,rows.map(r=>r.user_id),fetcher);
+}
+
 async function notificationRows(db,user) {
   const teacher=user.role==='teacher',kind=teacher?'completed':'assigned';
   const condition=teacher?'a.teacher_id=? AND p.completed IS NOT NULL':'a.student_id=? AND COALESCE(c.cancelled,0)=0';
-  const rows=await all(db,`SELECT a.id,a.title,a.student_id,a.practice_id,a.created,p.completed,json_array_length(p.items) AS total,p.score,p.max_score,p.pending_count,${teacher?'COALESCE(u.teacher_name,u.name)':'u.name'} AS name,r.read_at
-    FROM assignments a JOIN practice p ON p.id=a.practice_id AND p.user_id=a.student_id
+  const rows=await all(db,`SELECT a.id,a.title,a.student_id,a.practice_id,a.created,p.completed,json_array_length(p.items) AS total,p.score,p.max_score,p.pending_count,${teacher?'COALESCE(u.teacher_name,u.name)':'u.name'} AS name,r.read_at,d.due
+    FROM assignments a JOIN practice p ON p.id=a.practice_id AND p.user_id=a.student_id LEFT JOIN assignment_due d ON d.assignment_id=a.id
     JOIN users u ON u.id=a.student_id AND u.teacher_id=a.teacher_id AND u.active=1
     LEFT JOIN assignment_controls c ON c.assignment_id=a.id
     LEFT JOIN notification_reads r ON r.user_id=? AND r.event_id=? || ':' || a.id
     WHERE ${condition} ORDER BY (r.read_at IS NULL) DESC,${teacher?'p.completed':'a.created'} DESC,a.id DESC`,[user.id,kind,user.id]);
-  const items=rows.map(row=>({id:kind+':'+row.id,kind,title:row.title,studentId:row.student_id,studentName:row.name,practiceId:row.practice_id,created:teacher?row.completed:row.created,read:row.read_at!==null,total:row.total,score:row.score,maxScore:row.max_score,pending:row.pending_count}));
-  if(teacher)return items;
+  const items=rows.map(row=>({id:kind+':'+row.id,kind,title:row.title,studentId:row.student_id,studentName:row.name,practiceId:row.practice_id,created:teacher?row.completed:row.created,read:row.read_at!==null,total:row.total,score:row.score,maxScore:row.max_score,pending:row.pending_count,due:row.due??null}));
+  items.push(...await deadlineNotices(db,user));
+  if(teacher){
+    // Students who joined by invitation after notices were introduced (older students are not news).
+    const joined=await all(db,`SELECT u.id,COALESCE(u.teacher_name,u.name) AS name,u.created,r.read_at FROM users u
+      LEFT JOIN notification_reads r ON r.user_id=? AND r.event_id='joined:'||u.id
+      WHERE u.teacher_id=? AND u.role='student' AND u.active=1 AND u.created>=COALESCE((SELECT CAST(value AS REAL) FROM app_meta WHERE name='notifications_since'),1e12)`,[user.id,user.id]);
+    items.push(...joined.map(row=>({id:'joined:'+row.id,kind:'joined',title:row.name,studentId:row.id,studentName:row.name,created:row.created,read:row.read_at!==null})));
+    return items.sort((a,b)=>Number(a.read)-Number(b.read)||b.created-a.created||b.id.localeCompare(a.id));
+  }
   // Notices are derived from the saved decision itself. A failed/replayed review
   // cannot create a separate or duplicate delivery; a revised decision is new.
   const eventId="'reviewed:'||p.id||':'||answer.key||':'||field.key||':'||COALESCE(json_extract(field.value,'$.manual_review.revision'),json_extract(field.value,'$.manual_review.at'))";
@@ -331,12 +411,12 @@ async function ownStudent(db, user, id) {
 async function assignments(db, id) {
   const legacy=await all(db,'SELECT p.id FROM practice p JOIN assignments a ON a.practice_id=p.id WHERE a.student_id=? AND p.topic_summary IS NULL',[id]);
   await materialize(db,legacy.map(row=>row.id));
-  const rows=await all(db,`SELECT a.id,a.title,a.created,a.practice_id,p.total_items,p.answered_count,p.draft IS NOT NULL AS has_draft,p.completed,p.score,p.max_score,p.pending_count,COALESCE(c.cancelled,0) AS cancelled,COALESCE(c.version,0) AS version
-    FROM assignments a JOIN practice p ON p.id=a.practice_id AND p.user_id=a.student_id LEFT JOIN assignment_controls c ON c.assignment_id=a.id
+  const rows=await all(db,`SELECT a.id,a.title,a.created,a.practice_id,p.total_items,p.answered_count,p.draft IS NOT NULL AS has_draft,p.completed,p.score,p.max_score,p.pending_count,COALESCE(c.cancelled,0) AS cancelled,COALESCE(c.version,0) AS version,d.due
+    FROM assignments a JOIN practice p ON p.id=a.practice_id AND p.user_id=a.student_id LEFT JOIN assignment_controls c ON c.assignment_id=a.id LEFT JOIN assignment_due d ON d.assignment_id=a.id
     WHERE a.student_id=? ORDER BY a.created DESC,a.id DESC`,[id]);
   return rows.map(row=>({id:row.id,title:row.title,practiceId:row.practice_id,created:new Date(row.created*1000).toISOString(),total:row.total_items,index:row.answered_count,
     version:row.version,editableContent:!row.cancelled&&!row.completed&&!row.answered_count&&!row.has_draft,
-    status:row.cancelled?'cancelled':row.completed?'completed':row.answered_count||row.has_draft?'started':'assigned',score:row.score,maxScore:row.max_score,pending:row.pending_count}));
+    status:row.cancelled?'cancelled':row.completed?'completed':row.answered_count||row.has_draft?'started':'assigned',score:row.score,maxScore:row.max_score,pending:row.pending_count,due:row.due??null}));
 }
 async function assignedSentences(db, studentId) {
   const used = new Map(); used.legacy = [];
@@ -460,6 +540,7 @@ async function route(db, env, request, url, data, responseHeaders) {
       prepare(db, 'UPDATE invites SET used=1 WHERE token=? AND EXISTS(SELECT 1 FROM users WHERE id=?)', [inviteHash, id])
     ]);
     if (!result[0].meta.changes) throw new Problem('Эта ссылка уже использована или устарела. Если вы уже регистрировались, просто войдите. Если нет, попросите у учителя новую ссылку.', 410);
+    pushScope.set(request, invite.teacher_id);
     return login(db, await one(db, 'SELECT * FROM users WHERE id=?', [id]));
   }
   if (path === '/api/auth/demo') throw new Problem('Маршрут не найден.', 404);
@@ -468,6 +549,7 @@ async function route(db, env, request, url, data, responseHeaders) {
   if (!user) throw new Problem('Войдите в личный кабинет.', 401);
   if(!user.last_active||user.last_active<now()-300)await run(db,'UPDATE users SET last_active=? WHERE id=? AND active=1',[now(),user.id]);
   if (method === 'POST' && !equal(request.headers.get('X-CSRF-Token'), user.csrf)) throw new Problem('Обновите страницу и повторите действие.', 403);
+  pushScope.set(request, user.role==='teacher'?user.id:user.teacher_id);
   // Renew at most daily; an expired or deleted session can never be revived.
   if (user.session_expires - now() < SESSION_RENEW_WINDOW && path !== '/api/auth/logout') {
     const renewed = await run(db, 'UPDATE sessions SET expires=MAX(expires,?) WHERE token=? AND expires>?', [now() + SESSION_SECONDS, digest(cookieToken(request)), now()]);
@@ -495,7 +577,9 @@ async function route(db, env, request, url, data, responseHeaders) {
     const id=token(),created=now(),commands=[];
     if(testMatch[2]==='assign') {
       commands.push(prepare(db,'INSERT INTO practice(id,user_id,items,created,total_items,answered_count,topic_summary,levels_json,types_json) SELECT ?,?,?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM users WHERE id=? AND teacher_id=? AND active=1)',[id,recipient.id,JSON.stringify(test.items),created,...metadata(test.items,[]),recipient.id,user.id]));
-      commands.push(prepare(db,'INSERT INTO assignments VALUES(?,?,?,?,?,?)',[token(),user.id,recipient.id,id,assessmentTitle(test.id),created]));
+      const assignmentId=token(),due=parseDue(data.due);
+      commands.push(prepare(db,'INSERT INTO assignments VALUES(?,?,?,?,?,?)',[assignmentId,user.id,recipient.id,id,assessmentTitle(test.id),created]));
+      if(due!==null)commands.push(prepare(db,'INSERT INTO assignment_due(assignment_id,due,set_at) VALUES(?,?,?)',[assignmentId,due,created]));
     } else commands.push(prepare(db,'INSERT INTO practice(id,user_id,items,created,total_items,answered_count,topic_summary,levels_json,types_json) VALUES(?,?,?,?,?,?,?,?,?)',[id,recipient.id,JSON.stringify(test.items),created,...metadata(test.items,[])]));
     await db.batch(commands);return [{id},{}];
   }
@@ -586,6 +670,49 @@ async function route(db, env, request, url, data, responseHeaders) {
     if(!selected.length&&data.all!==true)throw new Problem('Уведомление не найдено.',404);
     if(selected.length)await db.batch(selected.map(r=>prepare(db,'INSERT OR IGNORE INTO notification_reads VALUES(?,?,?)',[user.id,r.id,now()])));
     return [{ok:true},{}];
+  }
+  if(path==='/api/push/key'&&method==='GET')return [{publicKey:(await vapidKeys(db)).publicKey},{}];
+  if(path==='/api/push/subscribe'&&method==='POST') {
+    if(!validSubscription(data.subscription))throw new Problem('Браузер прислал некорректную подписку на уведомления.');
+    const sub=data.subscription;
+    await rateLimit(db,'push-subscribe:'+user.id,30);
+    await run(db,`INSERT INTO push_subscriptions(endpoint,user_id,p256dh,auth,created,failures) VALUES(?,?,?,?,?,0)
+      ON CONFLICT(endpoint) DO UPDATE SET user_id=excluded.user_id,p256dh=excluded.p256dh,auth=excluded.auth,created=excluded.created,failures=0`,[sub.endpoint,user.id,sub.keys.p256dh,sub.keys.auth,now()]);
+    // Notices that already exist are not pushed retroactively to a new device.
+    const rows=await notificationRows(db,user);
+    if(rows.length)await db.batch(rows.map(r=>prepare(db,'INSERT OR IGNORE INTO push_sent(user_id,event_id,sent) VALUES(?,?,?)',[user.id,r.id,now()])));
+    return [{ok:true},{}];
+  }
+  if(path==='/api/push/unsubscribe'&&method==='POST') {
+    if(typeof data.endpoint!=='string'||data.endpoint.length>1000)throw new Problem('Некорректная подписка.');
+    await run(db,'DELETE FROM push_subscriptions WHERE endpoint=? AND user_id=?',[data.endpoint,user.id]);
+    return [{ok:true},{}];
+  }
+  if(path==='/api/push/status'&&method==='POST') {
+    const found=typeof data.endpoint==='string'&&await one(db,'SELECT 1 AS ok FROM push_subscriptions WHERE endpoint=? AND user_id=?',[data.endpoint,user.id]);
+    return [{subscribed:!!found},{}];
+  }
+  if(path==='/api/push/test'&&method==='POST') {
+    await rateLimit(db,'push-test:'+user.id,10);
+    const subs=await all(db,'SELECT * FROM push_subscriptions WHERE user_id=?',[user.id]);
+    if(!subs.length)throw new Problem('На этом аккаунте уведомления ещё не включены.',409);
+    const keys=await vapidKeys(db);let delivered=0;
+    for(const sub of subs){
+      const result=await sendPush({endpoint:sub.endpoint,keys:{p256dh:sub.p256dh,auth:sub.auth}},{title:'Grammar NOEON',body:'Проверка: уведомления работают.',url:'/#notifications',tag:'test'},keys,env.PUBLIC_ORIGIN||'https://grammar.noeon.org');
+      if(result==='gone')await run(db,'DELETE FROM push_subscriptions WHERE endpoint=?',[sub.endpoint]);
+      if(result==='ok')delivered++;
+    }
+    return [{devices:subs.length,delivered},{}];
+  }
+  const dueMatch=path.match(/^\/api\/teacher\/students\/([\w-]+)\/assignments\/([\w-]+)\/due$/);
+  if(dueMatch&&method==='POST') {
+    const student=await ownStudent(db,user,dueMatch[1]);
+    const row=await one(db,'SELECT a.id FROM assignments a WHERE a.id=? AND a.student_id=? AND a.teacher_id=?',[dueMatch[2],student.id,user.id]);
+    if(!row)throw new Problem('Назначение не найдено.',404);
+    const due=parseDue(data.due);
+    if(due===null)await run(db,'DELETE FROM assignment_due WHERE assignment_id=?',[row.id]);
+    else await run(db,'INSERT INTO assignment_due(assignment_id,due,set_at) VALUES(?,?,?) ON CONFLICT(assignment_id) DO UPDATE SET due=excluded.due,set_at=excluded.set_at',[row.id,due,now()]);
+    return [{due},{}];
   }
   const mistakes=path.match(/^\/api\/(?:(?:teacher\/students\/([\w-]+)\/))?mistakes$/);
   if(mistakes&&method==='GET') {
@@ -839,7 +966,7 @@ async function route(db, env, request, url, data, responseHeaders) {
   if (assignMatch && method === 'POST') {
     const student = await ownStudent(db, user, assignMatch[1]);
     if (!student.active) throw new Problem('Кабинет ученика отключён.', 409);
-    const title = clean(data.title, 160), ids = data.ids;
+    const title = clean(data.title, 160), ids = data.ids, due = parseDue(data.due);
     if (!Array.isArray(ids) || !ids.length || ids.length > 50 || ids.some(id => !bank.has(id)||bank.get(id).retired) || new Set(ids).size !== ids.length) throw new Problem('Некорректный набор упражнений.');
     if(data.itemVersions!==undefined&&(!Array.isArray(data.itemVersions)||data.itemVersions.length!==ids.length||ids.some((id,n)=>(bank.get(id).content_version??null)!==data.itemVersions[n])))throw new Problem('Редакция заданий изменилась. Обновите страницу и проверьте набор заново.',409);
     const used = await unavailableSentences(db,student.id), keys = new Set();
@@ -853,7 +980,8 @@ async function route(db, env, request, url, data, responseHeaders) {
         SELECT ?,json_extract(value,'$.key'),json_extract(value,'$.assignment') FROM json_each(?)`, [student.id,JSON.stringify(used.legacy)]),
       prepare(db, 'INSERT INTO practice(id,user_id,items,created,total_items,answered_count,topic_summary,levels_json,types_json) SELECT ?,?,?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM users WHERE id=? AND teacher_id=? AND active=1)', [practiceId,student.id,JSON.stringify(ids.map(id=>bank.get(id))),created,...metadata(ids.map(id=>bank.get(id)),[]),student.id,user.id]),
       prepare(db, 'INSERT INTO assignments VALUES(?,?,?,?,?,?)', [id, user.id, student.id, practiceId, title, created]),
-      prepare(db, 'INSERT INTO assignment_sentences(student_id,sentence_key,assignment_id) SELECT ?,value,? FROM json_each(?)', [student.id,id,JSON.stringify([...keys])])
+      prepare(db, 'INSERT INTO assignment_sentences(student_id,sentence_key,assignment_id) SELECT ?,value,? FROM json_each(?)', [student.id,id,JSON.stringify([...keys])]),
+      ...(due===null?[]:[prepare(db, 'INSERT INTO assignment_due(assignment_id,due,set_at) VALUES(?,?,?)', [id,due,created])])
     ]); } catch(error) {
       if (/FOREIGN KEY constraint failed/.test(error.message))throw new Problem('Кабинет ученика отключён или изменён.',409);
       if (/UNIQUE constraint failed.*assignment_sentences/.test(error.message)) throw new Problem('Эти предложения уже назначены в другой вкладке. Подборка обновлена; отправьте новый набор.',409);
@@ -952,11 +1080,17 @@ async function route(db, env, request, url, data, responseHeaders) {
 }
 
 export async function cleanup(db,time=now()) {
-  await db.batch([prepare(db,'DELETE FROM sessions WHERE expires<?',[time]),prepare(db,'DELETE FROM limits WHERE until_time<?',[time]),prepare(db,'DELETE FROM invites WHERE expires<?',[time-30*86400])]);
+  await db.batch([prepare(db,'DELETE FROM sessions WHERE expires<?',[time]),prepare(db,'DELETE FROM limits WHERE until_time<?',[time]),prepare(db,'DELETE FROM invites WHERE expires<?',[time-30*86400]),prepare(db,'DELETE FROM push_sent WHERE sent<?',[time-60*86400])]);
+}
+// Hourly: cleanup (a few indexed deletes) and deadline reminders ("скоро срок", "просрочено") for accounts with push.
+export async function hourly(db,env) {
+  await cleanup(db);
+  const rows=await all(db,'SELECT DISTINCT user_id FROM push_subscriptions');
+  if(rows.length)await pushNotices(db,env,rows.map(r=>r.user_id));
 }
 export default {
-  async scheduled(event,env,ctx) {ctx.waitUntil(cleanup(env.DB.withSession('first-primary')));},
-  async fetch(request, env) {
+  async scheduled(event,env,ctx) {ctx.waitUntil(hourly(env.DB.withSession('first-primary'),env).catch(error=>console.error('Grammar cron error',error?.name,String(error?.message||'').slice(0,300))));},
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (!url.pathname.startsWith('/api/')) {
       let path;
@@ -1013,6 +1147,9 @@ export default {
       const marker = await one(db, "SELECT value FROM app_meta WHERE name='application'");
       if (marker?.value !== 'grammar-noeon') throw new Problem('База приложения не готова.', 503);
       const [result, extra] = await route(db, env, request, url, data, headers);
+      // Push delivery runs after the response; it never delays or breaks the request itself.
+      if (request.method === 'POST' && pushScope.has(request) && PUSH_TRIGGER.test(url.pathname) && ctx?.waitUntil)
+        ctx.waitUntil(pushForTeacher(db, env, pushScope.get(request)).catch(error => console.error('Grammar push error', error?.name, String(error?.message || '').slice(0, 300))));
       return new Response(JSON.stringify(result), { headers: { ...headers, ...extra } });
     } catch (error) {
       let status = error instanceof Problem ? error.status : 500;

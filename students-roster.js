@@ -241,6 +241,7 @@
       id: item.practiceId ?? item.id, title: item.title || 'Тренировка', status, label: STATUS[status][0], tone: STATUS[status][1],
       date: ts(item.date ?? item.created), index, total, progress: total ? Math.min(100, Math.round(index / total * 100)) : 0,
       pct: max ? Math.round(score / max * 100) : null, score, max, self: item.source === 'self',
+      due: item.due ?? null,
       staleDays: status === 'assigned' && !index && created != null && now - created > STALE_DAYS * DAY ? Math.floor((now - created) / DAY) : 0,
     };
   }
@@ -383,6 +384,8 @@
       if (v.total) meta.push(`<span>${v.index}/${v.total}</span>`);
       if (v.self) meta.push('<span class="roster-chip">самостоятельно</span>');
       if (v.staleDays) meta.push(`<span class="roster-flag">не начато ${v.staleDays} дн.</span>`);
+      const chip = typeof dueChip === 'function' ? dueChip(v.due, v.status) : null;
+      if (chip) meta.push(`<span class="${chip.tone === 'overdue' ? 'roster-flag' : 'roster-chip'}">${escape(chip.tone === 'overdue' ? 'просрочено' : chip.text.toLowerCase())}</span>`);
     }
     const side = extra.side ?? (v.tone === 'done'
       ? (v.pct == null ? '<span class="sp-work-side"><b class="sp-report">Отчёт</b></span>' : `<span class="sp-work-side ${heatClass(v.pct, 5)}"><b>${v.pct}%</b><small>${v.score}/${v.max}</small></span>`)

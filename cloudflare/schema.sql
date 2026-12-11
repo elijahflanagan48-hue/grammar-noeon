@@ -88,3 +88,13 @@ ALTER TABLE users ADD COLUMN pass_salt TEXT;
 ALTER TABLE users ADD COLUMN pass_iter INTEGER;
 CREATE TABLE IF NOT EXISTS password_resets(token TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),expires REAL NOT NULL,used INTEGER NOT NULL DEFAULT 0);
 CREATE INDEX IF NOT EXISTS password_resets_user ON password_resets(user_id);
+
+-- Push notifications and deadlines (0013).
+CREATE TABLE IF NOT EXISTS assignment_due(assignment_id TEXT PRIMARY KEY REFERENCES assignments(id),due REAL NOT NULL,set_at REAL NOT NULL);
+CREATE INDEX IF NOT EXISTS assignment_due_time ON assignment_due(due);
+CREATE TABLE IF NOT EXISTS push_subscriptions(endpoint TEXT PRIMARY KEY,user_id TEXT NOT NULL REFERENCES users(id),p256dh TEXT NOT NULL,auth TEXT NOT NULL,created REAL NOT NULL,failures INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS push_subscriptions_user ON push_subscriptions(user_id);
+CREATE TABLE IF NOT EXISTS push_sent(user_id TEXT NOT NULL REFERENCES users(id),event_id TEXT NOT NULL,sent REAL NOT NULL,PRIMARY KEY(user_id,event_id));
+CREATE INDEX IF NOT EXISTS push_sent_time ON push_sent(sent);
+CREATE TABLE IF NOT EXISTS push_keys(id INTEGER PRIMARY KEY CHECK(id=1),public_key TEXT NOT NULL,private_jwk TEXT NOT NULL,created REAL NOT NULL);
+INSERT OR IGNORE INTO app_meta(name,value) VALUES('notifications_since',CAST(strftime('%s','now') AS TEXT));
