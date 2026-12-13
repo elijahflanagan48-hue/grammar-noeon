@@ -88,7 +88,7 @@ function tenseMapHtml() {
           ${tenseTimelineSvg(row.time, asp.key)}
           <span class="tm-mini" lang="en">${[['＋',(TENSE_EXTRA[item.name]||{}).aff],['−',(TENSE_EXTRA[item.name]||{}).neg],['?',(TENSE_EXTRA[item.name]||{}).q]].filter(f=>f[1]).map(f=>`<span><b>${f[0]}</b>${escapeHtml(f[1].split(' · ')[0])}</span>`).join('')}</span>
           <span class="tm-uses-mini">${item.uses.slice(0,3).map(u=>`<span>${escapeHtml(u)}</span>`).join('')}</span>
-          <span class="tm-markers tm-markers-mini">${item.markers.slice(0,6).map(m=>`<span>${escapeHtml(m)}</span>`).join('')}</span>
+          <span class="tm-markers tm-markers-mini">${item.markers.slice(0,8).map(m=>`<span>${escapeHtml(m)}</span>`).join('')}</span>
           <em lang="en">${escapeHtml(item.examples[0])}<small>${escapeHtml(((TENSE_EXTRA[item.name]||{}).ru||[])[0]||'')}</small></em>
           <span class="tm-tip">💡 ${escapeHtml(TENSE_TIP[item.name]||'')}</span>
         </button>`;
