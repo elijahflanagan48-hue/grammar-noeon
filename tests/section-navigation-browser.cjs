@@ -27,7 +27,7 @@ const fs=require('node:fs'), path=require('node:path'), assert=require('node:ass
       await page.waitForFunction(()=>location.hash.endsWith('/pv-focus')&&document.querySelector('.grammar-breadcrumb [aria-current]').textContent==='Зачем пассив');
       await page.locator('.theory-nav a').filter({hasText:'Особые конструкции'}).click();
       await page.waitForFunction(()=>location.hash.endsWith('/pv-modals')&&document.querySelector('.grammar-breadcrumb [aria-current]').textContent==='Особые конструкции');
-      assert(await page.locator('[data-passive-id="pv-modals"]').evaluate(n=>n.open),'Details opened by existing anchor');
+      assert(await page.locator('[data-passive-id="pv-modals"]').evaluate(n=>{const r=n.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;}),'Existing anchor scrolled into view');
       await page.evaluate(()=>scrollTo(0,0));
       assert(await page.locator('.theory-nav').evaluate(n=>n.scrollWidth<=n.clientWidth),'Navigation is not horizontally clipped');
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));

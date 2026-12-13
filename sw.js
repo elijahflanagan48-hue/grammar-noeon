@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v138-push';
+const CACHE = 'grammar-v139-passive-theatre';
 const FILES = [
   "./",
   "styles.css",
@@ -41,6 +41,9 @@ const FILES = [
   "conditionals-map-data.js",
   "conditionals-map.js",
   "conditionals-map.css",
+  "passive-map-data.js",
+  "passive-map.js",
+  "passive-map.css",
   "content/theory/12-conditionals-rule.html",
   "tense-map.js",
   "tenses-river-map-data.js",

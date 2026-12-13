@@ -399,7 +399,7 @@ function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
   if(active==='conditionals')return conditionalsSectionIndex(anchor);
   if(active==='reported'){const n=Number(anchor.slice(2));return !n||n<9?0:n<11?1:n<14?2:n<20?3:4;}
   if(active==='passive'){
-    if(['pv-focus','pv-flow','pv-agent'].includes(anchor))return 1;
+    if(['pv-focus','pv-flow','pv-agent','pv-russian'].includes(anchor))return 1;
     return !anchor||['pv-table','pv-building','pv-aspect','pv-checklist','selected-form-title','selected-form-note','selected-form-example'].includes(anchor)?0:2;
   }
   if(['превосходная-степень-и-группа','артикли-и-определители'].includes(anchor))return 1;
@@ -500,8 +500,9 @@ async function renderTheory(parts) {
     return;
   }
   if(slug==='passive') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content"><h1>Passive Voice</h1>${passiveToolsHtml()}${passiveRuleHtml()}<a class="button primary theory-practice" href="#practice/passive/${['pv_D1','pv_D2','special'][theorySectionIndex('passive',decodeAnchor(parts.slice(2).join('/')))]}">Перейти к практике →</a></section></div>`;
-    initialisePassiveRule(document.querySelector('.theory-content'));initialisePassiveTools(document.querySelector('.theory-content'));
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof passiveMapHtml==='function'?passiveMapHtml():''}${passiveRuleHtml()}<a class="button primary theory-practice" href="#practice/passive/${['pv_D1','pv_D2','special'][theorySectionIndex('passive',decodeAnchor(parts.slice(2).join('/')))]}">Перейти к практике →</a></section></div>`;
+    initialisePassiveRule(document.querySelector('.theory-content'));
+    if(typeof initialisePassiveMap==='function')initialisePassiveMap(document.querySelector('.theory-content'));
     document.title='Passive Voice — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;

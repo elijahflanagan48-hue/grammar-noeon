@@ -25,6 +25,12 @@ def dump(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2)+'\n')
 
+def rule_anchors():
+    """Якоря правила Passive: id="…" и секции PR_SEC('…') в passive.js (правило собирается шаблонами)."""
+    text = (ROOT/'passive.js').read_text()
+    return set(re.findall(r'id="([a-z0-9-]+)"', text)) | set(re.findall(r"PR_SEC\('([a-z0-9-]+)'", text))
+
+
 def convert(rows, mapping, version, reserved_ids=()):
     if len(set(mapping.values())) != len(mapping):
         raise ValueError('Duplicate output ID in id-map')
@@ -46,7 +52,7 @@ def convert(rows, mapping, version, reserved_ids=()):
         if not re.fullmatch(r'pv7-'+cell+r'-\d{3,}', ident): raise ValueError('Cell changed for '+source)
         refs = ['content/passive/07-passive.md#'+a for a in REFS[cell]]
         for anchor in REFS[cell]:
-            if not re.search(r'id=[\'\"]'+anchor+r'[\'\"]', json.loads(re.search(r'const PASSIVE_RULE_CONTENT=(.*);', (ROOT/'passive.js').read_text())[1])):
+            if anchor not in rule_anchors():
                 raise ValueError('Missing theory anchor: '+anchor)
         fmt = row['format']
         group = dict(gap='sentence',mini='mini_text',mc='choice',which='choice',fix='error_fix')[fmt]
