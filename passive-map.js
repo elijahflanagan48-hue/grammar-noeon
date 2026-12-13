@@ -250,14 +250,20 @@ function initialisePassiveMap(root) {
 
   /* ---------- игры ---------- */
   const trapItems = PVM.items.filter(it => it.trap && it.ex.length === 2);
+  // «Освистать ошибку»: ловушки карты + строки «Найди ошибку» из быстрых игр (noeon-games-data.js, тема passive).
+  const booPool = () => {
+    const traps = trapItems.map(it => ({ bad: it.ex[0][0].replace(/^✗\s*/, ''), good: it.ex[1][0].replace(/^✓\s*/, ''), why: it.mean, open: it.id }));
+    const extra = (window.NoeonGamesData?.passive?.E || []).map(l => { const [main, why = ''] = l.split('|'), m = main.match(/\[([^>\]]+)>([^\]]+)\]/); return m && { bad: main.replace(m[0], m[1]), good: main.replace(m[0], m[2]), why, open: '' }; }).filter(Boolean);
+    return [...traps, ...extra];
+  };
   const checks = [...PVM.spots.filter(s => s.check), ...PVM.items.filter(it => it.check)];
   const GAMES = {
     who: { title: 'Кто в луче?', icon: '🔦', about: 'active или passive', pool: () => PVM_WHO,
       ask: w => { const zone = PVM.items.find(it => it.zone === 'focus'); return { q: `<span class="pvm-g-s">${pvmEsc(w[0]).replace('___', '<span class="pvm-gap">___</span>')}</span><small>(${pvmEsc(w[1])})</small>`, opts: pvmShuffle([w[2], w[3], w[5]].filter(Boolean)), right: w[2], why: w[4], open: zone?.id }; } },
     build: { title: 'Собери форму', icon: '🧩', about: 'be нужного времени + V3', pool: () => Array.from({ length: 10 }, () => 0),
       ask: () => pvmBuildQ() },
-    boo: { title: 'Освистать ошибку', icon: '🍅', about: 'верно или провал?', pool: () => trapItems,
-      ask: it => { const bad = Math.random() < 0.5, s = (bad ? it.ex[0][0] : it.ex[1][0]).replace(/^[✗✓]\s*/, ''); return { q: `<span class="pvm-g-s">${pvmEsc(s)}</span><small>Хлопать или бросать помидоры?</small>`, opts: ['👏 Верно', '🍅 Ошибка'], right: bad ? '🍅 Ошибка' : '👏 Верно', why: `${it.ex[1][0].replace(/^✓\s*/, '')} — ${it.mean}`, open: it.id }; } },
+    boo: { title: 'Освистать ошибку', icon: '🍅', about: 'верно или провал?', pool: () => booPool(),
+      ask: it => { const bad = Math.random() < 0.5, s = bad ? it.bad : it.good; return { q: `<span class="pvm-g-s">${pvmEsc(s)}</span><small>Хлопать или бросать помидоры?</small>`, opts: ['👏 Верно', '🍅 Ошибка'], right: bad ? '🍅 Ошибка' : '👏 Верно', why: `${it.good} — ${it.why}`, open: it.open }; } },
     quiz: { title: 'Викторина', icon: '❓', about: 'вставьте пропущенное', pool: () => checks,
       ask: it => { const m = it.check.match(/\[([^\]]+)\]/), o = m[1].split('|'); return { q: pvmEsc(it.check.replace(m[0], '___')).replace('___', '<span class="pvm-gap">___</span>'), opts: pvmShuffle(o), right: o[0], why: `${it.name} — ${it.kind === 'spot' ? it.pat : it.mean}`, open: it.id }; } },
   };
