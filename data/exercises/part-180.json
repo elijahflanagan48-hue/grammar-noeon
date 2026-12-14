@@ -3,7 +3,7 @@
     "id": "pv7-D11-055",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Liv and Ed (not / to finish) their maths test.",
@@ -34,7 +34,9 @@
         "answer": "did not finish",
         "accepted_answers": [
           "did not finish",
-          "didn't finish"
+          "didn't finish",
+          "have not finished",
+          "haven't finished"
         ],
         "base_verb": "not / to finish",
         "supplied_words": [
@@ -414,10 +416,10 @@
     "id": "pv7-D11-064",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "Ann smiled after the talk, but who she was interviewed by?",
+    "prompt": "Ann had a job talk today. Who she was interviewed by?",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "explanation_ru": "В специальном вопросе Past Simple Passive вспомогательный глагол was ставится перед подлежащим she: who was she interviewed by?",
     "rule_refs": [
@@ -438,11 +440,11 @@
     "practice_group": "error_fix",
     "practice_weight": 7,
     "type": "error_fix",
-    "answer": "Ann smiled after the talk, but who was she interviewed by?",
+    "answer": "Ann had a job talk today. Who was she interviewed by?",
     "accepted_answers": [
-      "Ann smiled after the talk, but who was she interviewed by?"
+      "Ann had a job talk today. Who was she interviewed by?"
     ],
-    "answer_text": "Ann smiled after the talk, but who was she interviewed by?",
+    "answer_text": "Ann had a job talk today. Who was she interviewed by?",
     "has_error": true
   },
   {
@@ -596,7 +598,7 @@
     "id": "pv7-D11-068",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Have you asked why the gate next door isn't been locked yet?",
@@ -623,7 +625,9 @@
     "answer": "Have you asked why the gate next door hasn't been locked yet?",
     "accepted_answers": [
       "Have you asked why the gate next door hasn't been locked yet?",
-      "Have you asked why the gate next door has not been locked yet?"
+      "Have you asked why the gate next door has not been locked yet?",
+      "Have you asked why the gate next door isn't locked yet?",
+      "Have you asked why the gate next door is not locked yet?"
     ],
     "answer_text": "Have you asked why the gate next door hasn't been locked yet?",
     "has_error": true
@@ -1324,7 +1328,7 @@
     "id": "pv7-D11-084",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Pam (never / to tell) that winter coats could be exchanged within two weeks.",
@@ -1354,7 +1358,9 @@
         "id": "pv7-D11-084-b1",
         "answer": "was never told",
         "accepted_answers": [
-          "was never told"
+          "was never told",
+          "had never been told",
+          "has never been told"
         ],
         "base_verb": "never / to tell",
         "supplied_words": [
@@ -1474,7 +1480,7 @@
     "id": "pv7-D2-408",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "A heavy mail box without a return address (might / to lose) at the sorting office.",
@@ -1505,7 +1511,8 @@
         "id": "pv7-D2-408-b1",
         "answer": "might have been lost",
         "accepted_answers": [
-          "might have been lost"
+          "might have been lost",
+          "might be lost"
         ],
         "base_verb": "might / to lose",
         "supplied_words": [
@@ -1896,7 +1903,7 @@
     "id": "pv7-D2-415",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "We walk so fast that we (to reach) our favourite corner coffee shop before the rain starts.",
@@ -1928,7 +1935,8 @@
         "answer": "will have reached",
         "accepted_answers": [
           "will have reached",
-          "'ll have reached"
+          "'ll have reached",
+          "will reach"
         ],
         "base_verb": "to reach",
         "supplied_words": [],
@@ -1947,7 +1955,7 @@
     "id": "pv7-D2-416",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Road workers are finishing the final safety checks on Park Street. By Friday evening, all the new street lights (to test) completely. Drivers (to gain) a much safer route into the town centre.",
@@ -1981,7 +1989,8 @@
         "answer": "will have been tested",
         "accepted_answers": [
           "will have been tested",
-          "'ll have been tested"
+          "'ll have been tested",
+          "will be tested"
         ],
         "base_verb": "to test",
         "supplied_words": [],
@@ -1998,7 +2007,8 @@
         "answer": "will have gained",
         "accepted_answers": [
           "will have gained",
-          "'ll have gained"
+          "'ll have gained",
+          "will gain"
         ],
         "base_verb": "to gain",
         "supplied_words": [],
@@ -2451,7 +2461,7 @@
     "id": "pv7-D2-426",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I am sure that all the returned science books (to sort) onto the shelves before noon.",
@@ -2483,7 +2493,8 @@
         "answer": "will have been sorted",
         "accepted_answers": [
           "will have been sorted",
-          "'ll have been sorted"
+          "'ll have been sorted",
+          "will be sorted"
         ],
         "base_verb": "to sort",
         "supplied_words": [],
@@ -2616,7 +2627,7 @@
     "id": "pv7-D2-429",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "My sister and I went out to check our garden after the storm. Strong winds (to blow) several plastic chairs across the grass. Fortunately, the young apple trees (already / to tie) to wooden stakes.",
@@ -2650,7 +2661,8 @@
         "answer": "had blown",
         "accepted_answers": [
           "had blown",
-          "'d blown"
+          "'d blown",
+          "blew"
         ],
         "base_verb": "to blow",
         "supplied_words": [],
@@ -2825,7 +2837,7 @@
     "id": "pv7-D2-433",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "We read in the local paper about the old town clock tower. Its broken bells (to fix) quietly over the winter months. By spring, the town council (to spend) very little money on the whole project.",
@@ -2859,7 +2871,8 @@
         "answer": "had been fixed",
         "accepted_answers": [
           "had been fixed",
-          "'d been fixed"
+          "'d been fixed",
+          "were fixed"
         ],
         "base_verb": "to fix",
         "supplied_words": [],
@@ -2938,7 +2951,7 @@
     "id": "pv7-D2-435",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Online orders placed before noon (to pack) and shipped by the shop staff before six.",
@@ -2970,7 +2983,9 @@
         "answer": "will have been packed",
         "accepted_answers": [
           "will have been packed",
-          "'ll have been packed"
+          "'ll have been packed",
+          "are packed",
+          "will be packed"
         ],
         "base_verb": "to pack",
         "supplied_words": [],
@@ -3648,7 +3663,7 @@
     "id": "pv7-D1-300",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Moving day is busy. Heavy boxes (to carry) down first. Small bags (to take) in the car.",
@@ -3682,7 +3697,8 @@
         "answer": "are carried",
         "accepted_answers": [
           "are carried",
-          "'re carried"
+          "'re carried",
+          "will be carried"
         ],
         "base_verb": "to carry",
         "supplied_words": [],
@@ -3699,7 +3715,8 @@
         "answer": "will be taken",
         "accepted_answers": [
           "will be taken",
-          "'ll be taken"
+          "'ll be taken",
+          "are taken"
         ],
         "base_verb": "to take",
         "supplied_words": [],
@@ -3859,7 +3876,7 @@
     "id": "pv7-D1-304",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "My old phone broke. Luckily, my photos (to keep) online. They (to show) to my family tonight.",
@@ -3892,7 +3909,9 @@
         "id": "pv7-D1-304-b1",
         "answer": "were kept",
         "accepted_answers": [
-          "were kept"
+          "were kept",
+          "are kept",
+          "had been kept"
         ],
         "base_verb": "to keep",
         "supplied_words": [],
@@ -4170,7 +4189,7 @@
     "id": "pv7-D1-310",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "The park music show starts at seven. Free seats (to keep) near the front. Cold water (to give) to all guests.",
@@ -4202,7 +4221,8 @@
         "answer": "are kept",
         "accepted_answers": [
           "are kept",
-          "'re kept"
+          "'re kept",
+          "will be kept"
         ],
         "base_verb": "to keep",
         "supplied_words": [],
@@ -4219,7 +4239,8 @@
         "answer": "is given",
         "accepted_answers": [
           "is given",
-          "'s given"
+          "'s given",
+          "will be given"
         ],
         "base_verb": "to give",
         "supplied_words": [],

@@ -54,7 +54,7 @@
     "id": "pv7-D2-314",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Eric is happy because his new running shoes (to ship) from the warehouse.",
@@ -86,7 +86,8 @@
         "answer": "have been shipped",
         "accepted_answers": [
           "have been shipped",
-          "'ve been shipped"
+          "'ve been shipped",
+          "were shipped"
         ],
         "base_verb": "to ship",
         "supplied_words": [],
@@ -155,7 +156,7 @@
     "id": "pv7-D2-316",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Carl feels much better now because his sore knee (to treat) by a great doctor.",
@@ -187,7 +188,8 @@
         "answer": "has been treated",
         "accepted_answers": [
           "has been treated",
-          "'s been treated"
+          "'s been treated",
+          "was treated"
         ],
         "base_verb": "to treat",
         "supplied_words": [],
@@ -667,7 +669,7 @@
     "id": "pv7-D2-326",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "When Iris arrived at the library, all the quiet study tables (to reserve) by other students.",
@@ -698,7 +700,8 @@
         "id": "pv7-D2-326-b1",
         "answer": "were reserved",
         "accepted_answers": [
-          "were reserved"
+          "were reserved",
+          "had been reserved"
         ],
         "base_verb": "to reserve",
         "supplied_words": [],
@@ -717,7 +720,7 @@
     "id": "pv7-D2-327",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Local residents are angry because three old oak trees (to cut) down near the river.",
@@ -749,7 +752,8 @@
         "answer": "have been cut",
         "accepted_answers": [
           "have been cut",
-          "'ve been cut"
+          "'ve been cut",
+          "were cut"
         ],
         "base_verb": "to cut",
         "supplied_words": [],
@@ -768,7 +772,7 @@
     "id": "pv7-D2-328",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "The grammar test was hard because the students were explained the new rule too quickly.",
@@ -796,7 +800,8 @@
     "answer": "The grammar test was hard because the new rule was explained to the students too quickly.",
     "accepted_answers": [
       "The grammar test was hard because the new rule was explained to the students too quickly.",
-      "The grammar test was hard because the new rule was explained too quickly."
+      "The grammar test was hard because the new rule was explained too quickly.",
+      "The grammar test was hard because the students were told the new rule too quickly."
     ],
     "answer_text": "The grammar test was hard because the new rule was explained to the students too quickly.",
     "has_error": true
@@ -2055,7 +2060,7 @@
     "id": "pv7-D2-353",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Faye planned a surprise dinner for her sister's birthday. Colourful balloons (to tie) to the chairs in the dining room. When her sister walked in, everyone (to shout) a loud greeting.",
@@ -2088,7 +2093,8 @@
         "id": "pv7-D2-353-b1",
         "answer": "were tied",
         "accepted_answers": [
-          "were tied"
+          "were tied",
+          "had been tied"
         ],
         "base_verb": "to tie",
         "supplied_words": [],
@@ -2657,7 +2663,7 @@
     "id": "pv7-D2-365",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Heavy rain had been falling across the valley for three days. By Tuesday afternoon, several low fields (to flood) by the rising river. Local farmers (to move) their sheep to higher ground before the water reached the barns. Fortunately, the skies cleared by evening.",
@@ -2708,7 +2714,8 @@
         "answer": "had moved",
         "accepted_answers": [
           "had moved",
-          "'d moved"
+          "'d moved",
+          "moved"
         ],
         "base_verb": "to move",
         "supplied_words": [],
@@ -2943,7 +2950,7 @@
     "id": "pv7-D2-371",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "After a short talk, I was explained the salary rules by the friendly manager.",
@@ -2971,7 +2978,9 @@
     "answer": "After a short talk, the salary rules were explained to me by the friendly manager.",
     "accepted_answers": [
       "After a short talk, the salary rules were explained to me by the friendly manager.",
-      "After a short talk, the salary rules were explained by the friendly manager."
+      "After a short talk, the salary rules were explained by the friendly manager.",
+      "After a short talk, I was told the salary rules by the friendly manager.",
+      "After a short talk, the friendly manager explained the salary rules to me."
     ],
     "answer_text": "After a short talk, the salary rules were explained to me by the friendly manager.",
     "has_error": true
@@ -4171,7 +4180,7 @@
     "id": "pv7-D2-396",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Before Friday evening, all the returned science books (to put) back on the main shelves.",
@@ -4203,7 +4212,8 @@
         "answer": "will have been put",
         "accepted_answers": [
           "will have been put",
-          "'ll have been put"
+          "'ll have been put",
+          "will be put"
         ],
         "base_verb": "to put",
         "supplied_words": [],
@@ -4671,7 +4681,7 @@
     "id": "pv7-D2-405",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Notice to all building residents: the main lift will stop working tomorrow morning. Important parts (to repair) by engineers throughout the day. During that time, the lift (not / to move) between floors. Normal service (to return) before six in the evening.",
@@ -4725,7 +4735,9 @@
         "accepted_answers": [
           "will not move",
           "'ll not move",
-          "won't move"
+          "won't move",
+          "will not be moving",
+          "won't be moving"
         ],
         "base_verb": "not / to move",
         "supplied_words": [
