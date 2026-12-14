@@ -1123,7 +1123,7 @@
     "id": "pv7-D5-092",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Before we bought this flat, it was said us to be the quietest home in the building.",
@@ -1149,7 +1149,10 @@
     "type": "error_fix",
     "answer": "Before we bought this flat, it was said to be the quietest home in the building.",
     "accepted_answers": [
-      "Before we bought this flat, it was said to be the quietest home in the building."
+      "Before we bought this flat, it was said to be the quietest home in the building.",
+      "Before we bought this flat, we were told it was the quietest home in the building.",
+      "Before we bought this flat, we were told that it was the quietest home in the building.",
+      "Before we bought this flat, it was said that it was the quietest home in the building."
     ],
     "answer_text": "Before we bought this flat, it was said to be the quietest home in the building.",
     "has_error": true
@@ -1200,7 +1203,7 @@
     "id": "pv7-D6-083",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I (to send) three funny cat videos by my sister this morning.",
@@ -1232,7 +1235,8 @@
         "answer": "have been sent",
         "accepted_answers": [
           "have been sent",
-          "'ve been sent"
+          "'ve been sent",
+          "was sent"
         ],
         "base_verb": "to send",
         "supplied_words": [],
@@ -2079,7 +2083,7 @@
     "id": "pv7-D6-102",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "At the noisy city hotel, you (not / to offer) a quiet room on the top floor.",
@@ -2111,7 +2115,9 @@
         "answer": "were not offered",
         "accepted_answers": [
           "were not offered",
-          "weren't offered"
+          "weren't offered",
+          "are not offered",
+          "aren't offered"
         ],
         "base_verb": "not / to offer",
         "supplied_words": [
@@ -2183,10 +2189,10 @@
     "id": "pv7-D6-104",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "The new city park plan (to talk about) at the town hall meeting.",
+    "prompt": "The new city park plan (to talk about) at yesterday's town hall meeting.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Предложный глагол talk about в пассивном залоге сохраняет предлог about после причастия: was talked about.",
     "rule_refs": [
@@ -2227,7 +2233,7 @@
         ]
       }
     ],
-    "answer_text": "The new city park plan was talked about at the town hall meeting."
+    "answer_text": "The new city park plan was talked about at yesterday's town hall meeting."
   },
   {
     "id": "pv7-D6-105",
@@ -3098,7 +3104,7 @@
     "id": "pv7-D7-084",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Many free tickets (to give) away before the summer park concert starts.",
@@ -3129,7 +3135,10 @@
         "id": "pv7-D7-084-b1",
         "answer": "get given",
         "accepted_answers": [
-          "get given"
+          "get given",
+          "are given",
+          "will be given",
+          "will get given"
         ],
         "base_verb": "to give",
         "supplied_words": [],
@@ -3321,7 +3330,7 @@
     "id": "pv7-D7-089",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "When we return library books early, we (to give) extra reading points.",
@@ -3352,7 +3361,8 @@
         "id": "pv7-D7-089-b1",
         "answer": "get given",
         "accepted_answers": [
-          "get given"
+          "get given",
+          "are given"
         ],
         "base_verb": "to give",
         "supplied_words": [],
@@ -3666,7 +3676,7 @@
     "id": "pv7-D7-097",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Watch out near the court, or someone will (to hit) by a fast ball!",
@@ -3697,7 +3707,8 @@
         "id": "pv7-D7-097-b1",
         "answer": "get hit",
         "accepted_answers": [
-          "get hit"
+          "get hit",
+          "be hit"
         ],
         "base_verb": "to hit",
         "supplied_words": [],
@@ -4228,7 +4239,7 @@
     "id": "pv7-D7-110",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Pete tried to hide the birthday cake, but he (to catch) in the kitchen!",
@@ -4259,7 +4270,8 @@
         "id": "pv7-D7-110-b1",
         "answer": "got caught",
         "accepted_answers": [
-          "got caught"
+          "got caught",
+          "was caught"
         ],
         "base_verb": "to catch",
         "supplied_words": [],

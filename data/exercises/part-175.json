@@ -74,7 +74,7 @@
     "id": "pv7-D1-275",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Chloe's party had a funny problem. While the birthday cake (to carry) into the garden, the dog jumped up. Half of the cream (to ruin) already, so everyone laughed and ate ice cream instead.",
@@ -123,7 +123,8 @@
         "id": "pv7-D1-275-b2",
         "answer": "was ruined",
         "accepted_answers": [
-          "was ruined"
+          "was ruined",
+          "had been ruined"
         ],
         "base_verb": "to ruin",
         "supplied_words": [],
@@ -196,7 +197,7 @@
     "id": "pv7-D1-277",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "The main festival stage is building right now by ten workers.",
@@ -223,7 +224,9 @@
     "type": "error_fix",
     "answer": "The main festival stage is being built right now by ten workers.",
     "accepted_answers": [
-      "The main festival stage is being built right now by ten workers."
+      "The main festival stage is being built right now by ten workers.",
+      "The main festival stage is being built by ten workers right now.",
+      "Ten workers are building the main festival stage right now."
     ],
     "answer_text": "The main festival stage is being built right now by ten workers.",
     "has_error": true
@@ -335,7 +338,7 @@
     "id": "pv7-D1-280",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I am delighted because I (to promote) to team leader after my recent presentation.",
@@ -367,7 +370,8 @@
         "answer": "have been promoted",
         "accepted_answers": [
           "have been promoted",
-          "'ve been promoted"
+          "'ve been promoted",
+          "was promoted"
         ],
         "base_verb": "to promote",
         "supplied_words": [],
@@ -808,7 +812,7 @@
     "id": "pv7-D1-289",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Mobile phones must stay silent because every performance (to record) live for an online broadcast.",
@@ -840,7 +844,9 @@
         "answer": "is recorded",
         "accepted_answers": [
           "is recorded",
-          "'s recorded"
+          "'s recorded",
+          "is being recorded",
+          "will be recorded"
         ],
         "base_verb": "to record",
         "supplied_words": [],
@@ -1110,12 +1116,12 @@
     "id": "pv7-D1-295",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "Hey Toby, sorry I am late — my train ___ yet because of a signal fault.",
+    "prompt": "Hey Toby, sorry I am late — the railway line ___ yet after a signal fault.",
     "instruction_ru": "Выберите правильный вариант.",
-    "explanation_ru": "Слово yet в отрицании требует Present Perfect Passive; для train в единственном числе правильно has not been cleared.",
+    "explanation_ru": "Слово yet в отрицании требует Present Perfect Passive; line — единственное число: has not been cleared.",
     "rule_refs": [
       "content/passive/07-passive.md#pv-table",
       "content/passive/07-passive.md#pv-aspect"
@@ -1153,7 +1159,7 @@
     "id": "pv7-D1-296",
     "topic": "passive",
     "level": "advanced",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Several regular diners complained because their corner table (not / to reserve) despite their phone call earlier that afternoon.",
@@ -1186,7 +1192,9 @@
         "accepted_answers": [
           "had not been reserved",
           "'d not been reserved",
-          "hadn't been reserved"
+          "hadn't been reserved",
+          "was not reserved",
+          "wasn't reserved"
         ],
         "base_verb": "not / to reserve",
         "supplied_words": [
@@ -1516,7 +1524,7 @@
     "id": "pv7-D2-242",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "The teacher spoke clearly, and the pupils were explained the rule.",
@@ -1544,7 +1552,8 @@
     "answer": "The teacher spoke clearly, and the rule was explained to the pupils.",
     "accepted_answers": [
       "The teacher spoke clearly, and the rule was explained to the pupils.",
-      "The teacher spoke clearly, and the rule was explained."
+      "The teacher spoke clearly, and the rule was explained.",
+      "The teacher spoke clearly, and the pupils were told the rule."
     ],
     "answer_text": "The teacher spoke clearly, and the rule was explained to the pupils.",
     "has_error": true
@@ -1603,7 +1612,7 @@
     "id": "pv7-D2-244",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Warm rain (to fall) all morning, so our garden looks green.",
@@ -1634,7 +1643,10 @@
         "id": "pv7-D2-244-b1",
         "answer": "fell",
         "accepted_answers": [
-          "fell"
+          "fell",
+          "was falling",
+          "has fallen",
+          "has been falling"
         ],
         "base_verb": "to fall",
         "supplied_words": [],
@@ -1653,7 +1665,7 @@
     "id": "pv7-D2-245",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I left my umbrella on a bench, and it (to steal).",
@@ -1684,7 +1696,8 @@
         "id": "pv7-D2-245-b1",
         "answer": "was stolen",
         "accepted_answers": [
-          "was stolen"
+          "was stolen",
+          "got stolen"
         ],
         "base_verb": "to steal",
         "supplied_words": [],
@@ -2327,7 +2340,7 @@
     "id": "pv7-D2-259",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Join our swimming club! Free caps (to give) to new members. You (to swim) in a warm pool.",
@@ -2377,7 +2390,9 @@
         "id": "pv7-D2-259-b2",
         "answer": "swim",
         "accepted_answers": [
-          "swim"
+          "swim",
+          "will swim",
+          "can swim"
         ],
         "base_verb": "to swim",
         "supplied_words": [],
@@ -2805,10 +2820,10 @@
     "id": "pv7-D2-269",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "The old town hall burned down, so a new one (to build).",
+    "prompt": "The old town hall burned down, and a new one (to build) in 1992.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Здание построили после пожара в прошлом (burned down), поэтому нужен Past Simple Passive: was built.",
     "rule_refs": [
@@ -2849,7 +2864,7 @@
         ]
       }
     ],
-    "answer_text": "The old town hall burned down, so a new one was built."
+    "answer_text": "The old town hall burned down, and a new one was built in 1992."
   },
   {
     "id": "pv7-D2-270",
@@ -2956,7 +2971,7 @@
     "id": "pv7-D2-272",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Dark clouds covered the sky, and cold wind (to blow) hard.",
@@ -2987,7 +3002,8 @@
         "id": "pv7-D2-272-b1",
         "answer": "blew",
         "accepted_answers": [
-          "blew"
+          "blew",
+          "was blowing"
         ],
         "base_verb": "to blow",
         "supplied_words": [],
@@ -3150,7 +3166,7 @@
     "id": "pv7-D2-276",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I downloaded the new study app, and it (to work) fast.",
@@ -3181,7 +3197,8 @@
         "id": "pv7-D2-276-b1",
         "answer": "worked",
         "accepted_answers": [
-          "worked"
+          "worked",
+          "works"
         ],
         "base_verb": "to work",
         "supplied_words": [],
@@ -3243,7 +3260,7 @@
     "id": "pv7-D2-278",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Rain flooded the pitch, so the football match (to stop).",
@@ -3274,7 +3291,9 @@
         "id": "pv7-D2-278-b1",
         "answer": "was stopped",
         "accepted_answers": [
-          "was stopped"
+          "was stopped",
+          "stopped",
+          "had to be stopped"
         ],
         "base_verb": "to stop",
         "supplied_words": [],
@@ -3293,7 +3312,7 @@
     "id": "pv7-D2-279",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Dinner did not go well. The fish (to burn) in the pan. Smoke (to fill) the whole kitchen.",
@@ -3327,7 +3346,11 @@
         "answer": "was burned",
         "accepted_answers": [
           "was burned",
-          "was burnt"
+          "was burnt",
+          "burned",
+          "burnt",
+          "got burned",
+          "got burnt"
         ],
         "base_verb": "to burn",
         "supplied_words": [],
@@ -3481,7 +3504,7 @@
     "id": "pv7-D2-282",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Everyone in our drama club is thrilled because our short film (to choose) for the city festival!",
@@ -3513,7 +3536,8 @@
         "answer": "has been chosen",
         "accepted_answers": [
           "has been chosen",
-          "'s been chosen"
+          "'s been chosen",
+          "was chosen"
         ],
         "base_verb": "to choose",
         "supplied_words": [],
@@ -3532,7 +3556,7 @@
     "id": "pv7-D2-283",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Fog covered the runway, so Owen's evening flight (to delay).",
@@ -3563,7 +3587,9 @@
         "id": "pv7-D2-283-b1",
         "answer": "was delayed",
         "accepted_answers": [
-          "was delayed"
+          "was delayed",
+          "has been delayed",
+          "had been delayed"
         ],
         "base_verb": "to delay",
         "supplied_words": [],
@@ -4105,7 +4131,7 @@
     "id": "pv7-D2-295",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Visit our town in May, and you (to welcome) with music.",
@@ -4137,7 +4163,8 @@
         "answer": "are welcomed",
         "accepted_answers": [
           "are welcomed",
-          "'re welcomed"
+          "'re welcomed",
+          "will be welcomed"
         ],
         "base_verb": "to welcome",
         "supplied_words": [],
@@ -4253,7 +4280,7 @@
     "id": "pv7-D2-298",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I walk through the central park on my way to work. Usually, the main gates (to open) at seven in the morning. Yesterday, a park worker (to open) them late because a tree branch blocked the path.",
@@ -4287,7 +4314,8 @@
         "answer": "are opened",
         "accepted_answers": [
           "are opened",
-          "'re opened"
+          "'re opened",
+          "open"
         ],
         "base_verb": "to open",
         "supplied_words": [],
@@ -4517,12 +4545,12 @@
     "id": "pv7-D2-305",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Our school basketball team ___ at the sports hall when the lights suddenly went out.",
     "instruction_ru": "Выберите правильный вариант.",
-    "explanation_ru": "Команда сама тренировалась в момент отключения света (went out), поэтому используется Past Continuous Active: was training.",
+    "explanation_ru": "Команда сама тренировалась в момент отключения света (went out): Past Continuous Active. Team в британском английском согласуется и с was, и с were.",
     "rule_refs": [
       "content/passive/07-passive.md#pv-focus",
       "content/passive/07-passive.md#pv-boundaries"
@@ -4550,7 +4578,8 @@
     ],
     "correct_option_index": 0,
     "accepted_option_indices": [
-      0
+      0,
+      2
     ],
     "answer": "was training",
     "summary": "Our school basketball team was training at the sports hall when the lights suddenly went out.",
@@ -4560,7 +4589,7 @@
     "id": "pv7-D2-306",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Dean forgot about the dinner in the oven, so the meat (to burn) completely.",
@@ -4592,7 +4621,15 @@
         "answer": "was burned",
         "accepted_answers": [
           "was burned",
-          "was burnt"
+          "was burnt",
+          "burned",
+          "burnt",
+          "got burned",
+          "got burnt",
+          "had burned",
+          "had burnt",
+          "had been burned",
+          "had been burnt"
         ],
         "base_verb": "to burn",
         "supplied_words": [],
@@ -4777,7 +4814,7 @@
     "id": "pv7-D2-310",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Please keep your boarding pass ready near gate four. Right now, your big bags (to load) onto the plane. You (to board) the aircraft in about ten minutes.",
@@ -4830,7 +4867,9 @@
           "will board",
           "'ll board",
           "are going to board",
-          "'re going to board"
+          "'re going to board",
+          "will be boarding",
+          "are boarding"
         ],
         "base_verb": "to board",
         "supplied_words": [],

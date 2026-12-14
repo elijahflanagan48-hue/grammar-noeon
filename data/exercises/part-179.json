@@ -362,7 +362,7 @@
     "id": "pv7-D8-056",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Our kind history teacher (to let) us finish the group project at home.",
@@ -392,7 +392,8 @@
         "id": "pv7-D8-056-b1",
         "answer": "let",
         "accepted_answers": [
-          "let"
+          "let",
+          "lets"
         ],
         "base_verb": "to let",
         "supplied_words": [],
@@ -589,7 +590,7 @@
     "id": "pv7-D8-061",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Store staff (to teach) to pack glass jars carefully at the front counter.",
@@ -620,7 +621,9 @@
         "answer": "are taught",
         "accepted_answers": [
           "are taught",
-          "'re taught"
+          "'re taught",
+          "were taught",
+          "have been taught"
         ],
         "base_verb": "to teach",
         "supplied_words": [],
@@ -1357,7 +1360,7 @@
     "id": "pv7-D9-052",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "We cannot walk into the flower garden because the wooden gate (to close) for the night.",
@@ -1388,7 +1391,8 @@
         "answer": "is closed",
         "accepted_answers": [
           "is closed",
-          "'s closed"
+          "'s closed",
+          "has been closed"
         ],
         "base_verb": "to close",
         "supplied_words": [],
@@ -1554,7 +1558,7 @@
     "id": "pv7-D9-056",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "No cars can drive through the valley today because the mountain road is closing after heavy rain.",
@@ -1580,7 +1584,8 @@
     "type": "error_fix",
     "answer": "No cars can drive through the valley today because the mountain road is closed after heavy rain.",
     "accepted_answers": [
-      "No cars can drive through the valley today because the mountain road is closed after heavy rain."
+      "No cars can drive through the valley today because the mountain road is closed after heavy rain.",
+      "No cars can drive through the valley today because the mountain road has been closed after heavy rain."
     ],
     "answer_text": "No cars can drive through the valley today because the mountain road is closed after heavy rain.",
     "has_error": true
@@ -2426,7 +2431,7 @@
     "id": "pv7-D10-041",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "During the winter class trip, the whole hill was covered ___ soft white snow.",
@@ -2458,7 +2463,8 @@
     ],
     "correct_option_index": 1,
     "accepted_option_indices": [
-      1
+      1,
+      2
     ],
     "answer": "with",
     "summary": "During the winter class trip, the whole hill was covered with soft white snow.",
@@ -3168,7 +3174,7 @@
     "id": "pv7-D10-059",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "According to the wall sign, your wet umbrella must be covered ___ a plastic bag inside.",
@@ -3200,6 +3206,7 @@
     ],
     "correct_option_index": 3,
     "accepted_option_indices": [
+      2,
       3
     ],
     "answer": "with",
@@ -3252,12 +3259,12 @@
     "id": "pv7-D10-061",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Our coach was worried ___ the wet grass before our Saturday morning football match.",
     "instruction_ru": "Выберите правильный вариант.",
-    "explanation_ru": "Устойчивое выражение worried about переводится как «обеспокоен чем-либо»: was worried about.",
+    "explanation_ru": "Чем обеспокоен — worried about; возможно и worried by.",
     "rule_refs": [
       "content/passive/07-passive.md#pv-agent"
     ],
@@ -3284,6 +3291,7 @@
     ],
     "correct_option_index": 3,
     "accepted_option_indices": [
+      0,
       3
     ],
     "answer": "about",
@@ -3732,7 +3740,7 @@
     "id": "pv7-D11-042",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Exam marks (not / to show) on the wall today.",
@@ -3764,7 +3772,11 @@
         "accepted_answers": [
           "will not be shown",
           "'ll not be shown",
-          "won't be shown"
+          "won't be shown",
+          "are not shown",
+          "aren't shown",
+          "are not being shown",
+          "aren't being shown"
         ],
         "base_verb": "not / to show",
         "supplied_words": [

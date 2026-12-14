@@ -230,7 +230,7 @@
     "id": "pv7-D1-178",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "The family next door is very kind. Last Sunday we (to invite) for tea. Their dog (to walk) by my son.",
@@ -280,7 +280,8 @@
         "answer": "is walked",
         "accepted_answers": [
           "is walked",
-          "'s walked"
+          "'s walked",
+          "was walked"
         ],
         "base_verb": "to walk",
         "supplied_words": [],
@@ -350,7 +351,7 @@
     "id": "pv7-D1-180",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Are you free tonight? Your favourite play (to show) at seven.",
@@ -384,7 +385,8 @@
           "will be shown",
           "'ll be shown",
           "is going to be shown",
-          "'s going to be shown"
+          "'s going to be shown",
+          "is shown"
         ],
         "base_verb": "to show",
         "supplied_words": [],
@@ -499,7 +501,7 @@
     "id": "pv7-D1-183",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "She smiled because her letter (to send) on time.",
@@ -530,7 +532,8 @@
         "id": "pv7-D1-183-b1",
         "answer": "was sent",
         "accepted_answers": [
-          "was sent"
+          "was sent",
+          "had been sent"
         ],
         "base_verb": "to send",
         "supplied_words": [],
@@ -549,7 +552,7 @@
     "id": "pv7-D1-184",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Don't worry: all hotel guests (to help) with their bags.",
@@ -581,7 +584,8 @@
         "answer": "will be helped",
         "accepted_answers": [
           "will be helped",
-          "'ll be helped"
+          "'ll be helped",
+          "are helped"
         ],
         "base_verb": "to help",
         "supplied_words": [],
@@ -653,7 +657,7 @@
     "id": "pv7-D1-186",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "We worked hard, and our group (to give) top marks.",
@@ -684,7 +688,8 @@
         "id": "pv7-D1-186-b1",
         "answer": "was given",
         "accepted_answers": [
-          "was given"
+          "was given",
+          "were given"
         ],
         "base_verb": "to give",
         "supplied_words": [],
@@ -1479,7 +1484,7 @@
     "id": "pv7-D1-202",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Fresh bread (to bring) to the big food shop at six.",
@@ -1511,7 +1516,8 @@
         "answer": "is brought",
         "accepted_answers": [
           "is brought",
-          "'s brought"
+          "'s brought",
+          "was brought"
         ],
         "base_verb": "to bring",
         "supplied_words": [],
@@ -1816,7 +1822,7 @@
     "id": "pv7-D1-208",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Our old flat is empty now because everything (to move).",
@@ -1847,7 +1853,9 @@
         "id": "pv7-D1-208-b1",
         "answer": "was moved",
         "accepted_answers": [
-          "was moved"
+          "was moved",
+          "has been moved",
+          "had been moved"
         ],
         "base_verb": "to move",
         "supplied_words": [],
@@ -2110,7 +2118,7 @@
     "id": "pv7-D1-214",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Free gifts will be add to every big order.",
@@ -2137,7 +2145,8 @@
     "type": "error_fix",
     "answer": "Free gifts will be added to every big order.",
     "accepted_answers": [
-      "Free gifts will be added to every big order."
+      "Free gifts will be added to every big order.",
+      "Free gifts are added to every big order."
     ],
     "answer_text": "Free gifts will be added to every big order.",
     "has_error": true
@@ -2442,12 +2451,12 @@
     "id": "pv7-D1-221",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "Our sports hall is closed today. The floor (to wash) after the morning class. Tomorrow, the broken door (to fix).",
+    "prompt": "Our sports hall is closed today. The floor (to wash) after the morning class, so it is still wet. Tomorrow, the broken door (to fix).",
     "instruction_ru": "Раскройте скобки в тексте.",
-    "explanation_ru": "Пол помыли после утреннего занятия в прошлом (was washed), а tomorrow указывает на будущее: will be fixed.",
+    "explanation_ru": "Пол помыли после утреннего занятия, и он ещё мокрый: was washed или has been washed. Tomorrow указывает на будущее: will be fixed.",
     "rule_refs": [
       "content/passive/07-passive.md#pv-table",
       "content/passive/07-passive.md#pv-aspect"
@@ -2475,13 +2484,15 @@
         "id": "pv7-D1-221-b1",
         "answer": "was washed",
         "accepted_answers": [
-          "was washed"
+          "was washed",
+          "has been washed",
+          "has just been washed"
         ],
         "base_verb": "to wash",
         "supplied_words": [],
         "tense_or_construction": "pv_past_simple",
         "voice": "passive",
-        "explanation_ru": "Пол помыли после утреннего занятия в прошлом (was washed), а tomorrow указывает на будущее: will be fixed.",
+        "explanation_ru": "Пол помыли после утреннего занятия, и он ещё мокрый: was washed или has been washed. Tomorrow указывает на будущее: will be fixed.",
         "rule_refs": [
           "content/passive/07-passive.md#pv-table",
           "content/passive/07-passive.md#pv-aspect"
@@ -2500,14 +2511,14 @@
         "supplied_words": [],
         "tense_or_construction": "pv_future_simple",
         "voice": "passive",
-        "explanation_ru": "Пол помыли после утреннего занятия в прошлом (was washed), а tomorrow указывает на будущее: will be fixed.",
+        "explanation_ru": "Пол помыли после утреннего занятия, и он ещё мокрый: was washed или has been washed. Tomorrow указывает на будущее: will be fixed.",
         "rule_refs": [
           "content/passive/07-passive.md#pv-table",
           "content/passive/07-passive.md#pv-aspect"
         ]
       }
     ],
-    "answer_text": "Our sports hall is closed today. The floor was washed after the morning class. Tomorrow, the broken door will be fixed."
+    "answer_text": "Our sports hall is closed today. The floor was washed after the morning class, so it is still wet. Tomorrow, the broken door will be fixed."
   },
   {
     "id": "pv7-D1-222",
@@ -2567,7 +2578,7 @@
     "id": "pv7-D1-223",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Important letters (to sign) by the boss before noon.",
@@ -2599,7 +2610,8 @@
         "answer": "are signed",
         "accepted_answers": [
           "are signed",
-          "'re signed"
+          "'re signed",
+          "will be signed"
         ],
         "base_verb": "to sign",
         "supplied_words": [],
@@ -2661,7 +2673,7 @@
     "id": "pv7-D1-225",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Did you hear? Our maths teacher (to ask) to lead the class.",
@@ -2692,7 +2704,8 @@
         "id": "pv7-D1-225-b1",
         "answer": "was asked",
         "accepted_answers": [
-          "was asked"
+          "was asked",
+          "has been asked"
         ],
         "base_verb": "to ask",
         "supplied_words": [],
@@ -3322,7 +3335,7 @@
     "id": "pv7-D1-238",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I sent a message, but it (not / to open).",
@@ -3354,7 +3367,9 @@
         "answer": "was not opened",
         "accepted_answers": [
           "was not opened",
-          "wasn't opened"
+          "wasn't opened",
+          "has not been opened",
+          "hasn't been opened"
         ],
         "base_verb": "not / to open",
         "supplied_words": [
@@ -3584,7 +3599,7 @@
     "id": "pv7-D1-244",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I feel much better today. My sore arm (to help) by the warm cream. Next Friday, I (to see) by the doctor again.",
@@ -3617,7 +3632,8 @@
         "id": "pv7-D1-244-b1",
         "answer": "was helped",
         "accepted_answers": [
-          "was helped"
+          "was helped",
+          "has been helped"
         ],
         "base_verb": "to help",
         "supplied_words": [],
@@ -3852,7 +3868,7 @@
     "id": "pv7-D1-249",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Music fans are thrilled because an extra concert date (to add) to the summer tour.",
@@ -3884,7 +3900,8 @@
         "answer": "has been added",
         "accepted_answers": [
           "has been added",
-          "'s been added"
+          "'s been added",
+          "was added"
         ],
         "base_verb": "to add",
         "supplied_words": [],
@@ -4204,7 +4221,7 @@
     "id": "pv7-D1-257",
     "topic": "passive",
     "level": "basic",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "A big tree fell in the park last night. Two lamps (to break). The path (to clear) this afternoon.",
@@ -4237,7 +4254,8 @@
         "id": "pv7-D1-257-b1",
         "answer": "were broken",
         "accepted_answers": [
-          "were broken"
+          "were broken",
+          "broke"
         ],
         "base_verb": "to break",
         "supplied_words": [],
@@ -4395,7 +4413,7 @@
     "id": "pv7-D1-260",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Mind the wet walls: the hallway (to paint) bright yellow today.",
@@ -4427,7 +4445,9 @@
         "answer": "is being painted",
         "accepted_answers": [
           "is being painted",
-          "'s being painted"
+          "'s being painted",
+          "has been painted",
+          "was painted"
         ],
         "base_verb": "to paint",
         "supplied_words": [],
@@ -4500,7 +4520,7 @@
     "id": "pv7-D1-262",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "I am so excited because I (to offer) the design job at last!",
@@ -4532,7 +4552,8 @@
         "answer": "have been offered",
         "accepted_answers": [
           "have been offered",
-          "'ve been offered"
+          "'ve been offered",
+          "was offered"
         ],
         "base_verb": "to offer",
         "supplied_words": [],
@@ -4982,7 +5003,7 @@
     "id": "pv7-D1-271",
     "topic": "passive",
     "level": "medium",
-    "content_version": "passive-2026-11-25.2",
+    "content_version": "passive-2026-12-14.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "prompt": "Good news at the local clinic! A new waiting area (to open) for parents and young children. Also, all test results (to send) by text message from next week. Patients will save a lot of time.",
@@ -5016,7 +5037,8 @@
         "answer": "has been opened",
         "accepted_answers": [
           "has been opened",
-          "'s been opened"
+          "'s been opened",
+          "was opened"
         ],
         "base_verb": "to open",
         "supplied_words": [],
