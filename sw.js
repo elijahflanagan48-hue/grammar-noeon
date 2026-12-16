@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v139-passive-theatre';
+const CACHE = 'grammar-v141-inversion';
 const FILES = [
   "./",
   "styles.css",
@@ -37,6 +37,9 @@ const FILES = [
   "infinitive-gerund.css",
   "content/theory/11-infinitive-gerund-rule.html",
   "conditionals.js",
+  "inversion.js",
+  "inversion.css",
+  "content/theory/13-inversion-rule.html",
   "conditionals.css",
   "conditionals-map-data.js",
   "conditionals-map.js",

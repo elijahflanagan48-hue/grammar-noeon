@@ -19,7 +19,7 @@ const broken=[{id:'fixture',prompt:'I (to work). It {{2:test}}.',blanks:[{answer
 assert(checkItems([{id:'name',prompt:'(Emily / to work) here?',blanks:[{answer:'Has Emily worked',accepted_answers:['Has worked']}]}]).some(x=>x.kind==='question_subject_missing'));
 assert.deepEqual(checkItems([{id:'speaking',topic:'speaking',prompt:'Mira (says / tells) us about her day.',blanks:[{answer:'tells'}]}]),[]);
 // This subject heuristic was authored for the original active-tense bank.
-const items=loadBank().filter(i=>i.topic!=='passive'&&i.topic!=='conditionals');assert.deepEqual(checkItems(items),[]);
+const items=loadBank().filter(i=>i.topic!=='passive'&&i.topic!=='conditionals'&&i.topic!=='inversion');assert.deepEqual(checkItems(items),[]);
 const item=items.find(i=>i.id==='src-u03-092');
 const historical=structuredClone(item);historical.content_version='historical-fixture';historical.blanks[0].answer='have chosen';historical.blanks[0].accepted_answers=['have chosen'];assert.equal(grade(historical,['have chosen']).correct,true,'Historical embedded keys retain their original grading');
 for(const check of [evaluate,(i,a)=>grade(i,a).correct]){assert.equal(check(item,['has chosen']),true);assert.equal(check(item,['have chosen']),false);}

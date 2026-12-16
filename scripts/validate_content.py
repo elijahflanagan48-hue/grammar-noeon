@@ -23,7 +23,7 @@ def main() -> None:
         items.extend(chunk)
 
     passive = [item for item in items if item.get('topic')=='passive']
-    tenses = [item for item in items if not item['id'].startswith('cmp-') and item.get('topic') not in {'passive','modals','reported','nouns','speaking','infinitive','conditionals','comparison'}]
+    tenses = [item for item in items if not item['id'].startswith('cmp-') and item.get('topic') not in {'passive','modals','reported','nouns','speaking','infinitive','conditionals','inversion','comparison'}]
     modals = [item for item in items if item.get('topic') == 'modals']
     assert len(modals) == manifest['sections']['modals'] == 1140
     if (SOURCE / 'data/modal-verbs.exercises.jsonl').exists():
@@ -65,7 +65,7 @@ def main() -> None:
 
     assert manifest["levels3"] == dict(__import__("collections").Counter(i["level"] for i in items))
     for item in items:
-        if item.get('topic') not in ('modals','reported','nouns','speaking','infinitive','conditionals'):
+        if item.get('topic') not in ('modals','reported','nouns','speaking','infinitive','conditionals','inversion'):
             assert not re.search(r"\bshall\b|\bshan[’']t\b", json.dumps(item, ensure_ascii=False), re.I), (item['id'], 'shall in current exercise')
         assert item.get("level") in {"basic", "medium", "advanced"}, item["id"]
         assert not forbidden.intersection(item), item["id"]
@@ -111,8 +111,8 @@ def main() -> None:
             assert item.get("answer") is not None, item["id"]
 
     theory = json.loads((ROOT / "data/theory.json").read_text(encoding="utf-8"))
-    assert len(theory) == 13
-    assert {entry['id'] for entry in theory} == {'foundations', 'present', 'past', 'future', 'contrasts', 'comparison', 'passive', 'modals', 'reported', 'nouns', 'speaking', 'infinitive', 'conditionals'}
+    assert len(theory) == 14
+    assert {entry['id'] for entry in theory} == {'foundations', 'present', 'past', 'future', 'contrasts', 'comparison', 'passive', 'modals', 'reported', 'nouns', 'speaking', 'infinitive', 'conditionals', 'inversion'}
     assert all(entry["id"] != "sources" for entry in theory)
     assert not (ROOT / "content/theory/SOURCES.md").exists()
     for entry in theory:

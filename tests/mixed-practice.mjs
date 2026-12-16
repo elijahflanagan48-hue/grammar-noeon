@@ -7,7 +7,7 @@ const ctx={document:{querySelector(){return {}}},localStorage:{getItem(){return 
 vm.createContext(ctx);vm.runInContext(fs.readFileSync(new URL('app.js',root),'utf8').replace(/initialise\(\);/,''),ctx);
 const sectionOf=item=>ctx.exerciseSection(item);
 const live=bank.filter(item=>!item.retired&&ctx.supportedResponseContract(item)&&ctx.exerciseTenses(item).length);
-const sections=['tenses','passive','modals','conditionals','reported','infinitive','nouns','comparison','speaking'];
+const sections=['tenses','passive','modals','conditionals','reported','infinitive','nouns','comparison','speaking','inversion'];
 for(const id of sections)assert.ok(live.some(item=>sectionOf(item)===id),'no live items for '+id);
 const count=(items)=>items.reduce((m,item)=>m.set(sectionOf(item),(m.get(sectionOf(item))||0)+1),new Map());
 

@@ -1,0 +1,29 @@
+/* Inversion: правило поверх токенов .mv / .sv / .ig / .cd (inversion.js). Всё внутри .iv, телефон в первую очередь. */
+.iv .iv-line{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0!important;font-size:15.5px;line-height:1.35}
+.iv .iv-line>span,.iv .iv-legend>span,.iv .iv-steps .iv-a{border-radius:9px;padding:5px 10px;font-weight:700}
+.iv .iv-t{background:var(--mv-pr-bg);color:var(--mv-pr)}
+.iv .iv-a{background:var(--mv-accent);color:var(--mv-card)}
+.iv .iv-s{background:var(--mv-of-bg);color:var(--mv-of)}
+.iv .iv-line>.iv-v,.iv .iv-legend>.iv-v{background:var(--mv-card);border:1px solid var(--mv-line);color:var(--mv-ink);font-weight:500}
+.iv .iv-legend{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0!important;font-size:12.5px!important}
+.iv .iv-legend>span{padding:3px 9px}
+.iv .iv-legend .iv-t{color:var(--mv-pr)}
+.iv .iv-lv{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;letter-spacing:0;border-radius:999px;padding:3px 10px}
+.iv .iv-lv.iv-b{background:var(--mv-ab-bg);color:var(--mv-ab)}
+.iv .iv-lv.iv-m{background:var(--mv-of-bg);color:var(--mv-of)}
+.iv .iv-lv.iv-a{background:var(--mv-du-bg);color:var(--mv-du)}
+.iv .iv-flip .cd-ru{color:var(--mv-ad)}
+.iv .iv-steps{margin:0 0 4px;padding-left:20px;display:grid;gap:5px;font-size:14.5px}
+.iv .iv-steps .iv-a{padding:1px 8px}
+.iv .iv-fk{font-weight:800;font-size:16px}
+.iv .iv-k-y{color:var(--mv-ad)}.iv .iv-k-w{color:var(--mv-ab)}.iv .iv-k-n{color:var(--mv-du)}
+.iv .iv-fx{font-size:15.5px}.iv .iv-fx b{margin-right:6px}
+.iv .iv-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 12px}
+.iv .iv-duo>div{border:1px solid var(--mv-line);border-radius:14px;padding:8px 12px 10px;background:var(--mv-head)}
+.iv .iv-duo small{color:var(--mv-muted);font-size:13px}
+@media(max-width:640px){.iv .iv-duo{grid-template-columns:1fr}}
+.iv .iv-from{color:var(--mv-muted);font-size:14px}
+.iv .iv-chipset{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:7px;margin:10px 0 12px}
+.iv .iv-chipset span{display:grid;border-radius:12px;padding:8px 11px;background:var(--mv-pr-bg)}
+.iv .iv-chipset b{color:var(--mv-pr);font-size:14px}.iv .iv-chipset small{color:var(--mv-muted);font-size:12.5px}
+.iv .sv-v{max-width:96px}

@@ -1,0 +1,3986 @@
+[
+  {
+    "id": "inv-0101",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Hardly had the lesson started ___ the fire alarm went off.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "Пара к hardly — when.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "options": [
+      "when",
+      "then",
+      "that",
+      "than"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "when"
+  },
+  {
+    "id": "inv-0102",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "No sooner ___ the email than she saw the mistake in it.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "No sooner впереди: had, подлежащее, третья форма.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "options": [
+      "Laura had sent",
+      "Laura sent",
+      "had sent Laura",
+      "had Laura sent"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "had Laura sent"
+  },
+  {
+    "id": "inv-0103",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The waiter was very quick. Scarcely ___ down our forks when he took the plates away.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "Scarcely впереди, прошлое: had перед подлежащим.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "options": [
+      "we put",
+      "we had put",
+      "had we put",
+      "have we put"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "had we put"
+  },
+  {
+    "id": "inv-0104",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Why are you so wet?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "No sooner, had, подлежащее; вторая часть — после than, порядок прямой.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "blocks": [
+      "it",
+      "raining.",
+      "had",
+      "I",
+      "than",
+      "home",
+      "left",
+      "No sooner",
+      "started"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0104-b1",
+        "answer": "No sooner had I left home than it started raining.",
+        "accepted_answers": [
+          "No sooner had I left home than it started raining."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-hardly"
+        ],
+        "explanation_ru": "No sooner, had, подлежащее; вторая часть — после than, порядок прямой.",
+        "tense_or_construction": "iv_hardly"
+      }
+    ],
+    "answer_text": "No sooner had I left home than it started raining."
+  },
+  {
+    "id": "inv-0105",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Hardly had he closed his eyes than his alarm rang.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "Hardly соединяется с when, а than нужен после no sooner.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "answer": "Hardly had he closed his eyes when his alarm rang.",
+    "accepted_answers": [
+      "Hardly had he closed his eyes when his alarm rang.",
+      "Hardly had he closed his eyes before his alarm rang.",
+      "No sooner had he closed his eyes than his alarm rang."
+    ],
+    "answer_text": "Hardly had he closed his eyes when his alarm rang.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0106",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "As soon as Rita got on the bus, it broke down. → No sooner …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "No sooner, had, подлежащее, а вторая часть — после than.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0106-b1",
+        "answer": "No sooner had Rita got on the bus than it broke down.",
+        "accepted_answers": [
+          "No sooner had Rita got on the bus than it broke down.",
+          "No sooner did Rita get on the bus than it broke down."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-hardly"
+        ],
+        "explanation_ru": "No sooner, had, подлежащее, а вторая часть — после than.",
+        "tense_or_construction": "iv_hardly"
+      }
+    ],
+    "answer_text": "No sooner had Rita got on the bus than it broke down."
+  },
+  {
+    "id": "inv-0107",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The singer had only just come on stage when the microphone stopped working. → Hardly …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "Only just превращается в hardly, had выходит вперёд.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0107-b1",
+        "answer": "Hardly had the singer come on stage when the microphone stopped working.",
+        "accepted_answers": [
+          "Hardly had the singer come on stage when the microphone stopped working.",
+          "Hardly had the singer come on stage before the microphone stopped working."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-hardly"
+        ],
+        "explanation_ru": "Only just превращается в hardly, had выходит вперёд.",
+        "tense_or_construction": "iv_hardly"
+      }
+    ],
+    "answer_text": "Hardly had the singer come on stage when the microphone stopped working."
+  },
+  {
+    "id": "inv-0108",
+    "type": "context_cloze",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Yesterday was not my day. Hardly {{1:I / to wake}} up when I heard water in the kitchen. No sooner {{2:I / to call}} for help than the lights went out. In the end I had to laugh.",
+    "instruction_ru": "Заполните пропуски: поставьте слова из скобок в нужном порядке и форме.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-hardly"
+    ],
+    "explanation_ru": "Hardly… when: had перед подлежащим. No sooner… than: had перед подлежащим.",
+    "practice_tenses": [
+      "iv_hardly"
+    ],
+    "tags": [
+      "iv_hardly",
+      "iv_hardly_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0108-b1",
+        "answer": "had I woken",
+        "accepted_answers": [
+          "had I woken"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-hardly"
+        ],
+        "explanation_ru": "Hardly… when: had перед подлежащим.",
+        "tense_or_construction": "iv_hardly",
+        "base_verb": "wake",
+        "supplied_words": [
+          "I"
+        ]
+      },
+      {
+        "id": "inv-0108-b2",
+        "answer": "had I called",
+        "accepted_answers": [
+          "had I called",
+          "did I call"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-hardly"
+        ],
+        "explanation_ru": "No sooner… than: had перед подлежащим.",
+        "tense_or_construction": "iv_hardly",
+        "base_verb": "call",
+        "supplied_words": [
+          "I"
+        ]
+      }
+    ],
+    "answer_text": "Yesterday was not my day. Hardly had I woken up when I heard water in the kitchen. No sooner had I called for help than the lights went out. In the end I had to laugh."
+  },
+  {
+    "id": "inv-0109",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only (Sofia / to sing) well, but she also plays the piano.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Not only впереди: does перед подлежащим, вторая часть без инверсии.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0109-b1",
+        "answer": "does Sofia sing",
+        "accepted_answers": [
+          "does Sofia sing"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Not only впереди: does перед подлежащим, вторая часть без инверсии.",
+        "tense_or_construction": "iv_not_only",
+        "base_verb": "sing",
+        "supplied_words": [
+          "Sofia"
+        ]
+      }
+    ],
+    "answer_text": "Not only does Sofia sing well, but she also plays the piano."
+  },
+  {
+    "id": "inv-0110",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only (the food / to be) cold, but it was also very expensive.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Глагол be сам встаёт перед подлежащим, did не нужен.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0110-b1",
+        "answer": "was the food",
+        "accepted_answers": [
+          "was the food"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Глагол be сам встаёт перед подлежащим, did не нужен.",
+        "tense_or_construction": "iv_not_only",
+        "base_verb": "be",
+        "supplied_words": [
+          "the food"
+        ]
+      }
+    ],
+    "answer_text": "Not only was the food cold, but it was also very expensive."
+  },
+  {
+    "id": "inv-0111",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The new boss is a nightmare. Not only (he / to forget) people's names, but he also arrives late.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Привычка в настоящем: does перед подлежащим.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0111-b1",
+        "answer": "does he forget",
+        "accepted_answers": [
+          "does he forget"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Привычка в настоящем: does перед подлежащим.",
+        "tense_or_construction": "iv_not_only",
+        "base_verb": "forget",
+        "supplied_words": [
+          "he"
+        ]
+      }
+    ],
+    "answer_text": "The new boss is a nightmare. Not only does he forget people's names, but he also arrives late."
+  },
+  {
+    "id": "inv-0112",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "What a terrible trip! Not only (we / to miss) the train, but we also lost our bags.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Прошлое: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0112-b1",
+        "answer": "did we miss",
+        "accepted_answers": [
+          "did we miss"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Прошлое: did перед подлежащим.",
+        "tense_or_construction": "iv_not_only",
+        "base_verb": "miss",
+        "supplied_words": [
+          "we"
+        ]
+      }
+    ],
+    "answer_text": "What a terrible trip! Not only did we miss the train, but we also lost our bags."
+  },
+  {
+    "id": "inv-0113",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only (the museum / to repair) its roof since the storm, but it has also opened a new café.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Since the storm: has перед подлежащим.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0113-b1",
+        "answer": "has the museum repaired",
+        "accepted_answers": [
+          "has the museum repaired"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Since the storm: has перед подлежащим.",
+        "tense_or_construction": "iv_not_only",
+        "base_verb": "repair",
+        "supplied_words": [
+          "the museum"
+        ]
+      }
+    ],
+    "answer_text": "Not only has the museum repaired its roof since the storm, but it has also opened a new café."
+  },
+  {
+    "id": "inv-0114",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only ___ the race, but he also broke the school record.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Not only впереди: did, подлежащее, начальная форма.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "options": [
+      "won Adam",
+      "did Adam win",
+      "did Adam won",
+      "Adam won"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "did Adam win"
+  },
+  {
+    "id": "inv-0115",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only does the app translate street signs, ___.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Инверсия нужна только в первой части, после but порядок прямой.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "options": [
+      "but it also reads them out",
+      "than it also reads them out",
+      "but does it also read them out",
+      "but also does it read them out"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "but it also reads them out"
+  },
+  {
+    "id": "inv-0116",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "How was your new course?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Инверсия только после not only, вторая часть — прямой порядок.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blocks": [
+      "fun.",
+      "Not only",
+      "was",
+      "but",
+      "was also",
+      "useful,",
+      "it",
+      "it"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0116-b1",
+        "answer": "Not only was it useful, but it was also fun.",
+        "accepted_answers": [
+          "Not only was it useful, but it was also fun."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Инверсия только после not only, вторая часть — прямой порядок.",
+        "tense_or_construction": "iv_not_only"
+      }
+    ],
+    "answer_text": "Not only was it useful, but it was also fun."
+  },
+  {
+    "id": "inv-0117",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Why did you change banks?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "После not only — did, а после but порядок прямой.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blocks": [
+      "lose",
+      "also",
+      "charged",
+      "but",
+      "did",
+      "they",
+      "they",
+      "me for it.",
+      "my card,",
+      "Not only"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0117-b1",
+        "answer": "Not only did they lose my card, but they also charged me for it.",
+        "accepted_answers": [
+          "Not only did they lose my card, but they also charged me for it."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "После not only — did, а после but порядок прямой.",
+        "tense_or_construction": "iv_not_only"
+      }
+    ],
+    "answer_text": "Not only did they lose my card, but they also charged me for it."
+  },
+  {
+    "id": "inv-0118",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not only she speaks Turkish, but she also writes poems in it.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Not only в начале требует does перед подлежащим.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "answer": "Not only does she speak Turkish, but she also writes poems in it.",
+    "accepted_answers": [
+      "Not only does she speak Turkish, but she also writes poems in it.",
+      "She not only speaks Turkish, but she also writes poems in it.",
+      "She not only speaks Turkish but also writes poems in it.",
+      "She not only speaks Turkish, but also writes poems in it."
+    ],
+    "answer_text": "Not only does she speak Turkish, but she also writes poems in it.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0119",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Lucas forgot my birthday, and he also borrowed money from me. → Not only …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Not only, did, подлежащее, а после but порядок прямой.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0119-b1",
+        "answer": "Not only did Lucas forget my birthday, but he also borrowed money from me.",
+        "accepted_answers": [
+          "Not only did Lucas forget my birthday, but he also borrowed money from me.",
+          "Not only did Lucas forget my birthday but he also borrowed money from me.",
+          "Not only did Lucas forget my birthday, he also borrowed money from me.",
+          "Not only did Lucas forget my birthday, but he borrowed money from me too.",
+          "Not only did Lucas forget my birthday, but he borrowed money from me as well."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Not only, did, подлежащее, а после but порядок прямой.",
+        "tense_or_construction": "iv_not_only"
+      }
+    ],
+    "answer_text": "Not only did Lucas forget my birthday, but he also borrowed money from me."
+  },
+  {
+    "id": "inv-0120",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The storm damaged the school and closed the main road. → Not only …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-only"
+    ],
+    "explanation_ru": "Not only, did, подлежащее; во второй части it also closed.",
+    "practice_tenses": [
+      "iv_not_only"
+    ],
+    "tags": [
+      "iv_not_only",
+      "iv_not_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0120-b1",
+        "answer": "Not only did the storm damage the school, but it also closed the main road.",
+        "accepted_answers": [
+          "Not only did the storm damage the school, but it also closed the main road.",
+          "Not only did the storm damage the school but it also closed the main road.",
+          "Not only did the storm damage the school, it also closed the main road.",
+          "Not only did the storm damage the school, but it closed the main road too.",
+          "Not only did the storm damage the school, but it closed the main road as well."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-only"
+        ],
+        "explanation_ru": "Not only, did, подлежащее; во второй части it also closed.",
+        "tense_or_construction": "iv_not_only"
+      }
+    ],
+    "answer_text": "Not only did the storm damage the school, but it also closed the main road."
+  },
+  {
+    "id": "inv-0121",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only after yesterday's exam (I / to remember) the right answer.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only after впереди: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0121-b1",
+        "answer": "did I remember",
+        "accepted_answers": [
+          "did I remember"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only after впереди: did перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "remember",
+        "supplied_words": [
+          "I"
+        ]
+      }
+    ],
+    "answer_text": "Only after yesterday's exam did I remember the right answer."
+  },
+  {
+    "id": "inv-0122",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The party next door was awful. Not until midnight (the music / to stop).",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "Not until впереди: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0122-b1",
+        "answer": "did the music stop",
+        "accepted_answers": [
+          "did the music stop"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-until"
+        ],
+        "explanation_ru": "Not until впереди: did перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "stop",
+        "supplied_words": [
+          "the music"
+        ]
+      }
+    ],
+    "answer_text": "The party next door was awful. Not until midnight did the music stop."
+  },
+  {
+    "id": "inv-0123",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only when she took off her hat (we / to recognise) her.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Инверсия — в главной части, после придаточного с only when.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0123-b1",
+        "answer": "did we recognise",
+        "accepted_answers": [
+          "did we recognise"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Инверсия — в главной части, после придаточного с only when.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "recognise",
+        "supplied_words": [
+          "we"
+        ]
+      }
+    ],
+    "answer_text": "Only when she took off her hat did we recognise her."
+  },
+  {
+    "id": "inv-0124",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not until you lose something (you / to understand) how much it meant.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "Общая истина: do в главной части.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0124-b1",
+        "answer": "do you understand",
+        "accepted_answers": [
+          "do you understand",
+          "will you understand"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-until"
+        ],
+        "explanation_ru": "Общая истина: do в главной части.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "understand",
+        "supplied_words": [
+          "you"
+        ]
+      }
+    ],
+    "answer_text": "Not until you lose something do you understand how much it meant."
+  },
+  {
+    "id": "inv-0125",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "We waited until the waiter left. Only then (Peter / to tell) us the whole story.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only then впереди: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0125-b1",
+        "answer": "did Peter tell",
+        "accepted_answers": [
+          "did Peter tell"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only then впереди: did перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "tell",
+        "supplied_words": [
+          "Peter"
+        ]
+      }
+    ],
+    "answer_text": "We waited until the waiter left. Only then did Peter tell us the whole story."
+  },
+  {
+    "id": "inv-0126",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only by working together (we / can / to solve) this problem.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only by впереди: модальный глагол перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0126-b1",
+        "answer": "can we solve",
+        "accepted_answers": [
+          "can we solve",
+          "could we solve"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only by впереди: модальный глагол перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "solve",
+        "supplied_words": [
+          "we",
+          "can"
+        ]
+      }
+    ],
+    "answer_text": "Only by working together can we solve this problem."
+  },
+  {
+    "id": "inv-0127",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only if the doctor agrees (you / can / to go) home tomorrow.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Инверсия в главной части: can перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0127-b1",
+        "answer": "can you go",
+        "accepted_answers": [
+          "can you go"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Инверсия в главной части: can перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "go",
+        "supplied_words": [
+          "you",
+          "can"
+        ]
+      }
+    ],
+    "answer_text": "Only if the doctor agrees can you go home tomorrow."
+  },
+  {
+    "id": "inv-0128",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not until I reached the airport (I / to realise) that my passport was still at home.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "Переворачивается главная часть, а не придаточная.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0128-b1",
+        "answer": "did I realise",
+        "accepted_answers": [
+          "did I realise"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-until"
+        ],
+        "explanation_ru": "Переворачивается главная часть, а не придаточная.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "realise",
+        "supplied_words": [
+          "I"
+        ]
+      }
+    ],
+    "answer_text": "Not until I reached the airport did I realise that my passport was still at home."
+  },
+  {
+    "id": "inv-0129",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The shop looked closed. Only later (we / to find) out that there was another door.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only later впереди: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0129-b1",
+        "answer": "did we find",
+        "accepted_answers": [
+          "did we find"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only later впереди: did перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "find",
+        "supplied_words": [
+          "we"
+        ]
+      }
+    ],
+    "answer_text": "The shop looked closed. Only later did we find out that there was another door."
+  },
+  {
+    "id": "inv-0130",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only once in my life (I / to be) really afraid of the dark.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Опыт за всю жизнь: have перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0130-b1",
+        "answer": "have I been",
+        "accepted_answers": [
+          "have I been",
+          "was I"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Опыт за всю жизнь: have перед подлежащим.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "be",
+        "supplied_words": [
+          "I"
+        ]
+      }
+    ],
+    "answer_text": "Only once in my life have I been really afraid of the dark."
+  },
+  {
+    "id": "inv-0131",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not until the rain stopped ___ outside.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "Инверсия в главной части: did и начальная форма.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "options": [
+      "the children went",
+      "did the children went",
+      "did the children go",
+      "went the children"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "did the children go"
+  },
+  {
+    "id": "inv-0132",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only when ___ the letter twice did she understand it.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "В самом придаточном порядок прямой, инверсия стоит в главной части.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "options": [
+      "had she read",
+      "she had read",
+      "has she read",
+      "did she read"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "she had read"
+  },
+  {
+    "id": "inv-0133",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only in this shop ___ such good bread.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only и место впереди: can перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "options": [
+      "you can buy",
+      "buy you",
+      "can buy you",
+      "can you buy"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "can you buy"
+  },
+  {
+    "id": "inv-0134",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "It was only after dinner that ___ us the news.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cleft"
+    ],
+    "explanation_ru": "В обороте It was only after… that порядок прямой.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_cleft_p"
+    ],
+    "options": [
+      "told he",
+      "had he told",
+      "did he tell",
+      "he told"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "he told"
+  },
+  {
+    "id": "inv-0135",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "When did you find the ring?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only after a week впереди: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blocks": [
+      "notice",
+      "under",
+      "I",
+      "it",
+      "after",
+      "the sofa.",
+      "did",
+      "a week",
+      "Only"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0135-b1",
+        "answer": "Only after a week did I notice it under the sofa.",
+        "accepted_answers": [
+          "Only after a week did I notice it under the sofa."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only after a week впереди: did перед подлежащим.",
+        "tense_or_construction": "iv_only"
+      }
+    ],
+    "answer_text": "Only after a week did I notice it under the sofa."
+  },
+  {
+    "id": "inv-0136",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Did the team celebrate right away?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "После придаточного — did, подлежащее, глагол.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "blocks": [
+      "did",
+      "No,",
+      "they",
+      "had won.",
+      "not until",
+      "the judge",
+      "believe",
+      "spoke",
+      "they"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0136-b1",
+        "answer": "No, not until the judge spoke did they believe they had won.",
+        "accepted_answers": [
+          "No, not until the judge spoke did they believe they had won."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-until"
+        ],
+        "explanation_ru": "После придаточного — did, подлежащее, глагол.",
+        "tense_or_construction": "iv_only"
+      }
+    ],
+    "answer_text": "No, not until the judge spoke did they believe they had won."
+  },
+  {
+    "id": "inv-0137",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only when I got home I saw your message.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only when впереди требует did в главной части.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "answer": "Only when I got home did I see your message.",
+    "accepted_answers": [
+      "Only when I got home did I see your message.",
+      "I only saw your message when I got home.",
+      "I saw your message only when I got home."
+    ],
+    "answer_text": "Only when I got home did I see your message.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0138",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "I didn't start cooking until I was thirty. → Not until I was thirty …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-until"
+    ],
+    "explanation_ru": "Not переходит к until, в главной части did.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_not_until_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0138-b1",
+        "answer": "Not until I was thirty did I start cooking.",
+        "accepted_answers": [
+          "Not until I was thirty did I start cooking."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-until"
+        ],
+        "explanation_ru": "Not переходит к until, в главной части did.",
+        "tense_or_construction": "iv_only"
+      }
+    ],
+    "answer_text": "Not until I was thirty did I start cooking."
+  },
+  {
+    "id": "inv-0139",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "We understood the joke only after Karim explained it. → Only after …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Придаточное без изменений, в главной части did.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0139-b1",
+        "answer": "Only after Karim explained it did we understand the joke.",
+        "accepted_answers": [
+          "Only after Karim explained it did we understand the joke.",
+          "Only after Karim had explained it did we understand the joke.",
+          "Only after Karim explained the joke did we understand it.",
+          "Only after Karim had explained the joke did we understand it."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Придаточное без изменений, в главной части did.",
+        "tense_or_construction": "iv_only"
+      }
+    ],
+    "answer_text": "Only after Karim explained it did we understand the joke."
+  },
+  {
+    "id": "inv-0140",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "You can see the whole city only from the top of this tower. → Only from …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only и место впереди: can перед подлежащим.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0140-b1",
+        "answer": "Only from the top of this tower can you see the whole city.",
+        "accepted_answers": [
+          "Only from the top of this tower can you see the whole city."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only и место впереди: can перед подлежащим.",
+        "tense_or_construction": "iv_only"
+      }
+    ],
+    "answer_text": "Only from the top of this tower can you see the whole city."
+  },
+  {
+    "id": "inv-0141",
+    "type": "context_cloze",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "My first day at work was strange. Only after lunch {{1:somebody / to show}} me my desk. Not until four o'clock {{2:my computer / to start}} working. And only when I was leaving {{3:the boss / to say}} hello.",
+    "instruction_ru": "Заполните пропуски: поставьте слова из скобок в нужном порядке и форме.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only after впереди: did. Not until впереди: did. Инверсия в главной части: did.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0141-b1",
+        "answer": "did somebody show",
+        "accepted_answers": [
+          "did somebody show"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only after впереди: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "show",
+        "supplied_words": [
+          "somebody"
+        ]
+      },
+      {
+        "id": "inv-0141-b2",
+        "answer": "did my computer start",
+        "accepted_answers": [
+          "did my computer start"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Not until впереди: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "start",
+        "supplied_words": [
+          "my computer"
+        ]
+      },
+      {
+        "id": "inv-0141-b3",
+        "answer": "did the boss say",
+        "accepted_answers": [
+          "did the boss say"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Инверсия в главной части: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "say",
+        "supplied_words": [
+          "the boss"
+        ]
+      }
+    ],
+    "answer_text": "My first day at work was strange. Only after lunch did somebody show me my desk. Not until four o'clock did my computer start working. And only when I was leaving did the boss say hello."
+  },
+  {
+    "id": "inv-0142",
+    "type": "context_cloze",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Only by chance {{1:we / to find}} the little beach that summer. Nowhere {{2:we / to see}} such clear water before. Not until sunset {{3:we / to think}} of going back, and only then {{4:we / to notice}} that the path had disappeared.",
+    "instruction_ru": "Заполните пропуски: поставьте слова из скобок в нужном порядке и форме.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-only"
+    ],
+    "explanation_ru": "Only by chance впереди: did. Опыт до того лета: had. Not until впереди: did. Only then впереди: did.",
+    "practice_tenses": [
+      "iv_only"
+    ],
+    "tags": [
+      "iv_only",
+      "iv_only_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0142-b1",
+        "answer": "did we find",
+        "accepted_answers": [
+          "did we find"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only by chance впереди: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "find",
+        "supplied_words": [
+          "we"
+        ]
+      },
+      {
+        "id": "inv-0142-b2",
+        "answer": "had we seen",
+        "accepted_answers": [
+          "had we seen"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Опыт до того лета: had.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "see",
+        "supplied_words": [
+          "we"
+        ]
+      },
+      {
+        "id": "inv-0142-b3",
+        "answer": "did we think",
+        "accepted_answers": [
+          "did we think"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Not until впереди: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "think",
+        "supplied_words": [
+          "we"
+        ]
+      },
+      {
+        "id": "inv-0142-b4",
+        "answer": "did we notice",
+        "accepted_answers": [
+          "did we notice"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-only"
+        ],
+        "explanation_ru": "Only then впереди: did.",
+        "tense_or_construction": "iv_only",
+        "base_verb": "notice",
+        "supplied_words": [
+          "we"
+        ]
+      }
+    ],
+    "answer_text": "Only by chance did we find the little beach that summer. Nowhere had we seen such clear water before. Not until sunset did we think of going back, and only then did we notice that the path had disappeared."
+  },
+  {
+    "id": "inv-0143",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Under no circumstances (you / should / to open) this door.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "Отрицательное выражение впереди: should перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0143-b1",
+        "answer": "should you open",
+        "accepted_answers": [
+          "should you open"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "Отрицательное выражение впереди: should перед подлежащим.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "open",
+        "supplied_words": [
+          "you",
+          "should"
+        ]
+      }
+    ],
+    "answer_text": "Under no circumstances should you open this door."
+  },
+  {
+    "id": "inv-0144",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The report is clear: at no time during the flight (the pilot / to lose) control.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "At no time впереди, прошлое: did.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0144-b1",
+        "answer": "did the pilot lose",
+        "accepted_answers": [
+          "did the pilot lose",
+          "had the pilot lost"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "At no time впереди, прошлое: did.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "lose",
+        "supplied_words": [
+          "the pilot"
+        ]
+      }
+    ],
+    "answer_text": "The report is clear: at no time during the flight did the pilot lose control."
+  },
+  {
+    "id": "inv-0145",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "On no account (visitors / must / to feed) the animals.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "On no account впереди: must перед подлежащим, без not.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0145-b1",
+        "answer": "must visitors feed",
+        "accepted_answers": [
+          "must visitors feed"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "On no account впереди: must перед подлежащим, без not.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "feed",
+        "supplied_words": [
+          "visitors",
+          "must"
+        ]
+      }
+    ],
+    "answer_text": "On no account must visitors feed the animals."
+  },
+  {
+    "id": "inv-0146",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "In no way (this mistake / to change) our plans for next year.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "In no way впереди: вспомогательный глагол перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0146-b1",
+        "answer": "does this mistake change",
+        "accepted_answers": [
+          "does this mistake change",
+          "will this mistake change",
+          "has this mistake changed",
+          "did this mistake change",
+          "is this mistake going to change"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "In no way впереди: вспомогательный глагол перед подлежащим.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "change",
+        "supplied_words": [
+          "this mistake"
+        ]
+      }
+    ],
+    "answer_text": "In no way does this mistake change our plans for next year."
+  },
+  {
+    "id": "inv-0147",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Not a single word (she / to say) during the long drive home yesterday.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-not-a"
+    ],
+    "explanation_ru": "Дополнение с not вынесено вперёд: did перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_not_a_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0147-b1",
+        "answer": "did she say",
+        "accepted_answers": [
+          "did she say"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-not-a"
+        ],
+        "explanation_ru": "Дополнение с not вынесено вперёд: did перед подлежащим.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "say",
+        "supplied_words": [
+          "she"
+        ]
+      }
+    ],
+    "answer_text": "Not a single word did she say during the long drive home yesterday."
+  },
+  {
+    "id": "inv-0148",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Dinner is at eight sharp. On no account (you / should / to be) late!",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "On no account впереди: should перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0148-b1",
+        "answer": "should you be",
+        "accepted_answers": [
+          "should you be"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "On no account впереди: should перед подлежащим.",
+        "tense_or_construction": "iv_no",
+        "base_verb": "be",
+        "supplied_words": [
+          "you",
+          "should"
+        ]
+      }
+    ],
+    "answer_text": "Dinner is at eight sharp. On no account should you be late!"
+  },
+  {
+    "id": "inv-0149",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Under no circumstances ___ your password to anyone.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "Отрицательное выражение впереди: should, затем подлежащее.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "options": [
+      "should you give",
+      "you should give",
+      "should give you",
+      "you give"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "should you give"
+  },
+  {
+    "id": "inv-0150",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "By no means ___ the only problem with this plan.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "By no means впереди: be перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "options": [
+      "the price is",
+      "is being the price",
+      "is the price",
+      "does the price"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "is the price"
+  },
+  {
+    "id": "inv-0151",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "At no point ___ that the tickets were free.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "At no point уже отрицательное: did anyone, без второго отрицания.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "options": [
+      "did nobody say",
+      "did anyone say",
+      "anyone said",
+      "nobody said"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "did anyone say"
+  },
+  {
+    "id": "inv-0152",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Can I leave my bike here?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "On no account, must, подлежащее.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blocks": [
+      "on no account",
+      "door.",
+      "must",
+      "block",
+      "No,",
+      "this",
+      "you"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0152-b1",
+        "answer": "No, on no account must you block this door.",
+        "accepted_answers": [
+          "No, on no account must you block this door."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "On no account, must, подлежащее.",
+        "tense_or_construction": "iv_no"
+      }
+    ],
+    "answer_text": "No, on no account must you block this door."
+  },
+  {
+    "id": "inv-0153",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Did the actress admit it?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "At no time, did, подлежащее; после that порядок прямой.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blocks": [
+      "she",
+      "her fault.",
+      "No,",
+      "agree",
+      "it",
+      "that",
+      "was",
+      "at no time",
+      "did"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0153-b1",
+        "answer": "No, at no time did she agree that it was her fault.",
+        "accepted_answers": [
+          "No, at no time did she agree that it was her fault."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "At no time, did, подлежащее; после that порядок прямой.",
+        "tense_or_construction": "iv_no"
+      }
+    ],
+    "answer_text": "No, at no time did she agree that it was her fault."
+  },
+  {
+    "id": "inv-0154",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "In no way I am angry with you.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "In no way в начале требует am перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "answer": "In no way am I angry with you.",
+    "accepted_answers": [
+      "In no way am I angry with you.",
+      "I am in no way angry with you.",
+      "I'm in no way angry with you."
+    ],
+    "answer_text": "In no way am I angry with you.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0155",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "You must not touch these wires. → Under no circumstances …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "Not уходит в выражение, must встаёт перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0155-b1",
+        "answer": "Under no circumstances must you touch these wires.",
+        "accepted_answers": [
+          "Under no circumstances must you touch these wires.",
+          "Under no circumstances should you touch these wires.",
+          "Under no circumstances may you touch these wires.",
+          "Under no circumstances can you touch these wires.",
+          "Under no circumstances are you to touch these wires."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "Not уходит в выражение, must встаёт перед подлежащим.",
+        "tense_or_construction": "iv_no"
+      }
+    ],
+    "answer_text": "Under no circumstances must you touch these wires."
+  },
+  {
+    "id": "inv-0156",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The company never promised a refund. → At no time …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-no"
+    ],
+    "explanation_ru": "Never превращается в at no time, did перед подлежащим.",
+    "practice_tenses": [
+      "iv_no"
+    ],
+    "tags": [
+      "iv_no",
+      "iv_no_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0156-b1",
+        "answer": "At no time did the company promise a refund.",
+        "accepted_answers": [
+          "At no time did the company promise a refund."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-no"
+        ],
+        "explanation_ru": "Never превращается в at no time, did перед подлежащим.",
+        "tense_or_construction": "iv_no"
+      }
+    ],
+    "answer_text": "At no time did the company promise a refund."
+  },
+  {
+    "id": "inv-0157",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So loud (the music / to be) that we had to shout.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So с прилагательным впереди: was перед подлежащим.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0157-b1",
+        "answer": "was the music",
+        "accepted_answers": [
+          "was the music"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "So с прилагательным впереди: was перед подлежащим.",
+        "tense_or_construction": "iv_so_such",
+        "base_verb": "be",
+        "supplied_words": [
+          "the music"
+        ]
+      }
+    ],
+    "answer_text": "So loud was the music that we had to shout."
+  },
+  {
+    "id": "inv-0158",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Such (the demand for tickets / to be) that the website stopped working.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Such впереди: was перед подлежащим.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0158-b1",
+        "answer": "was the demand for tickets",
+        "accepted_answers": [
+          "was the demand for tickets"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "Such впереди: was перед подлежащим.",
+        "tense_or_construction": "iv_so_such",
+        "base_verb": "be",
+        "supplied_words": [
+          "the demand for tickets"
+        ]
+      }
+    ],
+    "answer_text": "Such was the demand for tickets that the website stopped working."
+  },
+  {
+    "id": "inv-0159",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So quickly (the fire / to spread) that nobody could save the furniture.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So с наречием впереди: нужен did.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0159-b1",
+        "answer": "did the fire spread",
+        "accepted_answers": [
+          "did the fire spread"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "So с наречием впереди: нужен did.",
+        "tense_or_construction": "iv_so_such",
+        "base_verb": "spread",
+        "supplied_words": [
+          "the fire"
+        ]
+      }
+    ],
+    "answer_text": "So quickly did the fire spread that nobody could save the furniture."
+  },
+  {
+    "id": "inv-0160",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So tired (the children / to be) after the trip that they fell asleep in their coats.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Were согласуется с the children и стоит перед ним.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0160-b1",
+        "answer": "were the children",
+        "accepted_answers": [
+          "were the children"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "Were согласуется с the children и стоит перед ним.",
+        "tense_or_construction": "iv_so_such",
+        "base_verb": "be",
+        "supplied_words": [
+          "the children"
+        ]
+      }
+    ],
+    "answer_text": "So tired were the children after the trip that they fell asleep in their coats."
+  },
+  {
+    "id": "inv-0161",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "___ was the wind that several trees fell across the road.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Перед be с прилагательным нужно so.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "options": [
+      "Such strong",
+      "So strongly",
+      "So strong",
+      "Too strong"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "So strong"
+  },
+  {
+    "id": "inv-0162",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "___ was her surprise that she dropped the phone.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Без прилагательного перед be ставится such.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "options": [
+      "That",
+      "Such",
+      "Very",
+      "So"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "Such"
+  },
+  {
+    "id": "inv-0163",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So badly ___ that he had to leave the stage.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So с наречием впереди: did, подлежащее, начальная форма.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "options": [
+      "did he sing",
+      "was he sing",
+      "he sang",
+      "sang he"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "did he sing"
+  },
+  {
+    "id": "inv-0164",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So beautiful ___ that we stayed for a second week.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So с прилагательным впереди: be перед подлежащим.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "options": [
+      "the island was",
+      "did the island",
+      "were the island",
+      "was the island"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "was the island"
+  },
+  {
+    "id": "inv-0165",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Was the exam difficult?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So hard, was, подлежащее, затем that.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blocks": [
+      "was",
+      "that",
+      "So hard",
+      "half",
+      "it",
+      "failed.",
+      "the class"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0165-b1",
+        "answer": "So hard was it that half the class failed.",
+        "accepted_answers": [
+          "So hard was it that half the class failed."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "So hard, was, подлежащее, затем that.",
+        "tense_or_construction": "iv_so_such"
+      }
+    ],
+    "answer_text": "So hard was it that half the class failed."
+  },
+  {
+    "id": "inv-0166",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "So popular the book was that it sold out in two days.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "So с прилагательным впереди: was перед подлежащим.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "answer": "So popular was the book that it sold out in two days.",
+    "accepted_answers": [
+      "So popular was the book that it sold out in two days.",
+      "The book was so popular that it sold out in two days."
+    ],
+    "answer_text": "So popular was the book that it sold out in two days.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0167",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The soup was so salty that nobody could eat it. → So salty …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Вперёд выходит so salty, за ним was и подлежащее.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0167-b1",
+        "answer": "So salty was the soup that nobody could eat it.",
+        "accepted_answers": [
+          "So salty was the soup that nobody could eat it."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "Вперёд выходит so salty, за ним was и подлежащее.",
+        "tense_or_construction": "iv_so_such"
+      }
+    ],
+    "answer_text": "So salty was the soup that nobody could eat it."
+  },
+  {
+    "id": "inv-0168",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Her joy was so great that she started to dance. → Such …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-so-such"
+    ],
+    "explanation_ru": "Such заменяет so great, дальше was и подлежащее.",
+    "practice_tenses": [
+      "iv_so_such"
+    ],
+    "tags": [
+      "iv_so_such",
+      "iv_so_such_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0168-b1",
+        "answer": "Such was her joy that she started to dance.",
+        "accepted_answers": [
+          "Such was her joy that she started to dance."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-so-such"
+        ],
+        "explanation_ru": "Such заменяет so great, дальше was и подлежащее.",
+        "tense_or_construction": "iv_so_such"
+      }
+    ],
+    "answer_text": "Such was her joy that she started to dance."
+  },
+  {
+    "id": "inv-0169",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "I would have brought an umbrella (I / to check) the weather forecast.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Условие о прошлом без if: had перед подлежащим.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0169-b1",
+        "answer": "had I checked",
+        "accepted_answers": [
+          "had I checked"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Условие о прошлом без if: had перед подлежащим.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "check",
+        "supplied_words": [
+          "I"
+        ]
+      }
+    ],
+    "answer_text": "I would have brought an umbrella had I checked the weather forecast."
+  },
+  {
+    "id": "inv-0170",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Should (the lift / to stop), press the red button and wait.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "После should и подлежащего глагол в начальной форме, без -s.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0170-b1",
+        "answer": "the lift stop",
+        "accepted_answers": [
+          "the lift stop"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "После should и подлежащего глагол в начальной форме, без -s.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "stop",
+        "supplied_words": [
+          "the lift"
+        ]
+      }
+    ],
+    "answer_text": "Should the lift stop, press the red button and wait."
+  },
+  {
+    "id": "inv-0171",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "We would eat in the garden tonight (the weather / to be) warmer.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Нереальное сейчас без if: were перед подлежащим.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0171-b1",
+        "answer": "were the weather",
+        "accepted_answers": [
+          "were the weather"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Нереальное сейчас без if: were перед подлежащим.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "be",
+        "supplied_words": [
+          "the weather"
+        ]
+      }
+    ],
+    "answer_text": "We would eat in the garden tonight were the weather warmer."
+  },
+  {
+    "id": "inv-0172",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "We could have saved the old tree (somebody / to call) us in time.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Нереальное прошлое без if: had перед подлежащим.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0172-b1",
+        "answer": "had somebody called",
+        "accepted_answers": [
+          "had somebody called"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Нереальное прошлое без if: had перед подлежащим.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "call",
+        "supplied_words": [
+          "somebody"
+        ]
+      }
+    ],
+    "answer_text": "We could have saved the old tree had somebody called us in time."
+  },
+  {
+    "id": "inv-0173",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The guests would have got lost (we / not / to send) them a map.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Отрицание: not стоит после подлежащего, сокращать нельзя.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0173-b1",
+        "answer": "had we not sent",
+        "accepted_answers": [
+          "had we not sent"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Отрицание: not стоит после подлежащего, сокращать нельзя.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "send",
+        "supplied_words": [
+          "we",
+          "not"
+        ]
+      }
+    ],
+    "answer_text": "The guests would have got lost had we not sent them a map."
+  },
+  {
+    "id": "inv-0174",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Our staff will be happy to help should (you / to need) anything during your stay.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "После should — подлежащее и начальная форма глагола.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0174-b1",
+        "answer": "you need",
+        "accepted_answers": [
+          "you need"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "После should — подлежащее и начальная форма глагола.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "need",
+        "supplied_words": [
+          "you"
+        ]
+      }
+    ],
+    "answer_text": "Our staff will be happy to help should you need anything during your stay."
+  },
+  {
+    "id": "inv-0175",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "___ you change your mind, just give us a call.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Возможное условие без if: should и начальная форма.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "options": [
+      "Had",
+      "Should",
+      "Would",
+      "Were"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "Should"
+  },
+  {
+    "id": "inv-0176",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "___ known about the strike, we would have taken the car.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Условие о прошлом без if начинается с had.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "options": [
+      "If we",
+      "Were we",
+      "We had",
+      "Had we"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "Had we"
+  },
+  {
+    "id": "inv-0177",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Were the company ___ its prices, many customers would leave.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Were, подлежащее, инфинитив с to.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "options": [
+      "raise",
+      "raising",
+      "to raise",
+      "raised"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "to raise"
+  },
+  {
+    "id": "inv-0178",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "What if the work takes longer?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Should впереди заменяет if.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blocks": [
+      "time,",
+      "Should",
+      "more",
+      "need",
+      "you",
+      "let",
+      "me",
+      "know.",
+      "please"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0178-b1",
+        "answer": "Should you need more time, please let me know.",
+        "accepted_answers": [
+          "Should you need more time, please let me know."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Should впереди заменяет if.",
+        "tense_or_construction": "iv_cond"
+      }
+    ],
+    "answer_text": "Should you need more time, please let me know."
+  },
+  {
+    "id": "inv-0179",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Hadn't you reminded me, I would have missed the dentist.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "В условии без if отрицание не сокращается: not после подлежащего.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "answer": "Had you not reminded me, I would have missed the dentist.",
+    "accepted_answers": [
+      "Had you not reminded me, I would have missed the dentist.",
+      "If you hadn't reminded me, I would have missed the dentist.",
+      "If you had not reminded me, I would have missed the dentist.",
+      "Had you not reminded me, I'd have missed the dentist.",
+      "If you hadn't reminded me, I'd have missed the dentist."
+    ],
+    "answer_text": "Had you not reminded me, I would have missed the dentist.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0180",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "If you see Martin, ask him to phone me. → Should …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "Should заменяет if, глагол в начальной форме.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0180-b1",
+        "answer": "Should you see Martin, ask him to phone me.",
+        "accepted_answers": [
+          "Should you see Martin, ask him to phone me."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Should заменяет if, глагол в начальной форме.",
+        "tense_or_construction": "iv_cond"
+      }
+    ],
+    "answer_text": "Should you see Martin, ask him to phone me."
+  },
+  {
+    "id": "inv-0181",
+    "type": "transformation",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "If I were in charge, I would change the whole menu. → Were …",
+    "instruction_ru": "Перепишите целое предложение с заданным началом.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "If уходит, were встаёт перед подлежащим.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0181-b1",
+        "answer": "Were I in charge, I would change the whole menu.",
+        "accepted_answers": [
+          "Were I in charge, I would change the whole menu.",
+          "Were I in charge, I'd change the whole menu."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "If уходит, were встаёт перед подлежащим.",
+        "tense_or_construction": "iv_cond"
+      }
+    ],
+    "answer_text": "Were I in charge, I would change the whole menu."
+  },
+  {
+    "id": "inv-0182",
+    "type": "context_cloze",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Dear guests, breakfast is served until ten. Should {{1:you / to wish}} to eat earlier, please tell us the night before. Should {{2:the heating / to stop}} working, call reception at once. Last winter we would have repaired it sooner {{3:anyone / to report}} the problem.",
+    "instruction_ru": "Заполните пропуски: поставьте слова из скобок в нужном порядке и форме.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-cond"
+    ],
+    "explanation_ru": "После should начальная форма. После should глагол без -s. Условие о прошлом без if: had.",
+    "practice_tenses": [
+      "iv_cond"
+    ],
+    "tags": [
+      "iv_cond",
+      "iv_cond_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0182-b1",
+        "answer": "you wish",
+        "accepted_answers": [
+          "you wish"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "После should начальная форма.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "wish",
+        "supplied_words": [
+          "you"
+        ]
+      },
+      {
+        "id": "inv-0182-b2",
+        "answer": "the heating stop",
+        "accepted_answers": [
+          "the heating stop"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "После should глагол без -s.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "stop",
+        "supplied_words": [
+          "the heating"
+        ]
+      },
+      {
+        "id": "inv-0182-b3",
+        "answer": "had anyone reported",
+        "accepted_answers": [
+          "had anyone reported"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-cond"
+        ],
+        "explanation_ru": "Условие о прошлом без if: had.",
+        "tense_or_construction": "iv_cond",
+        "base_verb": "report",
+        "supplied_words": [
+          "anyone"
+        ]
+      }
+    ],
+    "answer_text": "Dear guests, breakfast is served until ten. Should you wish to eat earlier, please tell us the night before. Should the heating stop working, call reception at once. Last winter we would have repaired it sooner had anyone reported the problem."
+  },
+  {
+    "id": "inv-0183",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "On the kitchen table (to be) two letters and a small box.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Глагол согласуется с two letters, которые стоят после него.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0183-b1",
+        "answer": "were",
+        "accepted_answers": [
+          "were",
+          "are"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "Глагол согласуется с two letters, которые стоят после него.",
+        "tense_or_construction": "iv_place",
+        "base_verb": "be"
+      }
+    ],
+    "answer_text": "On the kitchen table were two letters and a small box."
+  },
+  {
+    "id": "inv-0184",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Behind the house (to be) a large garden, but now there is a car park.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Место впереди, подлежащее a large garden — после глагола.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0184-b1",
+        "answer": "was",
+        "accepted_answers": [
+          "was"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "Место впереди, подлежащее a large garden — после глагола.",
+        "tense_or_construction": "iv_place",
+        "base_verb": "be"
+      }
+    ],
+    "answer_text": "Behind the house was a large garden, but now there is a car park."
+  },
+  {
+    "id": "inv-0185",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Suddenly the door opened and in (he / to walk), wet from head to foot.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "С местоимением инверсии нет: he перед глаголом.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0185-b1",
+        "answer": "he walked",
+        "accepted_answers": [
+          "he walked"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "С местоимением инверсии нет: he перед глаголом.",
+        "tense_or_construction": "iv_place",
+        "base_verb": "walk",
+        "supplied_words": [
+          "he"
+        ]
+      }
+    ],
+    "answer_text": "Suddenly the door opened and in he walked, wet from head to foot."
+  },
+  {
+    "id": "inv-0186",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Next to the window (to hang) three portraits of the same woman.",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Глагол положения стоит перед подлежащим, did не нужен.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0186-b1",
+        "answer": "hung",
+        "accepted_answers": [
+          "hung",
+          "hang",
+          "were hanging",
+          "are hanging"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "Глагол положения стоит перед подлежащим, did не нужен.",
+        "tense_or_construction": "iv_place",
+        "base_verb": "hang"
+      }
+    ],
+    "answer_text": "Next to the window hung three portraits of the same woman."
+  },
+  {
+    "id": "inv-0187",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Round the corner ___, and the crowd began to cheer.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Направление впереди: весь глагол перед подлежащим, без did.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "options": [
+      "came the first runners",
+      "did the first runners come",
+      "were the first runners come",
+      "the first runners come"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "came the first runners"
+  },
+  {
+    "id": "inv-0188",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "The cat heard a noise, and off ___.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "С местоимением порядок слов прямой.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "options": [
+      "it run",
+      "it ran",
+      "did it run",
+      "ran it"
+    ],
+    "correct_option_index": 1,
+    "accepted_option_indices": [
+      1
+    ],
+    "answer": "it ran"
+  },
+  {
+    "id": "inv-0189",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Attached ___ the photos you asked for.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-participle"
+    ],
+    "explanation_ru": "Подлежащее — the photos, поэтому глагол во множественном числе.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_participle_p"
+    ],
+    "options": [
+      "have",
+      "there",
+      "is",
+      "are"
+    ],
+    "correct_option_index": 3,
+    "accepted_option_indices": [
+      3
+    ],
+    "answer": "are"
+  },
+  {
+    "id": "inv-0190",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "What did you see from the bridge?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Место впереди, глагол перед подлежащим.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blocks": [
+      "lay",
+      "valley.",
+      "us",
+      "green",
+      "a quiet",
+      "Below"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0190-b1",
+        "answer": "Below us lay a quiet green valley.",
+        "accepted_answers": [
+          "Below us lay a quiet green valley."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "Место впереди, глагол перед подлежащим.",
+        "tense_or_construction": "iv_place"
+      }
+    ],
+    "answer_text": "Below us lay a quiet green valley."
+  },
+  {
+    "id": "inv-0191",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "What made the room special?",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Место впереди, hung перед подлежащим, без did.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "blocks": [
+      "a",
+      "map",
+      "the world.",
+      "huge",
+      "the wall",
+      "hung",
+      "On",
+      "of"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0191-b1",
+        "answer": "On the wall hung a huge map of the world.",
+        "accepted_answers": [
+          "On the wall hung a huge map of the world."
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-place"
+        ],
+        "explanation_ru": "Место впереди, hung перед подлежащим, без did.",
+        "tense_or_construction": "iv_place"
+      }
+    ],
+    "answer_text": "On the wall hung a huge map of the world."
+  },
+  {
+    "id": "inv-0192",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "In the middle of the square stand a tall statue.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-place"
+    ],
+    "explanation_ru": "Глагол согласуется с a tall statue — единственное число.",
+    "practice_tenses": [
+      "iv_place"
+    ],
+    "tags": [
+      "iv_place",
+      "iv_place_p"
+    ],
+    "answer": "In the middle of the square stands a tall statue.",
+    "accepted_answers": [
+      "In the middle of the square stands a tall statue.",
+      "In the middle of the square stood a tall statue.",
+      "In the middle of the square is a tall statue.",
+      "In the middle of the square there stands a tall statue."
+    ],
+    "answer_text": "In the middle of the square stands a tall statue.",
+    "has_error": true
+  },
+  {
+    "id": "inv-0193",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Happy birthday, Lily! May (all your dreams / to come) true!",
+    "instruction_ru": "Раскройте скобки.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-may"
+    ],
+    "explanation_ru": "Пожелание: may, подлежащее, начальная форма.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_may_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0193-b1",
+        "answer": "all your dreams come",
+        "accepted_answers": [
+          "all your dreams come"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-may"
+        ],
+        "explanation_ru": "Пожелание: may, подлежащее, начальная форма.",
+        "tense_or_construction": "iv_other",
+        "base_verb": "come",
+        "supplied_words": [
+          "all your dreams"
+        ]
+      }
+    ],
+    "answer_text": "Happy birthday, Lily! May all your dreams come true!"
+  },
+  {
+    "id": "inv-0194",
+    "type": "open_brackets",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Emma was angry about the decision, as (the whole team).",
+    "instruction_ru": "Допишите конец фразы: поставьте вспомогательный глагол и слова из скобок в правильном порядке.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-compare"
+    ],
+    "explanation_ru": "As «как и»: повторяем be перед длинным подлежащим.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_compare_p"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0194-b1",
+        "answer": "was the whole team",
+        "accepted_answers": [
+          "was the whole team",
+          "were the whole team",
+          "the whole team was",
+          "the whole team were"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-compare"
+        ],
+        "explanation_ru": "As «как и»: повторяем be перед длинным подлежащим.",
+        "tense_or_construction": "iv_other",
+        "base_verb": "the whole team"
+      }
+    ],
+    "answer_text": "Emma was angry about the decision, as was the whole team."
+  },
+  {
+    "id": "inv-0195",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "My mother was a nurse, as ___.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-compare"
+    ],
+    "explanation_ru": "As повторяет глагол первой части: was.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_compare_p"
+    ],
+    "options": [
+      "was her mother",
+      "had her mother",
+      "does her mother",
+      "did her mother"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "was her mother"
+  },
+  {
+    "id": "inv-0196",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "Trains in this city carry more people than ___.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-compare"
+    ],
+    "explanation_ru": "Do заменяет carry и согласуется с buses.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_compare_p"
+    ],
+    "options": [
+      "have buses",
+      "does buses",
+      "do buses",
+      "are buses"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "do buses"
+  },
+  {
+    "id": "inv-0197",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "“Don't touch that!” ___.",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-said"
+    ],
+    "explanation_ru": "После прямой речи глагол может стоять перед существительным, без did.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_said_p"
+    ],
+    "options": [
+      "shouted the guide",
+      "did shout the guide",
+      "shouted he",
+      "did the guide shout"
+    ],
+    "correct_option_index": 0,
+    "accepted_option_indices": [
+      0
+    ],
+    "answer": "shouted the guide"
+  },
+  {
+    "id": "inv-0198",
+    "type": "multiple_choice",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "___ you both be very happy together!",
+    "instruction_ru": "Выберите правильный вариант.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-may"
+    ],
+    "explanation_ru": "Торжественное пожелание начинается с may.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_may_p"
+    ],
+    "options": [
+      "Would",
+      "Should",
+      "May",
+      "Can"
+    ],
+    "correct_option_index": 2,
+    "accepted_option_indices": [
+      2
+    ],
+    "answer": "May"
+  },
+  {
+    "id": "inv-0199",
+    "type": "word_order",
+    "topic": "inversion",
+    "level": "medium",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "It's minus ten today.",
+    "instruction_ru": "Соберите реплику в ответ: нажимайте слова по порядку.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-excl"
+    ],
+    "explanation_ru": "Восклицание в форме отрицательного вопроса.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_excl_p"
+    ],
+    "blocks": [
+      "isn't",
+      "Wow,",
+      "it",
+      "there!",
+      "out",
+      "cold"
+    ],
+    "blanks": [
+      {
+        "id": "inv-0199-b1",
+        "answer": "Wow, isn't it cold out there!",
+        "accepted_answers": [
+          "Wow, isn't it cold out there!"
+        ],
+        "rule_refs": [
+          "content/inversion/13-inversion-rule.html#iv-excl"
+        ],
+        "explanation_ru": "Восклицание в форме отрицательного вопроса.",
+        "tense_or_construction": "iv_other"
+      }
+    ],
+    "answer_text": "Wow, isn't it cold out there!"
+  },
+  {
+    "id": "inv-0200",
+    "type": "error_fix",
+    "topic": "inversion",
+    "level": "advanced",
+    "content_version": "inversion-2026-12-16.1",
+    "response_contract": "bounded-v1",
+    "answer_profile": "english-standard-v2",
+    "prompt": "He has read more books than have I.",
+    "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
+    "rule_refs": [
+      "content/inversion/13-inversion-rule.html#iv-compare"
+    ],
+    "explanation_ru": "С местоимением после than порядок слов прямой.",
+    "practice_tenses": [
+      "iv_other"
+    ],
+    "tags": [
+      "iv_other",
+      "iv_compare_p"
+    ],
+    "answer": "He has read more books than I have.",
+    "accepted_answers": [
+      "He has read more books than I have.",
+      "He has read more books than me.",
+      "He has read more books than I."
+    ],
+    "answer_text": "He has read more books than I have.",
+    "has_error": true
+  }
+]
