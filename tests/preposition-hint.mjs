@@ -25,3 +25,13 @@ assert.doesNotMatch(String(ctx.suppliedHintFor(byId.get('nn-N2-180'))),/тоже
 assert.equal(pick('rp-A1-028'),'');
 for(const item of bank.filter(i=>i.type==='open_brackets'&&i.topic==='nouns'&&i.cell==='N2'&&!i.retired&&i.blanks.some(b=>String(b.base_verb).includes(' / '))))assert.ok(pick(item.id),'N2 without choice hint: '+item.id);
 console.log('Choice hint: '+bank.filter(i=>ctx.choiceHintFor(i)).length+' exercises say to pick one option.');
+// Adverbs already printed in the sentence are not part of the cue or the hint.
+const often=byId.get('src-u08-062');
+const cue=ctx.blankCue(often,0);
+assert.deepEqual(Array.from(cue.words),[]);
+assert.doesNotMatch(cue.display,/often/i);
+assert.doesNotMatch(ctx.suppliedHintFor(often),/often/);
+const stay=byId.get('src-u02-089');assert.deepEqual(Array.from(ctx.blankCue(stay,0).words),[]);
+const keep=bank.find(i=>i.type==='open_brackets'&&i.blanks.some(b=>(b.supplied_words||[]).length&&!/\//.test(b.base_verb)&&!new RegExp('\\b'+String(b.supplied_words[0]).replace(/\W/g,'')+'\\b','i').test(i.prompt.replace(/\([^)]*\)/g,' '))));
+assert.ok(ctx.blankCue(keep,keep.blanks.findIndex(b=>(b.supplied_words||[]).length)).words.length>0);
+console.log('Duplicate-adverb cue OK');

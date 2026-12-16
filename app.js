@@ -1468,6 +1468,15 @@ function inlineAnswers(item) {
   if(exerciseSection(item)==='modals'&&item.type==='modal_gap')return true;
   return !item.options && item.blanks?.length && (item.type === "context_cloze" || (item.type === "open_brackets" && (item.blanks.length > 1 || ["passive","reported","conditionals"].includes(exerciseSection(item)))));
 }
+// Words the task already prints outside the brackets ("Often, Lucy (to host)") must not be asked for again.
+function suppliedWordsFor(item,blank){
+  const list=blank.supplied_words||[];
+  if(!list.length||String(blank.base_verb||'').includes('/')||item.type!=='open_brackets')return list;
+  const outside=new Set((String(item.prompt||'').replace(/\([^)]*\)/g,' ').toLowerCase().match(/[a-z']+/g))||[]);
+  const answer=new Set(String(blank.answer||'').toLowerCase().match(/[a-z']+/g)||[]);
+  const base=String(blank.base_verb||'').toLowerCase().replace(/^to\s+/,'').trim();
+  return list.filter(w=>{const x=String(w).trim().toLowerCase();return !/^[a-z']+$/.test(x)||x===base||answer.has(x)||!outside.has(x);});
+}
 function blankCue(item, index) {
   const blank = item.blanks[index];
   const marker = item.type === "context_cloze"
@@ -1475,7 +1484,7 @@ function blankCue(item, index) {
     : [...item.prompt.matchAll(/\(([^)]+)\)/g)][index]?.[1];
   if(exerciseSection(item)==="speaking"){const choice=(marker||"say / tell / speak / talk").split("/").map(w=>w.trim()).filter(Boolean).join(" / ");return {verb:choice,words:[],display:choice};}
   const parts = (marker || "").split("/");
-  const words = blank.supplied_words?.length ? blank.supplied_words : parts.length > 1 ? parts.slice(0,-1).map(w=>w.trim()).filter(Boolean) : [];
+  const words = suppliedWordsFor(item,blank).length ? suppliedWordsFor(item,blank) : blank.supplied_words?.length ? [] : parts.length > 1 ? parts.slice(0,-1).map(w=>w.trim()).filter(Boolean) : [];
   const rawVerb=blank.base_adjective || blank.base_verb || parts.at(-1) || "Ответ";
   const verb = ["passive","reported"].includes(exerciseSection(item)) ? rawVerb.trim() : rawVerb.replace(/^to\s+/, "").trim();
   // Some banks already store the supplied words inside base_verb ("can / not / to catch"); do not print them twice.
@@ -1519,7 +1528,7 @@ function choiceHintFor(item){
 }
 function suppliedHintFor(item){
   if(item.type!=='open_brackets'||item.instruction_ru&&item.instruction_ru.trim()!=='Раскройте скобки.'||['passive','reported','speaking'].includes(exerciseSection(item)))return '';
-  const w=[...new Set((item.blanks||[]).flatMap(b=>choiceKind(item,b)?[]:(b.supplied_words||[])).map(x=>String(x).trim()).filter(Boolean))];
+  const w=[...new Set((item.blanks||[]).flatMap(b=>choiceKind(item,b)?[]:suppliedWordsFor(item,b)).map(x=>String(x).trim()).filter(Boolean))];
   return w.length?` Слова в скобках (${w.join(', ')}) тоже впишите в ответ, не только глагол.`:'';
 }
 function blankControl(item, index, inline = false) {
