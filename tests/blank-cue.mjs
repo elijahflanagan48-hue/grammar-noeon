@@ -8,7 +8,7 @@ const grab = name => {
   let e = s + 1; while (e < lines.length && !lines[e].startsWith('}')) e++;
   return lines.slice(s, e + 1).join('\n');
 };
-const { blankCue } = new Function(`${grab('exerciseSection')}\n${grab('blankCue')}\nreturn { blankCue };`)();
+const { blankCue } = new Function(`${grab('exerciseSection')}\n${grab('suppliedWordsFor')}\n${grab('blankCue')}\nreturn { blankCue };`)();
 const dir = new URL('../data/exercises/', import.meta.url);
 const bad = [];
 let checked = 0;
