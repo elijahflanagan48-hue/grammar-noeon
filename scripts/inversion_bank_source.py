@@ -105,7 +105,7 @@ B(t, 'basic', 'iv-here', 'Look! Here (the bus / to come)!', 'comes the bus', 'П
 B(t, 'basic', 'iv-here', 'Run! There (our train / to go)!', 'goes our train', 'После there глагол идёт перед существительным.')
 B(t, 'basic', 'iv-pronoun', "I've found your glasses. Here (they / to be).", 'they are', 'С местоимением инверсии нет: they перед глаголом.')
 B(t, 'basic', 'iv-there', 'There (to be) a lot of people in the park yesterday.', 'were', 'Глагол согласуется с people, которое стоит после него.')
-B(t, 'medium', 'iv-here', 'The door opened, and there (my old teacher / to stand)!', 'stood my old teacher', 'После there глагол выходит вперёд, а новое лицо — в конец.', 'my old teacher stood')
+B(t, 'medium', 'iv-here', 'The door opened, and there (my old teacher / to stand)!', 'stood my old teacher', 'После there глагол выходит вперёд, а новое лицо — в конец.', 'was my old teacher standing', 'my old teacher stood')
 M(t, 'basic', 'iv-pronoun', "Where's Dad? — Look, ___ now!", ['here he comes', 'here comes he', 'here he is come', 'here does he come'], 'С местоимением порядок прямой: he перед глаголом.')
 M(t, 'basic', 'iv-here', 'I can hear a car outside. ___ our pizza!', ['Here comes', 'Here is coming', 'Here come', 'Comes here'], 'После here — Present Simple и глагол перед подлежащим.')
 M(t, 'medium', 'iv-here', "Oh no, it's raining again. ___ our picnic!", ['There goes', 'There is going', 'There go', 'Goes there'], 'There goes… — «пропал наш пикник»: Present Simple, единственное число.')
@@ -183,7 +183,7 @@ B(t, 'medium', 'iv-only', "Only after yesterday's exam (I / to remember) the rig
 B(t, 'medium', 'iv-not-until', 'The party next door was awful. Not until midnight (the music / to stop).', 'did the music stop', 'Not until впереди: did перед подлежащим.')
 B(t, 'medium', 'iv-only', 'Only when she took off her hat (we / to recognise) her.', 'did we recognise', 'Инверсия — в главной части, после придаточного с only when.')
 B(t, 'advanced', 'iv-not-until', 'Not until you lose something (you / to understand) how much it meant.', 'do you understand', 'Общая истина: do в главной части.', 'will you understand')
-B(t, 'medium', 'iv-only', 'We waited until the waiter left. Only then (Peter / to tell) us the whole story.', 'did Peter tell', 'Only then впереди: did перед подлежащим.')
+B(t, 'medium', 'iv-only', 'We waited until the other guests left. Only then (Peter / to tell) us the whole story.', 'did Peter tell', 'Only then впереди: did перед подлежащим.')
 B(t, 'advanced', 'iv-only', 'Only by working together (we / can / to solve) this problem.', 'can we solve', 'Only by впереди: модальный глагол перед подлежащим.', 'could we solve')
 B(t, 'advanced', 'iv-only', 'Only if the doctor agrees (you / can / to go) home tomorrow.', 'can you go', 'Инверсия в главной части: can перед подлежащим.')
 B(t, 'advanced', 'iv-not-until', 'Not until I reached the airport (I / to realise) that my passport was still at home.', 'did I realise', 'Переворачивается главная часть, а не придаточная.')
@@ -211,7 +211,7 @@ B(t, 'advanced', 'iv-no', 'The report is clear: at no time during the flight (th
 B(t, 'advanced', 'iv-no', 'On no account (visitors / must / to feed) the animals.', 'must visitors feed', 'On no account впереди: must перед подлежащим, без not.')
 B(t, 'advanced', 'iv-no', 'In no way (this mistake / to change) our plans for next year.', 'does this mistake change', 'In no way впереди: вспомогательный глагол перед подлежащим.', 'will this mistake change', 'has this mistake changed', 'did this mistake change', 'is this mistake going to change')
 B(t, 'medium', 'iv-not-a', 'Not a single word (she / to say) during the long drive home yesterday.', 'did she say', 'Дополнение с not вынесено вперёд: did перед подлежащим.')
-B(t, 'medium', 'iv-no', 'Dinner is at eight sharp. On no account (you / should / to be) late!', 'should you be', 'On no account впереди: should перед подлежащим.')
+B(t, 'medium', 'iv-no-longer', 'No longer (people / to write) long letters to each other.', 'do people write', 'No longer «больше не» впереди: do перед подлежащим.')
 M(t, 'medium', 'iv-no', 'Under no circumstances ___ your password to anyone.', ['should you give', 'you should give', 'you give', 'should give you'], 'Отрицательное выражение впереди: should, затем подлежащее.')
 M(t, 'advanced', 'iv-no', 'By no means ___ the only problem with this plan.', ['is the price', 'the price is', 'does the price', 'is being the price'], 'By no means впереди: be перед подлежащим.')
 M(t, 'advanced', 'iv-no', 'At no point ___ that the tickets were free.', ['did anyone say', 'anyone said', 'nobody said', 'did nobody say'], 'At no point уже отрицательное: did anyone, без второго отрицания.')
@@ -265,7 +265,7 @@ M(t, 'medium', 'iv-place', 'The cat heard a noise, and off ___.', ['it ran', 'ra
 M(t, 'medium', 'iv-participle', 'Attached ___ the photos you asked for.', ['are', 'is', 'have', 'there'], 'Подлежащее — the photos, поэтому глагол во множественном числе.')
 W(t, 'medium', 'iv-place', 'What did you see from the bridge?', 'Below | us | lay | a quiet | green | valley.', 'Место впереди, глагол перед подлежащим.')
 W(t, 'advanced', 'iv-place', 'What made the room special?', 'On | the wall | hung | a | huge | map | of | the world.', 'Место впереди, hung перед подлежащим, без did.')
-X(t, 'medium', 'iv-place', 'In the middle of the square stand a tall statue.', 'In the middle of the square stands a tall statue.', 'Глагол согласуется с a tall statue — единственное число.', 'In the middle of the square stood a tall statue.', 'In the middle of the square is a tall statue.', 'In the middle of the square there stands a tall statue.')
+X(t, 'medium', 'iv-place', 'In the middle of the square stand a tall statue.', 'In the middle of the square stands a tall statue.', 'Глагол согласуется с a tall statue — единственное число.', 'In the middle of the square stood a tall statue.', 'In the middle of the square is a tall statue.', 'In the middle of the square there stands a tall statue.', 'In the middle of the square there is a tall statue.', 'In the middle of the square there stood a tall statue.')
 
 # ------------------------------------------------------------------ 13. As, than, said, may, восклицания
 t = 'iv_other'

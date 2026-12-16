@@ -577,7 +577,6 @@
     "level": "basic",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "What time the shop closes on Sundays?",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1451,7 +1450,6 @@
     "level": "basic",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Do you know where is the bus stop?",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1479,7 +1477,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Nobody could tell us what time did the concert start.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1509,7 +1506,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "In no time did the children finish the whole cake.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1539,7 +1535,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "I wonder how old is your grandmother.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1567,7 +1562,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Where does Paul work? → I'd like to know …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -2054,7 +2048,6 @@
     "level": "basic",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Sam is from Wales, and so does his wife.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -2082,7 +2075,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Ben doesn't eat meat, and neither his sister does.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -2112,7 +2104,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "My flatmate works at night, and I work at night too. → My flatmate works at night, and so …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -2394,6 +2385,7 @@
         "answer": "stood my old teacher",
         "accepted_answers": [
           "stood my old teacher",
+          "was my old teacher standing",
           "my old teacher stood"
         ],
         "rule_refs": [
@@ -2605,7 +2597,6 @@
     "level": "basic",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Quick, here is coming the teacher!",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -2634,7 +2625,6 @@
     "level": "basic",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Your keys? Here are they, on the chair.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -3352,7 +3342,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Seldom I have heard such a beautiful voice.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -3382,7 +3371,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "I have never felt so proud of my team. → Never …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -3419,7 +3407,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "She rarely makes mistakes in her reports. → Rarely …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -3456,7 +3443,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "The tourists had no idea that the bridge was closed. → Little …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [

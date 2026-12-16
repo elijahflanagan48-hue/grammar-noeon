@@ -418,7 +418,7 @@ function speakingSectionIndex(anchor) {
   return index<0?0:index;
 }
 function inversionSectionIndex(anchor) {
-  const groups=[['core','machine','finder','top','root'],['questions','q-','subject-q','neg-q','tags','none','embedded','false','f-','cleft'],['so','so-plus','so-minus','so-agree','here','here-be','there','there-goes','pronoun'],['never','never-row','rarely','little','nowhere','hardly','hardly-','not-only','not-only-','only','only-','not-until'],['no','no-double','not-a','so-such','so-did','such'],['cond','place','place-','then','participle','other','compare','said','may','excl','imper','fronting'],['toefl','toefl-','c1','traps','check']];
+  const groups=[['core','machine','finder','top','root'],['questions','q-','subject-q','neg-q','tags','none','embedded','false','f-','cleft'],['so','so-plus','so-minus','so-agree','here','here-be','there','there-goes','pronoun'],['never','never-row','rarely','little','nowhere','no-longer','hardly','hardly-','not-only','not-only-','only','only-','not-until'],['no','no-double','not-a','so-such','so-did','such'],['cond','place','place-','then','participle','other','compare','said','may','excl','imper','fronting'],['toefl','toefl-','c1','traps','check']];
   const a=String(anchor||'').replace(/^iv-/,''),i=groups.findIndex(g=>g.some(x=>x===a||x.endsWith('-')&&a.startsWith(x)));
   return i<0?0:i;
 }
@@ -1632,7 +1632,7 @@ function blankControl(item, index, inline = false) {
     const options=shuffled(item.blanks[index].modal_options);
     return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}</label><select class="modal-answer-select" id="blank-${index}" data-answer-index="${index}" aria-label="Пропуск ${index+1}" lang="en"><option value="">Выберите…</option>${options.map(option=>`<option value="${escapeHtml(option)}">${escapeHtml(option)}</option>`).join('')}</select><small class="field-correction" hidden></small></span>`;
   }
-  const cue=blankCue(item,index), passive=['passive','reported'].includes(exerciseSection(item));
+  const cue=blankCue(item,index), passive=['passive','reported','inversion'].includes(exerciseSection(item));
   const hint=(passive||cue.words.length)&&inline?`<small class="passive-cue">(${escapeHtml(cue.display)})</small>`:cue.words.length?`<small class="supplied-note">В скобках: ${escapeHtml(cue.words.join(' / '))}. Используйте по инструкции задания.</small>`:'';
   return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}${inline?'':`. ${escapeHtml(cue.display)}`}</label><input class="answer-input" id="blank-${index}" data-answer-index="${index}" placeholder="${escapeHtml(cue.verb)}" aria-label="${index+1}. ${escapeHtml(cue.display)}" size="12" lang="en" autocomplete="off" spellcheck="false">${hint}<small class="field-correction" hidden></small></span>`;
 }

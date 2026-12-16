@@ -79,6 +79,8 @@ def convert(rows):
         elif k == 'T':
             it['type'], it['instruction_ru'] = 'transformation', 'Перепишите целое предложение с заданным началом.'
             it.update(blanks=[blank(1, r['ans'][0])], answer_text=r['ans'][0][0])
+        if k in 'XT':  # целые предложения: общий профиль проверки не придирается к запятым и раскрывает сокращения
+            del it['answer_profile']
         out.append(it)
     return out
 

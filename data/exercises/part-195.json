@@ -153,7 +153,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Hardly had he closed his eyes than his alarm rang.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -183,7 +182,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "As soon as Rita got on the bus, it broke down. → No sooner …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -221,7 +219,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "The singer had only just come on stage when the microphone stopped working. → Hardly …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -684,7 +681,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Not only she speaks Turkish, but she also writes poems in it.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -715,7 +711,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Lucas forgot my birthday, and he also borrowed money from me. → Not only …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -756,7 +751,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "The storm damaged the school and closed the main road. → Not only …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -963,7 +957,7 @@
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "We waited until the waiter left. Only then (Peter / to tell) us the whole story.",
+    "prompt": "We waited until the other guests left. Only then (Peter / to tell) us the whole story.",
     "instruction_ru": "Раскройте скобки.",
     "rule_refs": [
       "content/inversion/13-inversion-rule.html#iv-only"
@@ -994,7 +988,7 @@
         ]
       }
     ],
-    "answer_text": "We waited until the waiter left. Only then did Peter tell us the whole story."
+    "answer_text": "We waited until the other guests left. Only then did Peter tell us the whole story."
   },
   {
     "id": "inv-0126",
@@ -1440,7 +1434,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Only when I got home I saw your message.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -1470,7 +1463,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "I didn't start cooking until I was thirty. → Not until I was thirty …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -1507,7 +1499,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "We understood the joke only after Karim explained it. → Only after …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -1547,7 +1538,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "You can see the whole city only from the top of this tower. → Only from …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -1959,39 +1949,38 @@
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
-    "prompt": "Dinner is at eight sharp. On no account (you / should / to be) late!",
+    "prompt": "No longer (people / to write) long letters to each other.",
     "instruction_ru": "Раскройте скобки.",
     "rule_refs": [
-      "content/inversion/13-inversion-rule.html#iv-no"
+      "content/inversion/13-inversion-rule.html#iv-no-longer"
     ],
-    "explanation_ru": "On no account впереди: should перед подлежащим.",
+    "explanation_ru": "No longer «больше не» впереди: do перед подлежащим.",
     "practice_tenses": [
       "iv_no"
     ],
     "tags": [
       "iv_no",
-      "iv_no_p"
+      "iv_no_longer_p"
     ],
     "blanks": [
       {
         "id": "inv-0148-b1",
-        "answer": "should you be",
+        "answer": "do people write",
         "accepted_answers": [
-          "should you be"
+          "do people write"
         ],
         "rule_refs": [
-          "content/inversion/13-inversion-rule.html#iv-no"
+          "content/inversion/13-inversion-rule.html#iv-no-longer"
         ],
-        "explanation_ru": "On no account впереди: should перед подлежащим.",
+        "explanation_ru": "No longer «больше не» впереди: do перед подлежащим.",
         "tense_or_construction": "iv_no",
-        "base_verb": "be",
+        "base_verb": "write",
         "supplied_words": [
-          "you",
-          "should"
+          "people"
         ]
       }
     ],
-    "answer_text": "Dinner is at eight sharp. On no account should you be late!"
+    "answer_text": "No longer do people write long letters to each other."
   },
   {
     "id": "inv-0149",
@@ -2193,7 +2182,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "In no way I am angry with you.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -2223,7 +2211,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "You must not touch these wires. → Under no circumstances …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -2264,7 +2251,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "The company never promised a refund. → At no time …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -2643,7 +2629,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "So popular the book was that it sold out in two days.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -2672,7 +2657,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "The soup was so salty that nobody could eat it. → So salty …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -2709,7 +2693,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Her joy was so great that she started to dance. → Such …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -3140,7 +3123,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "Hadn't you reminded me, I would have missed the dentist.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -3172,7 +3154,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "If you see Martin, ask him to phone me. → Should …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -3209,7 +3190,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "If I were in charge, I would change the whole menu. → Were …",
     "instruction_ru": "Перепишите целое предложение с заданным началом.",
     "rule_refs": [
@@ -3670,7 +3650,6 @@
     "level": "medium",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "In the middle of the square stand a tall statue.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [
@@ -3689,7 +3668,9 @@
       "In the middle of the square stands a tall statue.",
       "In the middle of the square stood a tall statue.",
       "In the middle of the square is a tall statue.",
-      "In the middle of the square there stands a tall statue."
+      "In the middle of the square there stands a tall statue.",
+      "In the middle of the square there is a tall statue.",
+      "In the middle of the square there stood a tall statue."
     ],
     "answer_text": "In the middle of the square stands a tall statue.",
     "has_error": true
@@ -3960,7 +3941,6 @@
     "level": "advanced",
     "content_version": "inversion-2026-12-16.1",
     "response_contract": "bounded-v1",
-    "answer_profile": "english-standard-v2",
     "prompt": "He has read more books than have I.",
     "instruction_ru": "Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.",
     "rule_refs": [

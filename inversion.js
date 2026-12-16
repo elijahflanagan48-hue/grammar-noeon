@@ -119,7 +119,7 @@ function ivSections() {
       ${IV_ROW('кто', 'cd-g', 'iv-f-subject', 'Слово относится к подлежащему', 'only, hardly, not only + существительное', ['Only Tom knew the code.', 'Hardly anyone came.', 'Not only the children but also their parents were tired.', 'No one answered.'])}
       ${IV_ROW('no…', 'cd-g', 'iv-f-phrase', 'Выражение не отрицает действие', 'in no time, no doubt, not long ago, not surprisingly', ['In no time we were home. — мгновенно', 'No doubt she will call. — наверняка', 'Not long ago I lived here. — недавно', 'Not surprisingly, he was late. — неудивительно'], 'Сравните: <b>In no time</b> he finished. — очень быстро закончил. <b>At no time</b> did he finish. — ни разу не закончил.')}
       ${IV_ROW('it was', 'cd-g', 'iv-cleft', 'It was not until … that · It was only … that', 'важное уже выделено оборотом', ['It was not until midnight that <b>we left</b>.', 'Not until midnight <b>did we leave</b>.', '✗ It was not until midnight that did we leave.'])}
-      ${IV_ROW('время', 'cd-g', 'iv-f-adverb', 'Обычные обстоятельства впереди', 'yesterday, sometimes, in summer, usually', ['Yesterday we stayed at home.', 'Sometimes she works late.', '✗ Yesterday did we stay at home.'], 'После often и утвердительных слов инверсия встречается только в старой и поэтической речи.')}
+      ${IV_ROW('время', 'cd-g', 'iv-f-adverb', 'Обычные обстоятельства впереди', 'yesterday, sometimes, in summer, usually', ['Yesterday we stayed at home.', 'Sometimes she works late.', '✗ Yesterday did we stay at home.'], 'После often и утвердительных слов инверсия бывает редко, в основном в старой и поэтической речи.')}
       ${IV_ROW('внутри', 'cd-g', 'iv-f-middle', 'Отрицательное слово стоит на своём месте', 'не в начале — инверсии нет', ['I have never seen it.', 'She rarely complains.', 'We didn’t leave until midnight.'])}
     </div>`);
 
@@ -128,7 +128,7 @@ function ivSections() {
     <div class="sv-rows">
       ${IV_ROW('so', 'cd-r', 'iv-so-plus', 'So — после утверждения', 'глагол из первой фразы или do, does, did', ['I’m tired. — So am I.', 'She plays chess, and so does her brother.', 'We’ve finished. — So have we.'])}
       ${IV_ROW('neither', 'cd-m', 'iv-so-minus', 'Neither, nor — после отрицания', 'сами уже отрицательные, not не нужен', ['I don’t smoke. — Neither do I.', 'He can’t drive, and neither can she.', 'I haven’t seen it, nor do I want to.', '✗ Neither don’t I.'], 'Вариант без инверсии: <i>I don’t smoke either.</i> В разговоре: <i>Me too. · Me neither.</i>')}
-      ${IV_ROW('so I do', 'cd-g', 'iv-so-agree', 'So I do — «и правда!»', 'соглашаемся с фактом о себе: порядок прямой', ['You’ve got paint on your nose. — So I have!', 'It’s snowing. — So it is!'], 'Сравните: <i>So have I</i> — у меня тоже. <i>So I have</i> — и точно, есть.')}
+      ${IV_ROW('so I do', 'cd-g', 'iv-so-agree', 'So I do — «и правда!»', 'соглашаемся с тем, что только что заметили: порядок прямой', ['You’ve got paint on your nose. — So I have!', 'It’s snowing. — So it is!'], 'Сравните: <i>So have I</i> — у меня тоже. <i>So I have</i> — и точно, есть.')}
     </div>`);
 
   const here = IV_SEC('iv-here', 4, 'b', 'Here comes… There goes…', 'Весь глагол — перед существительным. Время — Present Simple, даже если всё происходит сейчас.', `
@@ -147,6 +147,7 @@ function ivSections() {
       ${IV_ROW('rarely', 'cd-u', 'iv-rarely', 'Rarely, seldom, hardly ever', 'редко, почти никогда', ['Rarely do we eat out.', 'Seldom has a film made me cry.', 'Hardly ever does it rain here.'])}
       ${IV_ROW('little', 'cd-u', 'iv-little', 'Little did I know…', '= «и не подозревал»: know, realise, think, imagine, suspect', ['Little did I know that he was listening.', 'Little does she realise how lucky she is.'])}
       ${IV_ROW('nowhere', 'cd-u', 'iv-nowhere', 'Nowhere, nowhere else', 'нигде', ['Nowhere could I find my glasses.', 'Nowhere else will you see such colours.'])}
+      ${IV_ROW('no longer', 'cd-u', 'iv-no-longer', 'No longer, never again', '«больше не», «никогда больше»', ['No longer do people write long letters.', 'Never again will I trust him.'])}
     </div>`);
 
   const hardly = IV_SEC('iv-hardly', 6, 'm', 'Hardly… when · No sooner… than', '«Едва… как». Одно событие сразу за другим. Первое — обычно с had.', `
@@ -181,7 +182,7 @@ function ivSections() {
     <div class="iv-chipset" lang="en">${[['under no circumstances', 'ни при каких обстоятельствах'], ['on no account', 'ни в коем случае'], ['on no condition', 'ни при каком условии'], ['at no time', 'ни разу, никогда'], ['at no point', 'ни в какой момент'], ['in no way', 'никоим образом'], ['by no means', 'вовсе не'], ['in no case', 'ни в одном случае']].map(([a, b]) => `<span><b>${a}</b><small lang="ru">${b}</small></span>`).join('')}</div>
     <div class="sv-rows">
       ${IV_ROW('без not', 'cd-g', 'iv-no-double', 'Второе отрицание не нужно', 'no уже всё отрицает', ['On no account must you touch it.', 'At no time did anyone complain.', '✗ On no account mustn’t you touch it.'])}
-      ${IV_ROW('not a', 'cd-u', 'iv-not-a', 'Not a word, not a single… (дополнение)', 'вперёд вынесено «что?», а не «кто?»', ['Not a word did he say.', 'Not a single mistake did she make.', 'Not a single guest came. — подлежащее, инверсии нет'])}
+      ${IV_ROW('not a', 'cd-u', 'iv-not-a', 'Not a word, not a single… (дополнение)', 'вперёд вынесено «что?», а не «кто?»', ['Not a word did he say.', 'Not a single mistake did she make.', 'Not for a moment did I doubt her. — ни на миг', 'Not a single guest came. — подлежащее, инверсии нет'])}
     </div>`);
 
   const soSuch = IV_SEC('iv-so-such', 10, 'a', 'So… that · Such… that', '«Настолько… что». Сильный книжный акцент.', `
@@ -210,7 +211,7 @@ function ivSections() {
       ${IV_ROW('куда', 'cd-r', 'iv-place-dir', 'Направление + глагол движения', 'in, out, up, down, off, away + come, go, run, walk, fly', ['Up went the prices.', 'Round the corner came a police car.'])}
       ${IV_ROW('he / it', 'cd-g', 'iv-place-pronoun', 'С местоимением порядок прямой', '', ['Off he went. · In she came.', '✗ Off went he.'])}
       ${IV_ROW('нельзя', 'cd-g', 'iv-place-limits', 'Когда так нельзя', 'есть дополнение или место не главное', ['In the kitchen Tom made lunch. — есть дополнение', '✗ In the kitchen made Tom lunch.'])}
-      ${IV_ROW('then', 'cd-r', 'iv-then', 'Then came, next comes, now is', 'порядок событий', ['Then came the bad news.', 'First comes love, then comes marriage.', 'Now is the time to act.'])}
+      ${IV_ROW('then', 'cd-r', 'iv-then', 'Then came, next comes, now is', 'порядок событий', ['Then came the bad news.', 'First came the soup, then came the fish.', 'Now is the time to act.'])}
       ${IV_ROW('V3 / -ing', 'cd-r', 'iv-participle', 'Attached is… Gone are… Sitting there was…', 'вперёд вынесена часть сказуемого', ['Attached are the photos you asked for.', 'Gone are the days when letters took a month.', 'Sitting by the window was an old man.', 'More important is the question of time.'])}
     </div>`);
 
@@ -218,7 +219,7 @@ function ivSections() {
     <div class="sv-rows">
       ${IV_ROW('as · than', 'cd-u', 'iv-compare', 'Как и… · чем…', 'по желанию, официально, перед существительным', ['She was a doctor, as was her mother.', 'Cats sleep more than do dogs. = than dogs do', '✗ He knows more than do I. → than I do'], 'С местоимением — только прямой порядок.')}
       ${IV_ROW('said', 'cd-r', 'iv-said', 'Слова автора при прямой речи', 'по желанию, перед существительным', ['“Come in,” said the teacher. = the teacher said', '“Come in,” she said.', '✗ “Come in,” told Anna me.'], '<i>Said he</i> — устаревшее. Если есть дополнение, порядок прямой: <i>“Come in,” Anna told me.</i>')}
-      ${IV_ROW('may', 'cd-u', 'iv-may', 'May — торжественное пожелание', 'may + подлежащее + начальная форма', ['May all your dreams come true!', 'May you both be happy!'])}
+      ${IV_ROW('may', 'cd-u', 'iv-may', 'May — торжественное пожелание', 'may + подлежащее + начальная форма', ['May all your dreams come true!', 'May you both be happy!', 'Long live the King! — застывшее выражение'])}
       ${IV_ROW('!', 'cd-u', 'iv-excl', 'Восклицания', 'вопрос по форме, восторг по смыслу', ['Isn’t it cold! · Wasn’t that fun!', 'Am I hungry! · Boy, was he angry!'])}
       ${IV_ROW('don’t you', 'cd-u', 'iv-imper', 'Приказ с you', 'эмоционально', ['Don’t you dare! · Don’t you worry.'])}
       ${IV_ROW('не путать', 'cd-g', 'iv-fronting', 'Вынос без инверсии', 'вперёд вышло слово, а подлежащее и глагол на месте', ['Tired as she was, she kept walking.', 'Try as he might, he couldn’t open it.', 'What a lovely day it is!', 'That film I have never seen.'])}
@@ -228,7 +229,7 @@ function ivSections() {
     <div class="sv-rows">
       ${IV_ROW('TOEFL', 'cd-u', 'iv-toefl-build', 'TOEFL iBT с 2026 года: Build a Sentence', 'собрать ответную реплику из плиток', ['Why <b>have you</b> decided to move? — прямой вопрос: инверсия', 'She asked when <b>it ended</b>. — косвенный вопрос: прямой порядок'], 'Смотрите на конец фразы. Знак вопроса — ищите вспомогательный глагол для начала. Точка и слово вроде where, if, when внутри — порядок прямой. Лишняя плитка — часто второй вариант глагола.')}
       ${IV_ROW('письмо', 'cd-u', 'iv-toefl-writing', 'Эссе и официальное письмо', 'одной-двух инверсий достаточно', ['Not only does this save money, but it also saves time.', 'Only by changing our habits can we solve this problem.', 'Should you have any questions, please contact me.'])}
-      ${IV_ROW('C1 · C2', 'cd-u', 'iv-c1', 'Переписать с заданным началом', 'частый формат Cambridge C1 и C2', ['I had never been so cold. → Never <b>had I been so cold</b>.', 'As soon as we left, it rained. → No sooner <b>had we left than it rained</b>.'])}
+      ${IV_ROW('C1 · C2', 'cd-u', 'iv-c1', 'Преобразование предложений', 'Cambridge C1 Advanced и C2 Proficiency: закончить второе предложение с ключевым словом', ['HAD · I had never been so cold. → Never <b>had I been so cold</b>.', 'SOONER · As soon as we left, it rained. → No <b>sooner had we left than</b> it rained.'])}
     </div>`);
 
   const traps = IV_SEC('iv-traps', 15, '', 'Ловушки', 'Нажмите на ошибку — увидите, как правильно.', `

@@ -24,6 +24,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
       await page.goto(base+'/#theory/inversion');await page.waitForSelector('a.theory-practice[href="#practice/inversion"]');
       ok(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)),'theory fits '+width);
       if(process.env.SHOT){await page.waitForTimeout(400);await page.screenshot({path:process.env.SHOT+'/rule-'+width+'.png',fullPage:true});}
+      if(process.env.SHOT){await page.evaluate(()=>document.documentElement.dataset.theme='dark');await page.screenshot({path:process.env.SHOT+'/dark-'+width+'.png',fullPage:true});await page.evaluate(()=>document.documentElement.dataset.theme='light');}
       await page.locator('.iv-mb').nth(5).click();await page.locator('.iv-mt').nth(1).click();
       ok((await page.locator('.iv-machine .iv-line').textContent()).includes('than the phone rang'),'machine');
       await page.locator('.iv-fb').nth(14).click();ok((await page.locator('.iv-finder .cd-bout').textContent()).includes('Инверсии нет'),'finder');
@@ -41,6 +42,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
         await page.locator('#practice-form [type="submit"]').click();await page.waitForSelector('#answer-form');
         const id=await page.evaluate(()=>state.session.items[0].id),item=keys.get(id);
         ok(item&&item.type===type,'selected '+type);
+        if(['open_brackets','context_cloze'].includes(type))ok(await page.locator('#answer-form .passive-cue').count()===item.blanks.length,'bracket words stay visible while typing');
         if(process.env.SHOT)await page.screenshot({path:process.env.SHOT+'/'+type+'-'+width+'.png'});
         ok(!(await page.locator('#feedback').textContent()).trim(),'no feedback before answer');
         ok(!(await page.locator('#answer-form').textContent()).includes(item.explanation_ru),'explanation hidden');

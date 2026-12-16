@@ -82,7 +82,7 @@ def main() -> None:
             assert re.sub(r'^\s*\d+\s*[.)]\s+', '', item['answer']) in {correct, expected}, item['id']
         for field in item.get('blanks') or [item]:
             if not item.get('options'):
-                maximum=64 if item.get('answer_profile') in ('english-standard-v2','conditionals-exact-v1') else 6 if item.get('answer_profile')=='modal-exact-v1' else 2
+                maximum=64 if item.get('topic')=='inversion' or item.get('answer_profile') in ('english-standard-v2','conditionals-exact-v1') else 6 if item.get('answer_profile')=='modal-exact-v1' else 2
                 assert 1 <= len(field.get('accepted_answers', [])) <= maximum, (item['id'], 'Reviewed answer variants per field')
                 assert field['answer'] in field.get('accepted_answers',[]), (item['id'],'Canonical answer omitted')
         assert item.get("prompt")
