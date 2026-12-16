@@ -2,32 +2,32 @@
 
 Веб-приложение для практики английской грамматики для русскоязычных учеников A1–C2. Интерфейс — русский, учебный контент — British English. [Рабочий сайт](https://grammar-noeon.grammar-noeon.workers.dev).
 
-Банк: **13831 задания / 18142 полей**, 16 форматов.
+Банк: **14031 задания / 18365 полей**, 16 форматов.
 
 | Формат | Название | Заданий |
 |---|---|---|
 | `active_to_passive` | Active → Passive | 50 |
 | `bank` | Слова из банка | 15 |
-| `context_cloze` | Пропуски в контекстном тексте | 413 |
+| `context_cloze` | Пропуски в контекстном тексте | 425 |
 | `direct_to_reported` | Direct → Reported | 55 |
-| `error_fix` | Исправить ошибку | 1013 |
+| `error_fix` | Исправить ошибку | 1029 |
 | `hunt` | Найти неверные предложения | 23 |
 | `match` | Соединить половинки | 19 |
 | `modal_fix` | Исправление предложения | 58 |
 | `modal_gap` | Пропуск: модальная форма | 764 |
 | `modal_meaning` | Выбор значения в контексте | 50 |
-| `multiple_choice` | Выбор формы / предложения | 2619 |
-| `open_brackets` | Раскрытие скобок | 8253 |
+| `multiple_choice` | Выбор формы / предложения | 2660 |
+| `open_brackets` | Раскрытие скобок | 8348 |
 | `sort` | Распределить по группам | 27 |
-| `transformation` | Перефразирование | 318 |
+| `transformation` | Перефразирование | 331 |
 | `translation_ru_en` | Перевод | 100 |
-| `word_order` | Сборка цепочки | 54 |
+| `word_order` | Сборка цепочки | 77 |
 
-Сложность: basic — 4513, medium — 5450, advanced — 3868.
+Сложность: basic — 4551, medium — 5548, advanced — 3932.
 
-Разделы: comparison — 1100, tenses — 4479, passive — 1228, modals — 1140, reported — 1099, nouns — 1102, speaking — 1099, infinitive — 1278, conditionals — 1106, inversion — 200.
+Разделы: comparison — 1100, tenses — 4479, passive — 1228, modals — 1140, reported — 1099, nouns — 1102, speaking — 1099, infinitive — 1278, conditionals — 1106, inversion — 400.
 
-Версии: `tenses-2026-12-02.1`, `comparison-2026-12-02.1`, `passive-2026-12-02.1`, `modals-2026-12-02.1`, `reported-2026-12-02.1`, `nouns-2026-12-02.1`, `speaking-2026-12-02.1`, `infinitive-2026-12-02.1`, `conditionals-2026-12-01.2`, `inversion-2026-12-16.1`.
+Версии: `tenses-2026-12-02.1`, `comparison-2026-12-02.1`, `passive-2026-12-02.1`, `modals-2026-12-02.1`, `reported-2026-12-02.1`, `nouns-2026-12-02.1`, `speaking-2026-12-02.1`, `infinitive-2026-12-02.1`, `conditionals-2026-12-01.2`, `inversion-2026-12-17.1`.
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 

@@ -17,7 +17,7 @@ assert.equal(ctx.out.length,18);assert(ctx.out.every(x=>!/undefined/.test(x)));
 let wrong=0;
 const index=JSON.parse(read('data/exercises/index.json'));
 const bank=index.parts.filter(p=>p.section==='inversion').flatMap(p=>JSON.parse(read(p.file)));
-assert.equal(bank.length,200);assert.equal(index.sections.inversion,200);
+assert.equal(bank.length,400);assert.equal(index.sections.inversion,400);
 for(const i of bank){
   assert.equal(exerciseSection(i),'inversion');assert(supportedResponseContract(i));assert(exerciseTenses(i).every(t=>targetSection(t)==='inversion'),i.id);
   for(const r of i.rule_refs)assert(ids.includes(r.split('#')[1]),i.id+' '+r);
