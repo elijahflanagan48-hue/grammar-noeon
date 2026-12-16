@@ -1487,6 +1487,21 @@ function blankCue(item, index) {
   }
   return { verb, words, display: [...words, verb].join(" / ") };
 }
+const ANSWER_PREPOSITIONS=new Set(['in','on','at','by','with','for','of','from','under','into','over','about','against','through','off','up','out','after','away','down','across','around','behind','near','onto','upon']);
+function prepositionBlanks(item){
+  if(item.type!=='open_brackets')return [];
+  const words=text=>String(text||'').toLowerCase().match(/[a-z']+/g)||[];
+  return (item.blanks||[]).map((blank,index)=>{
+    const cue=new Set(words([blank.base_verb,...(blank.supplied_words||[])].join(' ')));
+    return words(blank.answer).some(word=>ANSWER_PREPOSITIONS.has(word)&&!cue.has(word))?index+1:0;
+  }).filter(Boolean);
+}
+function prepositionHintFor(item){
+  const need=prepositionBlanks(item);if(!need.length)return '';
+  const total=(item.blanks||[]).length;
+  if(total<=1||need.length===total)return total>1?' В каждом пропуске, кроме формы слова, в ответ входит предлог — впишите его тоже.':' Кроме формы слова, в ответ входит предлог — впишите его тоже.';
+  return ` В ${need.length>1?'пропусках':'пропуске'} ${need.join(', ')} кроме формы слова в ответ входит предлог — впишите его тоже.`;
+}
 function suppliedHintFor(item){
   if(item.type!=='open_brackets'||item.instruction_ru&&item.instruction_ru.trim()!=='Раскройте скобки.'||['passive','reported','speaking'].includes(exerciseSection(item)))return '';
   const w=[...new Set((item.blanks||[]).flatMap(b=>b.supplied_words||[]).map(x=>String(x).trim()).filter(Boolean))];
@@ -1827,7 +1842,7 @@ function fieldResults(item, submitted) {
 function exerciseInstructionMarkup(item) {
   if(item.type==='error_fix')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Если есть ошибка, исправьте её. Если ошибки нет, перепишите предложение без изменений.')+'</p>';
   if(exerciseSection(item)==='reported')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Выполните задание.')+'</p>'+(item.context_ru?'<p class="reported-context" lang="ru">'+escapeHtml(item.context_ru)+'</p>':'');
-  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim()+suppliedHintFor(item);
+  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim()+suppliedHintFor(item)+prepositionHintFor(item);
   const sentences=instruction.split(/(?<=[.!?])\s+/),main=sentences.shift();
   const extra=sentences.join(' ');
   const guidance=item.type==='open_brackets'&&exerciseSection(item)==='tenses'?'Если подлежащее дано внутри скобок, включите его в ответ. Не повторяйте подлежащее, уже напечатанное вне скобок. Отрицание сохраняйте; наречия используйте по инструкции задания.':'';
