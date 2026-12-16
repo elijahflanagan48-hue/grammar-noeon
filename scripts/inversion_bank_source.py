@@ -70,7 +70,7 @@ W(t, 'basic', 'iv-embedded', 'What did Maria want?', 'She | asked | where | the 
 W(t, 'medium', 'iv-embedded', 'Did you call the hotel?', 'Yes, | I | asked | if | they | had | any free rooms.', 'После asked if — подлежащее и глагол, без did.')
 W(t, 'medium', 'iv-embedded', 'Why was Leo late?', 'I | don’t | know | what | happened | to | him.'.replace('’', "'"), 'What — подлежащее придаточного, порядок прямой.')
 W(t, 'medium', 'iv-embedded', 'Is the library still open?', 'Let | me | check | what | time | it | closes.', 'После check what time — подлежащее it и глагол, без does.')
-W(t, 'basic', 'iv-embedded', 'Where is the history lecture?', "Sorry, | I'm | not | sure | where | it | is.", 'После not sure where глагол стоит в конце.')
+W(t, 'basic', 'iv-embedded', 'Where is the history lesson?', "Sorry, | I'm | not | sure | where | it | is.", 'После not sure where глагол стоит в конце.')
 W(t, 'medium', 'iv-embedded', 'What did the teacher say?', 'She | wanted | to know | why | we | were | late.', 'Вопрос внутри фразы: we перед were.')
 W(t, 'advanced', 'iv-embedded', 'Did the guide explain the delay?', "No, | he | couldn't | say | when | the | bridge | would | open | again.", 'После say when — подлежащее перед would.')
 X(t, 'basic', 'iv-embedded', 'Do you know where is the bus stop?', 'Do you know where the bus stop is?', 'Внутри фразы вопрос теряет инверсию: глагол идёт после подлежащего.')
