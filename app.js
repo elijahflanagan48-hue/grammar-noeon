@@ -623,6 +623,74 @@ function disposePracticeReference() {
   practiceReference?.dispose();
   practiceReference = null;
 }
+// Search inside the rule panel shown next to an exercise: highlights every match in the open topic.
+function createRuleSearch(dialog, reader) {
+  const row = document.createElement('div');
+  row.className = 'reference-search';
+  row.innerHTML = '<input type="search" class="reference-search-input" placeholder="Поиск по правилу" aria-label="Поиск по правилу" autocomplete="off" spellcheck="false"><span class="reference-search-count" role="status" aria-live="polite"></span><button type="button" class="reference-search-step" data-step="-1" aria-label="Предыдущее совпадение">↑</button><button type="button" class="reference-search-step" data-step="1" aria-label="Следующее совпадение">↓</button>';
+  dialog.querySelector('.reference-header').append(row);
+  const input = row.querySelector('input'), count = row.querySelector('.reference-search-count');
+  let hits = [], at = -1, timer = 0;
+  const clearMarks = () => {
+    reader.querySelectorAll('mark.rule-hit').forEach(mark => {
+      const parent = mark.parentNode;
+      mark.replaceWith(document.createTextNode(mark.textContent));
+      parent?.normalize();
+    });
+    hits = []; at = -1;
+  };
+  const show = () => {
+    if (!input.value.trim()) count.textContent = '';
+    else count.textContent = hits.length ? `${at + 1} из ${hits.length}` : 'не найдено';
+  };
+  const go = index => {
+    if (!hits.length) return;
+    hits[at]?.classList.remove('is-current');
+    at = (index + hits.length) % hits.length;
+    const mark = hits[at];
+    mark.classList.add('is-current');
+    for (let node = mark.parentElement; node && node !== reader; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
+    reader.scrollTop += mark.getBoundingClientRect().top - reader.getBoundingClientRect().top - reader.clientHeight / 3;
+    show();
+  };
+  const run = () => {
+    clearMarks();
+    const query = input.value.trim().toLowerCase().replace(/ё/g, 'е');
+    if (query.length < 2) { show(); return; }
+    const walker = document.createTreeWalker(reader, NodeFilter.SHOW_TEXT);
+    const nodes = [];
+    for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+      if (!node.nodeValue.trim() || node.parentElement.closest('script,style,select,textarea,input,[hidden],[aria-hidden="true"]')) continue;
+      if (node.nodeValue.toLowerCase().replace(/ё/g, 'е').includes(query)) nodes.push(node);
+    }
+    for (const node of nodes) {
+      const text = node.nodeValue, folded = text.toLowerCase().replace(/ё/g, 'е');
+      const fragment = document.createDocumentFragment();
+      let from = 0, index;
+      while ((index = folded.indexOf(query, from)) >= 0) {
+        if (index > from) fragment.append(text.slice(from, index));
+        const mark = document.createElement('mark');
+        mark.className = 'rule-hit';
+        mark.textContent = text.slice(index, index + query.length);
+        fragment.append(mark); hits.push(mark);
+        from = index + query.length;
+      }
+      if (from < text.length) fragment.append(text.slice(from));
+      node.replaceWith(fragment);
+    }
+    if (hits.length) go(0); else show();
+  };
+  input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 180); });
+  input.addEventListener('keydown', event => {
+    if (event.key === 'Enter') { event.preventDefault(); if (hits.length) go(at + (event.shiftKey ? -1 : 1)); else run(); }
+    else if (event.key === 'Escape' && input.value) { event.preventDefault(); event.stopPropagation(); input.value = ''; run(); }
+  });
+  row.addEventListener('click', event => {
+    const step = event.target.closest('[data-step]');
+    if (step) go(at + Number(step.dataset.step));
+  });
+  return { reset() { clearTimeout(timer); input.value = ''; hits = []; at = -1; count.textContent = ''; } };
+}
 function mountPracticeReference(session) {
   const button = document.querySelector('#practice-rule');
   if (!button) return;
@@ -638,6 +706,7 @@ function mountPracticeReference(session) {
     document.body.append(dialog);
     const reader = dialog.querySelector('.reference-reader');
     const select = dialog.querySelector('select');
+    const ruleSearch = createRuleSearch(dialog, reader);
     select.value = initial;
     const wide = matchMedia('(min-width: 1200px)');
     const positions = new Map();
@@ -676,6 +745,7 @@ function mountPracticeReference(session) {
       const entries = state.theory.filter(row => grammarSectionForTheory(row.id)===id);
       if (!entries.length) return;
       positions.set(current, reader.scrollTop);
+      ruleSearch.reset();
       current = id;
       select.value = id;
       controller?.abort();

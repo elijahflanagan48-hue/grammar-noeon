@@ -816,3 +816,10 @@ input[type=checkbox],input[type=radio],progress { accent-color:var(--pri); }
 .wc-due.soon {color:color-mix(in srgb,var(--warn) 75%,var(--tx))}
 .wc-due.overdue {color:var(--bad)}
 @media(max-width:600px){.push-panel {padding:14px}.push-panel .button {width:100%}.due-row input {max-width:none;flex-basis:100%}}
+
+.reference-search { display:flex; align-items:center; gap:6px; margin-top:8px; }
+.reference-search-input { flex:1; min-width:0; min-height:36px; padding:0 12px; border:1px solid var(--line2); border-radius:999px; font-size:14px; background:var(--surf2); color:var(--tx); }
+.reference-search-count { min-width:62px; font-size:12px; color:var(--tx2,inherit); text-align:right; white-space:nowrap; }
+.reference-search-step { width:36px; height:36px; border:1px solid var(--line2); border-radius:50%; background:var(--surf2); color:var(--tx); font-size:15px; cursor:pointer; }
+mark.rule-hit { background:rgba(255,214,102,.45); color:inherit; border-radius:3px; padding:0 1px; }
+mark.rule-hit.is-current { background:#ffd666; color:#1c1c1c; outline:2px solid #e0a800; }
