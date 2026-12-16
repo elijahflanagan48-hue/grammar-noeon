@@ -1502,9 +1502,24 @@ function prepositionHintFor(item){
   if(total<=1||need.length===total)return total>1?' В каждом пропуске, кроме формы слова, в ответ входит предлог — впишите его тоже.':' Кроме формы слова, в ответ входит предлог — впишите его тоже.';
   return ` В ${need.length>1?'пропусках':'пропуске'} ${need.join(', ')} кроме формы слова в ответ входит предлог — впишите его тоже.`;
 }
+function choiceKind(item,blank){
+  const options=String(blank.base_verb||'').split(' / ').map(x=>x.trim().toLowerCase()).filter(Boolean);
+  if(options.length<2||!['nouns','speaking'].includes(exerciseSection(item)))return '';
+  if(options.includes(String(blank.answer||'').trim().toLowerCase()))return 'pick';
+  if(exerciseSection(item)==='speaking'&&options.length===2&&options.every(x=>/^[a-z]+$/.test(x)))return 'verb';
+  return '';
+}
+function choiceHintFor(item){
+  if(item.type!=='open_brackets')return '';
+  const kinds=(item.blanks||[]).map(b=>choiceKind(item,b)).filter(Boolean);
+  if(!kinds.length)return '';
+  const many=(item.blanks||[]).length>1;
+  if(kinds.includes('verb'))return many?' Где в скобках два слова через «/», выберите один вариант и поставьте его в нужную форму.':' Выберите один из двух глаголов в скобках и поставьте его в нужную форму.';
+  return many?' Где в скобках варианты через «/», выберите один и впишите только его.':' Выберите один вариант из скобок и впишите только его.';
+}
 function suppliedHintFor(item){
   if(item.type!=='open_brackets'||item.instruction_ru&&item.instruction_ru.trim()!=='Раскройте скобки.'||['passive','reported','speaking'].includes(exerciseSection(item)))return '';
-  const w=[...new Set((item.blanks||[]).flatMap(b=>b.supplied_words||[]).map(x=>String(x).trim()).filter(Boolean))];
+  const w=[...new Set((item.blanks||[]).flatMap(b=>choiceKind(item,b)?[]:(b.supplied_words||[])).map(x=>String(x).trim()).filter(Boolean))];
   return w.length?` Слова в скобках (${w.join(', ')}) тоже впишите в ответ, не только глагол.`:'';
 }
 function blankControl(item, index, inline = false) {
@@ -1842,7 +1857,7 @@ function fieldResults(item, submitted) {
 function exerciseInstructionMarkup(item) {
   if(item.type==='error_fix')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Если есть ошибка, исправьте её. Если ошибки нет, перепишите предложение без изменений.')+'</p>';
   if(exerciseSection(item)==='reported')return '<p class="exercise-instruction">'+escapeHtml(item.instruction_ru||'Выполните задание.')+'</p>'+(item.context_ru?'<p class="reported-context" lang="ru">'+escapeHtml(item.context_ru)+'</p>':'');
-  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim()+suppliedHintFor(item)+prepositionHintFor(item);
+  const instruction=(item.instruction_ru||({open_brackets:'Раскройте скобки.',translation_ru_en:'Переведите предложение на английский.',active_to_passive:'Преобразуйте предложение в пассив.'}[item.type])||'Впишите ответ или выберите вариант.').trim()+suppliedHintFor(item)+choiceHintFor(item)+prepositionHintFor(item);
   const sentences=instruction.split(/(?<=[.!?])\s+/),main=sentences.shift();
   const extra=sentences.join(' ');
   const guidance=item.type==='open_brackets'&&exerciseSection(item)==='tenses'?'Если подлежащее дано внутри скобок, включите его в ответ. Не повторяйте подлежащее, уже напечатанное вне скобок. Отрицание сохраняйте; наречия используйте по инструкции задания.':'';
