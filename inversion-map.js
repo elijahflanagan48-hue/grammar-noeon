@@ -206,19 +206,23 @@ function ivmRide(svg, onStep) {
   };
   const run = (onFrame, onEnd) => {
     stop(); mark(false); const loopLen = path === paths.loop ? 2 * Math.PI * IVM.loop.r : 0, inAt = IVM.loop.x - IVM.x0, out = inAt + loopLen + 150 + ride.total, from = ride.start;
-    const finish = () => { raf = 0; place(out, 'M', 'B', 1); mark(true); caps('b').textContent = text(ride[3]); step(3); onEnd?.(); };
+    let said = 0; const say = n => { if (said < n) { said = n; step(n); if (n === 3) { mark(true); caps('b').textContent = text(ride[3]); } } };
+    const finish = () => { raf = 0; place(out, 'M', 'B', 1); say(3); onEnd?.(); };
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); onFrame?.(path.getPointAtLength(out - ride.total / 2)); return; }
-    const T = [1100, 1500, 900, loopLen ? 5200 : 3400], S = [0, T[0], T[0] + T[1], T[0] + T[1] + T[2], T[0] + T[1] + T[2] + T[3]], t0 = performance.now(); let said = 0;
-    const say = n => { if (said < n) { said = n; step(n); } };
-    const sw0 = inAt + loopLen * 0.12, sw1 = inAt + loopLen * 0.6;
+    // Подъезд быстрый, в петле поезд едет медленно: там глагол и подлежащее меняются местами, и в этот же момент меняется пояснение.
+    const W = [1100, 1500, 900], go = W[0] + W[1] + W[2], t0 = performance.now(), half = ride.total / 2, c0 = from - half, c3 = out - half;
+    const herm = (p0, p1, v0, v1, T, u) => { const u2 = u * u, u3 = u2 * u; return (2 * u3 - 3 * u2 + 1) * p0 + (u3 - 2 * u2 + u) * T * v0 + (3 * u2 - 2 * u3) * p1 + (u3 - u2) * T * v1; };
+    const L = loopLen ? [1500, 3600, 1500] : [0, 0, 3400], v = loopLen / (L[1] || 1), dur = L[0] + L[1] + L[2];
+    const centre = d => !loopLen ? c0 + (c3 - c0) * ease(d / dur) : d < L[0] ? herm(c0, inAt, 0, v, L[0], d / L[0]) : d < L[0] + L[1] ? inAt + v * (d - L[0]) : herm(inAt + loopLen, c3, v, 0, L[2], (d - L[0] - L[1]) / L[2]);
+    const sw0 = inAt + loopLen * 0.1, sw1 = inAt + loopLen * 0.5;
     const tick = t => {
       const d = t - t0; let head = from;
-      if (d < S[1]) place(from, 'A', 'M', 0);
-      else if (d < S[2]) { say(1); const e = ease((d - S[1]) / T[1]); place(from, 'A', 'M', e, Math.sin(Math.PI * e) * 190); }
-      else if (d < S[3]) { say(2); place(from, 'A', 'M', 1); }
-      else { const e = ease(Math.min(1, (d - S[3]) / T[3])); head = from + (out - from) * e; const c = head - ride.total / 2; place(head, 'M', 'B', loopLen ? ease(Math.max(0, Math.min(1, (c - sw0) / (sw1 - sw0)))) : 0); }
+      if (d < W[0]) place(from, 'A', 'M', 0);
+      else if (d < W[0] + W[1]) { say(1); const e = ease((d - W[0]) / W[1]); place(from, 'A', 'M', e, Math.sin(Math.PI * e) * 190); }
+      else if (d < go) { say(2); place(from, 'A', 'M', 1); }
+      else { const c = centre(Math.min(dur, d - go)), e = loopLen ? ease(Math.max(0, Math.min(1, (c - sw0) / (sw1 - sw0)))) : 0; head = c + half; place(head, 'M', 'B', e); if (loopLen ? e >= 0.5 : d - go > dur / 2) say(3); }
       onFrame?.(path.getPointAtLength(Math.max(0, Math.min(len, head - ride.total / 2))));
-      if (d < S[4]) raf = requestAnimationFrame(tick); else finish();
+      if (d < go + dur) raf = requestAnimationFrame(tick); else finish();
     };
     raf = requestAnimationFrame(tick);
   };
@@ -242,7 +246,9 @@ function initialiseInversionMap(root) {
   const showGuide = on => { const v = on && !guideOff && !game$.on && panel.hidden; guide.hidden = !v; box.classList.toggle('ivm-guided', v); };
   const svg = world.querySelector('svg'); let rideNo = 0;
   const train = ivmRide(svg, ({ n, ride: rd, words, text }) => {
-    gd('n').textContent = `Пример ${rideNo + 1} из ${IVM_RIDES.length} · ${rd[0]}`; gd('s').innerHTML = words.map(([id, t]) => `<span class="ivm-w-${id}${n === 3 && rd[1] !== 'line' && (id === 's' || id === (rd[1] === 'full' ? 'm' : 'v')) ? ' is-swapped' : ''}">${ivmEsc(t)}</span>`).join('');
+    gd('n').textContent = `Пример ${rideNo + 1} из ${IVM_RIDES.length} · ${rd[0]}`; const was = {}; [...gd('s').children].forEach(x => { was[x.dataset.w] = x.getBoundingClientRect(); });
+    gd('s').innerHTML = words.map(([id, t]) => `<span data-w="${id}" class="ivm-w-${id}${n === 3 && rd[1] !== 'line' && (id === 's' || id === (rd[1] === 'full' ? 'm' : 'v')) ? ' is-swapped' : ''}">${ivmEsc(t)}</span>`).join('');
+    if (n && !matchMedia('(prefers-reduced-motion: reduce)').matches) [...gd('s').children].forEach(x => { const a = was[x.dataset.w], b = x.getBoundingClientRect(); x.animate(a ? [{ transform: `translate(${a.left - b.left}px,${a.top - b.top}px)` }, { transform: 'none' }] : [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'none' }], { duration: 900, easing: 'cubic-bezier(.4,0,.2,1)' }); });
     gd('t').innerHTML = `${n ? `<b>${n}.</b> ` : ''}${ivmEsc(text)}`; guide.querySelectorAll('.ivm-gd-dots i').forEach((d, i) => d.classList.toggle('on', i < n)); gd('again').textContent = n === 3 ? '↻ Ещё раз' : '▶ Показать';
   });
   const game$ = { on: false, kind: null, answered: false };
