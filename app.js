@@ -471,8 +471,9 @@ async function renderTheory(parts) {
     return;
   }
   if(slug==='inversion') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${inversionRuleHtml()}<a class="button primary theory-practice" href="#practice/inversion">Перейти к практике →</a></section></div>`;
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof inversionMapHtml==='function'?inversionMapHtml():''}${inversionRuleHtml()}<a class="button primary theory-practice" href="#practice/inversion">Перейти к практике →</a></section></div>`;
     initialiseInversionRule(document.querySelector('.theory-content'));
+    if(typeof initialiseInversionMap==='function')initialiseInversionMap(document.querySelector('.theory-content'));
     document.title='Inversion — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;

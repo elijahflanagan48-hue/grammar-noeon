@@ -2,7 +2,7 @@
 
 Локально подготовлены изменения банка; они ещё не опубликованы. [Отчёт о проверке](docs/review/V8-FINAL-2026-10-30/REPORT.md).
 
-Банк: tenses-2026-12-02.1, comparison-2026-12-02.1, passive-2026-12-14.1, modals-2026-12-02.1, reported-2026-12-02.1, nouns-2026-12-02.1, speaking-2026-12-02.1, infinitive-2026-12-02.1, conditionals-2026-12-01.2, inversion-2026-12-17.1; 14031 задания / 18365 полей. PWA: grammar-v142-passive-audit.
+Банк: tenses-2026-12-02.1, comparison-2026-12-02.1, passive-2026-12-14.1, modals-2026-12-02.1, reported-2026-12-02.1, nouns-2026-12-02.1, speaking-2026-12-02.1, infinitive-2026-12-02.1, conditionals-2026-12-01.2, inversion-2026-12-17.1; 14031 задания / 18365 полей. PWA: grammar-v143-inversion-park.
 
 Уровни: basic — 4551, medium — 5548, advanced — 3932.
 
