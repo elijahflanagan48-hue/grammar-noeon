@@ -14,7 +14,7 @@ const IVM_RIDES = [
   ['on no account', 'loop', [['s', 'You'], ['v', 'must'], ['w', 'on no account'], ['m', 'touch it']], [['w', 'On no account'], ['v', 'must'], ['s', 'you'], ['m', 'touch it']], ['Переносим on no account в начало.', 'Запрет впереди — нужна инверсия.', 'Must встал перед you. Ещё одно not не нужно.']],
   ['so … that', 'loop', [['s', 'The wind'], ['v', 'was'], ['w', 'so strong'], ['m', 'that we left']], [['w', 'So strong'], ['v', 'was'], ['s', 'the wind'], ['m', 'that we left']], ['Переносим so strong в начало.', 'So + прилагательное впереди — нужна инверсия.', 'Was встал перед the wind.']],
   ['без if', 'loop', [['w', 'If'], ['s', 'I'], ['v', 'had'], ['m', 'known the truth']], [['v', 'Had'], ['s', 'I'], ['m', 'known the truth']], ['Убираем if.', 'Без if условие показывает инверсия.', 'Had встал перед I — и заменил if.']],
-  ['on the hill', 'full', [['s', 'A church'], ['m', 'stood'], ['w', 'on the hill']], [['w', 'On the hill'], ['m', 'stood'], ['s', 'a church']], ['Переносим место в начало.', 'Место впереди — вперёд выходит сам глагол. Did не нужен.', 'Stood встал перед a church.']],
+  ['on the hill', 'full', [['s', 'A church'], ['m', 'stood'], ['w', 'on the hill']], [['w', 'On the hill'], ['m', 'stood'], ['s', 'a church']], ['Переносим место в начало.', 'Место впереди — вперёд выходит смысловой глагол. Did не нужен.', 'Stood встал перед a church.']],
   ['yesterday', 'line', [['s', 'We'], ['m', 'stayed at home'], ['w', 'yesterday']], [['w', 'Yesterday'], ['s', 'we'], ['m', 'stayed at home']], ['Переносим yesterday в начало.', 'Yesterday — обычное слово времени. Инверсия не нужна, едем прямо.', 'We осталось перед stayed: порядок прежний.']],
 ];
 function ivmLayout() {
@@ -106,7 +106,7 @@ function ivmCabin(c) {
 }
 function ivmTicket(t) {
   const { x, y, w, h } = t, n = 16;
-  return `<g class="ivm-st ivm-ticket ivm-k-${t.kind}" data-st="${t.id}" tabindex="-1"><path d="M${x + n} ${y}H${x + w - n}V${y + h / 2 - n}a${n} ${n} 0 0 0 0 ${2 * n}V${y + h}H${x + n}V${y + h / 2 + n}a${n} ${n} 0 0 0 0 ${-2 * n}z"/><text class="ivm-tk" x="${x + w / 2}" y="${y + 58}" text-anchor="middle" font-size="${t.label.length > 11 ? 38 : 46}">${t.label}</text><text class="ivm-tk2" x="${x + w / 2}" y="${y + 96}" text-anchor="middle">${{ loop: 'did, have, can… вперёд', full: 'сам глагол вперёд', line: 'без инверсии' }[t.kind]}</text></g>`;
+  return `<g class="ivm-st ivm-ticket ivm-k-${t.kind}" data-st="${t.id}" tabindex="-1"><path d="M${x + n} ${y}H${x + w - n}V${y + h / 2 - n}a${n} ${n} 0 0 0 0 ${2 * n}V${y + h}H${x + n}V${y + h / 2 + n}a${n} ${n} 0 0 0 0 ${-2 * n}z"/><text class="ivm-tk" x="${x + w / 2}" y="${y + 58}" text-anchor="middle" font-size="${t.label.length > 11 ? 38 : 46}">${t.label}</text><text class="ivm-tk2" x="${x + w / 2}" y="${y + 96}" text-anchor="middle">${{ loop: 'вспомогательный глагол', full: 'смысловой глагол', line: 'без инверсии' }[t.kind]}</text></g>`;
 }
 function ivmBoard(b) {
   const [key, icon, title, pat, ex, text] = b.t, x = b.x, y = b.y;
@@ -334,8 +334,8 @@ function initialiseInversionMap(root) {
     const extra = (window.NoeonGamesData?.inversion?.E || []).map(l => { const [main, why = ''] = l.split('|'), m = main.match(/\[([^>\]]+)>([^\]]+)\]/); return m && { bad: main.replace(m[0], m[1]), good: main.replace(m[0], m[2]), why }; }).filter(Boolean);
     return [...traps, ...extra];
   };
-  const checks = [...IVM.cabins, ...IVM.items].filter(it => it.check), WAYS = ['Как в вопросе: сначала do, did, have, can, was…', 'Сразу сам глагол, без do и did', 'Обычный порядок: кто, потом глагол'],
-    WAY_EX = { [WAYS[0]]: ['Never', 'did I', 'see it'], [WAYS[1]]: ['Here', 'comes the bus', ''], [WAYS[2]]: ['Yesterday', 'I saw', 'it'] };
+  const checks = [...IVM.cabins, ...IVM.items].filter(it => it.check), WAYS = ['Вспомогательный глагол впереди', 'Смысловой глагол впереди', 'Обычный порядок'],
+    WAY_EX = { [WAYS[0]]: ['Never', 'did I', 'see it'], [WAYS[1]]: ['Under the tree', 'sat a boy', ''], [WAYS[2]]: ['Yesterday', 'I saw', 'it'] };
   const GAMES = {
     loop: { title: 'Нужна ли инверсия?', icon: '🎢', about: 'выберите порядок слов по началу фразы', pool: () => IVM_LOOP, ask: w => ({ q: `<span class="ivm-g-s">${ivmEsc(w[0])}</span><small>Какой порядок слов будет дальше?</small>`, opts: WAYS, ex: WAY_EX, right: WAYS[w[1]], why: `${w[2]} — ${w[3]}` }) },
     train: { title: 'Собери предложение', icon: '🧩', about: 'как в TOEFL: одно слово лишнее', pool: () => IVM_TRAIN, ask: w => ({ build: true, q: `<span class="ivm-g-s">${ivmEsc(w[0])}</span>`, words: w[1].split('|'), extra: w[2], why: `${w[1].replaceAll('|', ' ')} — ${w[3]}` }) },
