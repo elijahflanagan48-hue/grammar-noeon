@@ -9,12 +9,12 @@ const IVM_LV = ['', 'базовый', 'средний', 'продвинутый'
 // Поездки: [билет, путь (loop/full/line), было [[вагон, текст]…], стало, [три шага]]. Вагоны: w — сигнал, s — подлежащее, v — вспомогательный, m — глагол и остальное.
 const IVM_RIDES = [
   ['never', 'loop', [['s', 'I'], ['v', 'have'], ['w', 'never'], ['m', 'heard such a story']], [['w', 'Never'], ['v', 'have'], ['s', 'I'], ['m', 'heard such a story']], ['Переносим never в начало.', 'Never впереди — значит, инверсия: поезд идёт в петлю.', 'Глагол have встал перед I.']],
-  ['rarely', 'loop', [['s', 'He'], ['w', 'rarely'], ['m', 'smiles']], [['w', 'Rarely'], ['v', 'does'], ['s', 'he'], ['m', 'smile']], ['Переносим rarely в начало.', 'Rarely впереди — нужна инверсия. Глагола-помощника нет, поэтому берём does.', 'Does встал перед he, а smiles потерял -s.']],
+  ['rarely', 'loop', [['s', 'He'], ['w', 'rarely'], ['m', 'smiles']], [['w', 'Rarely'], ['v', 'does'], ['s', 'he'], ['m', 'smile']], ['Переносим rarely в начало.', 'Rarely впереди — нужна инверсия. Вспомогательного глагола нет, поэтому берём does.', 'Does встал перед he, а smiles потерял -s.']],
   ['only later', 'loop', [['s', 'We'], ['m', 'understood'], ['w', 'only later']], [['w', 'Only later'], ['v', 'did'], ['s', 'we'], ['m', 'understand']], ['Переносим only later в начало.', 'Only later впереди — нужна инверсия. Время прошедшее, поэтому берём did.', 'Did встал перед we, а understood стал understand.']],
   ['on no account', 'loop', [['s', 'You'], ['v', 'must'], ['w', 'on no account'], ['m', 'touch it']], [['w', 'On no account'], ['v', 'must'], ['s', 'you'], ['m', 'touch it']], ['Переносим on no account в начало.', 'Запрет впереди — нужна инверсия.', 'Must встал перед you. Ещё одно not не нужно.']],
   ['so … that', 'loop', [['s', 'The wind'], ['v', 'was'], ['w', 'so strong'], ['m', 'that we left']], [['w', 'So strong'], ['v', 'was'], ['s', 'the wind'], ['m', 'that we left']], ['Переносим so strong в начало.', 'So + прилагательное впереди — нужна инверсия.', 'Was встал перед the wind.']],
   ['без if', 'loop', [['w', 'If'], ['s', 'I'], ['v', 'had'], ['m', 'known the truth']], [['v', 'Had'], ['s', 'I'], ['m', 'known the truth']], ['Убираем if.', 'Без if условие показывает инверсия.', 'Had встал перед I — и заменил if.']],
-  ['on the hill', 'full', [['s', 'A church'], ['m', 'stood'], ['w', 'on the hill']], [['w', 'On the hill'], ['m', 'stood'], ['s', 'a church']], ['Переносим место в начало.', 'Место впереди — вперёд выходит весь глагол. Did не нужен.', 'Stood встал перед a church.']],
+  ['on the hill', 'full', [['s', 'A church'], ['m', 'stood'], ['w', 'on the hill']], [['w', 'On the hill'], ['m', 'stood'], ['s', 'a church']], ['Переносим место в начало.', 'Место впереди — вперёд выходит сам глагол. Did не нужен.', 'Stood встал перед a church.']],
   ['yesterday', 'line', [['s', 'We'], ['m', 'stayed at home'], ['w', 'yesterday']], [['w', 'Yesterday'], ['s', 'we'], ['m', 'stayed at home']], ['Переносим yesterday в начало.', 'Yesterday — обычное слово времени. Инверсия не нужна, едем прямо.', 'We осталось перед stayed: порядок прежний.']],
 ];
 function ivmLayout() {
@@ -106,7 +106,7 @@ function ivmCabin(c) {
 }
 function ivmTicket(t) {
   const { x, y, w, h } = t, n = 16;
-  return `<g class="ivm-st ivm-ticket ivm-k-${t.kind}" data-st="${t.id}" tabindex="-1"><path d="M${x + n} ${y}H${x + w - n}V${y + h / 2 - n}a${n} ${n} 0 0 0 0 ${2 * n}V${y + h}H${x + n}V${y + h / 2 + n}a${n} ${n} 0 0 0 0 ${-2 * n}z"/><text class="ivm-tk" x="${x + w / 2}" y="${y + 58}" text-anchor="middle" font-size="${t.label.length > 11 ? 38 : 46}">${t.label}</text><text class="ivm-tk2" x="${x + w / 2}" y="${y + 96}" text-anchor="middle">${{ loop: 'помощник вперёд', full: 'весь глагол вперёд', line: 'без инверсии' }[t.kind]}</text></g>`;
+  return `<g class="ivm-st ivm-ticket ivm-k-${t.kind}" data-st="${t.id}" tabindex="-1"><path d="M${x + n} ${y}H${x + w - n}V${y + h / 2 - n}a${n} ${n} 0 0 0 0 ${2 * n}V${y + h}H${x + n}V${y + h / 2 + n}a${n} ${n} 0 0 0 0 ${-2 * n}z"/><text class="ivm-tk" x="${x + w / 2}" y="${y + 58}" text-anchor="middle" font-size="${t.label.length > 11 ? 38 : 46}">${t.label}</text><text class="ivm-tk2" x="${x + w / 2}" y="${y + 96}" text-anchor="middle">${{ loop: 'did, have, can… вперёд', full: 'сам глагол вперёд', line: 'без инверсии' }[t.kind]}</text></g>`;
 }
 function ivmBoard(b) {
   const [key, icon, title, pat, ex, text] = b.t, x = b.x, y = b.y;
@@ -162,7 +162,7 @@ function ivmPanelHtml(id) {
     const c = IVM.cabins[+id.slice(1)];
     return `<header><span class="ivm-badge ivm-k-loop">🎡 Какой глагол впереди?</span><h3>${c.name}</h3><p class="ivm-pat">${c.tense}</p></header>
       ${ivmFlipBlock(c.ex, c.plain, c.ru)}
-      <p class="ivm-note">${['ds', 'dd'].includes(c.key) ? 'Помощника в обычной фразе нет — добавляем его, а глагол возвращается в начальную форму.' : 'Глагол уже есть во фразе: он просто переезжает вперёд. Если глаголов несколько, едет только первый.'}</p>${ivmCheck(c.check)}<a class="ivm-rule" href="#theory/inversion/iv-machine" data-ivm-rule="iv-machine">Станок инверсии в правиле →</a>`;
+      <p class="ivm-note">${['ds', 'dd'].includes(c.key) ? 'Вспомогательного глагола в обычной фразе нет — добавляем его, а глагол возвращается в начальную форму.' : 'Глагол уже есть во фразе: он просто переезжает вперёд. Если глаголов несколько, едет только первый.'}</p>${ivmCheck(c.check)}<a class="ivm-rule" href="#theory/inversion/iv-machine" data-ivm-rule="iv-machine">Станок инверсии в правиле →</a>`;
   }
   const it = IVM.items[+id.slice(1)];
   const note = it.note ? `<p class="ivm-note">${ivmEsc(it.note)}</p>` : '';
@@ -334,9 +334,10 @@ function initialiseInversionMap(root) {
     const extra = (window.NoeonGamesData?.inversion?.E || []).map(l => { const [main, why = ''] = l.split('|'), m = main.match(/\[([^>\]]+)>([^\]]+)\]/); return m && { bad: main.replace(m[0], m[1]), good: main.replace(m[0], m[2]), why }; }).filter(Boolean);
     return [...traps, ...extra];
   };
-  const checks = [...IVM.cabins, ...IVM.items].filter(it => it.check), WAYS = ['🎢 Помощник впереди', '🤸 Весь глагол впереди', '🚂 Обычный порядок'];
+  const checks = [...IVM.cabins, ...IVM.items].filter(it => it.check), WAYS = ['Как в вопросе: сначала do, did, have, can, was…', 'Сразу сам глагол, без do и did', 'Обычный порядок: кто, потом глагол'],
+    WAY_EX = { [WAYS[0]]: ['Never', 'did I', 'see it'], [WAYS[1]]: ['Here', 'comes the bus', ''], [WAYS[2]]: ['Yesterday', 'I saw', 'it'] };
   const GAMES = {
-    loop: { title: 'Нужна ли инверсия?', icon: '🎢', about: 'выберите порядок слов по началу фразы', pool: () => IVM_LOOP, ask: w => ({ q: `<span class="ivm-g-s">${ivmEsc(w[0])}</span><small>Какой порядок слов будет дальше?</small>`, opts: WAYS, right: WAYS[w[1]], why: `${w[2]} — ${w[3]}` }) },
+    loop: { title: 'Нужна ли инверсия?', icon: '🎢', about: 'выберите порядок слов по началу фразы', pool: () => IVM_LOOP, ask: w => ({ q: `<span class="ivm-g-s">${ivmEsc(w[0])}</span><small>Какой порядок слов будет дальше?</small>`, opts: WAYS, ex: WAY_EX, right: WAYS[w[1]], why: `${w[2]} — ${w[3]}` }) },
     train: { title: 'Собери предложение', icon: '🧩', about: 'как в TOEFL: одно слово лишнее', pool: () => IVM_TRAIN, ask: w => ({ build: true, q: `<span class="ivm-g-s">${ivmEsc(w[0])}</span>`, words: w[1].split('|'), extra: w[2], why: `${w[1].replaceAll('|', ' ')} — ${w[3]}` }) },
     aux: { title: 'Какой глагол?', icon: '🎡', about: 'do, did, had или be', pool: () => IVM_AUX, ask: l => { const [t, why] = l.split('::'), { s, o } = cut(t); return { q: `<span class="ivm-g-s">${gap(s)}</span>`, opts: ivmShuffle(o), right: o[0], why }; } },
     repair: { title: 'Верно или нет?', icon: '🔧', about: 'найдите неправильный порядок слов', pool: repairPool, ask: it => { const bad = Math.random() < 0.5; return { q: `<span class="ivm-g-s">${ivmEsc(bad ? it.bad : it.good)}</span><small>Порядок слов правильный?</small>`, opts: ['✅ Верно', '❌ Ошибка'], right: bad ? '❌ Ошибка' : '✅ Верно', why: `${it.good} — ${it.why}`, open: it.open }; } },
@@ -354,14 +355,14 @@ function initialiseInversionMap(root) {
   const ask = () => { const G = GAMES[game$.kind], q = G.ask(game$.list[game$.i]); game$.q = q; game$.answered = false;
     const head = `<div class="ivm-g-top"><p class="ivm-g-h">${G.icon} ${G.title}</p><p class="ivm-g-n">${game$.i + 1} / ${game$.list.length}</p></div><div class="ivm-g-bar"><i style="width:${game$.i * 10}%"></i></div><p class="ivm-g-q">${q.q}</p>`;
     if (q.build) { q.tiles = ivmShuffle([...q.words, q.extra]); q.line = []; game.innerHTML = `${head}<div class="ivm-b-line" aria-live="polite" lang="en"></div><div class="ivm-b-pool" lang="en"></div><button type="button" class="ivm-b-go">Проверить</button>`; drawBuild(); }
-    else game.innerHTML = `${head}<div class="ivm-g-o">${q.opts.map(o => `<button type="button" data-g="${ivmEsc(o)}">${ivmEsc(o)}</button>`).join('')}</div>`;
+    else game.innerHTML = `${head}<div class="ivm-g-o${q.ex ? ' ivm-g-ways' : ''}">${q.opts.map(o => `<button type="button" data-g="${ivmEsc(o)}">${ivmEsc(o)}${q.ex ? `<small lang="en">${q.ex[o][0]} <b>${q.ex[o][1]}</b> ${q.ex[o][2]}</small>` : ''}</button>`).join('')}</div>`;
     game.classList.remove('ivm-shake', 'ivm-pop'); };
   const finish = () => { const ok = game$.log.filter(r => r.ok).length, rec = ok > best.get(game$.kind); if (rec) best.set(game$.kind, ok);
     const verdict = ok >= 9 ? 'Вы прошли все петли.' : ok >= 7 ? 'Почти без остановок.' : ok >= 5 ? 'Неплохо, но нужен ещё круг.' : 'Загляните в правило и прокатитесь ещё раз.';
     game.innerHTML = `<div class="ivm-podium"><p class="ivm-medal">${ok >= 9 ? '🏆' : ok >= 7 ? '🎢' : ok >= 5 ? '🎠' : '🔧'}</p><p class="ivm-score"><b>${ok}</b> из ${game$.log.length}</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="ivm-miss">${ivmEsc(r.why)}</p>`).join('')}</div><div class="ivm-g-o"><button type="button" class="ivm-g-again">Ещё раз</button><button type="button" class="ivm-g-menu-b">Другая игра</button></div>`; };
   const startGame = k => { game$.kind = k; game$.list = ivmShuffle(GAMES[k].pool()).slice(0, 10); game$.i = 0; game$.log = []; close(); ask(); };
   const verdict = (ok, q) => { game$.answered = true; game$.log.push({ ok, why: q.why }); game.classList.add(ok ? 'ivm-pop' : 'ivm-shake'); if (!ok) try { navigator.vibrate?.(30); } catch {}
-    game.insertAdjacentHTML('beforeend', `<p class="ivm-g-r ${ok ? 'ok' : 'bad'}">${ok ? '✓ Верно' : '✗ Нет'}: ${ivmEsc(q.why)}</p><button type="button" class="ivm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (q.open) open(q.open, !mobile()); };
+    game.insertAdjacentHTML('beforeend', `<p class="ivm-g-r ${ok ? 'ok' : 'bad'}">${ok ? '✓ Верно' : '✗ Нет'}: ${ivmEsc(q.why)}</p><button type="button" class="ivm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (q.open) open(q.open, !mobile()); game.scrollTop = game.scrollHeight; };
   game.addEventListener('click', e => {
     if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.ivm-g-end')) { setMode('all'); return; }

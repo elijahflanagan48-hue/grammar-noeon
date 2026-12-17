@@ -195,3 +195,6 @@
 .ivm-car.is-swapped>rect{stroke:var(--ivm-gold);stroke-width:12}
 @media(max-width:700px){.ivm-guide{padding:8px 12px 11px;gap:6px;bottom:8px;width:calc(100% - 16px)}.ivm-gd-s{font-size:16px}.ivm-gd-s span{padding:2px 8px}.ivm-gd-t{font-size:15px}.ivm-gd-b{gap:6px}.ivm-gd-b button{font-size:13.5px;padding:6px 11px}.ivm-gd-b .ivm-gd-all{flex:1 1 100%}}
 #ivm-canvas{overflow:clip}
+.ivm-g-ways{flex-direction:column;align-items:stretch}.ivm-g-ways button[data-g]{text-align:left;padding:10px 15px}
+.ivm-g-ways small{display:block;margin-top:2px;font-size:14.5px;font-weight:500;color:var(--mut)}.ivm-g-ways small b{color:var(--tx);font-weight:800}
+@media(max-width:700px){.ivm-g-ways button[data-g]:disabled:not(.right):not(.wrong){display:none}}
