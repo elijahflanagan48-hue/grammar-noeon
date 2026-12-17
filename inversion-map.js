@@ -264,7 +264,7 @@ function initialiseInversionMap(root) {
   const sceneView = x => {
     const bw = box.clientWidth, bh = box.clientHeight, gh = guide.hidden ? 0 : guide.offsetHeight + 14, room = bh - 64 - gh, m = mobile();
     const y0 = m ? IVM.GY - 2 * IVM.loop.r - 60 : IVM.SY + 10, y1 = m ? IVM.GY + 70 : IVM.GY + 200, k = Math.min(m ? 0.27 : 0.42, room / (y1 - y0), m ? 1 : bw / (IVM.x1 - IVM.x0 + 60));
-    return { k, x: bw / 2 - (m ? x : (IVM.x0 + IVM.x1) / 2) * k, y: 64 + room / 2 - (y0 + y1) / 2 * k };
+    return { k, x: bw / 2 - (m ? x : (IVM.x0 + IVM.x1) / 2) * k, y: m ? 64 + room / 2 - (y0 + y1) / 2 * k : 72 - y0 * k + Math.max(0, Math.min(60, (room - (y1 - y0) * k) / 2)) };
   };
   let api = null, follow = false, sceneT = 0;
   const inScene = () => { if (!api) return; showGuide((box.clientHeight / 2 - api.v.y) / api.v.k < IVM.SB + 120); };
@@ -282,10 +282,10 @@ function initialiseInversionMap(root) {
     if (e.target.closest('.ivm-gd-next')) { ride((rideNo + 1) % IVM_RIDES.length); return; }
     if (e.target.closest('.ivm-gd-all')) { follow = false; train.stop(); train.load(rideNo); showGuide(false); const z = IVM.zones, m = mobile(), a = z[0], k = m ? (box.clientWidth - 16) / (a.w + 40) : box.clientWidth / (IVM.W - 40), y = a.y - 190; api.animateTo(m ? 8 - (a.x - 20) * k : (box.clientWidth - IVM.W * k) / 2, 64 - y * k, k, 600); }
   }, { signal });
-  // Первый пример показываем сами, когда карта появилась на экране и её ещё не трогали.
+  // Первый пример показываем сами, когда пояснение под поездом видно целиком и карту ещё не трогали.
   let autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const seen = new IntersectionObserver(list => { if (list.some(x => x.isIntersecting)) { seen.disconnect(); setTimeout(() => { if (autoplay && !signal.aborted && box.isConnected && panel.hidden && !game$.on) ride(0); }, 700); } }, { threshold: 0.6 });
-  seen.observe(box); signal.addEventListener('abort', () => seen.disconnect());
+  const seen = new IntersectionObserver(list => { if (list.some(x => x.isIntersecting)) { seen.disconnect(); setTimeout(() => { if (autoplay && !signal.aborted && box.isConnected && panel.hidden && !game$.on) ride(0); }, 700); } }, { threshold: 0.9 });
+  seen.observe(guide); signal.addEventListener('abort', () => seen.disconnect());
   let lodT = 0, lodT0 = 0;
   api = initialiseNoeonCanvas(box, {
     W: IVM.W, H: IVM.H, signal, minK: 0.05, maxK: 1.6,
