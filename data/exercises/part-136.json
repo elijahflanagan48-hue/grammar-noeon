@@ -1148,14 +1148,14 @@
     "id": "rp-R4-091",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-12-01.1",
+    "content_version": "reported-2026-12-22.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP10-25",
     "bankgen_format": "gap",
     "prompt": "I lost my phone receipt in Helsinki. At the shop, I asked the manager (they / to keep) a copy.",
     "instruction_ru": "Раскройте скобки.",
-    "explanation_ru": "Для передачи общего вопроса о правиле магазина нужен союз if или whether, прямой порядок слов и сдвиг глагола keep в Past Simple (kept).",
+    "explanation_ru": "Для передачи общего вопроса о правиле магазина нужен союз if или whether, прямой порядок слов и сдвиг глагола keep в Past Simple (kept). Если речь о конкретной ситуации в прошлом, уместен и Past Perfect: if they had kept.",
     "rule_refs": [
       "content/theory/08-reported.md#rs09",
       "content/theory/08-reported.md#rs10"
@@ -1180,14 +1180,16 @@
         "answer": "if they kept",
         "accepted_answers": [
           "if they kept",
-          "whether they kept"
+          "whether they kept",
+          "if they had kept",
+          "whether they had kept"
         ],
         "base_verb": "they / to keep",
         "supplied_words": [
           "they"
         ],
         "tense_or_construction": "rp_question_yesno",
-        "explanation_ru": "Для передачи общего вопроса о правиле магазина нужен союз if или whether, прямой порядок слов и сдвиг глагола keep в Past Simple (kept).",
+        "explanation_ru": "Для передачи общего вопроса о правиле магазина нужен союз if или whether, прямой порядок слов и сдвиг глагола keep в Past Simple (kept). Если речь о конкретной ситуации в прошлом, уместен и Past Perfect: if they had kept.",
         "rule_refs": [
           "content/theory/08-reported.md#rs09",
           "content/theory/08-reported.md#rs10"
