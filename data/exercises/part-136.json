@@ -366,12 +366,12 @@
     "id": "rp-R4-077",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-12-01.1",
+    "content_version": "reported-2026-12-22.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP10-11",
     "bankgen_format": "gap",
-    "prompt": "When my roommate warned me about the windowsill in Warsaw, I asked (the pigeons / to steal) food from plates.",
+    "prompt": "When my roommate warned me about the windowsill in Warsaw, I asked him (the pigeons / to steal) food from plates.",
     "instruction_ru": "Раскройте скобки.",
     "explanation_ru": "Общий вопрос в косвенной речи вводится через if или whether с прямым порядком слов без did и сдвигом глагола steal в Past Simple (stole).",
     "rule_refs": [
@@ -412,7 +412,7 @@
         ]
       }
     ],
-    "answer_text": "When my roommate warned me about the windowsill in Warsaw, I asked if the pigeons stole food from plates."
+    "answer_text": "When my roommate warned me about the windowsill in Warsaw, I asked him if the pigeons stole food from plates."
   },
   {
     "id": "rp-R4-078",
@@ -3497,12 +3497,12 @@
     "id": "rp-R5-032",
     "topic": "reported",
     "level": "medium",
-    "content_version": "reported-2026-12-01.1",
+    "content_version": "reported-2026-12-22.1",
     "response_contract": "bounded-v1",
     "answer_profile": "english-standard-v2",
     "bankgen_id": "RP11-32",
     "bankgen_format": "fix",
-    "prompt": "Although Lukas planned a long walk in Ljubljana, the shopkeeper advised him keep the cheese in the fridge.",
+    "prompt": "Because Lukas planned a long walk in Ljubljana, the shopkeeper advised him keep the cheese in the fridge.",
     "instruction_ru": "Исправьте ошибку. Если ошибки нет, перепишите предложение без изменений.",
     "explanation_ru": "После advise с дополнением нельзя опускать частицу to перед инфинитивом: правильно advised him to keep.",
     "rule_refs": [
@@ -3524,11 +3524,11 @@
     "practice_group": "error_fix",
     "practice_weight": 10,
     "type": "error_fix",
-    "answer": "Although Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge.",
+    "answer": "Because Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge.",
     "accepted_answers": [
-      "Although Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge."
+      "Because Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge."
     ],
-    "answer_text": "Although Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge.",
+    "answer_text": "Because Lukas planned a long walk in Ljubljana, the shopkeeper advised him to keep the cheese in the fridge.",
     "has_error": true
   },
   {
