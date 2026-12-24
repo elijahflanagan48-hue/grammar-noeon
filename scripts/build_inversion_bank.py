@@ -15,7 +15,7 @@ from inversion_bank_source import ROWS, SHORT  # noqa: E402
 import repair_section_types as RST  # noqa: E402
 
 SECTION = 'inversion'
-VERSION = 'inversion-2026-12-17.1'
+VERSION = 'inversion-2026-12-24.1'
 REF = 'content/inversion/13-inversion-rule.html#'
 CUE = re.compile(r'\{\{\d+:([^}]+)\}\}|\(([^()]+)\)')
 FIX = 'Если в предложении есть ошибка, перепишите его правильно. Если ошибки нет, перепишите без изменений.'

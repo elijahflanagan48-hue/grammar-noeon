@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "content_version": "tenses-2026-12-02.1",
   "editorial_language": "British English",
-  "total_items": 14031,
-  "answer_slots": 18365,
+  "total_items": 14231,
+  "answer_slots": 18587,
   "excluded_non_publishable": 62,
   "levels": {
     "A2": 891,
@@ -12,25 +12,25 @@
     "B2": 1402,
     "C1": 712,
     "C2": 291,
-    "unrated": 9552
+    "unrated": 9752
   },
   "types": {
     "active_to_passive": 50,
     "bank": 15,
-    "context_cloze": 425,
+    "context_cloze": 438,
     "direct_to_reported": 55,
-    "error_fix": 1029,
+    "error_fix": 1049,
     "hunt": 23,
     "match": 19,
     "modal_fix": 58,
     "modal_gap": 764,
     "modal_meaning": 50,
-    "multiple_choice": 2660,
-    "open_brackets": 8348,
+    "multiple_choice": 2702,
+    "open_brackets": 8431,
     "sort": 27,
-    "transformation": 331,
+    "transformation": 348,
     "translation_ru_en": 100,
-    "word_order": 77
+    "word_order": 102
   },
   "parts": [
     {
@@ -2867,6 +2867,48 @@
       "levels": {
         "unrated": 100
       }
+    },
+    {
+      "file": "data/exercises/part-198.json",
+      "count": 100,
+      "section": "inversion",
+      "types": {
+        "context_cloze": 6,
+        "error_fix": 12,
+        "multiple_choice": 21,
+        "open_brackets": 40,
+        "transformation": 8,
+        "word_order": 13
+      },
+      "levels3": {
+        "advanced": 25,
+        "basic": 30,
+        "medium": 45
+      },
+      "levels": {
+        "unrated": 100
+      }
+    },
+    {
+      "file": "data/exercises/part-199.json",
+      "count": 100,
+      "section": "inversion",
+      "types": {
+        "context_cloze": 7,
+        "error_fix": 8,
+        "multiple_choice": 21,
+        "open_brackets": 43,
+        "transformation": 9,
+        "word_order": 12
+      },
+      "levels3": {
+        "advanced": 54,
+        "basic": 4,
+        "medium": 42
+      },
+      "levels": {
+        "unrated": 100
+      }
     }
   ],
   "sections": {
@@ -2879,7 +2921,7 @@
     "speaking": 1099,
     "infinitive": 1278,
     "conditionals": 1106,
-    "inversion": 400
+    "inversion": 600
   },
   "content_versions": {
     "tenses": "tenses-2026-12-02.1",
@@ -2891,12 +2933,12 @@
     "speaking": "speaking-2026-12-02.1",
     "infinitive": "infinitive-2026-12-02.1",
     "conditionals": "conditionals-2026-12-01.2",
-    "inversion": "inversion-2026-12-17.1"
+    "inversion": "inversion-2026-12-24.1"
   },
   "levels3": {
-    "advanced": 3932,
-    "basic": 4551,
-    "medium": 5548
+    "advanced": 4011,
+    "basic": 4585,
+    "medium": 5635
   },
   "section_types": {
     "comparison": {
@@ -2963,12 +3005,12 @@
       "hunt": 23
     },
     "inversion": {
-      "context_cloze": 19,
-      "error_fix": 34,
-      "multiple_choice": 87,
-      "open_brackets": 176,
-      "transformation": 31,
-      "word_order": 53
+      "context_cloze": 32,
+      "error_fix": 54,
+      "multiple_choice": 129,
+      "open_brackets": 259,
+      "transformation": 48,
+      "word_order": 78
     }
   },
   "construction_counts": {
