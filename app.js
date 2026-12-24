@@ -2212,6 +2212,8 @@ function showFeedback(item, correct) {
     }
   });
   const pending=fields.some(f=>f.verified===false), right=fields.filter(f=>f.correct).length, partial=right>0&&right<fields.length;
+  const outcome=pending?'pending':partial?'partial':correct?'ok':'wrong';
+  document.querySelectorAll('.exercise-card').forEach(card=>{card.classList.remove('result-ok','result-partial','result-wrong');if(outcome!=='pending')card.classList.add('result-'+outcome);});
   const progress=document.querySelector('.session .progress');
   if(progress){progress.setAttribute('aria-valuenow',String(session.index+1));progress.querySelector('span').style.width=`${(session.index+1)/session.items.length*100}%`;}
   document.querySelector('.session-top span:last-child').textContent=`Верно: ${session.correct}`;
@@ -2221,7 +2223,7 @@ function showFeedback(item, correct) {
   }
   const full=`<p>Один из верных вариантов: <strong lang="en">${escapeHtml(correctAnswer(item))}</strong></p>`;
   const detail=item.type==='context_cloze'?`<ol class="cloze-results">${fields.map((f,i)=>`<li value="${i+1}">${escapeHtml(stripSourceNumber(item.blanks[i].answer))}${!f.correct?` (ваш ответ: ${escapeHtml(f.submitted)})`:''}</li>`).join('')}</ol><details><summary>Полный текст</summary>${full}</details>`:!correct&&!item.options&&fields.length===1?'':full;
-  feedback.innerHTML=`<div class="feedback ${pending||partial?'pending':correct?'':'wrong'}"><h2 class="feedback-title">${partial?`Верно ${right} из ${fields.length}`:correct?'✓ Верно':pending?'Ответ требует отдельной проверки':'× Ответ нужно исправить'}</h2>${detail}${pending?'<p>Ответ сохранён без автоматической оценки. Обсудите его с преподавателем.</p>':''}<div class="explanation">${explanations(item, fields)}</div>${item.review_note_ru?`<details><summary>Редакторская заметка</summary><p>${escapeHtml(item.review_note_ru)}</p></details>`:''}<div class="rule-links"></div><div class="actions"><button id="next-question" class="button primary" type="button">${session.index+1===session.items.length?'Завершить сессию →':'Далее'}</button></div></div>`;
+  feedback.innerHTML=`<div class="feedback ${pending?'pending':partial?'partial':correct?'':'wrong'}"><h2 class="feedback-title">${partial?`Верно ${right} из ${fields.length}`:correct?'✓ Верно':pending?'Ответ требует отдельной проверки':'× Ответ нужно исправить'}</h2>${detail}${pending?'<p>Ответ сохранён без автоматической оценки. Обсудите его с преподавателем.</p>':''}<div class="explanation">${explanations(item, fields)}</div>${item.review_note_ru?`<details><summary>Редакторская заметка</summary><p>${escapeHtml(item.review_note_ru)}</p></details>`:''}<div class="rule-links"></div><div class="actions"><button id="next-question" class="button primary" type="button">${session.index+1===session.items.length?'Завершить сессию →':'Далее'}</button></div></div>`;
   void labelRuleLinks(feedback.querySelector('.rule-links'),item);
   document.querySelector('#next-question').addEventListener('click',nextQuestion);
   document.querySelector('#next-question').focus({preventScroll:true});

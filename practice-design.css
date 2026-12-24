@@ -209,3 +209,9 @@
 .mix-section details{margin-top:8px}
 .mix-section summary{cursor:pointer;color:var(--pri);font-weight:650}
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+#feedback .feedback.partial{background:var(--warn-soft)}
+#feedback .feedback.partial .feedback-title,#feedback .feedback.partial h2,#feedback .feedback.partial h3{color:var(--warn)}
+.exercise-card.result-ok::after{background:var(--ok)}
+.exercise-card.result-partial::after{background:var(--warn)}
+.exercise-card.result-wrong::after{background:var(--bad)}
