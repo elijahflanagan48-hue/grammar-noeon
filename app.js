@@ -511,8 +511,9 @@ async function renderTheory(parts) {
     return;
   }
   if(slug==='reported') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${reportedRuleHtml()}<a class="button primary theory-practice" href="#practice/reported">Перейти к практике →</a></section></div>`;
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof reportedMapHtml==='function'?reportedMapHtml():''}${reportedRuleHtml()}<a class="button primary theory-practice" href="#practice/reported">Перейти к практике →</a></section></div>`;
     initialiseReportedRule(document.querySelector('.theory-content'));
+    if(typeof initialiseReportedMap==='function')initialiseReportedMap(document.querySelector('.theory-content'));
     document.title='Reported Speech — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealReportedAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;

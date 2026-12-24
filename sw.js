@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v143-inversion-park';
+const CACHE = 'grammar-v144-reported-post';
 const FILES = [
   "./",
   "styles.css",
@@ -50,6 +50,9 @@ const FILES = [
   "inversion-map-data.js",
   "inversion-map.js",
   "inversion-map.css",
+  "reported-map-data.js",
+  "reported-map.js",
+  "reported-map.css",
   "content/theory/12-conditionals-rule.html",
   "tense-map.js",
   "tenses-river-map-data.js",
