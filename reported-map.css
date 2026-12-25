@@ -127,6 +127,9 @@
 .rpm-g-o button.right{border-color:var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
 .rpm-g-o button.wrong{border-color:var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important;text-decoration:line-through}
 .rpm-g-o button:disabled{cursor:default}
+.rpm-g-said{display:block;margin:0 0 10px}.rpm-g-said>small{display:block;font-size:13px;font-weight:700;margin-bottom:2px}.rpm-g-said>span{font-size:18px;font-weight:600}.rpm-g-ret{background:var(--surf2);border-radius:12px;padding:10px 12px}.rpm-g-ret .rpm-g-s{margin:0}
+.rpm-g-q .rpm-g-said b{font-size:inherit}
+.rpm-g-r>b,.rpm-g-full,.rpm-g-why{display:block}.rpm-g-full{margin:4px 0;font-size:18px;font-weight:600;color:var(--tx)}.rpm-g-full b{color:var(--ok);font-weight:850;text-decoration:underline;text-underline-offset:3px}.rpm-g-why{font-weight:500;font-size:15.5px;color:var(--mut)}
 .rpm-g-r{font-weight:700}.rpm-g-r.ok{color:var(--ok)}.rpm-g-r.bad{color:var(--bad)}
 .rpm-g-next,.rpm-g-end,.rpm-g-again,.rpm-g-menu-b{font:inherit;cursor:pointer;border-radius:999px;padding:7px 16px;min-height:40px;border:1px solid var(--line);background:var(--surf2);color:var(--tx);justify-self:center}
 .rpm-g-next,.rpm-g-again{background:var(--btn,var(--pri));border-color:var(--btn,var(--pri));color:var(--btn-fg,#fff);font-weight:700}
@@ -179,6 +182,4 @@
 .nc.rpm-guided .nc-help{display:none}.nc.rpm-guided .nc-mini{visibility:hidden}
 @media(max-width:700px){.rpm-guide{padding:8px 12px 11px;gap:6px;bottom:8px;width:calc(100% - 16px)}.rpm-gd-s{font-size:17px}.rpm-gd-steps{gap:3px}.rpm-gd-steps button{font-size:12px;padding:3px 3px}.rpm-gd-steps button i{display:none}.rpm-gd-t{font-size:15px}.rpm-gd-b{gap:6px}.rpm-gd-b button{font-size:13.5px;padding:6px 11px}.rpm-gd-b .rpm-gd-all{flex:1 1 100%}}
 #rpm-canvas{overflow:clip}
-.rpm-g-ways{flex-direction:column;align-items:stretch}.rpm-g-ways button[data-g]{text-align:left;padding:10px 15px}
-.rpm-g-ways small{display:block;margin-top:2px;font-size:14.5px;font-weight:500;color:var(--mut)}.rpm-g-ways small b{color:var(--tx);font-weight:800}
-@media(max-width:700px){.rpm-g-ways button[data-g]:disabled:not(.right):not(.wrong){display:none}}
+@media(max-width:700px){.rpm-g-o button[data-g]:disabled:not(.right):not(.wrong){display:none}}

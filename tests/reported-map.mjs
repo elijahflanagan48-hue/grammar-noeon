@@ -4,9 +4,9 @@ import vm from 'node:vm';
 // Reported Speech: карта «Почта чужих слов» — целостность данных, ссылок на правило и игр.
 const read = f => fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 const ctx = { window: {} }; vm.createContext(ctx);
-vm.runInContext(read('reported-map-data.js') + ';globalThis.d = { Z: RPM_ZONES, S: RPM_SHIFT, R: RPM_RIDES, Q: RPM_SORT, B: RPM_BUILD, V: [...RPM_STAMP, ...RPM_TENSE, ...RPM_WORDS] };', ctx);
+vm.runInContext(read('reported-map-data.js') + ';globalThis.d = { Z: RPM_ZONES, S: RPM_SHIFT, R: RPM_RIDES, Q: RPM_SORT, B: RPM_BUILD, V: [...RPM_STAMP, ...RPM_TENSE, ...RPM_WORDS], W: RPM_WHO, start: rpmStart };', ctx);
 vm.runInContext(read('reported-map.js') + ';globalThis.m = { RPM, svg: reportedMapSvg(), panel: rpmPanelHtml, lines: rpmLines };', ctx);
-const { Z, S, R, Q, B, V } = ctx.d, { RPM, svg, panel, lines } = ctx.m;
+const { Z, S, R, Q, B, V, W, start } = ctx.d, { RPM, svg, panel, lines } = ctx.m;
 const ids = new Set([...read('reported-speech.js').matchAll(/id=\\"([^"\\]+)\\"/g)].map(x => x[1])), full = read('content/theory/reported-full.html');
 const targets = new Set(JSON.parse(read('app.js').match(/const REPORTED_TARGETS = (\[.*?\]);/)[1]).map(t => t.id));
 const gap = (t, who) => { const m = t.match(/\[([^\]]+)\]/); assert(m, 'нет пропуска: ' + who); const o = m[1].split('|'); assert(o.length >= 3 && new Set(o).size === o.length, 'варианты: ' + who); };
@@ -34,10 +34,13 @@ for (const b of B) { const w = b[1].split('|'); assert(w.length >= 3 && /[.!?]$/
 assert.equal(new Set(B.map(b => b[0])).size, B.length);
 for (const v of V) { gap(v, v); assert(/[а-яё]/i.test(v.split('::')[1]), v); }
 assert.equal(new Set(Q.map(q => q[0])).size, Q.length); assert.equal(new Set(V.map(v => v.split('::')[0])).size, V.length);
-assert(Q.length >= 70 && B.length >= 70 && V.length >= 130);
+assert(Q.length >= 120 && B.length >= 120 && V.length >= 280 && W.length >= 40);
+// «Начало пересказа»: пропуск с верным вариантом даёт ровно пересказ из данных; четыре разных варианта
+for (const q of Q) { const r = start(q); assert.equal(r.s.replace('___', r.opts[0]), q[2], q[0]); assert(r.opts.length === 4 && new Set(r.opts).size === 4, q[0]); }
+for (const w of W) { const [s, o, why] = w.split('::'); assert(s && /[а-яё]/i.test(why), w); gap(o, w); }
 // разметка
 for (const p of [[...RPM.zones, RPM.legend], RPM.items, RPM.cells, RPM.tickets]) for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) { const a = p[i], b = p[j]; assert(a.x + a.w <= b.x || b.x + b.w <= a.x || a.y + a.h <= b.y || b.y + b.h <= a.y, `наложение: ${a.name || a.title} / ${b.name || b.title}`); }
 assert(!/undefined|NaN/.test(svg), 'служебные значения в SVG');
 for (const { id } of [...RPM.items, ...RPM.cells]) assert(!/undefined|NaN/.test(panel(id)), id);
 for (const f of ['reported-map.js', 'reported-map-data.js', 'reported-map.css']) { assert(read('index.html').includes(f)); assert(read('sw.js').includes('"' + f + '"')); assert(read('scripts/build_cloudflare.py').includes("'" + f + "'")); }
-console.log(`Reported map: ${chips} constructions, ${S.length} shifts, ${R.length} letters, games ${Q.length}/${B.length}/${V.length}.`);
+console.log(`Reported map: ${chips} constructions, ${S.length} shifts, ${R.length} letters, games ${Q.length}/${B.length}/${V.length}/${W.length}.`);

@@ -288,17 +288,21 @@ function initialiseReportedMap(root) {
     const extra = (window.NoeonGamesData?.reported?.E || []).map(l => { const [main, why = ''] = l.split('|'), m = main.match(/\[([^>\]]+)>([^\]]+)\]/); return m && { bad: main.replace(m[0], m[1]), good: main.replace(m[0], m[2]), why }; }).filter(Boolean);
     return [...traps, ...extra];
   };
-  const checks = [...RPM.cells, ...RPM.items].filter(it => it.check), WAYS = ['said, told me', 'asked me if', 'asked me where, what…', 'asked me to, told me to'],
-    WAY_EX = { [WAYS[0]]: ['She', 'said', 'it was late'], [WAYS[1]]: ['She', 'asked me if', 'I was ready'], [WAYS[2]]: ['She', 'asked me where', 'I lived'], [WAYS[3]]: ['She', 'asked me to', 'wait'] };
-  const askGap = l => { const [t, why] = l.split('::'), { s, o } = cut(t); return { q: `<span class="rpm-g-s" lang="en">${gap(s)}</span>`, opts: rpmShuffle(o), right: o[0], why }; };
+  const checks = [...RPM.cells, ...RPM.items].filter(it => it.check);
+  // Задание: реплика (если есть), пересказ с пропуском, варианты. После ответа — верное предложение целиком и объяснение.
+  const said = q => `<span class="rpm-g-said"><small>Сказали</small><span lang="en">${rpmEsc(q)}</span></span>`;
+  const fill = (s, w) => `<span lang="en">${rpmEsc(s).replace('___', `<b>${rpmEsc(w)}</b>`)}</span>`;
+  const task = (quote, s, note) => `${quote ? said(quote) : ''}<span class="rpm-g-said rpm-g-ret">${quote ? '<small>Пересказ</small>' : ''}<span class="rpm-g-s" lang="en">${gap(s)}</span></span>${note ? `<small>${note}</small>` : ''}`;
+  const askGap = l => { const [t, why] = l.split('::'), { s, o } = cut(t), m = s.match(/^(“[^”]+”) ([A-Z].*___.*)$/); return { q: m ? task(m[1], m[2]) : task('', s), opts: rpmShuffle(o), right: o[0], full: fill(m ? m[2] : s, o[0]), why }; };
   const GAMES = {
-    sort: { title: 'Разбери почту', icon: '📬', about: 'с чего начать пересказ', pool: () => RPM_SORT, ask: w => ({ q: `<span class="rpm-g-s" lang="en">${rpmEsc(rpmQuote(w[0]))}</span><small>Как начнётся пересказ?</small>`, opts: WAYS, ex: WAY_EX, right: WAYS[w[1]], why: `${w[2]} — ${w[3]}` }) },
-    build: { title: 'Собери пересказ', icon: '🧩', about: 'слова по порядку, одно лишнее', pool: () => RPM_BUILD, ask: w => ({ build: true, q: `<span class="rpm-g-s">${rpmEsc(w[0])}</span>`, words: w[1].split('|'), extra: w[2], why: `${w[1].replaceAll('|', ' ')} — ${w[3]}` }) },
-    stamp: { title: 'Какая марка?', icon: '📮', about: 'suggest, deny, insist и другие глаголы', pool: () => RPM_STAMP, ask: askGap },
-    back: { title: 'Шаг назад', icon: '⏪', about: 'время глагола в пересказе', pool: () => RPM_TENSE, ask: askGap },
-    words: { title: 'Кто, когда, где', icon: '📅', about: 'местоимения, tomorrow, here', pool: () => RPM_WORDS, ask: askGap },
-    repair: { title: 'Отправить или вернуть?', icon: '↩️', about: 'найдите письма с ошибкой', pool: repairPool, ask: it => { const bad = Math.random() < 0.5; return { q: `<span class="rpm-g-s" lang="en">${rpmEsc(bad ? it.bad : it.good)}</span><small>Всё верно?</small>`, opts: ['✅ Верно', '❌ Ошибка'], right: bad ? '❌ Ошибка' : '✅ Верно', why: `${it.good} — ${it.why}`, open: it.open }; } },
-    quiz: { title: 'Викторина', icon: '❓', about: 'вставьте пропущенное', pool: () => checks, ask: it => { const { s, o } = cut(it.check); return { q: `<span class="rpm-g-s" lang="en">${gap(s)}</span>`, opts: rpmShuffle(o), right: o[0], why: it.from ? `${it.from} → ${it.to}` : `${it.name} — ${it.mean}`, open: it.id }; } },
+    sort: { title: 'Начало пересказа', icon: '📬', about: 'said, asked if, told me to — что подходит', pool: () => RPM_SORT, ask: w => { const r = rpmStart(w); return { q: task(rpmQuote(r.quote), r.s), opts: rpmShuffle(r.opts), right: r.opts[0], full: fill(r.s, r.opts[0]), why: r.why }; } },
+    build: { title: 'Собери пересказ', icon: '🧩', about: 'слова по порядку, одно лишнее', pool: () => RPM_BUILD, ask: w => ({ build: true, q: `<span class="rpm-g-s">${rpmEsc(w[0])}</span><small>Соберите пересказ. Одно слово лишнее.</small>`, words: w[1].split('|'), extra: w[2], full: `<span lang="en">${rpmEsc(w[1].replaceAll('|', ' '))}</span>`, why: w[3][0].toUpperCase() + w[3].slice(1) }) },
+    stamp: { title: 'Какой глагол?', icon: '📮', about: 'suggest, deny, insist и другие', pool: () => RPM_STAMP, ask: askGap },
+    back: { title: 'Время глагола', icon: '⏪', about: 'am → was, will → would', pool: () => RPM_TENSE, ask: askGap },
+    words: { title: 'Кто, когда, где', icon: '📅', about: 'my → his, tomorrow → the next day', pool: () => RPM_WORDS, ask: askGap },
+    who: { title: 'Что он сказал?', icon: '💬', about: 'от пересказа к точным словам', pool: () => RPM_WHO, ask: l => { const [s, o, why] = l.split('::'), a = o.slice(1, -1).split('|').map(rpmQuote); return { q: `<span class="rpm-g-s" lang="en">${rpmEsc(s)}</span><small>Какие слова прозвучали на самом деле?</small>`, opts: rpmShuffle(a), right: a[0], full: `<span lang="en">${rpmEsc(a[0])}</span>`, why }; } },
+    repair: { title: 'Верно или ошибка?', icon: '↩️', about: 'найдите неправильные предложения', pool: () => (repairs ||= repairPool()), ask: it => { const bad = Math.random() < 0.5; return { q: `<span class="rpm-g-s" lang="en">${rpmEsc(bad ? it.bad : it.good)}</span><small>Это предложение правильное?</small>`, opts: ['✅ Правильное', '❌ Есть ошибка'], right: bad ? '❌ Есть ошибка' : '✅ Правильное', full: `<span lang="en">${rpmEsc(it.good)}</span>`, why: it.why, open: it.open }; } },
+    quiz: { title: 'Викторина', icon: '❓', about: 'вопросы по всем карточкам карты', pool: () => checks, ask: it => { const { s, o } = cut(it.check); return { q: task('', s), opts: rpmShuffle(o), right: o[0], full: fill(s, o[0]), why: it.from ? `Шаг назад: ${it.from} → ${it.to}` : `${it.pat}. ${it.mean}`, open: it.id }; } },
   };
   const best = { get: k => { try { return +localStorage.getItem('rpm-best-' + k) || 0; } catch { return 0; } }, set: (k, v) => { try { localStorage.setItem('rpm-best-' + k, v); } catch {} } };
   const hasQuick = () => !!(window.NoeonGames && window.NoeonGamesData?.reported);
@@ -312,14 +316,17 @@ function initialiseReportedMap(root) {
   const ask = () => { const G = GAMES[game$.kind], q = G.ask(game$.list[game$.i]); game$.q = q; game$.answered = false;
     const head = `<div class="rpm-g-top"><p class="rpm-g-h">${G.icon} ${G.title}</p><p class="rpm-g-n">${game$.i + 1} / ${game$.list.length}</p></div><div class="rpm-g-bar"><i style="width:${game$.i * 10}%"></i></div><p class="rpm-g-q">${q.q}</p>`;
     if (q.build) { q.tiles = rpmShuffle([...q.words, q.extra]); q.line = []; game.innerHTML = `${head}<div class="rpm-b-line" aria-live="polite" lang="en"></div><div class="rpm-b-pool" lang="en"></div><button type="button" class="rpm-b-go">Проверить</button>`; drawBuild(); }
-    else game.innerHTML = `${head}<div class="rpm-g-o${q.ex ? ' rpm-g-ways' : ''}">${q.opts.map(o => `<button type="button" data-g="${rpmEsc(o)}">${rpmEsc(o)}${q.ex ? `<small lang="en">${q.ex[o][0]} <b>${q.ex[o][1]}</b> ${q.ex[o][2]}</small>` : ''}</button>`).join('')}</div>`;
+    else game.innerHTML = `${head}<div class="rpm-g-o">${q.opts.map(o => `<button type="button" data-g="${rpmEsc(o)}">${rpmEsc(o)}</button>`).join('')}</div>`;
     game.classList.remove('rpm-shake', 'rpm-pop'); };
   const finish = () => { const ok = game$.log.filter(r => r.ok).length, rec = ok > best.get(game$.kind); if (rec) best.set(game$.kind, ok);
-    const verdict = ok >= 9 ? 'Вся почта доставлена.' : ok >= 7 ? 'Почти всё дошло.' : ok >= 5 ? 'Часть писем вернулась. Попробуйте ещё раз.' : 'Загляните в правило и отправьте письма снова.';
-    game.innerHTML = `<div class="rpm-podium"><p class="rpm-medal">${ok >= 9 ? '🏆' : ok >= 7 ? '📬' : ok >= 5 ? '✉️' : '↩️'}</p><p class="rpm-score"><b>${ok}</b> из ${game$.log.length}</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="rpm-miss">${rpmEsc(r.why)}</p>`).join('')}</div><div class="rpm-g-o"><button type="button" class="rpm-g-again">Ещё раз</button><button type="button" class="rpm-g-menu-b">Другая игра</button></div>`; };
-  const startGame = k => { game$.kind = k; game$.list = rpmShuffle(GAMES[k].pool()).slice(0, 10); game$.i = 0; game$.log = []; close(); ask(); };
-  const verdict = (ok, q) => { game$.answered = true; game$.log.push({ ok, why: q.why }); game.classList.add(ok ? 'rpm-pop' : 'rpm-shake'); if (!ok) try { navigator.vibrate?.(30); } catch {}
-    game.insertAdjacentHTML('beforeend', `<p class="rpm-g-r ${ok ? 'ok' : 'bad'}">${ok ? '✓ Верно' : '✗ Нет'}: ${rpmEsc(q.why)}</p><button type="button" class="rpm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (q.open) open(q.open, !mobile()); game.scrollTop = game.scrollHeight; };
+    const verdict = ok >= 9 ? 'Отлично!' : ok >= 7 ? 'Хорошо, почти без ошибок.' : ok >= 5 ? 'Уже неплохо. Попробуйте ещё раз.' : 'Загляните в карточки карты и сыграйте ещё раз.';
+    game.innerHTML = `<div class="rpm-podium"><p class="rpm-medal">${ok >= 9 ? '🏆' : ok >= 7 ? '📬' : ok >= 5 ? '✉️' : '↩️'}</p><p class="rpm-score"><b>${ok}</b> из ${game$.log.length}</p><p>${rec ? 'Новый рекорд! ' : ''}${verdict}</p>${game$.log.filter(r => !r.ok).map(r => `<p class="rpm-miss">${r.full}<br>${rpmEsc(r.why)}</p>`).join('')}</div><div class="rpm-g-o"><button type="button" class="rpm-g-again">Ещё раз</button><button type="button" class="rpm-g-menu-b">Другая игра</button></div>`; };
+  // Задания не повторяются, пока не пройден весь набор игры
+  let repairs = null;
+  const decks = {}, deal = k => { const pool = GAMES[k].pool(); if (!decks[k] || decks[k].length < Math.min(10, pool.length)) { const left = decks[k] || []; decks[k] = [...left, ...rpmShuffle(pool.filter(x => !left.includes(x)))]; } return decks[k].splice(0, 10); };
+  const startGame = k => { game$.kind = k; game$.list = deal(k); game$.i = 0; game$.log = []; close(); ask(); };
+  const verdict = (ok, q) => { game$.answered = true; game$.log.push({ ok, full: q.full, why: q.why }); game.classList.add(ok ? 'rpm-pop' : 'rpm-shake'); if (!ok) try { navigator.vibrate?.(30); } catch {}
+    game.insertAdjacentHTML('beforeend', `<p class="rpm-g-r ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ Верно' : '✗ Неверно. Правильно так:'}</b><span class="rpm-g-full">${q.full}</span><span class="rpm-g-why">${rpmEsc(q.why)}</span></p><button type="button" class="rpm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (q.open) open(q.open, !mobile()); game.scrollTop = game.scrollHeight; };
   game.addEventListener('click', e => {
     if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.rpm-g-end')) { setMode('all'); return; }
