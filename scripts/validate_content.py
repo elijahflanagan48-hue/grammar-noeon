@@ -23,7 +23,7 @@ def main() -> None:
         items.extend(chunk)
 
     passive = [item for item in items if item.get('topic')=='passive']
-    tenses = [item for item in items if not item['id'].startswith('cmp-') and item.get('topic') not in {'passive','modals','reported','nouns','speaking','infinitive','conditionals','inversion','comparison'}]
+    tenses = [item for item in items if not item['id'].startswith('cmp-') and item.get('topic') not in {'passive','modals','reported','nouns','speaking','infinitive','conditionals','inversion','participles','comparison'}]
     modals = [item for item in items if item.get('topic') == 'modals']
     assert len(modals) == manifest['sections']['modals'] == 1140
     if (SOURCE / 'data/modal-verbs.exercises.jsonl').exists():
@@ -65,7 +65,7 @@ def main() -> None:
 
     assert manifest["levels3"] == dict(__import__("collections").Counter(i["level"] for i in items))
     for item in items:
-        if item.get('topic') not in ('modals','reported','nouns','speaking','infinitive','conditionals','inversion'):
+        if item.get('topic') not in ('modals','reported','nouns','speaking','infinitive','conditionals','inversion','participles'):
             assert not re.search(r"\bshall\b|\bshan[’']t\b", json.dumps(item, ensure_ascii=False), re.I), (item['id'], 'shall in current exercise')
         assert item.get("level") in {"basic", "medium", "advanced"}, item["id"]
         assert not forbidden.intersection(item), item["id"]
@@ -82,7 +82,7 @@ def main() -> None:
             assert re.sub(r'^\s*\d+\s*[.)]\s+', '', item['answer']) in {correct, expected}, item['id']
         for field in item.get('blanks') or [item]:
             if not item.get('options'):
-                maximum=64 if item.get('topic')=='inversion' or item.get('answer_profile') in ('english-standard-v2','conditionals-exact-v1') else 6 if item.get('answer_profile')=='modal-exact-v1' else 2
+                maximum=64 if item.get('topic') in ('inversion','participles') or item.get('answer_profile') in ('english-standard-v2','conditionals-exact-v1') else 6 if item.get('answer_profile')=='modal-exact-v1' else 2
                 assert 1 <= len(field.get('accepted_answers', [])) <= maximum, (item['id'], 'Reviewed answer variants per field')
                 assert field['answer'] in field.get('accepted_answers',[]), (item['id'],'Canonical answer omitted')
         assert item.get("prompt")

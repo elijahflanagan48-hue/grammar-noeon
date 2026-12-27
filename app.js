@@ -264,7 +264,7 @@ function scrollTheory(parts) {
 }
 
 const GRAMMAR_SECTIONS = {
-  participles: { title: "Participles", subtitle: "Причастия", description: "Participle I и II: boring и bored, boiling и boiled, the man standing there, Having finished, with her eyes closed, have it done. И как не ошибиться с подлежащим.", theory: "participles", theoryReady: true, soon: true },
+  participles: { title: "Participles", subtitle: "Причастия", description: "Participle I и II: boring и bored, boiling и boiled, the man standing there, Having finished, with her eyes closed, have it done. И как не ошибиться с подлежащим.", theory: "participles", theoryReady: true },
   inversion: { title: "Inversion", subtitle: "Инверсия", description: "Обратный порядок слов: вопросы, So do I, Here comes, Never have I, Not only, Only then, Had I known, On the hill stood. И где инверсия не нужна.", theory: "inversion" },
   conditionals: { title: "Conditionals", subtitle: "Условные предложения", description: "Реальные и «если бы»: zero, first, second, third, смешанные, unless и in case, wish, would rather, условия без if и инверсия.", theory: "conditionals", theoryReady: true },
   infinitive: { title: "Infinitive · -ing", subtitle: "Инфинитив и герундий", description: "to do, do или doing: после каких слов какая форма, пары со сменой смысла (stop, remember, try), предлоги, цель, формы инфинитива и герундия.", theory: "infinitive" },
@@ -296,6 +296,7 @@ function todayRuleLink(topicId) {
   for(const row of TENSE_MAP)for(const item of row.items)if(item.name.toLowerCase().replaceAll(' ','_')===topicId)return '#theory/'+row.route+'/'+item.anchor;
   const comparisons={cmp_forms:'формы-и-орфография',cmp_superlatives:'превосходная-степень-и-группа',cmp_equality:'равенство-и-неравенство',cmp_development:'насколько-велика-разница',cmp_precision:'точность-сравнения-и-пропуски'};
   const nouns={noun_count_uncount:'исчисляемые-и-неисчисляемые-существительные',noun_plural_regular:'регулярное-образование-множественного-числа',noun_plural_irregular:'неправильное-множественное-число',noun_number_only:'только-единственное-или-только-множественное-число',noun_partitives:'как-посчитать-неисчисляемое-партитивы',noun_dual_meaning:'слова-с-двумя-значениями-исчисляемое-неисчисляемое',noun_possessive:'притяжательный-падеж-s-и-of',noun_compound:'составные-существительные-compound-nouns',noun_attributive:'существительное-в-роли-определения-noun-noun',noun_collective:'собирательные-существительные-collective-nouns',noun_articles:'артикли-и-определители-с-существительными',noun_quantifiers:'количественные-определители-quantifiers',noun_mixed:'проверка-перед-ответом',noun_text:'карта-раздела'};
+  if(topicId.startsWith('pt_'))return '#theory/participles/'+(topicId==='pt_mixed'?'pt-traps':topicId.replaceAll('_','-'));
   if(topicId.startsWith('iv_'))return '#theory/inversion/'+topicId.replaceAll('_','-');
   if(topicId.startsWith('cd_'))return '#theory/conditionals/'+(topicId==='cd_all'?'cd-core':topicId.replace('_','-'));
   if(topicId.startsWith('ig_'))return '#theory/infinitive/'+({ig_verb_to:'ig-verb-to',ig_verb_ing:'ig-verb-ing',ig_prep:'ig-prep',ig_bare:'ig-bare',ig_object:'ig-object',ig_adj:'ig-adj',ig_meaning:'ig-meaning',ig_forms:'ig-forms',ig_mixed:'ig-after'}[topicId]||'ig-metro');
@@ -973,7 +974,9 @@ const REPORTED_TARGET_MIGRATION = {"rs01": ["rp_choose_report", "rp_verb_that"],
 function reportedPracticeTargets(ids) { return [...new Set(ids.flatMap(id=>REPORTED_TARGET_MIGRATION[id]||[id]))]; }
 const CONDITIONALS_TARGETS = [{"id": "cd_zero", "label": "Факты и привычки"}, {"id": "cd_first", "label": "Реальное будущее"}, {"id": "cd_conj", "label": "Союзы условия"}, {"id": "cd_second", "label": "Нереальное настоящее и будущее"}, {"id": "cd_third", "label": "Нереальное прошлое"}, {"id": "cd_mixed", "label": "Смешанные условия"}, {"id": "cd_implied", "label": "Условие без if"}, {"id": "cd_inversion", "label": "Инверсия"}, {"id": "cd_wish", "label": "Wish и if only"}, {"id": "cd_unreal", "label": "Rather, time, as if"}, {"id": "cd_all", "label": "Выбор типа и ловушки"}];
 const INVERSION_TARGETS = [{"id": "iv_questions", "label": "Вопросы"}, {"id": "iv_none", "label": "Где инверсии нет"}, {"id": "iv_so", "label": "So do I, neither do I"}, {"id": "iv_here", "label": "Here comes, there goes"}, {"id": "iv_never", "label": "Never, rarely, little, nowhere"}, {"id": "iv_hardly", "label": "Hardly… when, no sooner… than"}, {"id": "iv_not_only", "label": "Not only… but also"}, {"id": "iv_only", "label": "Only… и not until…"}, {"id": "iv_no", "label": "Under no circumstances, at no time"}, {"id": "iv_so_such", "label": "So… that, such… that"}, {"id": "iv_cond", "label": "Should, were, had без if"}, {"id": "iv_place", "label": "Место и направление впереди"}, {"id": "iv_other", "label": "As, than, said, may"}];
+const PARTICIPLES_TARGETS = [{"id": "pt_before", "label": "Перед существительным: boiling, boiled"}, {"id": "pt_feelings", "label": "Boring или bored"}, {"id": "pt_after", "label": "После существительного и границы who"}, {"id": "pt_time", "label": "Два действия вместе, when и while"}, {"id": "pt_having", "label": "Having done, having been done"}, {"id": "pt_reason", "label": "Причина"}, {"id": "pt_cond", "label": "Условие и уступка: if asked, although built"}, {"id": "pt_result", "label": "Результат и способ"}, {"id": "pt_subject", "label": "Чьё это действие"}, {"id": "pt_own", "label": "With her eyes closed, weather permitting"}, {"id": "pt_object", "label": "See him doing, have it done"}, {"id": "pt_phrases", "label": "Готовые выражения: considering, given"}, {"id": "pt_confuse", "label": "Герундий, Past Simple и прилагательные"}, {"id": "pt_ru", "label": "Где мешает русский"}, {"id": "pt_comma", "label": "Запятые"}, {"id": "pt_mixed", "label": "Смешанные задания"}];
 function exerciseSection(item) {
+  if(item?.topic==='participles'||/^pt-\d/.test(item?.id||''))return 'participles';
   if(item?.topic==='inversion'||/^inv-\d/.test(item?.id||''))return 'inversion';
   if(item?.topic==='conditionals'||/^CD\d+-/.test(item?.id||''))return 'conditionals';
   if(item?.topic==='infinitive'||/^ig-\d/.test(item?.id||''))return 'infinitive';
@@ -984,11 +987,11 @@ function exerciseSection(item) {
   if(item?.topic==='passive'||/^pv\d?-/.test(item?.id||''))return 'passive';
   return item?.topic==='comparison'||item?.id?.startsWith('cmp-')?'comparison':'tenses';
 }
-function targetSection(id) { return id.startsWith('iv_')?'inversion':id.startsWith('cd_')?'conditionals':id.startsWith('ig_')?'infinitive':(id.startsWith('sv_')||id.startsWith('sp_'))?'speaking':(id.startsWith('noun_')||id.startsWith('nn_'))?'nouns':(/^(?:rs(?:\d|_)|rp_)/.test(id))?'reported':id.startsWith('mv_')?'modals':id.startsWith('pv_')?'passive':(id.startsWith('cmp_')||id.startsWith('cp_'))?'comparison':'tenses'; }
+function targetSection(id) { return id.startsWith('pt_')?'participles':id.startsWith('iv_')?'inversion':id.startsWith('cd_')?'conditionals':id.startsWith('ig_')?'infinitive':(id.startsWith('sv_')||id.startsWith('sp_'))?'speaking':(id.startsWith('noun_')||id.startsWith('nn_'))?'nouns':(/^(?:rs(?:\d|_)|rp_)/.test(id))?'reported':id.startsWith('mv_')?'modals':id.startsWith('pv_')?'passive':(id.startsWith('cmp_')||id.startsWith('cp_'))?'comparison':'tenses'; }
 function supportedResponseContract(item) {return !item.retired&&(item.response_contract==='bounded-v1'||(['equivalents-review-v1','manual-review-v1'].includes(item.response_contract)&&item.type==='translation_ru_en'&&item.blanks?.length===1));}
 const PRACTICE_TENSES = TENSE_MAP.flatMap(row => row.items.map(item => ({
   id: item.name.toLowerCase().replaceAll(" ", "_"), label: item.name,
-}))).concat({ id: "other_constructions", label: "Другие конструкции" }, COMPARISON_LEGACY_TARGETS, COMPARISON_TARGETS, PASSIVE_LEGACY_TARGETS, PASSIVE_TENSE_TARGETS, PASSIVE_TARGETS, MODAL_TARGETS, REPORTED_LEGACY_TARGETS, REPORTED_TARGETS, NOUN_LEGACY_TARGETS, NOUN_TARGETS, SPEAKING_TARGETS, SPEAKING_FACTORY_TARGETS, INFINITIVE_TARGETS, CONDITIONALS_TARGETS, INVERSION_TARGETS);
+}))).concat({ id: "other_constructions", label: "Другие конструкции" }, COMPARISON_LEGACY_TARGETS, COMPARISON_TARGETS, PASSIVE_LEGACY_TARGETS, PASSIVE_TENSE_TARGETS, PASSIVE_TARGETS, MODAL_TARGETS, REPORTED_LEGACY_TARGETS, REPORTED_TARGETS, NOUN_LEGACY_TARGETS, NOUN_TARGETS, SPEAKING_TARGETS, SPEAKING_FACTORY_TARGETS, INFINITIVE_TARGETS, CONDITIONALS_TARGETS, INVERSION_TARGETS, PARTICIPLES_TARGETS);
 
 function exerciseTenses(item) {
   if(exerciseSection(item)==='passive'){
@@ -1050,14 +1053,14 @@ function diversifyOrder(items) {
 // Least-covered targets get the next turn. Multi-tense exercises count towards
 // every tested tense; exhausted pools never force repeats or unrelated tenses.
 /* ---- Смешанная практика: несколько разделов (или все) в одном наборе ---- */
-const MIX_SECTION_ORDER=['tenses','passive','modals','conditionals','reported','infinitive','nouns','comparison','speaking','inversion'];
+const MIX_SECTION_ORDER=['tenses','passive','modals','conditionals','reported','infinitive','nouns','comparison','speaking','inversion','participles'];
 function mixCardHtml(student){
   const href=student?`#assign/${encodeURIComponent(student.id)}/mix`:'#practice/mix';
   return `<article class="card grammar-section gs gs-green" data-grammar-section="mix"><div class="gs-top"><span class="gs-tile" aria-hidden="true">+</span><span class="eyebrow">Несколько разделов сразу</span></div><h2>Смешанная практика</h2><p>Соберите набор из нескольких тем или из всех разделов сайта: задания распределяются между разделами поровну.</p><div class="comparison-shortcuts"><a class="button primary" href="${href}">${student?'Настроить задание':'Практика'} →</a></div></article>`;
 }
 function mixTargets(section){
   if(section==='tenses')return [...TENSE_MAP.flatMap(row=>row.items.map(item=>({id:item.name.toLowerCase().replaceAll(' ','_'),label:item.name}))),{id:'other_constructions',label:'Другие конструкции: going to, future in the past, used to'}];
-  return {passive:PASSIVE_TARGETS,comparison:COMPARISON_TARGETS,modals:MODAL_TARGETS,reported:REPORTED_TARGETS,nouns:NOUN_TARGETS,speaking:state.manifest?.sections?.speaking>500?SPEAKING_FACTORY_TARGETS:SPEAKING_TARGETS,conditionals:CONDITIONALS_TARGETS,infinitive:INFINITIVE_TARGETS,inversion:INVERSION_TARGETS}[section]||[];
+  return {passive:PASSIVE_TARGETS,comparison:COMPARISON_TARGETS,modals:MODAL_TARGETS,reported:REPORTED_TARGETS,nouns:NOUN_TARGETS,speaking:state.manifest?.sections?.speaking>500?SPEAKING_FACTORY_TARGETS:SPEAKING_TARGETS,conditionals:CONDITIONALS_TARGETS,infinitive:INFINITIVE_TARGETS,inversion:INVERSION_TARGETS,participles:PARTICIPLES_TARGETS}[section]||[];
 }
 function mixedPractice(pool,count,random=Math.random){
   const groups=MIX_SECTION_ORDER.map(key=>({key,pool:pool.filter(item=>exerciseSection(item)===key),quota:0})).filter(group=>group.pool.length);
@@ -1342,6 +1345,7 @@ function renderPractice(student = null, topic = location.hash.split("/")[1], stu
       <input type="hidden" name="construction" value=""><p id="construction-filter" hidden>Практика по выбранной конструкции. <a href="#practice/conditionals">Все конструкции →</a></p>
       <fieldset class="practice-tenses" data-section="conditionals"><legend>Какие темы тренировать</legend><div class="tense-actions"><button class="button" type="button" data-tense-action="all">Выбрать все темы</button><button class="button" type="button" data-tense-action="none">Снять выбор</button></div><div class="level-options">${CONDITIONALS_TARGETS.map(target=>`<label><input type="checkbox" name="tense" value="${target.id}" checked><span>${escapeHtml(target.label)}</span></label>`).join('')}</div><a href="#theory/conditionals">Открыть правило Conditionals →</a></fieldset>
       <fieldset class="practice-tenses" data-section="inversion"><legend>Какие темы тренировать</legend><div class="tense-actions"><button class="button" type="button" data-tense-action="all">Выбрать все темы</button><button class="button" type="button" data-tense-action="none">Снять выбор</button></div><div class="level-options">${INVERSION_TARGETS.map(target=>`<label><input type="checkbox" name="tense" value="${target.id}" checked><span>${escapeHtml(target.label)}</span></label>`).join('')}</div><p>В скобках подлежащее и глагол стоят в обычном порядке. Нужный порядок и форму определяет контекст: иногда инверсия не нужна.</p><a href="#theory/inversion">Открыть правило Inversion →</a></fieldset>
+      <fieldset class="practice-tenses" data-section="participles"><legend>Какие темы тренировать</legend><div class="tense-actions"><button class="button" type="button" data-tense-action="all">Выбрать все темы</button><button class="button" type="button" data-tense-action="none">Снять выбор</button></div><div class="level-options">${PARTICIPLES_TARGETS.map(target=>`<label><input type="checkbox" name="tense" value="${target.id}" checked><span>${escapeHtml(target.label)}</span></label>`).join('')}</div><p>В скобках дан глагол в начальной форме. Нужную форму (doing, done, being done, having done) подсказывает смысл: кто действует и когда.</p><a href="#theory/participles">Открыть правило Participles →</a></fieldset>
       <fieldset class="practice-tenses" data-section="infinitive"><legend>Какие темы тренировать</legend><div class="tense-actions"><button class="button" type="button" data-tense-action="all">Выбрать все темы</button><button class="button" type="button" data-tense-action="none">Снять выбор</button></div><div class="level-options">${INFINITIVE_TARGETS.map(target => `<label><input type="checkbox" name="tense" value="${target.id}" checked><span>${escapeHtml(target.label)}</span></label>`).join("")}</div><p>Скобки, выбор, мини-тексты, переводы, исправление ошибок и трансформации. Форму (to do, doing или do) определяет контекст: в скобках дан только глагол.</p></fieldset>
       <fieldset class="practice-tenses" data-section="reported"><legend>Какие подтемы тренировать</legend><div class="tense-actions"><button class="button" type="button" data-tense-action="all">Выбрать все подтемы</button><button class="button" type="button" data-tense-action="none">Снять выбор</button></div><div class="level-options">${REPORTED_TARGETS.map(target=>`<label><input type="checkbox" name="tense" value="${target.id}" checked><span>${escapeHtml(target.label)}</span></label>`).join('')}</div><p>Общие и специальные вопросы, модели reporting verbs выбираются отдельно. Смешанные тексты и ошибки выбираются отдельно; при выборе всех подтем используется общий банк.</p><a href="#theory/reported">Открыть правило Reported Speech →</a></fieldset>
       <fieldset class="practice-levels"><legend>Уровни сложности</legend><div class="tense-actions"><button class="button" type="button" data-level-action="all">Все уровни</button><button class="button" type="button" data-level-action="none">Снять выбор уровней</button></div><div class="level-options">${levels.map(level => `<label><input type="checkbox" name="level" value="${escapeHtml(level)}" checked><span>${escapeHtml(levelLabel(level))}</span></label>`).join("")}</div></fieldset>
@@ -1400,6 +1404,7 @@ function renderPractice(student = null, topic = location.hash.split("/")[1], stu
   if(student&&!student.assignmentEdit&&topic==="speaking")form.elements.title.value="Say · Tell · Speak · Talk";
   if(student&&!student.assignmentEdit&&topic==="infinitive")form.elements.title.value="Infinitive · -ing";
   if(student&&!student.assignmentEdit&&topic==="inversion")form.elements.title.value="Инверсия";
+  if(student&&!student.assignmentEdit&&topic==="participles")form.elements.title.value="Причастия";
   if(student&&!student.assignmentEdit&&topic==="nouns")form.elements.title.value="Практика существительных";
   if(student&&!student.assignmentEdit&&topic==="reported")form.elements.title.value="Косвенная речь";
   if(student&&!student.assignmentEdit&&topic==="modals")form.elements.title.value="Практика модальных глаголов";
@@ -1556,7 +1561,7 @@ async function startSession(event) {
 
 const stripSourceNumber = (text = "") => String(text).replace(/^\s*\d+\s*[.)]\s+/, "");
 function displayPrompt(item) {
-  if(['conditionals','inversion'].includes(item?.topic)&&['match','sort','hunt','word_order'].includes(item.type))return [item.prompt,...(item.starts||item.sort_items||item.sentences||item.blocks||[])].join(' ');
+  if(['conditionals','inversion','participles'].includes(item?.topic)&&['match','sort','hunt','word_order'].includes(item.type))return [item.prompt,...(item.starts||item.sort_items||item.sentences||item.blocks||[])].join(' ');
   const generic = item?.type === "multiple_choice" && item.prompt === "Выберите грамматически корректное предложение.";
   const label = item?.summary || (generic ? item.options?.[item.correct_option_index] || item.answer : null);
   return stripSourceNumber(label || item?.prompt || "").replace(/\{\{(\d+):[^}]*}}/g, "___($1)");
@@ -1587,7 +1592,7 @@ function toast(message) {
 }
 function inlineAnswers(item) {
   if(exerciseSection(item)==='modals'&&item.type==='modal_gap')return true;
-  return !item.options && item.blanks?.length && (item.type === "context_cloze" || (item.type === "open_brackets" && (item.blanks.length > 1 || ["passive","reported","conditionals","inversion"].includes(exerciseSection(item)))));
+  return !item.options && item.blanks?.length && (item.type === "context_cloze" || (item.type === "open_brackets" && (item.blanks.length > 1 || ["passive","reported","conditionals","inversion","participles"].includes(exerciseSection(item)))));
 }
 // Words the task already prints outside the brackets ("Often, Lucy (to host)") must not be asked for again.
 function suppliedWordsFor(item,blank){
@@ -1657,7 +1662,7 @@ function blankControl(item, index, inline = false) {
     const options=shuffled(item.blanks[index].modal_options);
     return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}</label><select class="modal-answer-select" id="blank-${index}" data-answer-index="${index}" aria-label="Пропуск ${index+1}" lang="en"><option value="">Выберите…</option>${options.map(option=>`<option value="${escapeHtml(option)}">${escapeHtml(option)}</option>`).join('')}</select><small class="field-correction" hidden></small></span>`;
   }
-  const cue=blankCue(item,index), passive=['passive','reported','inversion'].includes(exerciseSection(item));
+  const cue=blankCue(item,index), passive=['passive','reported','inversion','participles'].includes(exerciseSection(item));
   const hint=(passive||cue.words.length)&&inline?`<small class="passive-cue">(${escapeHtml(cue.display)})</small>`:cue.words.length?`<small class="supplied-note">В скобках: ${escapeHtml(cue.words.join(' / '))}. Используйте по инструкции задания.</small>`:'';
   return `<span class="${inline?'inline-blank':'field'}"><label for="blank-${index}" class="${inline?'blank-number':''}">${index+1}${inline?'':`. ${escapeHtml(cue.display)}`}</label><input class="answer-input" id="blank-${index}" data-answer-index="${index}" placeholder="${escapeHtml(cue.verb)}" aria-label="${index+1}. ${escapeHtml(cue.display)}" size="12" lang="en" autocomplete="off" spellcheck="false">${hint}<small class="field-correction" hidden></small></span>`;
 }
@@ -1780,7 +1785,7 @@ function ruleLink(ref) {
   const aliases = { "future-simple-will--v1":"future-simple-will-v1", "future-continuous-will-be--v-ing":"future-continuous-will-be-v-ing", "future-perfect-simple-will-have--v3":"future-perfect-simple-will-have-v3", "future-perfect-continuous-will-have-been--v-ing":"future-perfect-continuous-will-have-been-v-ing", "инверсия-после-ограничительных-и-отрицательных-выражений":"18-маркированные-и-продвинутые-употребления", "7-by-и-untiltill":"7-by-и-until-till" };
   const [file, anchor] = ref.split("#");
   if (anchor && aliases[anchor]) ref = `${file}#${aliases[anchor]}`;
-  const match = ref.match(/content\/(?:theory|tenses|comparison|passive|modals|reported-speech|nouns|speaking|infinitive|conditionals|inversion)\/([^#]+?)(?:#(.+))?$/);
+  const match = ref.match(/content\/(?:theory|tenses|comparison|passive|modals|reported-speech|nouns|speaking|infinitive|conditionals|inversion|participles)\/([^#]+?)(?:#(.+))?$/);
   if (!match) return "#theory/foundations";
   const route = THEORY_ROUTE_BY_FILE[match[1]] || "foundations";
   return `#theory/${route}${match[2] ? `/${match[2]}` : ""}`;
@@ -2308,7 +2313,7 @@ async function route() {
   syncRouteNav();
   if (nextParts[0] === "theory" && nextParts[1] === openedTheory && document.querySelector(".theory-content")) {
     syncTheoryNavigation(nextParts);
-    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
+    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='participles')revealParticiplesAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
     syncScreenChrome();return;
   }
   openedTheory = null;
@@ -2402,7 +2407,7 @@ function syncScreenChrome() {
   document.querySelector('.site-header .brand').hidden=route!=='home';
   title.hidden=route==='home';
   const names={'teacher-library':'Библиотека наборов','task-issues':'Сообщения о заданиях',tests:'Тесты','test-preview':'Просмотр теста','test-attempt':'Проверочный тест',home:'Сегодня',grammar:'Темы',results:'Результаты',profile:'Профиль',students:'Ученики',student:'Ученик',theory:'Теория',practice:'Практика',report:'Отчёт',work:'Работа','student-work':'Работа ученика',notifications:'Уведомления','review-queue':'Проверка переводов',assign:'Назначить задание',edit:'Изменить задание',join:'Приглашение',reset:"Новый пароль"};
-  const short={reported:'Косвенная речь',foundations:'Основы',present:'Present',past:'Past',future:'Future',contrasts:'Сопоставления',comparison:'Сравнения',passive:'Пассив',modals:'Модальные глаголы',conditionals:'Conditionals',inversion:'Инверсия'};
+  const short={reported:'Косвенная речь',foundations:'Основы',present:'Present',past:'Past',future:'Future',contrasts:'Сопоставления',comparison:'Сравнения',passive:'Пассив',modals:'Модальные глаголы',conditionals:'Conditionals',inversion:'Инверсия',participles:'Причастия'};
   const text=route==='session'?document.title.replace(' — Grammar NOEON',''):route==='theory'?short[parts[1]]||'Теория':route==='results'&&parts[1]?'Отчёт':route==='grammar'&&parts[1]?GRAMMAR_SECTIONS[parts[1]]?.title||'Грамматика':names[route]||'Grammar NOEON';
   if(title.textContent!==text)title.textContent=text;
   if(route==='profile'&&!document.getElementById('theme-settings')) {

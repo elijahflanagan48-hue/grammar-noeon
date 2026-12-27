@@ -85,7 +85,7 @@ def load_items(topic=None, include_retired=False):
 
 def lexical_text(x):
     text = x['prompt']
-    if x.get('topic') == 'inversion':  # ответы и собранные реплики — тоже лексика задания
+    if x.get('topic') in ('inversion', 'participles'):  # ответы и собранные реплики — тоже лексика задания
         text += ' ' + x.get('answer_text', '') + ' ' + ' '.join(x.get('options', []))
     if x.get('topic') == 'conditionals':
         text += ' ' + ' '.join(v for k in ('options', 'starts', 'endings', 'sort_items', 'word_bank', 'sentences') for v in x.get(k, []))
