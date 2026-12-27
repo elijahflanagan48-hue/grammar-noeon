@@ -110,51 +110,7 @@ class Page:
         cv2.imwrite(path, cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_RGB2BGR), [cv2.IMWRITE_WEBP_QUALITY, 74] if path.endswith('webp') else [])
 
 
-# ---------- figures: feet at (x, y), height h, facing d (+1 right) ----------
-def person(p, x, y, h, d=1, g=.05, kind='coat', rim=None, stride=.10, arm=0, prop=None, red=None):
-    if rim is not None:
-        for ox, oy in ((-3*d, -2), (-2*d, 0)): person(p, x+ox, y+oy, h, d, rim, kind, None, stride, arm, prop, None)
-    X = lambda u: x+u*h*d
-    Y = lambda v: y-v*h
-    P = lambda *q: [(X(a), Y(b)) for a, b in q]
-    for k in (-1, 1):   # legs + boots
-        p.limb(P((.02*k, .50), (.03*k+stride*k*.5, .27), (stride*k*.85, .04)), [h*.052, h*.040, h*.030], g)
-        p.poly(P((stride*k*.85-.035, .06), (stride*k*.85+.03, .06), (stride*k*.85+.085, .015), (stride*k*.85+.085, 0), (stride*k*.85-.04, 0)), g)
-    slim = kind in ('kid', 'jacket')
-    if kind == 'long':
-        p.poly(P((-.075, .83), (.07, .83), (.10, .60), (.12, .26), (.05, .22), (0, .25), (-.07, .21), (-.13, .25), (-.10, .60)), g)
-    else:
-        w = .085 if slim else .10
-        p.poly(P((-w, .82), (w*.9, .82), (w*1.05, .62), (w*.95, .45), (-w, .45), (-w*1.1, .62)), g)
-    p.poly(P((-.045, .80), (-.03, .88), (.035, .88), (.05, .80)), g)
-    p.oval(X(.012), Y(.925), h*.052, h*.066, g)
-    p.poly(P((.05, .935), (.075, .912), (.05, .90)), g)   # nose
-    if kind == 'long': p.poly(P((-.035, .985), (-.085, .95), (-.11, .85), (-.075, .78), (-.05, .86)), g)   # loose hair
-    if kind == 'jacket': p.oval(X(-.045), Y(.985), h*.028, h*.028, g); p.poly(P((-.10, .84), (.08, .84), (.09, .79), (-.10, .79)), g)   # bun, collar
-    if kind == 'coat': p.poly(P((-.055, .965), (.05, .965), (.10, .945), (.10, .955), (.055, .975), (.045, 1.01), (-.05, 1.01)), g)   # driver's flat cap
-    if kind == 'kid':
-        p.poly(P((-.07, .82), (-.08, .92), (-.045, 1.0), (.03, 1.0), (.045, .965), (-.02, .95), (-.03, .84)), g)   # hood
-        p.rect(min(X(-.21), X(-.08)), Y(.80), .13*h, .27*h, g, r=.03*h); p.line(P((-.17, .80), (-.20, 1.16)), g, max(1.5, h*.008))   # radio pack with aerial
-    if red is not None:
-        if kind == 'long': p.poly(P((-.06, .84), (.055, .84), (.06, .80), (-.06, .79)), red); p.poly(P((-.05, .80), (-.02, .80), (-.05, .64), (-.085, .66)), red)
-        elif kind == 'kid': p.rect(min(X(-.19), X(-.10)), Y(.74), .09*h, .05*h, red)
-        elif kind == 'jacket': p.rect(min(X(-.02), X(.05)), Y(.70), .07*h, .07*h, red)
-        else: p.poly(P((-.055, .972), (.05, .972), (.05, .985), (-.052, .985)), red)
-    # arms
-    far = P((-.05, .79), (-.09, .62), (-.05, .48)); p.limb(far, [h*.034, h*.028, h*.022], g)
-    if arm == 1: near = P((.05, .79), (.17, .70), (.31, .73))
-    elif arm == 2: near = P((.05, .79), (.12, .66), (.06, .84))
-    else: near = P((.055, .79), (.10, .62), (.09, .46))
-    p.limb(near, [h*.034, h*.028, h*.020], g); hx, hy = near[-1]
-    if prop == 'torch': p.line([(hx, hy), (hx+.06*h*d, hy-.005*h)], g, h*.028)
-    if prop == 'spanner': p.line([(hx, hy), (hx+.05*h*d, hy+.20*h)], g, h*.018); p.oval(hx+.055*h*d, hy+.22*h, h*.024, h*.024, g)
-    if prop == 'bag': p.rect(hx-.07*h, hy, .15*h, .12*h, g, r=.015*h)
-    if prop == 'case':
-        p.rect(hx-.08*h, hy+.02*h, .17*h, .12*h, g, r=.015*h)
-        if red is not None: p.rect(hx-.08*h, hy+.065*h, .17*h, .03*h, red)
-    return hx, hy
-
-
+# ---------- the infected: feet at (x, y), height h, facing d (+1 right) ----------
 def walker(p, x, y, h, d=1, g=.05, seed=0, rim=None, reach=None):
     """The infected: broken posture, no faces, no gore."""
     if rim is not None: walker(p, x-3*d, y-2, h, d, rim, seed, None, reach)
@@ -175,17 +131,6 @@ def walker(p, x, y, h, d=1, g=.05, seed=0, rim=None, reach=None):
         q = P(*a); p.limb(q, [h*.032, h*.025, h*.017], g); ex, ey = q[2]
         for f in (-.03, 0, .03): p.line([(ex, ey), (ex+(.045*h*d if reach else f*h*.6), ey+(f*h+.012*h if reach else .05*h))], g, max(1.2, h*.009))
     for k in range(4): a = -.07+k*.045; p.poly(P((a, .45), (a+.035, .45), (a+.015+r.uniform(-.02, .02), .45-r.uniform(.04, .10))), g)   # torn hem
-
-
-def dog(p, x, y, h, d=1, g=.05, rim=None, red=None, sit=False):
-    if rim is not None: dog(p, x-3*d, y-2, h, d, rim)
-    P = lambda *q: [(x+a*h*d, y-b*h) for a, b in q]
-    for a in (-.42, -.30, .30, .40): p.limb(P((a, .5), (a-.03 if a < 0 else a, .25), (a+.02, .03)), [h*.09, h*.055, h*.045], g)
-    p.poly(P((-.50, .74), (.0, .70), (.42, .80), (.50, .60), (.40, .38), (0, .42), (-.42, .40), (-.54, .55)), g)
-    p.limb(P((.40, .68), (.56, .92)), [h*.14, h*.11], g); p.oval(*P((.60, .98))[0], h*.16, h*.14, g); p.poly(P((.66, 1.04), (.92, .95), (.92, .87), (.66, .86)), g)
-    p.poly(P((.46, 1.06), (.50, 1.28), (.62, 1.10)), g); p.poly(P((.58, 1.08), (.68, 1.24), (.70, 1.06)), g)
-    p.limb(P((-.50, .68), (-.70, .82), (-.76, 1.02)), [h*.055, h*.045, h*.025], g)
-    if red is not None: p.line(P((.40, .84), (.57, .78)), red, h*.07)
 
 
 def bus(p, x, y, s, d=1, lit=True, body=('r', .62), back=False):

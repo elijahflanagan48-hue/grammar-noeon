@@ -10,7 +10,7 @@ import themedTests from './generated/themed-tests.json' with {type:'json'};
 const themedTest=id=>themedTests.find(t=>t.id===id);
 const isThemed=id=>String(id||'').startsWith('themed-');
 function assessmentTitle(id){return isThemed(id)?themedTest(id)?.title||'Тематический тест':fixedAssessmentTitle(id);}
-const themedLook=t=>t&&{id:t.id,theme:t.theme,level:t.level,topics:t.topics,intro:t.intro,chapters:t.chapters};
+const themedLook=t=>t&&{id:t.id,lang:t.lang,theme:t.theme,level:t.level,topics:t.topics,intro:t.intro,chapters:t.chapters};
 import { updatedPracticeSettings, balancedPractice, exerciseTenses, PRACTICE_TENSES, exerciseSection, targetSection, supportedResponseContract } from './generated/selection.mjs';
 import { grade } from './generated/checker.mjs';
 import { reportFieldTopics, storedTopicSummary, reviewableTranslationField } from './generated/topics.mjs';
