@@ -47,6 +47,7 @@ if(process.argv.includes('--live')) {
   run(python,['-B','scripts/audit_variety.py','--gate','docs/variety/comparison-gates.json']);
   run(python,['-B','scripts/lexical_audit.py','comparison','--gate','0.05']);
   run(python,['-B','scripts/lexical_audit.py','inversion','--gate','0.05']);
+  run(python,['-B','scripts/lexical_audit.py','participles','--gate','0.05']);
   run(python,['-B','scripts/audit_variety.py','--gate','docs/variety/speaking-gates.json']);
   run(python,['-B','scripts/lexical_audit.py','speaking','--gate','0.05']);
   run(python,['-B','-m','unittest','discover','-s','tests','-p','test_*.py']);

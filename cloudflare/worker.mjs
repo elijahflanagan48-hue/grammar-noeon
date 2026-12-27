@@ -196,7 +196,7 @@ async function freePracticeAllowed(db, id) {
 }
 function practiceFilters(data, excluded = new Set()) {
   if (!data || Object.keys(data).some(key=>!['topic','tenses','levels','type','types','count','construction'].includes(key))) throw new Problem('Некорректные фильтры практики.');
-  if (!['tenses','comparison','passive','modals','reported','nouns','speaking','infinitive','conditionals','inversion'].includes(data.topic) || !Number.isInteger(data.count) || data.count<1 || data.count>50) throw new Problem('Выберите раздел и размер от 1 до 50.');
+  if (!['tenses','comparison','passive','modals','reported','nouns','speaking','infinitive','conditionals','inversion','participles'].includes(data.topic) || !Number.isInteger(data.count) || data.count<1 || data.count>50) throw new Problem('Выберите раздел и размер от 1 до 50.');
   const targets=PRACTICE_TENSES.filter(t=>targetSection(t.id)===data.topic).map(t=>t.id);
   const levels=[...new Set(exercises.map(item=>item.level))], types=[...new Set(exercises.filter(item=>exerciseSection(item)===data.topic&&supportedResponseContract(item)).map(item=>item.type))];
   for(const [key,allowed] of [['tenses',targets],['levels',levels]]) if(!Array.isArray(data[key])||!data[key].length||data[key].length>allowed.length||new Set(data[key]).size!==data[key].length||data[key].some(value=>!allowed.includes(value))) throw new Problem('Выберите доступные темы и уровни.');
@@ -584,7 +584,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     return [{tests:themedTests.map(t=>({note:notes[t.id]||'',id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
       assigned:rows.filter(r=>r.testId===t.id&&!r.cancelled).map(({studentId,name,created,practiceId,completed,score,maxScore})=>({studentId,name,created,practiceId,completed:!!completed,score,maxScore}))}))},{}];
   }
-  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign|note))?$/);
+  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals|participles|inversion)-[1-5])(?:\/(start|assign|note))?$/);
   if(testMatch) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     const test=isThemed(testMatch[1])?themedTest(testMatch[1]):assessments.find(t=>t.id===testMatch[1]);
