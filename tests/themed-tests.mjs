@@ -7,11 +7,12 @@ const js=fs.readFileSync(path.join(root,'themed-tests.js'),'utf8'),tests=[];
 for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')&&!f.endsWith('.lock.json'))){
   const raw=fs.readFileSync(path.join(dir,f)),t=JSON.parse(raw),lock=JSON.parse(fs.readFileSync(path.join(dir,f.replace('.json','.lock.json'))));
   assert.equal(createHash('sha256').update(raw).digest('hex'),lock.sha256,f+': sealed test changed');tests.push(t);
-  assert.equal(t.items.length,25);assert.equal(t.chapters.length,5);assert.match(js,new RegExp(`\\b${t.theme}:\\{`));
+  assert.equal(t.items.length,t.chapters.reduce((n,c)=>n+(c.count||5),0));assert.match(js,new RegExp(`\\b${t.theme}:\\{`));
   for(const c of t.chapters)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${c.scene}.webp`)),c.scene);
-  const look=js.slice(js.search(new RegExp(`    ${t.theme}:\\{`)));
-  for(const [,scene] of look.slice(0,look.indexOf(']]}')).matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
-  if(look.startsWith(`    ${t.theme}:{comic`))for(let n=1;n<=25;n++)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-q${String(n).padStart(2,'0')}.webp`)),'frame '+n);
+  const rests=js.match(new RegExp(`\\b${t.theme}:\\{[\\s\\S]*?\\n    \\}(,rests:.*)?`))?.[1]||'';
+  for(const [,scene] of rests.matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
+  if(t.lang==='en')assert(!/[а-яё]/i.test(JSON.stringify(t)),t.id+': English test has Russian text');
+  if(js.includes(`    ${t.theme}:{comic`))for(let n=1;n<=t.items.length;n++)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-q${String(n).padStart(2,'0')}.webp`)),'frame '+n);
   for(const i of t.items){
     assert.equal(i.assessment_id,t.id);
     if(i.options)for(let n=0;n<4;n++)assert.equal(grade(i,n).correct,n===i.correct_option_index,i.id);
@@ -38,16 +39,16 @@ try{
   assert.equal((await teacher.call('tests/themed-none')).status,404);
   for(const t of tests){
     assert.equal((await student.call('tests/'+t.id)).status,403);assert.equal((await student.call('tests/'+t.id+'/start',{})).status,403);
-    const made=await teacher.ok('tests/'+t.id+'/assign',{studentId:sid,due:Math.round(Date.now()/1000)+86400*3});
-    const view=await student.ok('test-attempts/'+made.id);assert.equal(view.title,t.title);assert.equal(view.themed.theme,t.theme);assert.equal(view.items.length,25);
+    const summary=async()=>(await student.ok('account')).history.find(h=>h.id===made.id);const made=await teacher.ok('tests/'+t.id+'/assign',{studentId:sid,due:Math.round(Date.now()/1000)+86400*3});
+    const view=await student.ok('test-attempts/'+made.id);assert.equal(view.title,t.title);assert.equal(view.themed.theme,t.theme);assert.equal(view.items.length,t.items.length);
     for(const k of ['accepted_answers','correct_option_index','answer_text','explanation_ru'])assert(!JSON.stringify(view).includes('"'+k+'"'),k);
     assert.equal((await other.call('test-attempts/'+made.id)).status,404);
     const part=t.items.map((i,n)=>i.options?(n<5?0:null):[n<5?'draft':'']);await student.ok('test-attempts/'+made.id+'/draft',{revision:0,responses:part});
-    assert.deepEqual((await student.ok('test-attempts/'+made.id)).draft,part);assert.equal((await student.ok('account')).history.find(h=>h.id===made.id).index,5,'progress on cards');
+    assert.deepEqual((await student.ok('test-attempts/'+made.id)).draft,part);assert.equal((await student.ok('account')).history.find(h=>h.id===made.id).index,5,'progress on cards');assert.equal((await summary()).assessmentId,t.id,'test is named in the history');
     const responses=t.items.map(i=>i.options?i.correct_option_index:[i.blanks[0].answer]);responses[0]=['wrong'];
-    const done=await student.ok('test-attempts/'+made.id+'/submit',{revision:1,responses});assert.equal(done.attempt.score,24);assert.equal(done.themed.chapters.length,5);
+    const done=await student.ok('test-attempts/'+made.id+'/submit',{revision:1,responses});assert.equal(done.attempt.score,t.items.length-1);assert.equal(done.themed.chapters.length,t.chapters.length);
     const again=await teacher.ok('tests/'+t.id+'/assign',{studentId:sid});assert.notEqual(again.id,made.id);
-    const entry=(await teacher.ok('themed-tests')).tests.find(x=>x.id===t.id);assert.equal(entry.assigned.length,2);assert(entry.assigned.some(a=>a.completed&&a.score===24));assert(!('items'in entry));
+    const entry=(await teacher.ok('themed-tests')).tests.find(x=>x.id===t.id);assert.equal(entry.assigned.length,2);assert(entry.assigned.some(a=>a.completed&&a.score===t.items.length-1&&a.maxScore===t.items.length));assert(!('items'in entry));
     assert.equal((await teacher.ok('teacher/students/'+sid+'/reports/'+made.id)).title,t.title);
     await teacher.ok('teacher/students/'+sid+'/statistics');
   }

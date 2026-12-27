@@ -1,0 +1,2398 @@
+{
+  "id": "themed-last-bus",
+  "lang": "en",
+  "title": "The Last Bus",
+  "theme": "lastbus",
+  "level": "B2–C1",
+  "topics": "Tenses · Comparison · Passive · Reported Speech · Conditionals · Infinitive and -ing",
+  "summary": "A dark, original zombie comic. A small group is trying to reach the sea on an old bus. Eight chapters, 65 questions, six topics mixed together.",
+  "intro": "The city is empty. A small group is heading for the sea on the last bus. Eight chapters, 65 questions. The topics are mixed, so let the context tell you which form you need.",
+  "version": "themed-last-bus.1",
+  "chapters": [
+    {
+      "scene": "street",
+      "title": "The Empty City",
+      "caption": "Every light in the city is out. Someone is standing in the street, but they are not people any more.",
+      "count": 8
+    },
+    {
+      "scene": "hospital",
+      "title": "The Hospital",
+      "caption": "A long corridor, a broken lamp and a medicine cupboard at the far end.",
+      "count": 8
+    },
+    {
+      "scene": "road",
+      "title": "The Motorway",
+      "caption": "Empty cars all the way to the horizon. The bus is slow, but it is still moving.",
+      "count": 8
+    },
+    {
+      "scene": "radio",
+      "title": "A Voice on the Radio",
+      "caption": "An old radio tower. A stranger is trying to get through the noise.",
+      "count": 8
+    },
+    {
+      "scene": "forest",
+      "title": "The Forest in the Fog",
+      "caption": "Someone is standing between the trees. Not one of them. Not two.",
+      "count": 8
+    },
+    {
+      "scene": "bridge",
+      "title": "The Old Bridge",
+      "caption": "A river below, rusty iron and the only road to the other side.",
+      "count": 8
+    },
+    {
+      "scene": "lighthouse",
+      "title": "The Night at the Lighthouse",
+      "caption": "Six hours until sunrise. They are already at the door.",
+      "count": 8
+    },
+    {
+      "scene": "harbour",
+      "title": "Sunrise",
+      "caption": "A red sun, cold water and a white ship by the harbour wall.",
+      "count": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-last-bus-q01",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "When the lights finally went out, Glenn (drive) the van for eleven hours without a break.",
+      "practice_tenses": [
+        "past_perfect_continuous"
+      ],
+      "tags": [
+        "past_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q01-b1",
+          "base_verb": "drive",
+          "answer": "had been driving",
+          "accepted_answers": [
+            "had been driving",
+            "had driven",
+            "'d been driving",
+            "'d driven"
+          ],
+          "tense_or_construction": "past_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-continuous"
+          ],
+          "explanation_ru": "For eleven hours before a past moment: the length of the action matters."
+        }
+      ],
+      "answer_text": "When the lights finally went out, Glenn had been driving the van for eleven hours without a break.",
+      "explanation_ru": "For eleven hours before a past moment: the length of the action matters."
+    },
+    {
+      "id": "assess-themed-last-bus-q02",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The city is ___ it was a month ago: you can hear a bottle fall three streets away.",
+      "practice_tenses": [
+        "cp_modifier_comparative"
+      ],
+      "tags": [
+        "cp_modifier_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "far more quiet as",
+        "far quieter than",
+        "much quiet than",
+        "the quietest than"
+      ],
+      "correct_option_index": 1,
+      "answer": "far quieter than",
+      "explanation_ru": "Far makes a comparative stronger, and we compare with than."
+    },
+    {
+      "id": "assess-themed-last-bus-q03",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Rick tried four shops on Mill Street, but everything useful (already / take) before he got there.",
+      "practice_tenses": [
+        "pv_past_perfect"
+      ],
+      "tags": [
+        "pv_past_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q03-b1",
+          "base_verb": "already / take",
+          "answer": "had already been taken",
+          "accepted_answers": [
+            "had already been taken",
+            "'d already been taken"
+          ],
+          "tense_or_construction": "pv_past_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Somebody took the things before Rick arrived: Past Perfect Passive."
+        }
+      ],
+      "answer_text": "Rick tried four shops on Mill Street, but everything useful had already been taken before he got there.",
+      "explanation_ru": "Somebody took the things before Rick arrived: Past Perfect Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q04",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If I (be) you, Carl, I wouldn't open that door without a torch.",
+      "practice_tenses": [
+        "cd_second"
+      ],
+      "tags": [
+        "cd_second"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q04-b1",
+          "base_verb": "be",
+          "answer": "were",
+          "accepted_answers": [
+            "were",
+            "was"
+          ],
+          "tense_or_construction": "cd_second",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
+          ],
+          "explanation_ru": "Advice through an imaginary situation: If I were you."
+        }
+      ],
+      "answer_text": "If I were you, Carl, I wouldn't open that door without a torch.",
+      "explanation_ru": "Advice through an imaginary situation: If I were you."
+    },
+    {
+      "id": "assess-themed-last-bus-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "They were all thirsty, so Daryl stopped the van (fill) their bottles at an old fountain.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q05-b1",
+          "base_verb": "fill",
+          "answer": "to fill",
+          "accepted_answers": [
+            "to fill"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
+          ],
+          "explanation_ru": "He stopped in order to fill the bottles, so we use to + verb."
+        }
+      ],
+      "answer_text": "They were all thirsty, so Daryl stopped the van to fill their bottles at an old fountain.",
+      "explanation_ru": "He stopped in order to fill the bottles, so we use to + verb."
+    },
+    {
+      "id": "assess-themed-last-bus-q06",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan (not / say) a word since breakfast, which is very unusual for him.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q06-b1",
+          "base_verb": "not / say",
+          "answer": "hasn't said",
+          "accepted_answers": [
+            "hasn't said",
+            "has not said",
+            "'s not said"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Since breakfast: a period from the morning up to now."
+        }
+      ],
+      "answer_text": "Negan hasn't said a word since breakfast, which is very unusual for him.",
+      "explanation_ru": "Since breakfast: a period from the morning up to now."
+    },
+    {
+      "id": "assess-themed-last-bus-q07",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Maggie was furious and accused Negan of (eat) the last tin of soup.",
+      "practice_tenses": [
+        "rp_verb_prep_ing"
+      ],
+      "tags": [
+        "rp_verb_prep_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q07-b1",
+          "base_verb": "eat",
+          "answer": "eating",
+          "accepted_answers": [
+            "eating",
+            "having eaten"
+          ],
+          "tense_or_construction": "rp_verb_prep_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "After accuse somebody of we use the -ing form."
+        }
+      ],
+      "answer_text": "Maggie was furious and accused Negan of eating the last tin of soup.",
+      "explanation_ru": "After accuse somebody of we use the -ing form."
+    },
+    {
+      "id": "assess-themed-last-bus-q08",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The infected hear everything, so you will have to walk much (quietly) than that, Glenn.",
+      "practice_tenses": [
+        "cp_adverb"
+      ],
+      "tags": [
+        "cp_adverb"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q08-b1",
+          "base_verb": "quietly",
+          "answer": "more quietly",
+          "accepted_answers": [
+            "more quietly",
+            "quieter"
+          ],
+          "tense_or_construction": "cp_adverb",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Than needs a comparative; we describe how to walk, so it is an adverb."
+        }
+      ],
+      "answer_text": "The infected hear everything, so you will have to walk much more quietly than that, Glenn.",
+      "explanation_ru": "Than needs a comparative; we describe how to walk, so it is an adverb."
+    },
+    {
+      "id": "assess-themed-last-bus-q09",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "There was no time to lose, so Michonne asked Carl ___ the keys to the medicine room.",
+      "practice_tenses": [
+        "rp_question_wh"
+      ],
+      "tags": [
+        "rp_question_wh"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs10"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "where he had hidden",
+        "where had he hidden",
+        "where did he hide",
+        "that where he hid"
+      ],
+      "correct_option_index": 0,
+      "answer": "where he had hidden",
+      "explanation_ru": "A reported question has normal word order and no did."
+    },
+    {
+      "id": "assess-themed-last-bus-q10",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Nobody answered the radio at midnight because Glenn (look) for bandages two floors below.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q10-b1",
+          "base_verb": "look",
+          "answer": "was looking",
+          "accepted_answers": [
+            "was looking"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "At midnight: the action was in progress at that moment."
+        }
+      ],
+      "answer_text": "Nobody answered the radio at midnight because Glenn was looking for bandages two floors below.",
+      "explanation_ru": "At midnight: the action was in progress at that moment."
+    },
+    {
+      "id": "assess-themed-last-bus-q11",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The bandages are gone! They ___ by another group, because there are fresh tyre marks outside.",
+      "practice_tenses": [
+        "pv_D3"
+      ],
+      "tags": [
+        "pv_D3"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-modals"
+      ],
+      "title": "Choose the correct answer.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "must have taken",
+        "must be taking",
+        "must take",
+        "must have been taken"
+      ],
+      "correct_option_index": 3,
+      "answer": "must have been taken",
+      "explanation_ru": "A strong guess about the past, and somebody took the bandages: must have been + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q12",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Maggie will never forget (see) those long rows of empty beds for the first time.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q12-b1",
+          "base_verb": "see",
+          "answer": "seeing",
+          "accepted_answers": [
+            "seeing",
+            "having seen"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
+          ],
+          "explanation_ru": "A memory of something that has already happened, so we use -ing."
+        }
+      ],
+      "answer_text": "Maggie will never forget seeing those long rows of empty beds for the first time.",
+      "explanation_ru": "A memory of something that has already happened, so we use -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q13",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If the electricity hadn't failed last week, the medicine in the fridge (not / go) bad.",
+      "practice_tenses": [
+        "cd_third"
+      ],
+      "tags": [
+        "cd_third"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-third"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q13-b1",
+          "base_verb": "not / go",
+          "answer": "wouldn't have gone",
+          "accepted_answers": [
+            "wouldn't have gone",
+            "would not have gone",
+            "'d not have gone"
+          ],
+          "tense_or_construction": "cd_third",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-third"
+          ],
+          "explanation_ru": "An unreal past: would have + V3 in the main clause."
+        }
+      ],
+      "answer_text": "If the electricity hadn't failed last week, the medicine in the fridge wouldn't have gone bad.",
+      "explanation_ru": "An unreal past: would have + V3 in the main clause."
+    },
+    {
+      "id": "assess-themed-last-bus-q14",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "There were ___ bandages in the cupboard than Carol had hoped, but it was better than nothing.",
+      "practice_tenses": [
+        "cp_fewer_less"
+      ],
+      "tags": [
+        "cp_fewer_less"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "less",
+        "few",
+        "fewer",
+        "little"
+      ],
+      "correct_option_index": 2,
+      "answer": "fewer",
+      "explanation_ru": "Bandages are countable and than follows, so we need fewer."
+    },
+    {
+      "id": "assess-themed-last-bus-q15",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Carol (find) this torch in the hospital two days ago, and she hasn't lent it to anyone since.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q15-b1",
+          "base_verb": "find",
+          "answer": "found",
+          "accepted_answers": [
+            "found"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Two days ago is a finished time in the past."
+        }
+      ],
+      "answer_text": "Carol found this torch in the hospital two days ago, and she hasn't lent it to anyone since.",
+      "explanation_ru": "Two days ago is a finished time in the past."
+    },
+    {
+      "id": "assess-themed-last-bus-q16",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Please remember (lock) the back door when you leave, or we will all have visitors tonight.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q16-b1",
+          "base_verb": "lock",
+          "answer": "to lock",
+          "accepted_answers": [
+            "to lock"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+          ],
+          "explanation_ru": "Not to forget something you still have to do: remember + to."
+        }
+      ],
+      "answer_text": "Please remember to lock the back door when you leave, or we will all have visitors tonight.",
+      "explanation_ru": "Not to forget something you still have to do: remember + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q17",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The whole bus smells of oil because Daryl (repair) the engine since dawn, and she still hasn't finished.",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q17-b1",
+          "base_verb": "repair",
+          "answer": "has been repairing",
+          "accepted_answers": [
+            "has been repairing",
+            "'s been repairing"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Since dawn, and the work is not finished yet."
+        }
+      ],
+      "answer_text": "The whole bus smells of oil because Daryl has been repairing the engine since dawn, and she still hasn't finished.",
+      "explanation_ru": "Since dawn, and the work is not finished yet."
+    },
+    {
+      "id": "assess-themed-last-bus-q18",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The (far) Rick and the others got from the city, the safer they felt.",
+      "practice_tenses": [
+        "cp_the_the"
+      ],
+      "tags": [
+        "cp_the_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q18-b1",
+          "base_verb": "far",
+          "answer": "further",
+          "accepted_answers": [
+            "further",
+            "farther"
+          ],
+          "tense_or_construction": "cp_the_the",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "The… the…: both parts need a comparative."
+        }
+      ],
+      "answer_text": "The further Rick and the others got from the city, the safer they felt.",
+      "explanation_ru": "The… the…: both parts need a comparative."
+    },
+    {
+      "id": "assess-themed-last-bus-q19",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Look in the mirror! We (follow) by a grey van with no lights on.",
+      "practice_tenses": [
+        "pv_present_continuous"
+      ],
+      "tags": [
+        "pv_present_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q19-b1",
+          "base_verb": "follow",
+          "answer": "are being followed",
+          "accepted_answers": [
+            "are being followed",
+            "'re being followed"
+          ],
+          "tense_or_construction": "pv_present_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "It is happening right now, and somebody is following us: Present Continuous Passive."
+        }
+      ],
+      "answer_text": "Look in the mirror! We are being followed by a grey van with no lights on.",
+      "explanation_ru": "It is happening right now, and somebody is following us: Present Continuous Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q20",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "We won't reach the coast by Friday ___ Glenn finds some diesel today.",
+      "practice_tenses": [
+        "cd_conj"
+      ],
+      "tags": [
+        "cd_conj"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-unless"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "if",
+        "unless",
+        "provided",
+        "in case"
+      ],
+      "correct_option_index": 1,
+      "answer": "unless",
+      "explanation_ru": "Unless = if not: we won't get there if he doesn't find any."
+    },
+    {
+      "id": "assess-themed-last-bus-q21",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "At night Carol avoids (use) the front lights, because they bring the infected out of the fields.",
+      "practice_tenses": [
+        "ig_verb_ing"
+      ],
+      "tags": [
+        "ig_verb_ing"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q21-b1",
+          "base_verb": "use",
+          "answer": "using",
+          "accepted_answers": [
+            "using"
+          ],
+          "tense_or_construction": "ig_verb_ing",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+          ],
+          "explanation_ru": "After avoid we use the -ing form."
+        }
+      ],
+      "answer_text": "At night Carol avoids using the front lights, because they bring the infected out of the fields.",
+      "explanation_ru": "After avoid we use the -ing form."
+    },
+    {
+      "id": "assess-themed-last-bus-q22",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan refused (push) the bus up the hill, although everyone else was already pushing it.",
+      "practice_tenses": [
+        "rp_verb_to_inf"
+      ],
+      "tags": [
+        "rp_verb_to_inf"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs16"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q22-b1",
+          "base_verb": "push",
+          "answer": "to push",
+          "accepted_answers": [
+            "to push"
+          ],
+          "tense_or_construction": "rp_verb_to_inf",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs16"
+          ],
+          "explanation_ru": "After refuse we use to + verb."
+        }
+      ],
+      "answer_text": "Negan refused to push the bus up the hill, although everyone else was already pushing it.",
+      "explanation_ru": "After refuse we use to + verb."
+    },
+    {
+      "id": "assess-themed-last-bus-q23",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's getting late, so we'll stop for the night as soon as Rick (find) a safe place.",
+      "practice_tenses": [
+        "future_time_clause"
+      ],
+      "tags": [
+        "future_time_clause"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-time-clauses"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q23-b1",
+          "base_verb": "find",
+          "answer": "finds",
+          "accepted_answers": [
+            "finds",
+            "has found",
+            "'s found"
+          ],
+          "tense_or_construction": "future_time_clause",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-time-clauses"
+          ],
+          "explanation_ru": "After as soon as we talk about the future without will."
+        }
+      ],
+      "answer_text": "It's getting late, so we'll stop for the night as soon as Rick finds a safe place.",
+      "explanation_ru": "After as soon as we talk about the future without will."
+    },
+    {
+      "id": "assess-themed-last-bus-q24",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The bus is making a terrible noise, so Rick is going to have the brakes (check) by Daryl tonight.",
+      "practice_tenses": [
+        "pv_D7"
+      ],
+      "tags": [
+        "pv_D7"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-causative"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q24-b1",
+          "base_verb": "check",
+          "answer": "checked",
+          "accepted_answers": [
+            "checked"
+          ],
+          "tense_or_construction": "pv_causative",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-causative"
+          ],
+          "explanation_ru": "Have something done: Daryl will check the brakes, not Rick himself."
+        }
+      ],
+      "answer_text": "The bus is making a terrible noise, so Rick is going to have the brakes checked by Daryl tonight.",
+      "explanation_ru": "Have something done: Daryl will check the brakes, not Rick himself."
+    },
+    {
+      "id": "assess-themed-last-bus-q25",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "“Don't use the main road after dark!” The voice on the radio told Glenn (not / use) the main road after dark.",
+      "practice_tenses": [
+        "rp_command"
+      ],
+      "tags": [
+        "rp_command"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs12"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q25-b1",
+          "base_verb": "not / use",
+          "answer": "not to use",
+          "accepted_answers": [
+            "not to use"
+          ],
+          "tense_or_construction": "rp_command",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs12"
+          ],
+          "explanation_ru": "We report a negative order with tell + person + not to."
+        }
+      ],
+      "answer_text": "“Don't use the main road after dark!” The voice on the radio told Glenn not to use the main road after dark.",
+      "explanation_ru": "We report a negative order with tell + person + not to."
+    },
+    {
+      "id": "assess-themed-last-bus-q26",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The signal was bad yesterday, but today it is even (bad), and Carl can catch only every third word.",
+      "practice_tenses": [
+        "cp_even_still"
+      ],
+      "tags": [
+        "cp_even_still"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q26-b1",
+          "base_verb": "bad",
+          "answer": "worse",
+          "accepted_answers": [
+            "worse"
+          ],
+          "tense_or_construction": "cp_even_still",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Even makes a comparative stronger; bad has an irregular form."
+        }
+      ],
+      "answer_text": "The signal was bad yesterday, but today it is even worse, and Carl can catch only every third word.",
+      "explanation_ru": "Even makes a comparative stronger; bad has an irregular form."
+    },
+    {
+      "id": "assess-themed-last-bus-q27",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The man on the radio said that one ferry ___ two days before, but another would come soon.",
+      "practice_tenses": [
+        "rp_backshift_past"
+      ],
+      "tags": [
+        "rp_backshift_past"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs04"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "had left",
+        "has left",
+        "leaves",
+        "is leaving"
+      ],
+      "correct_option_index": 0,
+      "answer": "had left",
+      "explanation_ru": "A story about an earlier past after said: we move back to the Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q28",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Carl lost their only map yesterday, and now he wishes he (be) more careful with it.",
+      "practice_tenses": [
+        "cd_wish"
+      ],
+      "tags": [
+        "cd_wish"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q28-b1",
+          "base_verb": "be",
+          "answer": "had been",
+          "accepted_answers": [
+            "had been",
+            "'d been"
+          ],
+          "tense_or_construction": "cd_wish",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+          ],
+          "explanation_ru": "A regret about yesterday: wish + Past Perfect."
+        }
+      ],
+      "answer_text": "Carl lost their only map yesterday, and now he wishes he had been more careful with it.",
+      "explanation_ru": "A regret about yesterday: wish + Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q29",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The lighthouse (send) the same message every six hours, so write it down when it comes again.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q29-b1",
+          "base_verb": "send",
+          "answer": "sends",
+          "accepted_answers": [
+            "sends"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Every six hours: a regular action."
+        }
+      ],
+      "answer_text": "The lighthouse sends the same message every six hours, so write it down when it comes again.",
+      "explanation_ru": "Every six hours: a regular action."
+    },
+    {
+      "id": "assess-themed-last-bus-q30",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Good news, Michonne! Two more messages (receive) from the lighthouse since we last spoke.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q30-b1",
+          "base_verb": "receive",
+          "answer": "have been received",
+          "accepted_answers": [
+            "have been received",
+            "'ve been received"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since connects the past with now; somebody received the messages, so it is passive."
+        }
+      ],
+      "answer_text": "Good news, Michonne! Two more messages have been received from the lighthouse since we last spoke.",
+      "explanation_ru": "Since connects the past with now; somebody received the messages, so it is passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q31",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The voice on the radio is very weak now: the man seems (lose) all hope some time last week.",
+      "practice_tenses": [
+        "ig_forms"
+      ],
+      "tags": [
+        "ig_forms"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q31-b1",
+          "base_verb": "lose",
+          "answer": "to have lost",
+          "accepted_answers": [
+            "to have lost"
+          ],
+          "tense_or_construction": "ig_forms",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
+          ],
+          "explanation_ru": "It seems so now, but he lost it earlier: to have + V3."
+        }
+      ],
+      "answer_text": "The voice on the radio is very weak now: the man seems to have lost all hope some time last week.",
+      "explanation_ru": "It seems so now, but he lost it earlier: to have + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q32",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Look at those black clouds over the radio tower! It (rain) any minute now.",
+      "practice_tenses": [
+        "going_to"
+      ],
+      "tags": [
+        "going_to"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#be-going-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q32-b1",
+          "base_verb": "rain",
+          "answer": "is going to rain",
+          "accepted_answers": [
+            "is going to rain",
+            "'s going to rain"
+          ],
+          "tense_or_construction": "going_to",
+          "rule_refs": [
+            "content/tenses/04-future.md#be-going-to"
+          ],
+          "explanation_ru": "A prediction from what we can see now: be going to."
+        }
+      ],
+      "answer_text": "Look at those black clouds over the radio tower! It is going to rain any minute now.",
+      "explanation_ru": "A prediction from what we can see now: be going to."
+    },
+    {
+      "id": "assess-themed-last-bus-q33",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The fire was still warm, so somebody (leave) the camp only minutes before they arrived.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q33-b1",
+          "base_verb": "leave",
+          "answer": "had left",
+          "accepted_answers": [
+            "had left",
+            "'d left"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "They left before the bus arrived: Past Perfect."
+        }
+      ],
+      "answer_text": "The fire was still warm, so somebody had left the camp only minutes before they arrived.",
+      "explanation_ru": "They left before the bus arrived: Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q34",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Michonne made everyone ___ their shoes off before they walked across the dry leaves.",
+      "practice_tenses": [
+        "ig_bare"
+      ],
+      "tags": [
+        "ig_bare"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-make-let"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "to take",
+        "taking",
+        "taken",
+        "take"
+      ],
+      "correct_option_index": 3,
+      "answer": "take",
+      "explanation_ru": "Make + person + verb without to."
+    },
+    {
+      "id": "assess-themed-last-bus-q35",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "During the first week of the disaster last spring, forty people are believed (escape) through this forest.",
+      "practice_tenses": [
+        "pv_D5"
+      ],
+      "tags": [
+        "pv_D5"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-reporting"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q35-b1",
+          "base_verb": "escape",
+          "answer": "to have escaped",
+          "accepted_answers": [
+            "to have escaped"
+          ],
+          "tense_or_construction": "pv_reporting_inf",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-reporting"
+          ],
+          "explanation_ru": "People believe it now, but the escape was earlier, so we use to have + V3."
+        }
+      ],
+      "answer_text": "During the first week of the disaster last spring, forty people are believed to have escaped through this forest.",
+      "explanation_ru": "People believe it now, but the escape was earlier, so we use to have + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q36",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Daryl looked at the floor and finally admitted (fall) asleep on guard the night before.",
+      "practice_tenses": [
+        "rp_verb_ing"
+      ],
+      "tags": [
+        "rp_verb_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q36-b1",
+          "base_verb": "fall",
+          "answer": "falling",
+          "accepted_answers": [
+            "falling",
+            "having fallen",
+            "to falling",
+            "to having fallen"
+          ],
+          "tense_or_construction": "rp_verb_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "After admit we use the -ing form."
+        }
+      ],
+      "answer_text": "Daryl looked at the floor and finally admitted falling asleep on guard the night before.",
+      "explanation_ru": "After admit we use the -ing form."
+    },
+    {
+      "id": "assess-themed-last-bus-q37",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If Daryl hadn't learned to fix engines years ago, they (still / walk) through this forest now.",
+      "practice_tenses": [
+        "cd_mixed"
+      ],
+      "tags": [
+        "cd_mixed"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-mixed"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q37-b1",
+          "base_verb": "still / walk",
+          "answer": "would still be walking",
+          "accepted_answers": [
+            "would still be walking",
+            "might still be walking",
+            "'d still be walking"
+          ],
+          "tense_or_construction": "cd_mixed",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-mixed"
+          ],
+          "explanation_ru": "The condition is in the past, but the result is now: would be + -ing."
+        }
+      ],
+      "answer_text": "If Daryl hadn't learned to fix engines years ago, they would still be walking through this forest now.",
+      "explanation_ru": "The condition is in the past, but the result is now: would be + -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q38",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "“Why are your boots so wet, Carl?” “Because I (look) for dry wood by the river all morning.”",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q38-b1",
+          "base_verb": "look",
+          "answer": "have been looking",
+          "accepted_answers": [
+            "have been looking",
+            "'ve been looking"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "A long action up to now, and we can see its result."
+        }
+      ],
+      "answer_text": "“Why are your boots so wet, Carl?” “Because I have been looking for dry wood by the river all morning.”",
+      "explanation_ru": "A long action up to now, and we can see its result."
+    },
+    {
+      "id": "assess-themed-last-bus-q39",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The forest road is not ___ the motorway, but at least it is empty.",
+      "practice_tenses": [
+        "cp_not_as_as"
+      ],
+      "tags": [
+        "cp_not_as_as"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "so wide than",
+        "wider as",
+        "as wide as",
+        "as wider as"
+      ],
+      "correct_option_index": 2,
+      "answer": "as wide as",
+      "explanation_ru": "Not as + normal adjective + as."
+    },
+    {
+      "id": "assess-themed-last-bus-q40",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's too dark in here, Carl. I'd rather you (not / go) any further on your own.",
+      "practice_tenses": [
+        "cd_unreal"
+      ],
+      "tags": [
+        "cd_unreal"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-rather"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q40-b1",
+          "base_verb": "not / go",
+          "answer": "didn't go",
+          "accepted_answers": [
+            "didn't go",
+            "did not go"
+          ],
+          "tense_or_construction": "cd_unreal",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-rather"
+          ],
+          "explanation_ru": "Would rather + another person: a past form follows."
+        }
+      ],
+      "answer_text": "It's too dark in here, Carl. I'd rather you didn't go any further on your own.",
+      "explanation_ru": "Would rather + another person: a past form follows."
+    },
+    {
+      "id": "assess-themed-last-bus-q41",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Get some sleep while you can, Maggie: at this time tomorrow, we (cross) the old railway bridge.",
+      "practice_tenses": [
+        "future_continuous"
+      ],
+      "tags": [
+        "future_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q41-b1",
+          "base_verb": "cross",
+          "answer": "will be crossing",
+          "accepted_answers": [
+            "will be crossing",
+            "'ll be crossing"
+          ],
+          "tense_or_construction": "future_continuous",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+          ],
+          "explanation_ru": "At this time tomorrow: an action in progress at an exact future moment."
+        }
+      ],
+      "answer_text": "Get some sleep while you can, Maggie: at this time tomorrow, we will be crossing the old railway bridge.",
+      "explanation_ru": "At this time tomorrow: an action in progress at an exact future moment."
+    },
+    {
+      "id": "assess-themed-last-bus-q42",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The new bridge is twice ___ the old one, but half of it has fallen into the river.",
+      "practice_tenses": [
+        "cp_multiples"
+      ],
+      "tags": [
+        "cp_multiples"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "so long than",
+        "as long as",
+        "as longer as",
+        "longer as"
+      ],
+      "correct_option_index": 1,
+      "answer": "as long as",
+      "explanation_ru": "Twice + as … as: two times the length."
+    },
+    {
+      "id": "assess-themed-last-bus-q43",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan can't stand (leave) alone, so he sings loudly every time the others go out without him.",
+      "practice_tenses": [
+        "pv_D4"
+      ],
+      "tags": [
+        "pv_D4"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-nonfinite"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q43-b1",
+          "base_verb": "leave",
+          "answer": "being left",
+          "accepted_answers": [
+            "being left"
+          ],
+          "tense_or_construction": "pv_nonfinite",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-nonfinite"
+          ],
+          "explanation_ru": "After can't stand we use -ing, and the others leave him: being + V3."
+        }
+      ],
+      "answer_text": "Negan can't stand being left alone, so he sings loudly every time the others go out without him.",
+      "explanation_ru": "After can't stand we use -ing, and the others leave him: being + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q44",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "___ that the bridge was about to fall, they would have taken the longer road through the hills.",
+      "practice_tenses": [
+        "cd_inversion"
+      ],
+      "tags": [
+        "cd_inversion"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-inversion"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "Had they known",
+        "Have they known",
+        "If they have known",
+        "Did they know"
+      ],
+      "correct_option_index": 0,
+      "answer": "Had they known",
+      "explanation_ru": "A condition without if: Had + subject + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q45",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "For a full minute after the bridge fell, nobody (speak); then Negan began to laugh.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q45-b1",
+          "base_verb": "speak",
+          "answer": "spoke",
+          "accepted_answers": [
+            "spoke"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "A finished period in the past; the events follow one another."
+        }
+      ],
+      "answer_text": "For a full minute after the bridge fell, nobody spoke; then Negan began to laugh.",
+      "explanation_ru": "A finished period in the past; the events follow one another."
+    },
+    {
+      "id": "assess-themed-last-bus-q46",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "After three months on the road, Carol is used to (sleep) with one eye open.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q46-b1",
+          "base_verb": "sleep",
+          "answer": "sleeping",
+          "accepted_answers": [
+            "sleeping"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+          ],
+          "explanation_ru": "Be used to = be familiar with; here to is a preposition, so -ing follows."
+        }
+      ],
+      "answer_text": "After three months on the road, Carol is used to sleeping with one eye open.",
+      "explanation_ru": "Be used to = be familiar with; here to is a preposition, so -ing follows."
+    },
+    {
+      "id": "assess-themed-last-bus-q47",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Glenn suggested (wait) until morning, as nobody could see the road any more.",
+      "practice_tenses": [
+        "rp_suggest"
+      ],
+      "tags": [
+        "rp_suggest"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs18"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q47-b1",
+          "base_verb": "wait",
+          "answer": "waiting",
+          "accepted_answers": [
+            "waiting"
+          ],
+          "tense_or_construction": "rp_suggest",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs18"
+          ],
+          "explanation_ru": "After suggest we use the -ing form."
+        }
+      ],
+      "answer_text": "Glenn suggested waiting until morning, as nobody could see the road any more.",
+      "explanation_ru": "After suggest we use the -ing form."
+    },
+    {
+      "id": "assess-themed-last-bus-q48",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The river was rising fast, and the old bridge was getting weaker and (weak) every minute.",
+      "practice_tenses": [
+        "cp_double_comparative"
+      ],
+      "tags": [
+        "cp_double_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q48-b1",
+          "base_verb": "weak",
+          "answer": "weaker",
+          "accepted_answers": [
+            "weaker"
+          ],
+          "tense_or_construction": "cp_double_comparative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Two comparatives together: the bridge was losing strength all the time."
+        }
+      ],
+      "answer_text": "The river was rising fast, and the old bridge was getting weaker and weaker every minute.",
+      "explanation_ru": "Two comparatives together: the bridge was losing strength all the time."
+    },
+    {
+      "id": "assess-themed-last-bus-q49",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Turn off the torch and don't move! They (come) up the stairs.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q49-b1",
+          "base_verb": "come",
+          "answer": "are coming",
+          "accepted_answers": [
+            "are coming",
+            "'re coming"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "It is happening right now, in front of them."
+        }
+      ],
+      "answer_text": "Turn off the torch and don't move! They are coming up the stairs.",
+      "explanation_ru": "It is happening right now, in front of them."
+    },
+    {
+      "id": "assess-themed-last-bus-q50",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The room was too dark for Rick (see) who was standing by the window.",
+      "practice_tenses": [
+        "ig_adj"
+      ],
+      "tags": [
+        "ig_adj"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q50-b1",
+          "base_verb": "see",
+          "answer": "to see",
+          "accepted_answers": [
+            "to see"
+          ],
+          "tense_or_construction": "ig_adj",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
+          ],
+          "explanation_ru": "Too + adjective + for somebody + to."
+        }
+      ],
+      "answer_text": "The room was too dark for Rick to see who was standing by the window.",
+      "explanation_ru": "Too + adjective + for somebody + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q51",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's high time we (leave) this place: the front door won't last much longer.",
+      "practice_tenses": [
+        "cd_unreal"
+      ],
+      "tags": [
+        "cd_unreal"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-time"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q51-b1",
+          "base_verb": "leave",
+          "answer": "left",
+          "accepted_answers": [
+            "left",
+            "were leaving"
+          ],
+          "tense_or_construction": "cd_unreal",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-time"
+          ],
+          "explanation_ru": "It's high time + past form: we should already be doing it."
+        }
+      ],
+      "answer_text": "It's high time we left this place: the front door won't last much longer.",
+      "explanation_ru": "It's high time + past form: we should already be doing it."
+    },
+    {
+      "id": "assess-themed-last-bus-q52",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Maggie looked at the broken lock and asked Daryl ___ until sunrise.",
+      "practice_tenses": [
+        "rp_question_yesno"
+      ],
+      "tags": [
+        "rp_question_yesno"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs09"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "would the door hold",
+        "if would the door hold",
+        "that the door would hold",
+        "if the door would hold"
+      ],
+      "correct_option_index": 3,
+      "answer": "if the door would hold",
+      "explanation_ru": "We report a yes/no question with if and normal word order."
+    },
+    {
+      "id": "assess-themed-last-bus-q53",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "By the time the sun rises tomorrow, all our candles (use), so we need another source of light.",
+      "practice_tenses": [
+        "pv_future_perfect"
+      ],
+      "tags": [
+        "pv_future_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q53-b1",
+          "base_verb": "use",
+          "answer": "will have been used",
+          "accepted_answers": [
+            "will have been used",
+            "'ll have been used"
+          ],
+          "tense_or_construction": "pv_future_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Somebody will use the candles before sunrise: Future Perfect Passive."
+        }
+      ],
+      "answer_text": "By the time the sun rises tomorrow, all our candles will have been used, so we need another source of light.",
+      "explanation_ru": "Somebody will use the candles before sunrise: Future Perfect Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q54",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Rick told Carl that he ___ upstairs until everything was quiet again.",
+      "practice_tenses": [
+        "rp_modal_change"
+      ],
+      "tags": [
+        "rp_modal_change"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs04"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "must to stay",
+        "has to stay",
+        "had to stay",
+        "had stay"
+      ],
+      "correct_option_index": 2,
+      "answer": "had to stay",
+      "explanation_ru": "Must changes to had to after told."
+    },
+    {
+      "id": "assess-themed-last-bus-q55",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It was one of ___ of Rick's life, yet nobody in the tower was hurt.",
+      "practice_tenses": [
+        "cp_one_of_the"
+      ],
+      "tags": [
+        "cp_one_of_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "the longest night",
+        "the longest nights",
+        "longest nights",
+        "the most long nights"
+      ],
+      "correct_option_index": 1,
+      "answer": "the longest nights",
+      "explanation_ru": "One of + the + superlative + plural noun."
+    },
+    {
+      "id": "assess-themed-last-bus-q56",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "___ the light from the tower, they would never have found the harbour in the dark.",
+      "practice_tenses": [
+        "cd_implied"
+      ],
+      "tags": [
+        "cd_implied"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-but-for"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "But for",
+        "Unless",
+        "If not",
+        "In case"
+      ],
+      "correct_option_index": 0,
+      "answer": "But for",
+      "explanation_ru": "But for + noun means \"if it had not been for\"."
+    },
+    {
+      "id": "assess-themed-last-bus-q57",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "This is the first time Carl (see) the sea, and he can't stop smiling.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q57-b1",
+          "base_verb": "see",
+          "answer": "has seen",
+          "accepted_answers": [
+            "has seen",
+            "has ever seen",
+            "'s seen",
+            "'s ever seen"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "This is the first time needs the Present Perfect."
+        }
+      ],
+      "answer_text": "This is the first time Carl has seen the sea, and he can't stop smiling.",
+      "explanation_ru": "This is the first time needs the Present Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q58",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The island is by far (safe) place they have heard of since the trouble began.",
+      "practice_tenses": [
+        "cp_modifier_superlative"
+      ],
+      "tags": [
+        "cp_modifier_superlative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q58-b1",
+          "base_verb": "safe",
+          "answer": "the safest",
+          "accepted_answers": [
+            "the safest"
+          ],
+          "tense_or_construction": "cp_modifier_superlative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "By far makes a superlative stronger, and it needs the."
+        }
+      ],
+      "answer_text": "The island is by far the safest place they have heard of since the trouble began.",
+      "explanation_ru": "By far makes a superlative stronger, and it needs the."
+    },
+    {
+      "id": "assess-themed-last-bus-q59",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Could you tell me ___, please? We have been waiting here since sunrise.",
+      "practice_tenses": [
+        "rp_question_embedded"
+      ],
+      "tags": [
+        "rp_question_embedded"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs10"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "when does the ferry leave",
+        "when leaves the ferry",
+        "when is the ferry leaving",
+        "when the ferry leaves"
+      ],
+      "correct_option_index": 3,
+      "answer": "when the ferry leaves",
+      "explanation_ru": "After could you tell me we use normal word order."
+    },
+    {
+      "id": "assess-themed-last-bus-q60",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It took an hour, but in the end Michonne persuaded Negan (leave) his motorbike on the shore.",
+      "practice_tenses": [
+        "ig_object"
+      ],
+      "tags": [
+        "ig_object"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q60-b1",
+          "base_verb": "leave",
+          "answer": "to leave",
+          "accepted_answers": [
+            "to leave"
+          ],
+          "tense_or_construction": "ig_object",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+          ],
+          "explanation_ru": "Persuade + person + to."
+        }
+      ],
+      "answer_text": "It took an hour, but in the end Michonne persuaded Negan to leave his motorbike on the shore.",
+      "explanation_ru": "Persuade + person + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q61",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "While the last boxes (carry) on board, Carl fell asleep on a pile of old coats.",
+      "practice_tenses": [
+        "pv_past_continuous"
+      ],
+      "tags": [
+        "pv_past_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q61-b1",
+          "base_verb": "carry",
+          "answer": "were being carried",
+          "accepted_answers": [
+            "were being carried"
+          ],
+          "tense_or_construction": "pv_past_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "While shows a process in the past; people carried the boxes, so it is passive."
+        }
+      ],
+      "answer_text": "While the last boxes were being carried on board, Carl fell asleep on a pile of old coats.",
+      "explanation_ru": "While shows a process in the past; people carried the boxes, so it is passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q62",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan has been singing for two hours, and nobody can sleep. I wish he (stop)!",
+      "practice_tenses": [
+        "cd_wish"
+      ],
+      "tags": [
+        "cd_wish"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-wish-would"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q62-b1",
+          "base_verb": "stop",
+          "answer": "would stop",
+          "accepted_answers": [
+            "would stop",
+            "'d stop"
+          ],
+          "tense_or_construction": "cd_wish",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-wish-would"
+          ],
+          "explanation_ru": "Somebody's behaviour annoys us: wish + would."
+        }
+      ],
+      "answer_text": "Negan has been singing for two hours, and nobody can sleep. I wish he would stop!",
+      "explanation_ru": "Somebody's behaviour annoys us: wish + would."
+    },
+    {
+      "id": "assess-themed-last-bus-q63",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The journey was terrible, but Maggie believes the island is worth (fight) for.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q63-b1",
+          "base_verb": "fight",
+          "answer": "fighting",
+          "accepted_answers": [
+            "fighting"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
+          ],
+          "explanation_ru": "After worth we use the -ing form."
+        }
+      ],
+      "answer_text": "The journey was terrible, but Maggie believes the island is worth fighting for.",
+      "explanation_ru": "After worth we use the -ing form."
+    },
+    {
+      "id": "assess-themed-last-bus-q64",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "According to the rules of the island, every new family (give) a small house on arrival.",
+      "practice_tenses": [
+        "pv_present_simple"
+      ],
+      "tags": [
+        "pv_present_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q64-b1",
+          "base_verb": "give",
+          "answer": "is given",
+          "accepted_answers": [
+            "is given",
+            "will be given",
+            "'s given",
+            "'ll be given"
+          ],
+          "tense_or_construction": "pv_present_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "A general rule; the family receives the house, so it is passive."
+        }
+      ],
+      "answer_text": "According to the rules of the island, every new family is given a small house on arrival.",
+      "explanation_ru": "A general rule; the family receives the house, so it is passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q65",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Life on the island won't be easy, but by next spring they (build) thirty new houses.",
+      "practice_tenses": [
+        "future_perfect"
+      ],
+      "tags": [
+        "future_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q65-b1",
+          "base_verb": "build",
+          "answer": "will have built",
+          "accepted_answers": [
+            "will have built",
+            "'ll have built"
+          ],
+          "tense_or_construction": "future_perfect",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+          ],
+          "explanation_ru": "By next spring: a result before a future moment."
+        }
+      ],
+      "answer_text": "Life on the island won't be easy, but by next spring they will have built thirty new houses.",
+      "explanation_ru": "By next spring: a result before a future moment."
+    }
+  ]
+}
