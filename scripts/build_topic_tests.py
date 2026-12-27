@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Five sealed, parallel assessment forms per topic (Modals, Reported, Nouns, Speaking, Infinitive, Conditionals, Participles).
+"""Five sealed, parallel assessment forms per topic (Modals, Reported, Nouns, Speaking, Infinitive, Conditionals, Participles, Inversion).
 
 Source: content/assessments/<topic>-authored.txt, one question per line:
   OB|level|tag|anchor|prompt with one (bracket)|key~accepted alternative|explanation_ru
@@ -20,12 +20,15 @@ TOPICS={
  'infinitive':dict(prefix='ig',rule='content/infinitive/11-infinitive-gerund-rule.html',theory='11-infinitive-gerund-rule.html',ob=20,mc=5),
  'conditionals':dict(prefix='cd',rule='content/conditionals/12-conditionals-rule.html',theory='12-conditionals-rule.html',ob=20,mc=5),
  'participles':dict(prefix='pt',rule='content/participles/14-participles-rule.html',theory='14-participles-rule.html',ob=17,mc=8,day='2026-12-27'),
+ 'inversion':dict(prefix='iv',rule='content/inversion/13-inversion-rule.html',theory='13-inversion-rule.html',ob=19,mc=6,day='2026-12-27',contract=False),
 }
 LEVELS=dict(basic=8,medium=12,advanced=5)
 norm=lambda s:' '.join(re.findall(r'[^\W_]+',s.casefold()))
 SHORT={'would':"'d",'had':"'d",'will':"'ll",'is':"'s",'has':"'s",'are':"'re",'have':"'ve",'am':"'m"}
-def variants(keys):
+def variants(keys,contract=True):
+ # В инверсии первым стоит вспомогательный глагол перед подлежащим: сокращать его нельзя (had we → 'd we).
  out=list(keys)
+ if not contract:return out
  for k in keys:
   first,_,rest=k.partition(' ')
   if rest and first in SHORT:out.append(SHORT[first]+' '+rest)
@@ -59,7 +62,7 @@ def build(topic,seen):
    if typ=='OB':
     m=list(re.finditer(r'\(([^()]+)\)',prompt));assert len(m)==1,(ident,'one bracket')
     assert 1<=len(keys)<=3,(ident,keys)
-    cue=m[0][1].strip();blank=dict(id=ident+'-b1',base_verb=cue,answer=keys[0],accepted_answers=variants(keys),tense_or_construction=tag,rule_refs=ref,explanation_ru=why)
+    cue=m[0][1].strip();blank=dict(id=ident+'-b1',base_verb=cue,answer=keys[0],accepted_answers=variants(keys,c.get('contract',True)),tense_or_construction=tag,rule_refs=ref,explanation_ru=why)
     if '/' in cue:blank['supplied_words']=[w.strip() for w in cue.split('/')]
     item['blanks']=[blank];item['answer_text']=prompt[:m[0].start()]+keys[0]+prompt[m[0].end():];item['explanation_ru']=why
    else:
