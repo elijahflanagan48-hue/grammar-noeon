@@ -8,7 +8,7 @@ Source: content/assessments/themed/<name>.txt -> <name>.json + <name>.lock.json.
   MC|level|tag|anchor|prompt|correct~distractor~distractor~distractor|explanation_ru
 With @lang en the page is in English and each line ends with |explanation_en: the learner sees it; --qa prints JSONL with the Russian one.
 Tags: tenses (past_simple …), passive (pv_past_simple, pv_D3 modals, pv_D5 reporting, pv_D4 non-finite, pv_D7 causative), comparison (cp_…),
-reported (rp_…), conditionals (cd_…), infinitive (ig_…): the same tags and anchors as in the bank. Prompts never repeat the bank or other tests.
+reported (rp_…), conditionals (cd_…), infinitive (ig_…), say/tell/speak/talk (sp_…): the same tags and anchors as in the bank. Prompts never repeat the bank or other tests.
 Sentences and art must be original: no quotes, stills, logos or emblems of the source book, film or series.
 """
 from collections import Counter
@@ -23,6 +23,7 @@ FORM = {'pv_D3': 'pv_modal', 'pv_D5': 'pv_reporting_inf', 'pv_D4': 'pv_nonfinite
 RULES = {'cp': ('comparison', 'content/theory/06-comparison.md', None),
          'rp': ('reported', 'content/theory/08-reported.md', 'content/theory/08-reported-rule.html'),
          'cd': ('conditionals', 'content/conditionals/12-conditionals-rule.html', 'content/theory/12-conditionals-rule.html'),
+         'sp': ('speaking', 'content/theory/10-speaking-verbs-rule.html', 'content/theory/10-speaking-verbs-rule.html'),
          'ig': ('infinitive', 'content/infinitive/11-infinitive-gerund-rule.html', 'content/theory/11-infinitive-gerund-rule.html')}
 TASK = {'ru': ('Раскройте скобки.', 'Выберите один правильный ответ.'), 'en': ('Open the brackets.', 'Choose the correct answer.')}
 META = ('id', 'title', 'theme', 'level', 'topics', 'summary', 'intro')
@@ -32,7 +33,7 @@ def refs(tag, anchor):
     if tag.startswith('pv_'):
         assert f'id="{anchor}"' in (R / 'content/theory/07-passive.md').read_text(), anchor
         return 'passive', [f'content/passive/07-passive.md#{anchor}']
-    if tag[:3] in ('cp_', 'rp_', 'cd_', 'ig_'):
+    if tag[:3] in ('cp_', 'rp_', 'cd_', 'ig_', 'sp_'):
         topic, rule, page = RULES[tag[:2]]
         assert not page or f'id="{anchor}"' in (R / page).read_text(), (tag, anchor)
         return topic, [f'{rule}#{anchor}']
@@ -93,7 +94,7 @@ def build(path, seen):
                                    tense_or_construction=FORM.get(tag, tag), rule_refs=ref, explanation_ru=why)]
             item['answer_text'] = prompt[:m[0].start()] + keys[0] + prompt[m[0].end():]
         else:
-            assert '(' not in prompt and prompt.count('___') == 1 and len(set(keys)) == 4, ident
+            assert '(' not in prompt and (prompt.count('___') == 1 or prompt.startswith('Which sentence')) and len(set(keys)) == 4, ident
             pos = (1 + mc * 3) % 4
             mc += 1
             options = keys[1:]

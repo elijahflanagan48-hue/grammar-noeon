@@ -1,0 +1,2383 @@
+{
+  "id": "themed-lantern-school",
+  "lang": "en",
+  "title": "The Lantern School",
+  "theme": "lantern",
+  "level": "B2",
+  "topics": "Tenses · Comparison · Reported Speech · Passive · Conditionals · Say, tell, speak, talk",
+  "summary": "One night at an old school of magic hidden inside a giant tree above the clouds. Eight chapters, 65 questions, six topics mixed together.",
+  "intro": "Above the clouds stands a tree older than any kingdom, and inside it there is a school. You have one night there. Eight chapters, 65 questions. The topics are mixed, so let the context tell you which form you need. If you see two verbs in brackets, choose one and put it in the right form.",
+  "version": "themed-lantern-school.1",
+  "chapters": [
+    {
+      "scene": "boats",
+      "title": "The Night Boats",
+      "caption": "The harbour is dark. One by one, the ships leave the water and rise into the cloud.",
+      "count": 8
+    },
+    {
+      "scene": "tree",
+      "title": "The School in the Tree",
+      "caption": "Nobody remembers who lit the first lamp here. It has never gone out.",
+      "count": 8
+    },
+    {
+      "scene": "library",
+      "title": "The Library of Moths",
+      "caption": "Walk quietly between the shelves. The moths wake when a page is turned.",
+      "count": 8
+    },
+    {
+      "scene": "glasshouse",
+      "title": "The Glasshouse",
+      "caption": "Old iron, cold glass and leaves that move when there is no wind.",
+      "count": 8
+    },
+    {
+      "scene": "bottles",
+      "title": "The Bottle Room",
+      "caption": "Every label is written by hand. Some of the names have been crossed out.",
+      "count": 8
+    },
+    {
+      "scene": "observatory",
+      "title": "The Star Room",
+      "caption": "The roof is open to the night. Something up there is moving.",
+      "count": 8
+    },
+    {
+      "scene": "whale",
+      "title": "The Whale",
+      "caption": "It passes over the school once in a hundred years, and it makes no sound.",
+      "count": 8
+    },
+    {
+      "scene": "sunrise",
+      "title": "Letters at Sunrise",
+      "caption": "The candles have burned down. The wind takes the letters, one after another.",
+      "count": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-lantern-school-q01",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Luna (not / miss) a single night boat since she started school, and she is very proud of it.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q01-b1",
+          "base_verb": "not / miss",
+          "answer": "hasn't missed",
+          "accepted_answers": [
+            "hasn't missed",
+            "has not missed",
+            "'s not missed"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Since connects the past with now: Present Perfect."
+        }
+      ],
+      "answer_text": "Luna hasn't missed a single night boat since she started school, and she is very proud of it.",
+      "explanation_ru": "Since connects the past with now: Present Perfect."
+    },
+    {
+      "id": "assess-themed-lantern-school-q02",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Every autumn, new students (meet) at the harbour by a teacher with a blue lamp.",
+      "practice_tenses": [
+        "pv_present_simple"
+      ],
+      "tags": [
+        "pv_present_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q02-b1",
+          "base_verb": "meet",
+          "answer": "are met",
+          "accepted_answers": [
+            "are met",
+            "'re met"
+          ],
+          "tense_or_construction": "pv_present_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Every autumn is a regular event, and the teacher meets them, so it is passive."
+        }
+      ],
+      "answer_text": "Every autumn, new students are met at the harbour by a teacher with a blue lamp.",
+      "explanation_ru": "Every autumn is a regular event, and the teacher meets them, so it is passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q03",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Neville looked worried and asked the captain ___.",
+      "practice_tenses": [
+        "rp_question_wh"
+      ],
+      "tags": [
+        "rp_question_wh"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs10"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "what time would the boat land",
+        "what time the boat would land",
+        "what time did the boat land",
+        "that what time the boat landed"
+      ],
+      "correct_option_index": 1,
+      "answer": "what time the boat would land",
+      "explanation_ru": "A reported question has normal word order and no did."
+    },
+    {
+      "id": "assess-themed-lantern-school-q04",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The journey takes only an hour, but Ron thinks it is much (tiring) than a whole day of lessons.",
+      "practice_tenses": [
+        "cp_modifier_comparative"
+      ],
+      "tags": [
+        "cp_modifier_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q04-b1",
+          "base_verb": "tiring",
+          "answer": "more tiring",
+          "accepted_answers": [
+            "more tiring"
+          ],
+          "tense_or_construction": "cp_modifier_comparative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Much makes a comparative stronger, and than follows."
+        }
+      ],
+      "answer_text": "The journey takes only an hour, but Ron thinks it is much more tiring than a whole day of lessons.",
+      "explanation_ru": "Much makes a comparative stronger, and than follows."
+    },
+    {
+      "id": "assess-themed-lantern-school-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "If the wind (change) tonight, the captain will take us round the mountain instead.",
+      "practice_tenses": [
+        "cd_first"
+      ],
+      "tags": [
+        "cd_first"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-first-if"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q05-b1",
+          "base_verb": "change",
+          "answer": "changes",
+          "accepted_answers": [
+            "changes"
+          ],
+          "tense_or_construction": "cd_first",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-first-if"
+          ],
+          "explanation_ru": "A real condition about the future: no will after if."
+        }
+      ],
+      "answer_text": "If the wind changes tonight, the captain will take us round the mountain instead.",
+      "explanation_ru": "A real condition about the future: no will after if."
+    },
+    {
+      "id": "assess-themed-lantern-school-q06",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The captain ___ everyone to sit down and hold on to the rope.",
+      "practice_tenses": [
+        "sp_tell_pattern"
+      ],
+      "tags": [
+        "sp_tell_pattern"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-orders"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "correct_option_index": 0,
+      "answer": "told",
+      "explanation_ru": "Tell + person + to for an order."
+    },
+    {
+      "id": "assess-themed-lantern-school-q07",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Hermione (read) the school rules when a huge cloud hit the side of the boat.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q07-b1",
+          "base_verb": "read",
+          "answer": "was reading",
+          "accepted_answers": [
+            "was reading"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "The reading was in progress when a short action happened."
+        }
+      ],
+      "answer_text": "Hermione was reading the school rules when a huge cloud hit the side of the boat.",
+      "explanation_ru": "The reading was in progress when a short action happened."
+    },
+    {
+      "id": "assess-themed-lantern-school-q08",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "When Harry reached the harbour, he realised that he (leave) his ticket at home.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q08-b1",
+          "base_verb": "leave",
+          "answer": "had left",
+          "accepted_answers": [
+            "had left",
+            "'d left"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "He left the ticket before he realised it."
+        }
+      ],
+      "answer_text": "When Harry reached the harbour, he realised that he had left his ticket at home.",
+      "explanation_ru": "He left the ticket before he realised it."
+    },
+    {
+      "id": "assess-themed-lantern-school-q09",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Nobody knows who planted the great tree, but the first classroom (build) inside it 600 years ago.",
+      "practice_tenses": [
+        "pv_past_simple"
+      ],
+      "tags": [
+        "pv_past_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q09-b1",
+          "base_verb": "build",
+          "answer": "was built",
+          "accepted_answers": [
+            "was built"
+          ],
+          "tense_or_construction": "pv_past_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "600 years ago is a finished time, and somebody built the room, so it is passive."
+        }
+      ],
+      "answer_text": "Nobody knows who planted the great tree, but the first classroom was built inside it 600 years ago.",
+      "explanation_ru": "600 years ago is a finished time, and somebody built the room, so it is passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q10",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "It is one of ___ schools in the world, and visitors often need a map.",
+      "practice_tenses": [
+        "cp_one_of_the"
+      ],
+      "tags": [
+        "cp_one_of_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "the stranger",
+        "strangest",
+        "the most strangest",
+        "the strangest"
+      ],
+      "correct_option_index": 3,
+      "answer": "the strangest",
+      "explanation_ru": "One of + the + superlative."
+    },
+    {
+      "id": "assess-themed-lantern-school-q11",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The school tree is alive: it (grow) a new room every spring.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q11-b1",
+          "base_verb": "grow",
+          "answer": "grows",
+          "accepted_answers": [
+            "grows"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Every spring: a regular action."
+        }
+      ],
+      "answer_text": "The school tree is alive: it grows a new room every spring.",
+      "explanation_ru": "Every spring: a regular action."
+    },
+    {
+      "id": "assess-themed-lantern-school-q12",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "If the stairs (not / be) so narrow, Hagrid would visit the top floor more often.",
+      "practice_tenses": [
+        "cd_second"
+      ],
+      "tags": [
+        "cd_second"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-second-now"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q12-b1",
+          "base_verb": "not / be",
+          "answer": "weren't",
+          "accepted_answers": [
+            "weren't",
+            "were not"
+          ],
+          "tense_or_construction": "cd_second",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-second-now"
+          ],
+          "explanation_ru": "An unreal present: a past form after if."
+        }
+      ],
+      "answer_text": "If the stairs weren't so narrow, Hagrid would visit the top floor more often.",
+      "explanation_ru": "An unreal present: a past form after if."
+    },
+    {
+      "id": "assess-themed-lantern-school-q13",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Professor McGonagall promised that she (show) us the hidden rooms the following week.",
+      "practice_tenses": [
+        "rp_backshift_future"
+      ],
+      "tags": [
+        "rp_backshift_future"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs03"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q13-b1",
+          "base_verb": "show",
+          "answer": "would show",
+          "accepted_answers": [
+            "would show",
+            "'d show"
+          ],
+          "tense_or_construction": "rp_backshift_future",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs03"
+          ],
+          "explanation_ru": "After a past reporting verb will changes to would."
+        }
+      ],
+      "answer_text": "Professor McGonagall promised that she would show us the hidden rooms the following week.",
+      "explanation_ru": "After a past reporting verb will changes to would."
+    },
+    {
+      "id": "assess-themed-lantern-school-q14",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Ginny (say / speak) three languages, so she often helps new students from other countries.",
+      "practice_tenses": [
+        "sp_language"
+      ],
+      "tags": [
+        "sp_language"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-speak"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q14-b1",
+          "base_verb": "say / speak",
+          "answer": "speaks",
+          "accepted_answers": [
+            "speaks"
+          ],
+          "tense_or_construction": "sp_language",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-speak"
+          ],
+          "explanation_ru": "We use speak with languages."
+        }
+      ],
+      "answer_text": "Ginny speaks three languages, so she often helps new students from other countries.",
+      "explanation_ru": "We use speak with languages."
+    },
+    {
+      "id": "assess-themed-lantern-school-q15",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Walk quietly, please. The youngest students (do) a test in the next room.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q15-b1",
+          "base_verb": "do",
+          "answer": "are doing",
+          "accepted_answers": [
+            "are doing",
+            "'re doing"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "It is happening right now."
+        }
+      ],
+      "answer_text": "Walk quietly, please. The youngest students are doing a test in the next room.",
+      "explanation_ru": "It is happening right now."
+    },
+    {
+      "id": "assess-themed-lantern-school-q16",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The pictures on this wall are very old, so they ___ with wet hands.",
+      "practice_tenses": [
+        "pv_D3"
+      ],
+      "tags": [
+        "pv_D3"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-modals"
+      ],
+      "title": "Choose the correct answer.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "must not touch",
+        "must not be touching",
+        "must not be touched",
+        "must not touched"
+      ],
+      "correct_option_index": 2,
+      "answer": "must not be touched",
+      "explanation_ru": "People touch the pictures, so after must we need be + V3."
+    },
+    {
+      "id": "assess-themed-lantern-school-q17",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Hermione (look) for the same book since lunch, and she still refuses to ask for help.",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q17-b1",
+          "base_verb": "look",
+          "answer": "has been looking",
+          "accepted_answers": [
+            "has been looking",
+            "'s been looking"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Since lunch, and she is still looking."
+        }
+      ],
+      "answer_text": "Hermione has been looking for the same book since lunch, and she still refuses to ask for help.",
+      "explanation_ru": "Since lunch, and she is still looking."
+    },
+    {
+      "id": "assess-themed-lantern-school-q18",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Ron has read half ___ books as Hermione this term, but he remembers more jokes.",
+      "practice_tenses": [
+        "cp_as_many_much"
+      ],
+      "tags": [
+        "cp_as_many_much"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "as much",
+        "as many",
+        "so many",
+        "more"
+      ],
+      "correct_option_index": 1,
+      "answer": "as many",
+      "explanation_ru": "Half as many + countable noun + as."
+    },
+    {
+      "id": "assess-themed-lantern-school-q19",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "All the talking books (lock) in a cupboard since Monday, so the library is strangely quiet.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q19-b1",
+          "base_verb": "lock",
+          "answer": "have been locked",
+          "accepted_answers": [
+            "have been locked",
+            "'ve been locked"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since Monday, and somebody locked them in: Present Perfect Passive."
+        }
+      ],
+      "answer_text": "All the talking books have been locked in a cupboard since Monday, so the library is strangely quiet.",
+      "explanation_ru": "Since Monday, and somebody locked them in: Present Perfect Passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q20",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The librarian asked Draco (put) the book back before it woke up.",
+      "practice_tenses": [
+        "rp_request"
+      ],
+      "tags": [
+        "rp_request"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs13"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q20-b1",
+          "base_verb": "put",
+          "answer": "to put",
+          "accepted_answers": [
+            "to put"
+          ],
+          "tense_or_construction": "rp_request",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs13"
+          ],
+          "explanation_ru": "We report a request with ask + person + to."
+        }
+      ],
+      "answer_text": "The librarian asked Draco to put the book back before it woke up.",
+      "explanation_ru": "We report a request with ask + person + to."
+    },
+    {
+      "id": "assess-themed-lantern-school-q21",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "If Ron had closed the window last night, the paper moths (not / fly) out.",
+      "practice_tenses": [
+        "cd_third"
+      ],
+      "tags": [
+        "cd_third"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-third"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q21-b1",
+          "base_verb": "not / fly",
+          "answer": "wouldn't have flown",
+          "accepted_answers": [
+            "wouldn't have flown",
+            "would not have flown",
+            "'d not have flown"
+          ],
+          "tense_or_construction": "cd_third",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-third"
+          ],
+          "explanation_ru": "An unreal past: would have + V3 in the main clause."
+        }
+      ],
+      "answer_text": "If Ron had closed the window last night, the paper moths wouldn't have flown out.",
+      "explanation_ru": "An unreal past: would have + V3 in the main clause."
+    },
+    {
+      "id": "assess-themed-lantern-school-q22",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Before you open this book, you should always (say / tell) hello to it.",
+      "practice_tenses": [
+        "sp_say_collocation"
+      ],
+      "tags": [
+        "sp_say_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-phrases"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q22-b1",
+          "base_verb": "say / tell",
+          "answer": "say",
+          "accepted_answers": [
+            "say"
+          ],
+          "tense_or_construction": "sp_say_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-phrases"
+          ],
+          "explanation_ru": "A fixed phrase: say hello to."
+        }
+      ],
+      "answer_text": "Before you open this book, you should always say hello to it.",
+      "explanation_ru": "A fixed phrase: say hello to."
+    },
+    {
+      "id": "assess-themed-lantern-school-q23",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Luna ___ her favourite book here when she was eleven, and she still reads it every summer.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "found",
+        "has found",
+        "finds",
+        "was finding"
+      ],
+      "correct_option_index": 0,
+      "answer": "found",
+      "explanation_ru": "When she was eleven is a finished time in the past."
+    },
+    {
+      "id": "assess-themed-lantern-school-q24",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Be careful in here: the (old) the book is, the more dangerous it becomes.",
+      "practice_tenses": [
+        "cp_the_the"
+      ],
+      "tags": [
+        "cp_the_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q24-b1",
+          "base_verb": "old",
+          "answer": "older",
+          "accepted_answers": [
+            "older"
+          ],
+          "tense_or_construction": "cp_the_the",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "The… the…: both parts need a comparative."
+        }
+      ],
+      "answer_text": "Be careful in here: the older the book is, the more dangerous it becomes.",
+      "explanation_ru": "The… the…: both parts need a comparative."
+    },
+    {
+      "id": "assess-themed-lantern-school-q25",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Don't go in now! The giant flowers (feed), and it is dangerous to stand near them.",
+      "practice_tenses": [
+        "pv_present_continuous"
+      ],
+      "tags": [
+        "pv_present_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q25-b1",
+          "base_verb": "feed",
+          "answer": "are being fed",
+          "accepted_answers": [
+            "are being fed",
+            "'re being fed"
+          ],
+          "tense_or_construction": "pv_present_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Somebody is feeding them right now: Present Continuous Passive."
+        }
+      ],
+      "answer_text": "Don't go in now! The giant flowers are being fed, and it is dangerous to stand near them.",
+      "explanation_ru": "Somebody is feeding them right now: Present Continuous Passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q26",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Take thick gloves with you ___ the blue roses try to bite.",
+      "practice_tenses": [
+        "cd_conj"
+      ],
+      "tags": [
+        "cd_conj"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-in-case"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "unless",
+        "provided",
+        "as long as",
+        "in case"
+      ],
+      "correct_option_index": 3,
+      "answer": "in case",
+      "explanation_ru": "In case = because it might happen."
+    },
+    {
+      "id": "assess-themed-lantern-school-q27",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Neville is (good) with plants than with people, and the plants know it.",
+      "practice_tenses": [
+        "cp_irregular"
+      ],
+      "tags": [
+        "cp_irregular"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q27-b1",
+          "base_verb": "good",
+          "answer": "better",
+          "accepted_answers": [
+            "better"
+          ],
+          "tense_or_construction": "cp_irregular",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Good has an irregular comparative, and than follows."
+        }
+      ],
+      "answer_text": "Neville is better with plants than with people, and the plants know it.",
+      "explanation_ru": "Good has an irregular comparative, and than follows."
+    },
+    {
+      "id": "assess-themed-lantern-school-q28",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "In the end, Ron admitted (open) the glasshouse door during the night.",
+      "practice_tenses": [
+        "rp_verb_ing"
+      ],
+      "tags": [
+        "rp_verb_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q28-b1",
+          "base_verb": "open",
+          "answer": "opening",
+          "accepted_answers": [
+            "opening",
+            "having opened",
+            "to opening",
+            "to having opened"
+          ],
+          "tense_or_construction": "rp_verb_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "After admit we use the -ing form."
+        }
+      ],
+      "answer_text": "In the end, Ron admitted opening the glasshouse door during the night.",
+      "explanation_ru": "After admit we use the -ing form."
+    },
+    {
+      "id": "assess-themed-lantern-school-q29",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Which sentence about the plant is correct?",
+      "practice_tenses": [
+        "sp_say_tell"
+      ],
+      "tags": [
+        "sp_say_tell"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-traps"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "Neville said us that the plant was asleep.",
+        "Neville told to us that the plant was asleep.",
+        "Neville said to us that the plant was asleep.",
+        "Neville told that us the plant was asleep."
+      ],
+      "correct_option_index": 2,
+      "answer": "Neville said to us that the plant was asleep.",
+      "explanation_ru": "Say to somebody, but tell somebody without to."
+    },
+    {
+      "id": "assess-themed-lantern-school-q30",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Harry's hands were completely green because he (plant) seeds all morning.",
+      "practice_tenses": [
+        "past_perfect_continuous"
+      ],
+      "tags": [
+        "past_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q30-b1",
+          "base_verb": "plant",
+          "answer": "had been planting",
+          "accepted_answers": [
+            "had been planting",
+            "'d been planting"
+          ],
+          "tense_or_construction": "past_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-continuous"
+          ],
+          "explanation_ru": "A long action before a past moment, and we see its result."
+        }
+      ],
+      "answer_text": "Harry's hands were completely green because he had been planting seeds all morning.",
+      "explanation_ru": "A long action before a past moment, and we see its result."
+    },
+    {
+      "id": "assess-themed-lantern-school-q31",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Neville loves this place so much that he wishes he (live) in the glasshouse all year round.",
+      "practice_tenses": [
+        "cd_wish"
+      ],
+      "tags": [
+        "cd_wish"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q31-b1",
+          "base_verb": "live",
+          "answer": "lived",
+          "accepted_answers": [
+            "lived",
+            "could live"
+          ],
+          "tense_or_construction": "cd_wish",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+          ],
+          "explanation_ru": "A dream about the present: wish + past form."
+        }
+      ],
+      "answer_text": "Neville loves this place so much that he wishes he lived in the glasshouse all year round.",
+      "explanation_ru": "A dream about the present: wish + past form."
+    },
+    {
+      "id": "assess-themed-lantern-school-q32",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "This little tree hates (touch) by strangers, so please keep your hands in your pockets.",
+      "practice_tenses": [
+        "pv_D4"
+      ],
+      "tags": [
+        "pv_D4"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-nonfinite"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q32-b1",
+          "base_verb": "touch",
+          "answer": "being touched",
+          "accepted_answers": [
+            "being touched",
+            "to be touched"
+          ],
+          "tense_or_construction": "pv_nonfinite",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-nonfinite"
+          ],
+          "explanation_ru": "Strangers touch the tree, so we need a passive form after hate."
+        }
+      ],
+      "answer_text": "This little tree hates being touched by strangers, so please keep your hands in your pockets.",
+      "explanation_ru": "Strangers touch the tree, so we need a passive form after hate."
+    },
+    {
+      "id": "assess-themed-lantern-school-q33",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Be careful, Neville! That green bottle (fall) off the shelf.",
+      "practice_tenses": [
+        "going_to"
+      ],
+      "tags": [
+        "going_to"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#be-going-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q33-b1",
+          "base_verb": "fall",
+          "answer": "is going to fall",
+          "accepted_answers": [
+            "is going to fall",
+            "'s going to fall"
+          ],
+          "tense_or_construction": "going_to",
+          "rule_refs": [
+            "content/tenses/04-future.md#be-going-to"
+          ],
+          "explanation_ru": "A prediction from what we can see now: be going to."
+        }
+      ],
+      "answer_text": "Be careful, Neville! That green bottle is going to fall off the shelf.",
+      "explanation_ru": "A prediction from what we can see now: be going to."
+    },
+    {
+      "id": "assess-themed-lantern-school-q34",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Draco has spilled ink on his best coat, so he needs to have it (clean) before dinner.",
+      "practice_tenses": [
+        "pv_D7"
+      ],
+      "tags": [
+        "pv_D7"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-causative"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q34-b1",
+          "base_verb": "clean",
+          "answer": "cleaned",
+          "accepted_answers": [
+            "cleaned"
+          ],
+          "tense_or_construction": "pv_causative",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-causative"
+          ],
+          "explanation_ru": "Have something done: another person will clean it."
+        }
+      ],
+      "answer_text": "Draco has spilled ink on his best coat, so he needs to have it cleaned before dinner.",
+      "explanation_ru": "Have something done: another person will clean it."
+    },
+    {
+      "id": "assess-themed-lantern-school-q35",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The brown drink isn't ___ it looks; in fact, it tastes of honey.",
+      "practice_tenses": [
+        "cp_not_as_as"
+      ],
+      "tags": [
+        "cp_not_as_as"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "so horrible than",
+        "as horrible as",
+        "more horrible as",
+        "as horrible than"
+      ],
+      "correct_option_index": 1,
+      "answer": "as horrible as",
+      "explanation_ru": "Not as + normal adjective + as."
+    },
+    {
+      "id": "assess-themed-lantern-school-q36",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "If anyone (open) the black bottle, it always starts to rain inside the room.",
+      "practice_tenses": [
+        "cd_zero"
+      ],
+      "tags": [
+        "cd_zero"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-zero"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q36-b1",
+          "base_verb": "open",
+          "answer": "opens",
+          "accepted_answers": [
+            "opens"
+          ],
+          "tense_or_construction": "cd_zero",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-zero"
+          ],
+          "explanation_ru": "Always shows a general rule, so we use a present form after if."
+        }
+      ],
+      "answer_text": "If anyone opens the black bottle, it always starts to rain inside the room.",
+      "explanation_ru": "Always shows a general rule, so we use a present form after if."
+    },
+    {
+      "id": "assess-themed-lantern-school-q37",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Professor Snape blamed Ron for (break) the largest bottle in the room.",
+      "practice_tenses": [
+        "rp_verb_prep_ing"
+      ],
+      "tags": [
+        "rp_verb_prep_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q37-b1",
+          "base_verb": "break",
+          "answer": "breaking",
+          "accepted_answers": [
+            "breaking",
+            "having broken"
+          ],
+          "tense_or_construction": "rp_verb_prep_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "After blame somebody for we use the -ing form."
+        }
+      ],
+      "answer_text": "Professor Snape blamed Ron for breaking the largest bottle in the room.",
+      "explanation_ru": "After blame somebody for we use the -ing form."
+    },
+    {
+      "id": "assess-themed-lantern-school-q38",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The two bottles look the same, and even Hermione can't (say / tell) the difference.",
+      "practice_tenses": [
+        "sp_tell_collocation"
+      ],
+      "tags": [
+        "sp_tell_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-phrases"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q38-b1",
+          "base_verb": "say / tell",
+          "answer": "tell",
+          "accepted_answers": [
+            "tell"
+          ],
+          "tense_or_construction": "sp_tell_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-phrases"
+          ],
+          "explanation_ru": "A fixed phrase: tell the difference."
+        }
+      ],
+      "answer_text": "The two bottles look the same, and even Hermione can't tell the difference.",
+      "explanation_ru": "A fixed phrase: tell the difference."
+    },
+    {
+      "id": "assess-themed-lantern-school-q39",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "This is the third time Neville (burn) his sleeves this week.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q39-b1",
+          "base_verb": "burn",
+          "answer": "has burnt",
+          "accepted_answers": [
+            "has burnt",
+            "has burned",
+            "'s burnt",
+            "'s burned"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "This is the third time needs the Present Perfect."
+        }
+      ],
+      "answer_text": "This is the third time Neville has burnt his sleeves this week.",
+      "explanation_ru": "This is the third time needs the Present Perfect."
+    },
+    {
+      "id": "assess-themed-lantern-school-q40",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Last month Snape said, “I will check your work tomorrow.” He said that he would check our work ___.",
+      "practice_tenses": [
+        "rp_time_words"
+      ],
+      "tags": [
+        "rp_time_words"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs06"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "the next day",
+        "the day before",
+        "the last day",
+        "the previous day"
+      ],
+      "correct_option_index": 0,
+      "answer": "the next day",
+      "explanation_ru": "Tomorrow changes to the next day when we report it later."
+    },
+    {
+      "id": "assess-themed-lantern-school-q41",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Don't call Luna at midnight tonight: she (watch) the stars from the roof.",
+      "practice_tenses": [
+        "future_continuous"
+      ],
+      "tags": [
+        "future_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q41-b1",
+          "base_verb": "watch",
+          "answer": "will be watching",
+          "accepted_answers": [
+            "will be watching",
+            "'ll be watching"
+          ],
+          "tense_or_construction": "future_continuous",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+          ],
+          "explanation_ru": "At midnight tonight: an action in progress at an exact future moment."
+        }
+      ],
+      "answer_text": "Don't call Luna at midnight tonight: she will be watching the stars from the roof.",
+      "explanation_ru": "At midnight tonight: an action in progress at an exact future moment."
+    },
+    {
+      "id": "assess-themed-lantern-school-q42",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "It was (beautiful) sky that Ginny had ever seen, so nobody wanted to go to bed.",
+      "practice_tenses": [
+        "cp_superlative_ever"
+      ],
+      "tags": [
+        "cp_superlative_ever"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q42-b1",
+          "base_verb": "beautiful",
+          "answer": "the most beautiful",
+          "accepted_answers": [
+            "the most beautiful"
+          ],
+          "tense_or_construction": "cp_superlative_ever",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Ever goes with a superlative, and it needs the."
+        }
+      ],
+      "answer_text": "It was the most beautiful sky that Ginny had ever seen, so nobody wanted to go to bed.",
+      "explanation_ru": "Ever goes with a superlative, and it needs the."
+    },
+    {
+      "id": "assess-themed-lantern-school-q43",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Wear a warm coat on the roof; ___, you'll catch a cold.",
+      "practice_tenses": [
+        "cd_implied"
+      ],
+      "tags": [
+        "cd_implied"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-otherwise"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "unless",
+        "provided",
+        "in case",
+        "otherwise"
+      ],
+      "correct_option_index": 3,
+      "answer": "otherwise",
+      "explanation_ru": "Otherwise = if you don't do it."
+    },
+    {
+      "id": "assess-themed-lantern-school-q44",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The small silver star is said (bring) good luck to anyone who sees it twice.",
+      "practice_tenses": [
+        "pv_D5"
+      ],
+      "tags": [
+        "pv_D5"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-reporting"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q44-b1",
+          "base_verb": "bring",
+          "answer": "to bring",
+          "accepted_answers": [
+            "to bring"
+          ],
+          "tense_or_construction": "pv_reporting_inf",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-reporting"
+          ],
+          "explanation_ru": "Be said + to: this is what people say about the star."
+        }
+      ],
+      "answer_text": "The small silver star is said to bring good luck to anyone who sees it twice.",
+      "explanation_ru": "Be said + to: this is what people say about the star."
+    },
+    {
+      "id": "assess-themed-lantern-school-q45",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Dumbledore smiled and asked Luna if she (ever / speak) to the moon before that night.",
+      "practice_tenses": [
+        "rp_question_yesno"
+      ],
+      "tags": [
+        "rp_question_yesno"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs09"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q45-b1",
+          "base_verb": "ever / speak",
+          "answer": "had ever spoken",
+          "accepted_answers": [
+            "had ever spoken",
+            "'d ever spoken"
+          ],
+          "tense_or_construction": "rp_question_yesno",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs09"
+          ],
+          "explanation_ru": "Her experience before that night: we move back to the Past Perfect."
+        }
+      ],
+      "answer_text": "Dumbledore smiled and asked Luna if she had ever spoken to the moon before that night.",
+      "explanation_ru": "Her experience before that night: we move back to the Past Perfect."
+    },
+    {
+      "id": "assess-themed-lantern-school-q46",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Could you (speak / tell) up, please? The wind is very loud on the roof.",
+      "practice_tenses": [
+        "sp_speak_talk"
+      ],
+      "tags": [
+        "sp_speak_talk"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-phrasal"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q46-b1",
+          "base_verb": "speak / tell",
+          "answer": "speak",
+          "accepted_answers": [
+            "speak"
+          ],
+          "tense_or_construction": "sp_speak_talk",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-phrasal"
+          ],
+          "explanation_ru": "Speak up = speak in a louder voice."
+        }
+      ],
+      "answer_text": "Could you speak up, please? The wind is very loud on the roof.",
+      "explanation_ru": "Speak up = speak in a louder voice."
+    },
+    {
+      "id": "assess-themed-lantern-school-q47",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "We'll go back inside as soon as the last star (disappear).",
+      "practice_tenses": [
+        "future_time_clause"
+      ],
+      "tags": [
+        "future_time_clause"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-time-clauses"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q47-b1",
+          "base_verb": "disappear",
+          "answer": "disappears",
+          "accepted_answers": [
+            "disappears",
+            "has disappeared",
+            "'s disappeared"
+          ],
+          "tense_or_construction": "future_time_clause",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-time-clauses"
+          ],
+          "explanation_ru": "After as soon as we talk about the future without will."
+        }
+      ],
+      "answer_text": "We'll go back inside as soon as the last star disappears.",
+      "explanation_ru": "After as soon as we talk about the future without will."
+    },
+    {
+      "id": "assess-themed-lantern-school-q48",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The new telescope works far (well) than the old one, although it is much heavier.",
+      "practice_tenses": [
+        "cp_adverb"
+      ],
+      "tags": [
+        "cp_adverb"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q48-b1",
+          "base_verb": "well",
+          "answer": "better",
+          "accepted_answers": [
+            "better"
+          ],
+          "tense_or_construction": "cp_adverb",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Well has an irregular comparative, and than follows."
+        }
+      ],
+      "answer_text": "The new telescope works far better than the old one, although it is much heavier.",
+      "explanation_ru": "Well has an irregular comparative, and than follows."
+    },
+    {
+      "id": "assess-themed-lantern-school-q49",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Everyone (run) to the windows when the great whale appeared above the clouds.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q49-b1",
+          "base_verb": "run",
+          "answer": "ran",
+          "accepted_answers": [
+            "ran"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "One action followed another in the past."
+        }
+      ],
+      "answer_text": "Everyone ran to the windows when the great whale appeared above the clouds.",
+      "explanation_ru": "One action followed another in the past."
+    },
+    {
+      "id": "assess-themed-lantern-school-q50",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "At first the students saw nothing, because the windows (clean) at that moment.",
+      "practice_tenses": [
+        "pv_past_continuous"
+      ],
+      "tags": [
+        "pv_past_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q50-b1",
+          "base_verb": "clean",
+          "answer": "were being cleaned",
+          "accepted_answers": [
+            "were being cleaned"
+          ],
+          "tense_or_construction": "pv_past_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "At that moment shows a process, and somebody cleaned the windows, so it is passive."
+        }
+      ],
+      "answer_text": "At first the students saw nothing, because the windows were being cleaned at that moment.",
+      "explanation_ru": "At that moment shows a process, and somebody cleaned the windows, so it is passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q51",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "If Harry had gone to bed early last night, he ___ so tired now.",
+      "practice_tenses": [
+        "cd_mixed"
+      ],
+      "tags": [
+        "cd_mixed"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-mixed"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "wouldn't have been",
+        "won't be",
+        "wouldn't be",
+        "hadn't been"
+      ],
+      "correct_option_index": 2,
+      "answer": "wouldn't be",
+      "explanation_ru": "The condition is in the past, but the result is now: would + verb."
+    },
+    {
+      "id": "assess-themed-lantern-school-q52",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Hagrid offered (carry) the smallest children on his shoulders so that they could see better.",
+      "practice_tenses": [
+        "rp_verb_to_inf"
+      ],
+      "tags": [
+        "rp_verb_to_inf"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs16"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q52-b1",
+          "base_verb": "carry",
+          "answer": "to carry",
+          "accepted_answers": [
+            "to carry"
+          ],
+          "tense_or_construction": "rp_verb_to_inf",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs16"
+          ],
+          "explanation_ru": "After offer we use to + verb."
+        }
+      ],
+      "answer_text": "Hagrid offered to carry the smallest children on his shoulders so that they could see better.",
+      "explanation_ru": "After offer we use to + verb."
+    },
+    {
+      "id": "assess-themed-lantern-school-q53",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The whale is completely different ___ anything they have read about in books.",
+      "practice_tenses": [
+        "cp_similar_different"
+      ],
+      "tags": [
+        "cp_similar_different"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "as",
+        "from",
+        "of",
+        "with"
+      ],
+      "correct_option_index": 1,
+      "answer": "from",
+      "explanation_ru": "Different from is the usual pattern."
+    },
+    {
+      "id": "assess-themed-lantern-school-q54",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "The star whale (say / tell) to visit the school only once every hundred years.",
+      "practice_tenses": [
+        "sp_say_that"
+      ],
+      "tags": [
+        "sp_say_that"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-hearsay"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q54-b1",
+          "base_verb": "say / tell",
+          "answer": "is said",
+          "accepted_answers": [
+            "is said",
+            "'s said"
+          ],
+          "tense_or_construction": "sp_say_that",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-hearsay"
+          ],
+          "explanation_ru": "Be said to: this is what people say about the whale."
+        }
+      ],
+      "answer_text": "The star whale is said to visit the school only once every hundred years.",
+      "explanation_ru": "Be said to: this is what people say about the whale."
+    },
+    {
+      "id": "assess-themed-lantern-school-q55",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Professor McGonagall told us that we ___ outside until the whale had gone.",
+      "practice_tenses": [
+        "rp_modal_change"
+      ],
+      "tags": [
+        "rp_modal_change"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs04"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "couldn't go",
+        "can't go",
+        "couldn't to go",
+        "can't to go"
+      ],
+      "correct_option_index": 0,
+      "answer": "couldn't go",
+      "explanation_ru": "After told in the past can changes to could."
+    },
+    {
+      "id": "assess-themed-lantern-school-q56",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "I'm sure that the whale's visit (remember) by the whole school for many years.",
+      "practice_tenses": [
+        "pv_future_simple"
+      ],
+      "tags": [
+        "pv_future_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q56-b1",
+          "base_verb": "remember",
+          "answer": "will be remembered",
+          "accepted_answers": [
+            "will be remembered",
+            "'ll be remembered"
+          ],
+          "tense_or_construction": "pv_future_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "It is about the future, and people will do the action, so it is passive."
+        }
+      ],
+      "answer_text": "I'm sure that the whale's visit will be remembered by the whole school for many years.",
+      "explanation_ru": "It is about the future, and people will do the action, so it is passive."
+    },
+    {
+      "id": "assess-themed-lantern-school-q57",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "By the end of June, Hermione (write) two hundred letters to her parents.",
+      "practice_tenses": [
+        "future_perfect"
+      ],
+      "tags": [
+        "future_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q57-b1",
+          "base_verb": "write",
+          "answer": "will have written",
+          "accepted_answers": [
+            "will have written",
+            "'ll have written"
+          ],
+          "tense_or_construction": "future_perfect",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+          ],
+          "explanation_ru": "By the end of June: a result before a future moment."
+        }
+      ],
+      "answer_text": "By the end of June, Hermione will have written two hundred letters to her parents.",
+      "explanation_ru": "By the end of June: a result before a future moment."
+    },
+    {
+      "id": "assess-themed-lantern-school-q58",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Ron didn't want to get up so early, but Harry (speak / talk) him into it.",
+      "practice_tenses": [
+        "sp_speak_talk"
+      ],
+      "tags": [
+        "sp_speak_talk"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-phrasal"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q58-b1",
+          "base_verb": "speak / talk",
+          "answer": "talked",
+          "accepted_answers": [
+            "talked"
+          ],
+          "tense_or_construction": "sp_speak_talk",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-phrasal"
+          ],
+          "explanation_ru": "Talk somebody into something = persuade them."
+        }
+      ],
+      "answer_text": "Ron didn't want to get up so early, but Harry talked him into it.",
+      "explanation_ru": "Talk somebody into something = persuade them."
+    },
+    {
+      "id": "assess-themed-lantern-school-q59",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Ginny is still asleep. I'd rather you (not / wake) her before breakfast.",
+      "practice_tenses": [
+        "cd_unreal"
+      ],
+      "tags": [
+        "cd_unreal"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-rather"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q59-b1",
+          "base_verb": "not / wake",
+          "answer": "didn't wake",
+          "accepted_answers": [
+            "didn't wake",
+            "did not wake"
+          ],
+          "tense_or_construction": "cd_unreal",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-rather"
+          ],
+          "explanation_ru": "Would rather + another person: a past form follows."
+        }
+      ],
+      "answer_text": "Ginny is still asleep. I'd rather you didn't wake her before breakfast.",
+      "explanation_ru": "Would rather + another person: a past form follows."
+    },
+    {
+      "id": "assess-themed-lantern-school-q60",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Of all the rooms in the school, the kitchen is by far ___.",
+      "practice_tenses": [
+        "cp_modifier_superlative"
+      ],
+      "tags": [
+        "cp_modifier_superlative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "warmer",
+        "the warmer",
+        "more warm",
+        "the warmest"
+      ],
+      "correct_option_index": 3,
+      "answer": "the warmest",
+      "explanation_ru": "Of all and by far need a superlative."
+    },
+    {
+      "id": "assess-themed-lantern-school-q61",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "What did Ginny ___ when she opened the golden letter?",
+      "practice_tenses": [
+        "sp_choose_verb"
+      ],
+      "tags": [
+        "sp_choose_verb"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-check"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "tell",
+        "speak",
+        "say",
+        "talk"
+      ],
+      "correct_option_index": 2,
+      "answer": "say",
+      "explanation_ru": "We ask about her words, and there is no listener: say."
+    },
+    {
+      "id": "assess-themed-lantern-school-q62",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "That bag looks heavy, Luna. Wait there, I (help) you with it!",
+      "practice_tenses": [
+        "future_simple"
+      ],
+      "tags": [
+        "future_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-simple-will-v1"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q62-b1",
+          "base_verb": "help",
+          "answer": "will help",
+          "accepted_answers": [
+            "will help",
+            "'ll help"
+          ],
+          "tense_or_construction": "future_simple",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-simple-will-v1"
+          ],
+          "explanation_ru": "A decision at the moment of speaking: will."
+        }
+      ],
+      "answer_text": "That bag looks heavy, Luna. Wait there, I will help you with it!",
+      "explanation_ru": "A decision at the moment of speaking: will."
+    },
+    {
+      "id": "assess-themed-lantern-school-q63",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "Dumbledore advised the students (not / open) the black letters during lessons.",
+      "practice_tenses": [
+        "rp_advice"
+      ],
+      "tags": [
+        "rp_advice"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs16"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q63-b1",
+          "base_verb": "not / open",
+          "answer": "not to open",
+          "accepted_answers": [
+            "not to open"
+          ],
+          "tense_or_construction": "rp_advice",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs16"
+          ],
+          "explanation_ru": "Advise + person + not to."
+        }
+      ],
+      "answer_text": "Dumbledore advised the students not to open the black letters during lessons.",
+      "explanation_ru": "Advise + person + not to."
+    },
+    {
+      "id": "assess-themed-lantern-school-q64",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "What (you / do) last night if the final boat had left without you?",
+      "practice_tenses": [
+        "cd_third"
+      ],
+      "tags": [
+        "cd_third"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-third"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q64-b1",
+          "base_verb": "you / do",
+          "answer": "would you have done",
+          "accepted_answers": [
+            "would you have done",
+            "'d you have done"
+          ],
+          "tense_or_construction": "cd_third",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-third"
+          ],
+          "explanation_ru": "A question about an unreal past: would + you + have + V3."
+        }
+      ],
+      "answer_text": "What would you have done last night if the final boat had left without you?",
+      "explanation_ru": "A question about an unreal past: would + you + have + V3."
+    },
+    {
+      "id": "assess-themed-lantern-school-q65",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "speaking",
+      "content_version": "themed-lantern-school.1",
+      "assessment_id": "themed-lantern-school",
+      "response_contract": "bounded-v1",
+      "prompt": "At breakfast, the students (say / tell) that there would be one more night of stars.",
+      "practice_tenses": [
+        "sp_tell_pattern"
+      ],
+      "tags": [
+        "sp_tell_pattern"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-orders"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-lantern-school-q65-b1",
+          "base_verb": "say / tell",
+          "answer": "were told",
+          "accepted_answers": [
+            "were told"
+          ],
+          "tense_or_construction": "sp_tell_pattern",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-orders"
+          ],
+          "explanation_ru": "Somebody gave them the news: tell in the passive."
+        }
+      ],
+      "answer_text": "At breakfast, the students were told that there would be one more night of stars.",
+      "explanation_ru": "Somebody gave them the news: tell in the passive."
+    }
+  ]
+}

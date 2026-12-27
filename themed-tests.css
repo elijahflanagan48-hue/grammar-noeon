@@ -169,3 +169,40 @@ body .tt-page.cx .task-issue-trigger{min-height:36px;padding:4px 0;border:0;back
 .cx #test-save-status{margin:16px 0 0}
 .cx.tt-preview .cx-tabs b{grid-row:auto}
 @media(max-width:700px){.cx-turn{gap:8px}.cx-turn .button{padding-inline:14px}}
+
+/* «The Lantern School»: тёмная живопись, старая бумага и печатный шрифт. Картинки авторские. */
+@font-face{font-family:'IM Fell English';src:url(themed/im-fell-lat.woff2)format('woff2');font-display:swap}
+body[data-themed=lantern],[data-themed=lantern] .tt-stage{background:#0b0d10}
+[data-themed=lantern] .tt-shade{background:linear-gradient(180deg,rgba(7,8,11,.68),rgba(7,8,11,.46) 36%,rgba(7,8,11,.04) 64%,rgba(7,8,11,.45))}
+[data-themed=lantern] .tt-page{--surf:#e4d6b8;--surf2:#d6c59f;--tx:#1f1710;--mut:#54442f;--fade:#5f4e37;--line:#a8926a;--line2:#7d6842;--pri:#5c2117;--pri-d:#431610;--pri-soft:#d9bd97;--on-pri:#f8edd6;--btn:#3b1a12;--btn-fg:#f6e9cd}
+[data-themed=lantern] .tt-cover{justify-content:flex-start;padding-top:9svh;min-height:min(98svh,920px)}
+[data-themed=lantern] :is(.tt-cover h1,.tt-title h2,.tt-title>span,.tt-title p,.tt-intro),.tt-finale.tt-lantern h2,.tt-card.tt-lantern h2{font-family:'IM Fell English',Georgia,serif!important;letter-spacing:0!important}
+[data-themed=lantern] .tt-cover h1{font-size:clamp(46px,10vw,88px)!important;color:#efe2c4;text-shadow:0 2px 5px #000,0 0 34px rgba(0,0,0,.9)}
+[data-themed=lantern] .tt-kicker,.tt-finale.tt-lantern .tt-kicker,.tt-card.tt-lantern .tt-kicker{font-family:'IM Fell English',Georgia,serif;font-size:17px;letter-spacing:0;color:#dcc38c;text-shadow:0 1px 6px #000,0 0 16px #000}
+[data-themed=lantern] :is(.tt-intro,.tt-title p){background:none;color:#efe4cb;font-size:1.22rem;line-height:1.5;text-shadow:0 1px 3px #000,0 0 14px #000,0 0 26px #000}
+[data-themed=lantern] .tt-note{margin-top:10px;border-radius:0;border-top:1px solid rgba(220,195,140,.45);background:none;color:#ddd0b4;text-shadow:0 1px 3px #000,0 0 14px #000}
+[data-themed=lantern] .tt-title{justify-content:flex-start;min-height:94svh;padding:9svh 8px 40px}
+[data-themed=lantern] .tt-title>span{font-size:26px;color:#dcc38c;text-shadow:0 1px 6px #000}
+[data-themed=lantern] .tt-title h2{margin:6px 0 12px;font-size:clamp(40px,8.6vw,68px);color:#efe2c4;text-shadow:0 2px 5px #000,0 0 30px #000}
+[data-themed=lantern] .tt-trail{border:1px solid rgba(190,160,100,.4);border-top:0;border-radius:0 0 3px 3px;background:#0f0e0d}
+[data-themed=lantern] .tt-trail button{border-radius:2px;color:#cfc3aa}
+[data-themed=lantern] .tt-trail small{color:#a99c82}
+[data-themed=lantern] .tt-trail span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-themed=lantern] .tt-trail b{display:block;font:400 17px/1.25 'IM Fell English',Georgia,serif}
+[data-themed=lantern] .tt-trail [aria-current]{background:rgba(200,165,95,.20);color:#f3e6c6}
+[data-themed=lantern] .tt-trail [aria-current] small,[data-themed=lantern] .tt-trail .done small{color:#dcc38c}
+[data-themed=lantern] .tt-page :is(.assessment-question,.assessment-actions,.test-note){border:1px solid #6e5a38;border-radius:2px;background:radial-gradient(130% 100% at 50% 0,#eadfc5,#e0d1b0 62%,#c9b488);box-shadow:0 18px 44px rgba(0,0,0,.72),inset 0 0 0 5px rgba(234,223,197,.55),inset 0 0 0 6px rgba(110,90,56,.45)}
+[data-themed=lantern] .tt-page .assessment-question{margin-bottom:30px;padding:56px 28px 26px}
+[data-themed=lantern] .tt-page .assessment-question legend{top:20px;left:28px;color:#54442f}
+[data-themed=lantern] .tt-page .assessment-question .prompt{font-family:'IM Fell English',Georgia,serif;font-size:1.38rem;line-height:1.5;color:#1b130c}
+[data-themed=lantern] .tt-page .assessment-question .blank-token{border-radius:2px;background:rgba(92,33,23,.13);color:#5c2117;font-family:Georgia,serif;font-size:.86em}
+[data-themed=lantern] .tt-page .answer-input{border:1px solid #7d6842;border-radius:2px;background:#f3ead4;color:#1b130c}
+[data-themed=lantern] .tt-page .answer-input:focus{outline-color:#a8792f}
+[data-themed=lantern] .tt-page .choice-list label{border:1px solid #a8926a;border-radius:2px;background:rgba(246,239,221,.62)}
+[data-themed=lantern] .tt-page .choice-list label:has(:checked){border-color:#5c2117;background:#f6eedb;box-shadow:inset 0 0 0 1px #5c2117}
+[data-themed=lantern] .tt-page .button{border-radius:2px}
+[data-themed=lantern] .tt-cover .test-resume{border-radius:2px;background:rgba(13,12,11,.9)}
+.tt-finale.tt-lantern{border-radius:3px;padding-top:clamp(240px,48vw,430px)}
+.tt-card.tt-lantern .tt-art{min-height:clamp(260px,46vw,430px);background-position:50% 50%}
+@media(max-width:600px){[data-themed=lantern] .tt-page .assessment-question{padding:52px 18px 20px}[data-themed=lantern] .tt-page .assessment-question legend{left:18px;top:17px}[data-themed=lantern] .tt-page .assessment-question .prompt{font-size:1.3rem}[data-themed=lantern] .tt-trail b{font-size:15px}}
+@media print{[data-themed=lantern] .tt-title{min-height:0}}

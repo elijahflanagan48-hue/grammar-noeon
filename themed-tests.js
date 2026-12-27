@@ -13,6 +13,16 @@ const NoeonThemed=(()=>{
       map:{at:'34% 50%',air:'motes',accent:'#f0b980'},
       letter:{at:'48% 60%',air:'motes',accent:'#a9cbe6'},
     },rests:[['hearth','Дорога на юг'],['table','Дорога к морю'],['map','Дорога к холоду'],['letter','Последний вечер']]},
+    lantern:{scenes:{
+      boats:{at:'44% 50%',air:'motes',accent:'#d8b878'},
+      tree:{at:'49% 50%',air:'motes',accent:'#d8b878'},
+      library:{at:'49% 60%',air:'motes',accent:'#d8b878'},
+      glasshouse:{at:'54% 60%',air:'fireflies',accent:'#b9c890'},
+      bottles:{at:'38% 60%',air:'motes',accent:'#d8b878'},
+      observatory:{at:'44% 60%',air:'motes',accent:'#d8b878'},
+      whale:{at:'54% 50%',air:'motes',accent:'#a9c0cc'},
+      sunrise:{at:'50% 60%',air:'motes',accent:'#d89a68'},
+    }},
     lastbus:{scenes:{
       street:{at:'52% 100%',air:'ash',accent:'#ff5a45'},
       hospital:{at:'44% 60%',air:'motes',accent:'#ff5a45'},
@@ -72,6 +82,7 @@ const NoeonThemed=(()=>{
         else if(kind==='embers'){p.y-=dt*(20+55*p.z);p.x+=dt*Math.sin(p.t*1.4)*22;col='255,168,82';a*=.55+.45*Math.sin(p.t*5);}
         else if(kind==='rain'){p.y+=dt*(620+420*p.z);p.x-=dt*140;c.strokeStyle=`rgba(226,228,232,${(a*.5).toFixed(3)})`;c.lineWidth=.8+p.z*.6;c.beginPath();c.moveTo(p.x,p.y);c.lineTo(p.x+5,p.y-22-20*p.z);c.stroke();if(p.y>h+12||p.x<-14){p.x=Math.random()*(w+160);p.y=-20;}continue;}
         else if(kind==='ash'){p.y+=dt*(14+30*p.z);p.x+=dt*(Math.sin(p.t*.8)*20-8);col='214,208,198';a*=.8;}
+        else if(kind==='fireflies'){p.y+=dt*Math.sin(p.t*.9)*16;p.x+=dt*Math.cos(p.t*.6)*18;r*=1.3;a*=.2+.8*Math.max(0,Math.sin(p.t*1.7));col='232,255,150';}
         else if(kind==='sand'){p.x+=dt*(60+130*p.z);p.y+=dt*Math.sin(p.t)*9;r*=.7;a*=.6;col='255,226,180';}
         else{p.y+=dt*(4+7*p.z);p.x+=dt*Math.sin(p.t*.6)*8;r*=.85;a*=.55+.35*Math.sin(p.t*1.2);col='255,224,166';}
         if(p.y>h+12||p.y<-12||p.x>w+14||p.x<-14)born(p,false);
