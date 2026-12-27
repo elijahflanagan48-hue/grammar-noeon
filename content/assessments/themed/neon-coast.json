@@ -1,0 +1,938 @@
+{
+  "id": "themed-neon-coast",
+  "title": "Неоновый берег: пять времён",
+  "theme": "coast",
+  "level": "B1",
+  "topics": "Present Simple и Continuous, Past Simple и Continuous, Present Perfect",
+  "summary": "По мотивам GTA 6, без спойлеров и грубых слов. Острова, мотель, большой город, болота и ночное шоссе: пять глав, 25 вопросов.",
+  "intro": "Пять глав, 25 вопросов. Времена перемешаны: в каждом предложении решите сами, какое из пяти подходит.",
+  "version": "themed-neon-coast.1",
+  "chapters": [
+    {
+      "scene": "keys",
+      "title": "Острова",
+      "caption": "Тёплая вода, деревянные причалы и соседи, у которых на всё есть теория."
+    },
+    {
+      "scene": "motel",
+      "title": "Мотель",
+      "caption": "Дорога, дождь и вывеска, которая горит всю ночь."
+    },
+    {
+      "scene": "city",
+      "title": "Большой город",
+      "caption": "Пальмы, витрины и музыка из каждой открытой двери."
+    },
+    {
+      "scene": "swamp",
+      "title": "Болота",
+      "caption": "Туман, старая лодка и чьи-то глаза над водой."
+    },
+    {
+      "scene": "highway",
+      "title": "Ночное шоссе",
+      "caption": "Мокрый асфальт, радио и огни города впереди."
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-neon-coast-q01",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Jason (go) fishing twice a week because it helps him relax.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q01-b1",
+          "base_verb": "go",
+          "answer": "goes",
+          "accepted_answers": [
+            "goes"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Twice a week — регулярное действие, поэтому Present Simple."
+        }
+      ],
+      "answer_text": "Jason goes fishing twice a week because it helps him relax.",
+      "explanation_ru": "Twice a week — регулярное действие, поэтому Present Simple."
+    },
+    {
+      "id": "assess-themed-neon-coast-q02",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Listen! Cal (talk) about birds and secret cameras again.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q02-b1",
+          "base_verb": "talk",
+          "answer": "is talking",
+          "accepted_answers": [
+            "is talking",
+            "'s talking"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Listen! — действие происходит прямо сейчас."
+        }
+      ],
+      "answer_text": "Listen! Cal is talking about birds and secret cameras again.",
+      "explanation_ru": "Listen! — действие происходит прямо сейчас."
+    },
+    {
+      "id": "assess-themed-neon-coast-q03",
+      "type": "multiple_choice",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Jason ___ the army a few years ago and moved to the islands.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "has left",
+        "left",
+        "was leaving",
+        "leaves"
+      ],
+      "correct_option_index": 1,
+      "answer": "left",
+      "explanation_ru": "A few years ago — законченное время в прошлом."
+    },
+    {
+      "id": "assess-themed-neon-coast-q04",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Brian needs the boat today, but Jason (not / repair) it yet.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q04-b1",
+          "base_verb": "not / repair",
+          "answer": "hasn't repaired",
+          "accepted_answers": [
+            "hasn't repaired",
+            "has not repaired",
+            "'s not repaired"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Yet — результата к настоящему моменту пока нет."
+        }
+      ],
+      "answer_text": "Brian needs the boat today, but Jason hasn't repaired it yet.",
+      "explanation_ru": "Yet — результата к настоящему моменту пока нет."
+    },
+    {
+      "id": "assess-themed-neon-coast-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Cal (watch) the sky through his window when a strange plane flew over the house.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q05-b1",
+          "base_verb": "watch",
+          "answer": "was watching",
+          "accepted_answers": [
+            "was watching"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "Он уже смотрел на небо в тот момент, когда пролетел самолёт."
+        }
+      ],
+      "answer_text": "Cal was watching the sky through his window when a strange plane flew over the house.",
+      "explanation_ru": "Он уже смотрел на небо в тот момент, когда пролетел самолёт."
+    },
+    {
+      "id": "assess-themed-neon-coast-q06",
+      "type": "multiple_choice",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "At two o'clock this morning, Lucia ___ home in heavy rain.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "was driving",
+        "is driving",
+        "has driven",
+        "drives"
+      ],
+      "correct_option_index": 0,
+      "answer": "was driving",
+      "explanation_ru": "At two o'clock — действие было в процессе в этот момент прошлого."
+    },
+    {
+      "id": "assess-themed-neon-coast-q07",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "This hotel (not / have) a restaurant, so the guests always eat at the café across the street.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q07-b1",
+          "base_verb": "not / have",
+          "answer": "doesn't have",
+          "accepted_answers": [
+            "doesn't have",
+            "does not have",
+            "hasn't got",
+            "has not got",
+            "'s not got"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Постоянный факт об отеле: Present Simple с doesn't."
+        }
+      ],
+      "answer_text": "This hotel doesn't have a restaurant, so the guests always eat at the café across the street.",
+      "explanation_ru": "Постоянный факт об отеле: Present Simple с doesn't."
+    },
+    {
+      "id": "assess-themed-neon-coast-q08",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Lucia (drink) three cups of coffee since breakfast, but she still feels sleepy.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q08-b1",
+          "base_verb": "drink",
+          "answer": "has drunk",
+          "accepted_answers": [
+            "has drunk",
+            "'s drunk"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Since breakfast и количество: результат к настоящему моменту."
+        }
+      ],
+      "answer_text": "Lucia has drunk three cups of coffee since breakfast, but she still feels sleepy.",
+      "explanation_ru": "Since breakfast и количество: результат к настоящему моменту."
+    },
+    {
+      "id": "assess-themed-neon-coast-q09",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "How much (Jason / pay) for this old car last week?",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q09-b1",
+          "base_verb": "Jason / pay",
+          "answer": "did Jason pay",
+          "accepted_answers": [
+            "did Jason pay"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Last week — законченное время; в вопросе нужен did."
+        }
+      ],
+      "answer_text": "How much did Jason pay for this old car last week?",
+      "explanation_ru": "Last week — законченное время; в вопросе нужен did."
+    },
+    {
+      "id": "assess-themed-neon-coast-q10",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Lucia can't answer the phone at the moment because she (have) a shower.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q10-b1",
+          "base_verb": "have",
+          "answer": "is having",
+          "accepted_answers": [
+            "is having",
+            "'s having"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "At the moment; have a shower — действие, а не обладание."
+        }
+      ],
+      "answer_text": "Lucia can't answer the phone at the moment because she is having a shower.",
+      "explanation_ru": "At the moment; have a shower — действие, а не обладание."
+    },
+    {
+      "id": "assess-themed-neon-coast-q11",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "This is the best view of Vice City that Jason (ever / see).",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q11-b1",
+          "base_verb": "ever / see",
+          "answer": "has ever seen",
+          "accepted_answers": [
+            "has ever seen",
+            "'s ever seen"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "This is the best … ever — опыт за всю жизнь до настоящего момента."
+        }
+      ],
+      "answer_text": "This is the best view of Vice City that Jason has ever seen.",
+      "explanation_ru": "This is the best … ever — опыт за всю жизнь до настоящего момента."
+    },
+    {
+      "id": "assess-themed-neon-coast-q12",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "While Lucia (look) for a parking space, Jason was buying tickets for the concert.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q12-b1",
+          "base_verb": "look",
+          "answer": "was looking",
+          "accepted_answers": [
+            "was looking"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "While — два действия шли одновременно."
+        }
+      ],
+      "answer_text": "While Lucia was looking for a parking space, Jason was buying tickets for the concert.",
+      "explanation_ru": "While — два действия шли одновременно."
+    },
+    {
+      "id": "assess-themed-neon-coast-q13",
+      "type": "multiple_choice",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Dre'Quan ___ a new song now, so please be quiet.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "records",
+        "recorded",
+        "has recorded",
+        "is recording"
+      ],
+      "correct_option_index": 3,
+      "answer": "is recording",
+      "explanation_ru": "Now — запись идёт прямо сейчас."
+    },
+    {
+      "id": "assess-themed-neon-coast-q14",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "How often (Lucia / train) at the gym?",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q14-b1",
+          "base_verb": "Lucia / train",
+          "answer": "does Lucia train",
+          "accepted_answers": [
+            "does Lucia train"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "How often — вопрос о привычке; нужен does."
+        }
+      ],
+      "answer_text": "How often does Lucia train at the gym?",
+      "explanation_ru": "How often — вопрос о привычке; нужен does."
+    },
+    {
+      "id": "assess-themed-neon-coast-q15",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "The girls (post) a funny video last night, and everybody liked it.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q15-b1",
+          "base_verb": "post",
+          "answer": "posted",
+          "accepted_answers": [
+            "posted"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Last night — законченное время в прошлом."
+        }
+      ],
+      "answer_text": "The girls posted a funny video last night, and everybody liked it.",
+      "explanation_ru": "Last night — законченное время в прошлом."
+    },
+    {
+      "id": "assess-themed-neon-coast-q16",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Jason (not / see) the alligator until it opened its eyes.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q16-b1",
+          "base_verb": "not / see",
+          "answer": "didn't see",
+          "accepted_answers": [
+            "didn't see",
+            "did not see"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Одно событие за другим в прошлом: Past Simple."
+        }
+      ],
+      "answer_text": "Jason didn't see the alligator until it opened its eyes.",
+      "explanation_ru": "Одно событие за другим в прошлом: Past Simple."
+    },
+    {
+      "id": "assess-themed-neon-coast-q17",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Be careful on this road! We ___ four alligators since we left the village.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "saw",
+        "are seeing",
+        "have seen",
+        "see"
+      ],
+      "correct_option_index": 2,
+      "answer": "have seen",
+      "explanation_ru": "Since we left — период от прошлого до настоящего."
+    },
+    {
+      "id": "assess-themed-neon-coast-q18",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "In cool weather, an alligator often (lie) in the sun for hours.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q18-b1",
+          "base_verb": "lie",
+          "answer": "lies",
+          "accepted_answers": [
+            "lies"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Often — обычное поведение; an alligator — третье лицо, нужно -s."
+        }
+      ],
+      "answer_text": "In cool weather, an alligator often lies in the sun for hours.",
+      "explanation_ru": "Often — обычное поведение; an alligator — третье лицо, нужно -s."
+    },
+    {
+      "id": "assess-themed-neon-coast-q19",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Look at the water! Something big (swim) towards our boat.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q19-b1",
+          "base_verb": "swim",
+          "answer": "is swimming",
+          "accepted_answers": [
+            "is swimming",
+            "'s swimming"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Look! — действие происходит на глазах."
+        }
+      ],
+      "answer_text": "Look at the water! Something big is swimming towards our boat.",
+      "explanation_ru": "Look! — действие происходит на глазах."
+    },
+    {
+      "id": "assess-themed-neon-coast-q20",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "It was a quiet evening: the sun was going down, and small birds (fly) over the water.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q20-b1",
+          "base_verb": "fly",
+          "answer": "were flying",
+          "accepted_answers": [
+            "were flying"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "Описание обстановки в прошлом: Past Continuous."
+        }
+      ],
+      "answer_text": "It was a quiet evening: the sun was going down, and small birds were flying over the water.",
+      "explanation_ru": "Описание обстановки в прошлом: Past Continuous."
+    },
+    {
+      "id": "assess-themed-neon-coast-q21",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Slow down, Jason! It (rain) hard, and I can't see the road.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q21-b1",
+          "base_verb": "rain",
+          "answer": "is raining",
+          "accepted_answers": [
+            "is raining",
+            "'s raining"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Дождь идёт прямо сейчас, в момент речи."
+        }
+      ],
+      "answer_text": "Slow down, Jason! It is raining hard, and I can't see the road.",
+      "explanation_ru": "Дождь идёт прямо сейчас, в момент речи."
+    },
+    {
+      "id": "assess-themed-neon-coast-q22",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Lucia (just / hear) her favourite song on the radio, and now she is in a great mood.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q22-b1",
+          "base_verb": "just / hear",
+          "answer": "has just heard",
+          "accepted_answers": [
+            "has just heard",
+            "'s just heard"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Just и результат сейчас: Present Perfect."
+        }
+      ],
+      "answer_text": "Lucia has just heard her favourite song on the radio, and now she is in a great mood.",
+      "explanation_ru": "Just и результат сейчас: Present Perfect."
+    },
+    {
+      "id": "assess-themed-neon-coast-q23",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "Jason (buy) his first car when he was very young.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q23-b1",
+          "base_verb": "buy",
+          "answer": "bought",
+          "accepted_answers": [
+            "bought"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "When he was very young — законченное событие в прошлом."
+        }
+      ],
+      "answer_text": "Jason bought his first car when he was very young.",
+      "explanation_ru": "When he was very young — законченное событие в прошлом."
+    },
+    {
+      "id": "assess-themed-neon-coast-q24",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "This petrol station never ___, so you can get a hot coffee there at any time of the night.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "is closing",
+        "closes",
+        "closed",
+        "has closed"
+      ],
+      "correct_option_index": 1,
+      "answer": "closes",
+      "explanation_ru": "Never — постоянный факт о заправке."
+    },
+    {
+      "id": "assess-themed-neon-coast-q25",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-neon-coast.1",
+      "assessment_id": "themed-neon-coast",
+      "response_contract": "bounded-v1",
+      "prompt": "What (Lucia / do) at midnight when you called her?",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-neon-coast-q25-b1",
+          "base_verb": "Lucia / do",
+          "answer": "was Lucia doing",
+          "accepted_answers": [
+            "was Lucia doing"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "Действие было в процессе, когда ей позвонили."
+        }
+      ],
+      "answer_text": "What was Lucia doing at midnight when you called her?",
+      "explanation_ru": "Действие было в процессе, когда ей позвонили."
+    }
+  ]
+}

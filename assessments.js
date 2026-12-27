@@ -130,14 +130,14 @@ async function renderAssessmentAttempt(id) {
   const done=start.filter(filled).length,next=start.findIndex(v=>!filled(v));
   if(done){
     const note=document.createElement('p');note.className='test-resume';note.innerHTML=`<span>Продолжаем: заполнено ${done} из 25.</span> <button class="button primary" type="button">${next<0?'К сдаче теста':'К вопросу '+(next+1)}</button>`;
-    note.querySelector('button').addEventListener('click',()=>{const target=next<0?form.querySelector('.assessment-actions'):form.querySelector(`[data-test-question="${next}"]`);target.scrollIntoView({block:'start',behavior:'smooth'});});
+    note.querySelector('button').addEventListener('click',()=>{const target=next<0?form.querySelector('.assessment-actions'):form.querySelector(`[data-test-question="${next}"]`);NoeonThemed.reveal(target);target.scrollIntoView({block:'start',behavior:'smooth'});});
     (app.querySelector('.tt-cover')||form.parentElement).insertBefore(note,app.querySelector('.tt-cover')?null:form);
   }
   form.addEventListener('submit',async event=>{
     event.preventDefault();if(submitting)return;submitting=true;
     const values=responses(),missing=values.map((v,n)=>({v,n})).filter(({v})=>Array.isArray(v)?!v[0].trim():v===null);
     let allowIncomplete=false;
-    if(missing.length){allowIncomplete=await confirmIncompleteAssessment(missing.length);if(!allowIncomplete){submitting=false;if(form.isConnected){const control=form.querySelector(`[name="test-${missing[0].n}"]`);control?.focus();control?.scrollIntoView({block:'center',behavior:'smooth'});}return;}}
+    if(missing.length){allowIncomplete=await confirmIncompleteAssessment(missing.length);if(!allowIncomplete){submitting=false;if(form.isConnected){const control=form.querySelector(`[name="test-${missing[0].n}"]`);NoeonThemed.reveal(control);control?.focus();control?.scrollIntoView({block:'center',behavior:'smooth'});}return;}}
     if(account.user?.id!==owner||location.hash!==routeAtStart)return;
     clearTimeout(timer);const button=form.querySelector('[type=submit]');button.disabled=true;
     try{await queueSave();if(failed)throw Error('Черновик изменился. Обновите страницу.');if(unsaved)throw Error('Нет связи с сервером. Ответы сохранены на этом устройстве; сдайте тест, когда связь появится.');const result=await accountRequest(`test-attempts/${id}/submit`,{revision,responses:responses(),allowIncomplete});if(account.user?.id!==owner||location.hash!==routeAtStart)return;disposeAssessment?.();disposeAssessment=null;forget();app.innerHTML=reportMarkup(result.attempt,result.title);bindPracticeReport();NoeonThemed.report(app,result);window.scrollTo({top:0,behavior:'instant'});}

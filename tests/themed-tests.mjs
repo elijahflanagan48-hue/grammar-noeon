@@ -9,7 +9,9 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')&&!f.endsWith('.
   assert.equal(createHash('sha256').update(raw).digest('hex'),lock.sha256,f+': sealed test changed');tests.push(t);
   assert.equal(t.items.length,25);assert.equal(t.chapters.length,5);assert.match(js,new RegExp(`\\b${t.theme}:\\{`));
   for(const c of t.chapters)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${c.scene}.webp`)),c.scene);
-  for(const [,scene] of js.matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
+  const look=js.slice(js.search(new RegExp(`    ${t.theme}:\\{`)));
+  for(const [,scene] of look.slice(0,look.indexOf(']]}')).matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
+  if(look.startsWith(`    ${t.theme}:{comic`))for(let n=1;n<=25;n++)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-q${String(n).padStart(2,'0')}.webp`)),'frame '+n);
   for(const i of t.items){
     assert.equal(i.assessment_id,t.id);
     if(i.options)for(let n=0;n<4;n++)assert.equal(grade(i,n).correct,n===i.correct_option_index,i.id);

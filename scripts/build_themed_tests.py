@@ -72,6 +72,7 @@ def build(path, seen):
         if typ == 'OB':
             m = list(re.finditer(r'\(([^()]+)\)', prompt))
             assert len(m) == 1, (ident, 'one bracket')
+            assert m[0][1] not in keys, (ident, 'the answer can be copied from the bracket')
             item['blanks'] = [dict(id=ident + '-b1', base_verb=m[0][1], answer=keys[0], accepted_answers=variants(keys),
                                    tense_or_construction=FORM.get(tag, tag), rule_refs=ref, explanation_ru=why)]
             item['answer_text'] = prompt[:m[0].start()] + keys[0] + prompt[m[0].end():]
