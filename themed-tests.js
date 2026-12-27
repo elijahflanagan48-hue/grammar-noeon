@@ -25,7 +25,7 @@ const NoeonThemed=(()=>{
     }},
   };
   const pack=theme=>PACKS[theme]?theme:'winter';
-  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=3`;
+  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=4`;
   const look=(theme,scene)=>PACKS[pack(theme)].scenes[scene]||Object.values(PACKS[pack(theme)].scenes)[0];
   const esc=v=>escapeHtml(String(v??''));
   const ROMAN=['I','II','III','IV','V','VI','VII','VIII','IX','X'];
@@ -91,8 +91,13 @@ const NoeonThemed=(()=>{
     s.onClear(()=>{removeEventListener('scroll',scroll);removeEventListener('resize',fit);cancelAnimationFrame(frame);});
   }
 
+  const WORDS={
+    ru:{chapters:'Главы теста',note:'Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.',save:'Сохранить черновик',send:'Сдать тест',done:n=>`Заполнено 0 из ${n}`,preview:'Просмотр для учителя: ответы раскрываются под каждым вопросом.',back:'← К тематическим тестам',over:'Путь пройден'},
+    en:{chapters:'Chapters',note:'You will see the answers and your score after you hand in the whole test. You can take breaks: your answers are saved automatically.',save:'Save draft',send:'Hand in the test',done:n=>`0 of ${n} answered`,preview:'Teacher preview: open the answer under each question.',back:'← Back to themed tests',over:'You made it'},
+  };
+  const words=t=>WORDS[t.lang]||WORDS.ru;
   const cover=(t,title,note)=>`<header class="tt-cover"><p class="tt-kicker">${esc(t.topics)} · ${esc(t.level)}</p><h1>${esc(title)}</h1><p class="tt-intro">${esc(t.intro)}</p>${note}</header>`;
-  const trail=chapters=>`<nav class="tt-trail" aria-label="Главы теста" style="--n:${chapters.length}">${chapters.map((c,k)=>`<button type="button"><i></i><b aria-hidden="true">${ROMAN[k]}</b><span>${esc(c.title)}</span><small data-tt-count="${k}" data-size="${c.count||5}">0/${c.count||5}</small></button>`).join('')}</nav>`;
+  const trail=(chapters,t)=>`<nav class="tt-trail" aria-label="${words(t).chapters}" style="--n:${chapters.length}">${chapters.map((c,k)=>`<button type="button"><i></i><b aria-hidden="true">${ROMAN[k]}</b><span>${esc(c.title)}</span><small data-tt-count="${k}" data-size="${c.count||5}">0/${c.count||5}</small></button>`).join('')}</nav>`;
   const chapter=(c,k,inner)=>`<section class="tt-chapter" aria-labelledby="tt-ch-${k}"><div class="tt-title"><span aria-hidden="true">${ROMAN[k]}</span><h2 id="tt-ch-${k}">${esc(c.title)}</h2><p>${esc(c.caption)}</p></div>${inner}</section>`;
   // topic:'passive' даёт всем вопросам одинаковые круглые скобки: разные скобки подсказывали бы, где пассив.
   // Пауза между главами: только картинка и одна строка, вопросов здесь нет.
@@ -100,15 +105,15 @@ const NoeonThemed=(()=>{
   // Глава занимает count вопросов (без count — пять).
   const size=c=>c.count||5,from=(chapters,k)=>chapters.slice(0,k).reduce((n,c)=>n+size(c),0);
   const part=(list,chapters,k)=>list.slice(from(chapters,k),from(chapters,k)+size(chapters[k]));
-  const five=(items,chapters,k,preview)=>part(items,chapters,k).map((i,n)=>assessmentQuestion({...i,topic:'passive'},from(chapters,k)+n,preview)).join('');
+  const five=(items,chapters,k,preview,lang)=>part(items,chapters,k).map((i,n)=>assessmentQuestion({...i,topic:'passive'},from(chapters,k)+n,preview,lang)).join('');
 
   function attempt(app,saved){
     const t=saved.themed;
-    app.innerHTML=`<div class="assessment-page tt-page">${cover(t,saved.title,'<p class="tt-note">Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.</p>')}${trail(t.chapters)}<form id="assessment-form">${t.chapters.map((c,k)=>chapter(c,k,five(saved.items,t.chapters,k,false))+rest(t,k)).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из ${saved.items.length}</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
+    app.innerHTML=`<div class="assessment-page tt-page" lang="${t.lang||'ru'}">${cover(t,saved.title,`<p class="tt-note">${words(t).note}</p>`)}${trail(t.chapters,t)}<form id="assessment-form">${t.chapters.map((c,k)=>chapter(c,k,five(saved.items,t.chapters,k,false,t.lang))+rest(t,k)).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">${words(t).done(saved.items.length)}</p><div class="actions"><button class="button" type="button" id="test-save">${words(t).save}</button><button class="button primary" type="submit">${words(t).send}</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
     follow(app.querySelector('.tt-page'),t.theme,t.chapters);
   }
   function preview(app,test,note=''){
-    app.innerHTML=`<div class="assessment-page tt-page tt-preview">${cover(test,test.title,'<p class="tt-note">Просмотр для учителя: ответы раскрываются под каждым вопросом.</p><p><a class="button" href="#tests/themed">← К тематическим тестам</a></p>')}${testNoteMarkup(test.id,note)}${trail(test.chapters)}${test.chapters.map((c,k)=>chapter(c,k,five(test.items,test.chapters,k,true))+rest(test,k)).join('')}</div>`;
+    app.innerHTML=`<div class="assessment-page tt-page tt-preview" lang="${test.lang||'ru'}">${cover(test,test.title,`<p class="tt-note">${words(test).preview}</p><p><a class="button" href="#tests/themed">${words(test).back}</a></p>`)}${testNoteMarkup(test.id,note)}${trail(test.chapters,test)}${test.chapters.map((c,k)=>chapter(c,k,five(test.items,test.chapters,k,true,test.lang))+rest(test,k)).join('')}</div>`;
     follow(app.querySelector('.tt-page'),test.theme,test.chapters);
   }
   function progress(form,values){
@@ -123,7 +128,7 @@ const NoeonThemed=(()=>{
     clear();const t=saved.themed;if(!t)return;
     const last=t.chapters.at(-1).scene,l=look(t.theme,last),answers=saved.attempt.answers;
     const band=document.createElement('section');band.className='tt-finale tt-'+pack(t.theme);band.style.backgroundImage=`linear-gradient(180deg,rgba(8,9,16,.25),rgba(8,9,16,.86)),url("${art(t.theme,last)}")`;band.style.backgroundPosition=l.at;
-    band.innerHTML=`<p class="tt-kicker">Путь пройден</p><h2>${esc(saved.title)}</h2><ol>${t.chapters.map((c,k)=>{const n=part(answers,t.chapters,k).filter(a=>a.correct).length;return `<li><span>${esc(c.title)}</span><b>${n}<small>/${size(c)}</small></b></li>`;}).join('')}</ol>`;
+    band.innerHTML=`<p class="tt-kicker">${words(t).over}</p><h2>${esc(saved.title)}</h2><ol>${t.chapters.map((c,k)=>{const n=part(answers,t.chapters,k).filter(a=>a.correct).length;return `<li><span>${esc(c.title)}</span><b>${n}<small>/${size(c)}</small></b></li>`;}).join('')}</ol>`;
     app.prepend(band);
   }
 

@@ -11,6 +11,7 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')&&!f.endsWith('.
   for(const c of t.chapters)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${c.scene}.webp`)),c.scene);
   const rests=js.match(new RegExp(`\\b${t.theme}:\\{[\\s\\S]*?\\n    \\}(,rests:.*)?`))?.[1]||'';
   for(const [,scene] of rests.matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
+  if(t.lang==='en')assert(!/[а-яё]/i.test(JSON.stringify(t)),t.id+': English test has Russian text');
   for(const i of t.items){
     assert.equal(i.assessment_id,t.id);
     if(i.options)for(let n=0;n<4;n++)assert.equal(grade(i,n).correct,n===i.correct_option_index,i.id);

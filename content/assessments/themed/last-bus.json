@@ -1,59 +1,60 @@
 {
   "id": "themed-last-bus",
-  "title": "Последний рейс: большая проверка",
+  "lang": "en",
+  "title": "The Last Bus",
   "theme": "lastbus",
   "level": "B2–C1",
-  "topics": "Времена · Сравнение · Пассив · Косвенная речь · Conditionals · Infinitive и -ing",
-  "summary": "Мрачный зомби-комикс. Команда старого автобуса едет к морю, а по дороге ей встречаются Рик, Ниган, Дэрил, Мишонн и другие. Восемь глав, 65 вопросов, шесть тем вперемешку.",
-  "intro": "Город опустел. Нора, Айрис, Том, Феликс и пёс Бисквит едут к морю на последнем автобусе, а по дороге к ним присоединяются Рик, Мишонн, Дэрил, Ниган и другие. Восемь глав, 65 вопросов. Темы идут вперемешку: форму подсказывает контекст.",
+  "topics": "Tenses · Comparison · Passive · Reported Speech · Conditionals · Infinitive and -ing",
+  "summary": "A dark, original zombie comic. A small group is trying to reach the sea on an old bus. Eight chapters, 65 questions, six topics mixed together.",
+  "intro": "The city is empty. A small group is heading for the sea on the last bus. Eight chapters, 65 questions. The topics are mixed, so let the context tell you which form you need.",
   "version": "themed-last-bus.1",
   "chapters": [
     {
       "scene": "street",
-      "title": "Пустой город",
-      "caption": "Свет погас во всём городе. На улице кто-то есть, но это уже не люди.",
+      "title": "The Empty City",
+      "caption": "Every light in the city is out. Someone is standing in the street, but they are not people any more.",
       "count": 8
     },
     {
       "scene": "hospital",
-      "title": "Больница",
-      "caption": "Длинный коридор, мигающая лампа и шкаф с лекарствами в самом конце.",
+      "title": "The Hospital",
+      "caption": "A long corridor, a broken lamp and a medicine cupboard at the far end.",
       "count": 8
     },
     {
       "scene": "road",
-      "title": "Шоссе",
-      "caption": "Брошенные машины до горизонта. Автобус едет медленно, но едет.",
+      "title": "The Motorway",
+      "caption": "Empty cars all the way to the horizon. The bus is slow, but it is still moving.",
       "count": 8
     },
     {
       "scene": "radio",
-      "title": "Голос в эфире",
-      "caption": "Старая радиовышка. Сквозь шум пробивается чужой голос.",
+      "title": "A Voice on the Radio",
+      "caption": "An old radio tower. A stranger is trying to get through the noise.",
       "count": 8
     },
     {
       "scene": "forest",
-      "title": "Туманный лес",
-      "caption": "Между деревьями кто-то стоит. Не один и не двое.",
+      "title": "The Forest in the Fog",
+      "caption": "Someone is standing between the trees. Not one of them. Not two.",
       "count": 8
     },
     {
       "scene": "bridge",
-      "title": "Старый мост",
-      "caption": "Река внизу, ржавое железо и единственная дорога на другой берег.",
+      "title": "The Old Bridge",
+      "caption": "A river below, rusty iron and the only road to the other side.",
       "count": 8
     },
     {
       "scene": "lighthouse",
-      "title": "Ночь у маяка",
-      "caption": "До рассвета шесть часов. Внизу уже стучат в дверь.",
+      "title": "The Night at the Lighthouse",
+      "caption": "Six hours until sunrise. They are already at the door.",
       "count": 8
     },
     {
       "scene": "harbour",
-      "title": "Рассвет",
-      "caption": "Красное солнце, холодная вода и белый корабль у края причала.",
+      "title": "Sunrise",
+      "caption": "A red sun, cold water and a white ship by the harbour wall.",
       "count": 9
     }
   ],
@@ -66,7 +67,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "When the lights finally went out, Nora (drive) the ambulance for eleven hours without a break.",
+      "prompt": "When the lights finally went out, Glenn (drive) the van for eleven hours without a break.",
       "practice_tenses": [
         "past_perfect_continuous"
       ],
@@ -76,7 +77,7 @@
       "rule_refs": [
         "content/tenses/03-past.md#past-perfect-continuous"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q01-b1",
@@ -92,11 +93,11 @@
           "rule_refs": [
             "content/tenses/03-past.md#past-perfect-continuous"
           ],
-          "explanation_ru": "For eleven hours до момента в прошлом: важна длительность."
+          "explanation_ru": "For eleven hours before a past moment: the length of the action matters."
         }
       ],
-      "answer_text": "When the lights finally went out, Nora had been driving the ambulance for eleven hours without a break.",
-      "explanation_ru": "For eleven hours до момента в прошлом: важна длительность."
+      "answer_text": "When the lights finally went out, Glenn had been driving the van for eleven hours without a break.",
+      "explanation_ru": "For eleven hours before a past moment: the length of the action matters."
     },
     {
       "id": "assess-themed-last-bus-q02",
@@ -116,7 +117,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "far more quiet as",
         "far quieter than",
@@ -125,7 +126,7 @@
       ],
       "correct_option_index": 1,
       "answer": "far quieter than",
-      "explanation_ru": "Far усиливает сравнительную степень, а сравниваем через than."
+      "explanation_ru": "Far makes a comparative stronger, and we compare with than."
     },
     {
       "id": "assess-themed-last-bus-q03",
@@ -145,7 +146,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -160,11 +161,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "Вещи забрали раньше, чем пришёл Рик: Past Perfect Passive."
+          "explanation_ru": "Somebody took the things before Rick arrived: Past Perfect Passive."
         }
       ],
       "answer_text": "Rick tried four shops on Mill Street, but everything useful had already been taken before he got there.",
-      "explanation_ru": "Вещи забрали раньше, чем пришёл Рик: Past Perfect Passive."
+      "explanation_ru": "Somebody took the things before Rick arrived: Past Perfect Passive."
     },
     {
       "id": "assess-themed-last-bus-q04",
@@ -184,7 +185,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q04-b1",
@@ -198,11 +199,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
           ],
-          "explanation_ru": "Совет через воображаемую ситуацию: If I were you."
+          "explanation_ru": "Advice through an imaginary situation: If I were you."
         }
       ],
       "answer_text": "If I were you, Carl, I wouldn't open that door without a torch.",
-      "explanation_ru": "Совет через воображаемую ситуацию: If I were you."
+      "explanation_ru": "Advice through an imaginary situation: If I were you."
     },
     {
       "id": "assess-themed-last-bus-q05",
@@ -222,7 +223,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q05-b1",
@@ -235,11 +236,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
           ],
-          "explanation_ru": "Остановился с целью наполнить бутылки, поэтому to + глагол."
+          "explanation_ru": "He stopped in order to fill the bottles, so we use to + verb."
         }
       ],
       "answer_text": "They were all thirsty, so Daryl stopped the van to fill their bottles at an old fountain.",
-      "explanation_ru": "Остановился с целью наполнить бутылки, поэтому to + глагол."
+      "explanation_ru": "He stopped in order to fill the bottles, so we use to + verb."
     },
     {
       "id": "assess-themed-last-bus-q06",
@@ -259,7 +260,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-perfect-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q06-b1",
@@ -274,11 +275,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-perfect-simple"
           ],
-          "explanation_ru": "Since breakfast — период от утра до настоящего момента."
+          "explanation_ru": "Since breakfast: a period from the morning up to now."
         }
       ],
       "answer_text": "Negan hasn't said a word since breakfast, which is very unusual for him.",
-      "explanation_ru": "Since breakfast — период от утра до настоящего момента."
+      "explanation_ru": "Since breakfast: a period from the morning up to now."
     },
     {
       "id": "assess-themed-last-bus-q07",
@@ -298,7 +299,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs17"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q07-b1",
@@ -312,11 +313,11 @@
           "rule_refs": [
             "content/theory/08-reported.md#rs17"
           ],
-          "explanation_ru": "После accuse somebody of нужна форма на -ing."
+          "explanation_ru": "After accuse somebody of we use the -ing form."
         }
       ],
       "answer_text": "Maggie was furious and accused Negan of eating the last tin of soup.",
-      "explanation_ru": "После accuse somebody of нужна форма на -ing."
+      "explanation_ru": "After accuse somebody of we use the -ing form."
     },
     {
       "id": "assess-themed-last-bus-q08",
@@ -336,7 +337,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q08-b1",
@@ -350,11 +351,11 @@
           "rule_refs": [
             "content/theory/06-comparison.md#degrees-of-comparison"
           ],
-          "explanation_ru": "Than требует сравнительной степени; сравниваем, как идти, то есть наречие."
+          "explanation_ru": "Than needs a comparative; we describe how to walk, so it is an adverb."
         }
       ],
       "answer_text": "The infected hear everything, so you will have to walk much more quietly than that, Glenn.",
-      "explanation_ru": "Than требует сравнительной степени; сравниваем, как идти, то есть наречие."
+      "explanation_ru": "Than needs a comparative; we describe how to walk, so it is an adverb."
     },
     {
       "id": "assess-themed-last-bus-q09",
@@ -374,7 +375,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs10"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "where he had hidden",
         "where had he hidden",
@@ -383,7 +384,7 @@
       ],
       "correct_option_index": 0,
       "answer": "where he had hidden",
-      "explanation_ru": "В косвенном вопросе прямой порядок слов, без did."
+      "explanation_ru": "A reported question has normal word order and no did."
     },
     {
       "id": "assess-themed-last-bus-q10",
@@ -403,7 +404,7 @@
       "rule_refs": [
         "content/tenses/03-past.md#past-continuous"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q10-b1",
@@ -416,11 +417,11 @@
           "rule_refs": [
             "content/tenses/03-past.md#past-continuous"
           ],
-          "explanation_ru": "At midnight — действие было в процессе в этот момент."
+          "explanation_ru": "At midnight: the action was in progress at that moment."
         }
       ],
       "answer_text": "Nobody answered the radio at midnight because Glenn was looking for bandages two floors below.",
-      "explanation_ru": "At midnight — действие было в процессе в этот момент."
+      "explanation_ru": "At midnight: the action was in progress at that moment."
     },
     {
       "id": "assess-themed-last-bus-q11",
@@ -440,7 +441,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-modals"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "answer_profile": "english-standard-v2",
       "options": [
         "must have taken",
@@ -450,7 +451,7 @@
       ],
       "correct_option_index": 3,
       "answer": "must have been taken",
-      "explanation_ru": "Уверенный вывод о прошлом, бинты забрали: must have been + V3."
+      "explanation_ru": "A strong guess about the past, and somebody took the bandages: must have been + V3."
     },
     {
       "id": "assess-themed-last-bus-q12",
@@ -460,7 +461,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "Nora will never forget (see) those long rows of empty beds for the first time.",
+      "prompt": "Maggie will never forget (see) those long rows of empty beds for the first time.",
       "practice_tenses": [
         "ig_meaning"
       ],
@@ -470,7 +471,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q12-b1",
@@ -484,11 +485,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
           ],
-          "explanation_ru": "Воспоминание о том, что уже было, поэтому -ing."
+          "explanation_ru": "A memory of something that has already happened, so we use -ing."
         }
       ],
-      "answer_text": "Nora will never forget seeing those long rows of empty beds for the first time.",
-      "explanation_ru": "Воспоминание о том, что уже было, поэтому -ing."
+      "answer_text": "Maggie will never forget seeing those long rows of empty beds for the first time.",
+      "explanation_ru": "A memory of something that has already happened, so we use -ing."
     },
     {
       "id": "assess-themed-last-bus-q13",
@@ -508,7 +509,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-third"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q13-b1",
@@ -523,11 +524,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-third"
           ],
-          "explanation_ru": "Нереальное прошлое: в главной части would have + V3."
+          "explanation_ru": "An unreal past: would have + V3 in the main clause."
         }
       ],
       "answer_text": "If the electricity hadn't failed last week, the medicine in the fridge wouldn't have gone bad.",
-      "explanation_ru": "Нереальное прошлое: в главной части would have + V3."
+      "explanation_ru": "An unreal past: would have + V3 in the main clause."
     },
     {
       "id": "assess-themed-last-bus-q14",
@@ -537,7 +538,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "There were ___ bandages in the cupboard than Nora had hoped, but it was better than nothing.",
+      "prompt": "There were ___ bandages in the cupboard than Carol had hoped, but it was better than nothing.",
       "practice_tenses": [
         "cp_fewer_less"
       ],
@@ -547,7 +548,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "less",
         "few",
@@ -556,7 +557,7 @@
       ],
       "correct_option_index": 2,
       "answer": "fewer",
-      "explanation_ru": "Bandages исчисляемое, и дальше than: fewer."
+      "explanation_ru": "Bandages are countable and than follows, so we need fewer."
     },
     {
       "id": "assess-themed-last-bus-q15",
@@ -576,7 +577,7 @@
       "rule_refs": [
         "content/tenses/03-past.md#past-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q15-b1",
@@ -589,11 +590,11 @@
           "rule_refs": [
             "content/tenses/03-past.md#past-simple"
           ],
-          "explanation_ru": "Two days ago — законченное время в прошлом."
+          "explanation_ru": "Two days ago is a finished time in the past."
         }
       ],
       "answer_text": "Carol found this torch in the hospital two days ago, and she hasn't lent it to anyone since.",
-      "explanation_ru": "Two days ago — законченное время в прошлом."
+      "explanation_ru": "Two days ago is a finished time in the past."
     },
     {
       "id": "assess-themed-last-bus-q16",
@@ -613,7 +614,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q16-b1",
@@ -626,11 +627,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
           ],
-          "explanation_ru": "Не забыть сделать в будущем: remember + to."
+          "explanation_ru": "Not to forget something you still have to do: remember + to."
         }
       ],
       "answer_text": "Please remember to lock the back door when you leave, or we will all have visitors tonight.",
-      "explanation_ru": "Не забыть сделать в будущем: remember + to."
+      "explanation_ru": "Not to forget something you still have to do: remember + to."
     },
     {
       "id": "assess-themed-last-bus-q17",
@@ -640,7 +641,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "The whole bus smells of oil because Iris (repair) the engine since dawn, and she still hasn't finished.",
+      "prompt": "The whole bus smells of oil because Daryl (repair) the engine since dawn, and she still hasn't finished.",
       "practice_tenses": [
         "present_perfect_continuous"
       ],
@@ -650,7 +651,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-perfect-continuous"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q17-b1",
@@ -664,11 +665,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-perfect-continuous"
           ],
-          "explanation_ru": "Since dawn, и работа ещё не закончена."
+          "explanation_ru": "Since dawn, and the work is not finished yet."
         }
       ],
-      "answer_text": "The whole bus smells of oil because Iris has been repairing the engine since dawn, and she still hasn't finished.",
-      "explanation_ru": "Since dawn, и работа ещё не закончена."
+      "answer_text": "The whole bus smells of oil because Daryl has been repairing the engine since dawn, and she still hasn't finished.",
+      "explanation_ru": "Since dawn, and the work is not finished yet."
     },
     {
       "id": "assess-themed-last-bus-q18",
@@ -688,7 +689,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q18-b1",
@@ -702,11 +703,11 @@
           "rule_refs": [
             "content/theory/06-comparison.md#degrees-of-comparison"
           ],
-          "explanation_ru": "The… the…: обе части в сравнительной степени."
+          "explanation_ru": "The… the…: both parts need a comparative."
         }
       ],
       "answer_text": "The further Rick and the others got from the city, the safer they felt.",
-      "explanation_ru": "The… the…: обе части в сравнительной степени."
+      "explanation_ru": "The… the…: both parts need a comparative."
     },
     {
       "id": "assess-themed-last-bus-q19",
@@ -726,7 +727,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -741,11 +742,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "Происходит прямо сейчас, и едут за нами: Present Continuous Passive."
+          "explanation_ru": "It is happening right now, and somebody is following us: Present Continuous Passive."
         }
       ],
       "answer_text": "Look in the mirror! We are being followed by a grey van with no lights on.",
-      "explanation_ru": "Происходит прямо сейчас, и едут за нами: Present Continuous Passive."
+      "explanation_ru": "It is happening right now, and somebody is following us: Present Continuous Passive."
     },
     {
       "id": "assess-themed-last-bus-q20",
@@ -755,7 +756,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "We won't reach the coast by Friday ___ Daryl finds some diesel today.",
+      "prompt": "We won't reach the coast by Friday ___ Glenn finds some diesel today.",
       "practice_tenses": [
         "cd_conj"
       ],
@@ -765,7 +766,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-unless"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "if",
         "unless",
@@ -774,7 +775,7 @@
       ],
       "correct_option_index": 1,
       "answer": "unless",
-      "explanation_ru": "Unless = if not: не доедем, если он не найдёт топливо."
+      "explanation_ru": "Unless = if not: we won't get there if he doesn't find any."
     },
     {
       "id": "assess-themed-last-bus-q21",
@@ -784,7 +785,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "At night Tom avoids (use) the front lights, because they bring the infected out of the fields.",
+      "prompt": "At night Carol avoids (use) the front lights, because they bring the infected out of the fields.",
       "practice_tenses": [
         "ig_verb_ing"
       ],
@@ -794,7 +795,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q21-b1",
@@ -807,11 +808,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
           ],
-          "explanation_ru": "После avoid нужна форма на -ing."
+          "explanation_ru": "After avoid we use the -ing form."
         }
       ],
-      "answer_text": "At night Tom avoids using the front lights, because they bring the infected out of the fields.",
-      "explanation_ru": "После avoid нужна форма на -ing."
+      "answer_text": "At night Carol avoids using the front lights, because they bring the infected out of the fields.",
+      "explanation_ru": "After avoid we use the -ing form."
     },
     {
       "id": "assess-themed-last-bus-q22",
@@ -831,7 +832,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs16"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q22-b1",
@@ -844,11 +845,11 @@
           "rule_refs": [
             "content/theory/08-reported.md#rs16"
           ],
-          "explanation_ru": "После refuse нужен to + глагол."
+          "explanation_ru": "After refuse we use to + verb."
         }
       ],
       "answer_text": "Negan refused to push the bus up the hill, although everyone else was already pushing it.",
-      "explanation_ru": "После refuse нужен to + глагол."
+      "explanation_ru": "After refuse we use to + verb."
     },
     {
       "id": "assess-themed-last-bus-q23",
@@ -868,7 +869,7 @@
       "rule_refs": [
         "content/tenses/04-future.md#future-time-clauses"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q23-b1",
@@ -883,11 +884,11 @@
           "rule_refs": [
             "content/tenses/04-future.md#future-time-clauses"
           ],
-          "explanation_ru": "После as soon as о будущем говорим без will."
+          "explanation_ru": "After as soon as we talk about the future without will."
         }
       ],
       "answer_text": "It's getting late, so we'll stop for the night as soon as Rick finds a safe place.",
-      "explanation_ru": "После as soon as о будущем говорим без will."
+      "explanation_ru": "After as soon as we talk about the future without will."
     },
     {
       "id": "assess-themed-last-bus-q24",
@@ -897,7 +898,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "The bus is making a terrible noise, so Tom is going to have the brakes (check) by Iris tonight.",
+      "prompt": "The bus is making a terrible noise, so Rick is going to have the brakes (check) by Daryl tonight.",
       "practice_tenses": [
         "pv_D7"
       ],
@@ -907,7 +908,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-causative"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -921,11 +922,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-causative"
           ],
-          "explanation_ru": "Have something done: тормоза проверит не он сам, а Айрис."
+          "explanation_ru": "Have something done: Daryl will check the brakes, not Rick himself."
         }
       ],
-      "answer_text": "The bus is making a terrible noise, so Tom is going to have the brakes checked by Iris tonight.",
-      "explanation_ru": "Have something done: тормоза проверит не он сам, а Айрис."
+      "answer_text": "The bus is making a terrible noise, so Rick is going to have the brakes checked by Daryl tonight.",
+      "explanation_ru": "Have something done: Daryl will check the brakes, not Rick himself."
     },
     {
       "id": "assess-themed-last-bus-q25",
@@ -945,7 +946,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs12"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q25-b1",
@@ -958,11 +959,11 @@
           "rule_refs": [
             "content/theory/08-reported.md#rs12"
           ],
-          "explanation_ru": "Запрет передаём через tell + кому + not to."
+          "explanation_ru": "We report a negative order with tell + person + not to."
         }
       ],
       "answer_text": "“Don't use the main road after dark!” The voice on the radio told Glenn not to use the main road after dark.",
-      "explanation_ru": "Запрет передаём через tell + кому + not to."
+      "explanation_ru": "We report a negative order with tell + person + not to."
     },
     {
       "id": "assess-themed-last-bus-q26",
@@ -972,7 +973,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "The signal was bad yesterday, but today it is even (bad), and Felix can catch only every third word.",
+      "prompt": "The signal was bad yesterday, but today it is even (bad), and Carl can catch only every third word.",
       "practice_tenses": [
         "cp_even_still"
       ],
@@ -982,7 +983,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q26-b1",
@@ -995,11 +996,11 @@
           "rule_refs": [
             "content/theory/06-comparison.md#degrees-of-comparison"
           ],
-          "explanation_ru": "Even усиливает сравнительную степень; bad — особая форма."
+          "explanation_ru": "Even makes a comparative stronger; bad has an irregular form."
         }
       ],
-      "answer_text": "The signal was bad yesterday, but today it is even worse, and Felix can catch only every third word.",
-      "explanation_ru": "Even усиливает сравнительную степень; bad — особая форма."
+      "answer_text": "The signal was bad yesterday, but today it is even worse, and Carl can catch only every third word.",
+      "explanation_ru": "Even makes a comparative stronger; bad has an irregular form."
     },
     {
       "id": "assess-themed-last-bus-q27",
@@ -1019,7 +1020,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs04"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "had left",
         "has left",
@@ -1028,7 +1029,7 @@
       ],
       "correct_option_index": 0,
       "answer": "had left",
-      "explanation_ru": "Рассказ о прошлом после said: сдвиг в Past Perfect."
+      "explanation_ru": "A story about an earlier past after said: we move back to the Past Perfect."
     },
     {
       "id": "assess-themed-last-bus-q28",
@@ -1048,7 +1049,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-wish-main"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q28-b1",
@@ -1062,11 +1063,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-wish-main"
           ],
-          "explanation_ru": "Сожаление о вчерашнем: wish + Past Perfect."
+          "explanation_ru": "A regret about yesterday: wish + Past Perfect."
         }
       ],
       "answer_text": "Carl lost their only map yesterday, and now he wishes he had been more careful with it.",
-      "explanation_ru": "Сожаление о вчерашнем: wish + Past Perfect."
+      "explanation_ru": "A regret about yesterday: wish + Past Perfect."
     },
     {
       "id": "assess-themed-last-bus-q29",
@@ -1086,7 +1087,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q29-b1",
@@ -1099,11 +1100,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-simple"
           ],
-          "explanation_ru": "Every six hours — регулярное действие."
+          "explanation_ru": "Every six hours: a regular action."
         }
       ],
       "answer_text": "The lighthouse sends the same message every six hours, so write it down when it comes again.",
-      "explanation_ru": "Every six hours — регулярное действие."
+      "explanation_ru": "Every six hours: a regular action."
     },
     {
       "id": "assess-themed-last-bus-q30",
@@ -1123,7 +1124,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -1138,11 +1139,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "Since связывает прошлое с настоящим; сообщения получены, значит пассив."
+          "explanation_ru": "Since connects the past with now; somebody received the messages, so it is passive."
         }
       ],
       "answer_text": "Good news, Michonne! Two more messages have been received from the lighthouse since we last spoke.",
-      "explanation_ru": "Since связывает прошлое с настоящим; сообщения получены, значит пассив."
+      "explanation_ru": "Since connects the past with now; somebody received the messages, so it is passive."
     },
     {
       "id": "assess-themed-last-bus-q31",
@@ -1162,7 +1163,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q31-b1",
@@ -1175,11 +1176,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
           ],
-          "explanation_ru": "Кажется сейчас, а потерял раньше: to have + V3."
+          "explanation_ru": "It seems so now, but he lost it earlier: to have + V3."
         }
       ],
       "answer_text": "The voice on the radio is very weak now: the man seems to have lost all hope some time last week.",
-      "explanation_ru": "Кажется сейчас, а потерял раньше: to have + V3."
+      "explanation_ru": "It seems so now, but he lost it earlier: to have + V3."
     },
     {
       "id": "assess-themed-last-bus-q32",
@@ -1199,7 +1200,7 @@
       "rule_refs": [
         "content/tenses/04-future.md#be-going-to"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q32-b1",
@@ -1213,11 +1214,11 @@
           "rule_refs": [
             "content/tenses/04-future.md#be-going-to"
           ],
-          "explanation_ru": "Прогноз по тому, что видно сейчас: be going to."
+          "explanation_ru": "A prediction from what we can see now: be going to."
         }
       ],
       "answer_text": "Look at those black clouds over the radio tower! It is going to rain any minute now.",
-      "explanation_ru": "Прогноз по тому, что видно сейчас: be going to."
+      "explanation_ru": "A prediction from what we can see now: be going to."
     },
     {
       "id": "assess-themed-last-bus-q33",
@@ -1237,7 +1238,7 @@
       "rule_refs": [
         "content/tenses/03-past.md#past-perfect-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q33-b1",
@@ -1251,11 +1252,11 @@
           "rule_refs": [
             "content/tenses/03-past.md#past-perfect-simple"
           ],
-          "explanation_ru": "Ушли раньше, чем приехал автобус: Past Perfect."
+          "explanation_ru": "They left before the bus arrived: Past Perfect."
         }
       ],
       "answer_text": "The fire was still warm, so somebody had left the camp only minutes before they arrived.",
-      "explanation_ru": "Ушли раньше, чем приехал автобус: Past Perfect."
+      "explanation_ru": "They left before the bus arrived: Past Perfect."
     },
     {
       "id": "assess-themed-last-bus-q34",
@@ -1275,7 +1276,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-make-let"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "to take",
         "taking",
@@ -1284,7 +1285,7 @@
       ],
       "correct_option_index": 3,
       "answer": "take",
-      "explanation_ru": "Make + кого-то + глагол без to."
+      "explanation_ru": "Make + person + verb without to."
     },
     {
       "id": "assess-themed-last-bus-q35",
@@ -1304,7 +1305,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-reporting"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -1318,11 +1319,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-reporting"
           ],
-          "explanation_ru": "Считают сейчас, а спаслись раньше, поэтому перфектный инфинитив."
+          "explanation_ru": "People believe it now, but the escape was earlier, so we use to have + V3."
         }
       ],
       "answer_text": "During the first week of the disaster last spring, forty people are believed to have escaped through this forest.",
-      "explanation_ru": "Считают сейчас, а спаслись раньше, поэтому перфектный инфинитив."
+      "explanation_ru": "People believe it now, but the escape was earlier, so we use to have + V3."
     },
     {
       "id": "assess-themed-last-bus-q36",
@@ -1342,7 +1343,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs17"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q36-b1",
@@ -1358,11 +1359,11 @@
           "rule_refs": [
             "content/theory/08-reported.md#rs17"
           ],
-          "explanation_ru": "После admit нужна форма на -ing."
+          "explanation_ru": "After admit we use the -ing form."
         }
       ],
       "answer_text": "Daryl looked at the floor and finally admitted falling asleep on guard the night before.",
-      "explanation_ru": "После admit нужна форма на -ing."
+      "explanation_ru": "After admit we use the -ing form."
     },
     {
       "id": "assess-themed-last-bus-q37",
@@ -1372,7 +1373,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "If Iris hadn't learned to fix engines years ago, they (still / walk) through this forest now.",
+      "prompt": "If Daryl hadn't learned to fix engines years ago, they (still / walk) through this forest now.",
       "practice_tenses": [
         "cd_mixed"
       ],
@@ -1382,7 +1383,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-mixed"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q37-b1",
@@ -1397,11 +1398,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-mixed"
           ],
-          "explanation_ru": "Условие в прошлом, а результат сейчас: would be + -ing."
+          "explanation_ru": "The condition is in the past, but the result is now: would be + -ing."
         }
       ],
-      "answer_text": "If Iris hadn't learned to fix engines years ago, they would still be walking through this forest now.",
-      "explanation_ru": "Условие в прошлом, а результат сейчас: would be + -ing."
+      "answer_text": "If Daryl hadn't learned to fix engines years ago, they would still be walking through this forest now.",
+      "explanation_ru": "The condition is in the past, but the result is now: would be + -ing."
     },
     {
       "id": "assess-themed-last-bus-q38",
@@ -1411,7 +1412,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "“Why are your boots so wet, Carl?” “Because I (look) for the dog by the river all morning.”",
+      "prompt": "“Why are your boots so wet, Carl?” “Because I (look) for dry wood by the river all morning.”",
       "practice_tenses": [
         "present_perfect_continuous"
       ],
@@ -1421,7 +1422,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-perfect-continuous"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q38-b1",
@@ -1435,11 +1436,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-perfect-continuous"
           ],
-          "explanation_ru": "Долгое действие до настоящего момента, его след виден сейчас."
+          "explanation_ru": "A long action up to now, and we can see its result."
         }
       ],
-      "answer_text": "“Why are your boots so wet, Carl?” “Because I have been looking for the dog by the river all morning.”",
-      "explanation_ru": "Долгое действие до настоящего момента, его след виден сейчас."
+      "answer_text": "“Why are your boots so wet, Carl?” “Because I have been looking for dry wood by the river all morning.”",
+      "explanation_ru": "A long action up to now, and we can see its result."
     },
     {
       "id": "assess-themed-last-bus-q39",
@@ -1459,7 +1460,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "so wide than",
         "wider as",
@@ -1468,7 +1469,7 @@
       ],
       "correct_option_index": 2,
       "answer": "as wide as",
-      "explanation_ru": "Not as + обычная форма + as."
+      "explanation_ru": "Not as + normal adjective + as."
     },
     {
       "id": "assess-themed-last-bus-q40",
@@ -1488,7 +1489,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-rather"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q40-b1",
@@ -1502,11 +1503,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-rather"
           ],
-          "explanation_ru": "Would rather + другой человек: дальше прошедшая форма."
+          "explanation_ru": "Would rather + another person: a past form follows."
         }
       ],
       "answer_text": "It's too dark in here, Carl. I'd rather you didn't go any further on your own.",
-      "explanation_ru": "Would rather + другой человек: дальше прошедшая форма."
+      "explanation_ru": "Would rather + another person: a past form follows."
     },
     {
       "id": "assess-themed-last-bus-q41",
@@ -1526,7 +1527,7 @@
       "rule_refs": [
         "content/tenses/04-future.md#future-continuous-will-be-v-ing"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q41-b1",
@@ -1540,11 +1541,11 @@
           "rule_refs": [
             "content/tenses/04-future.md#future-continuous-will-be-v-ing"
           ],
-          "explanation_ru": "At this time tomorrow — процесс в точный момент в будущем."
+          "explanation_ru": "At this time tomorrow: an action in progress at an exact future moment."
         }
       ],
       "answer_text": "Get some sleep while you can, Maggie: at this time tomorrow, we will be crossing the old railway bridge.",
-      "explanation_ru": "At this time tomorrow — процесс в точный момент в будущем."
+      "explanation_ru": "At this time tomorrow: an action in progress at an exact future moment."
     },
     {
       "id": "assess-themed-last-bus-q42",
@@ -1564,7 +1565,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "so long than",
         "as long as",
@@ -1573,7 +1574,7 @@
       ],
       "correct_option_index": 1,
       "answer": "as long as",
-      "explanation_ru": "Twice + as … as: вдвое длиннее."
+      "explanation_ru": "Twice + as … as: two times the length."
     },
     {
       "id": "assess-themed-last-bus-q43",
@@ -1583,7 +1584,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "Biscuit can't stand (leave) alone, so he barks every time the others go out without him.",
+      "prompt": "Negan can't stand (leave) alone, so he sings loudly every time the others go out without him.",
       "practice_tenses": [
         "pv_D4"
       ],
@@ -1593,7 +1594,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-nonfinite"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -1607,11 +1608,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-nonfinite"
           ],
-          "explanation_ru": "После can't stand нужен -ing, а оставляют его самого: being + V3."
+          "explanation_ru": "After can't stand we use -ing, and the others leave him: being + V3."
         }
       ],
-      "answer_text": "Biscuit can't stand being left alone, so he barks every time the others go out without him.",
-      "explanation_ru": "После can't stand нужен -ing, а оставляют его самого: being + V3."
+      "answer_text": "Negan can't stand being left alone, so he sings loudly every time the others go out without him.",
+      "explanation_ru": "After can't stand we use -ing, and the others leave him: being + V3."
     },
     {
       "id": "assess-themed-last-bus-q44",
@@ -1631,7 +1632,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-inversion"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "Had they known",
         "Have they known",
@@ -1640,7 +1641,7 @@
       ],
       "correct_option_index": 0,
       "answer": "Had they known",
-      "explanation_ru": "Условие без if: Had + подлежащее + V3."
+      "explanation_ru": "A condition without if: Had + subject + V3."
     },
     {
       "id": "assess-themed-last-bus-q45",
@@ -1660,7 +1661,7 @@
       "rule_refs": [
         "content/tenses/03-past.md#past-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q45-b1",
@@ -1673,11 +1674,11 @@
           "rule_refs": [
             "content/tenses/03-past.md#past-simple"
           ],
-          "explanation_ru": "Законченный период в прошлом, события идут по порядку."
+          "explanation_ru": "A finished period in the past; the events follow one another."
         }
       ],
       "answer_text": "For a full minute after the bridge fell, nobody spoke; then Negan began to laugh.",
-      "explanation_ru": "Законченный период в прошлом, события идут по порядку."
+      "explanation_ru": "A finished period in the past; the events follow one another."
     },
     {
       "id": "assess-themed-last-bus-q46",
@@ -1697,7 +1698,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q46-b1",
@@ -1710,11 +1711,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
           ],
-          "explanation_ru": "Be used to = привыкнуть; здесь to — предлог, дальше -ing."
+          "explanation_ru": "Be used to = be familiar with; here to is a preposition, so -ing follows."
         }
       ],
       "answer_text": "After three months on the road, Carol is used to sleeping with one eye open.",
-      "explanation_ru": "Be used to = привыкнуть; здесь to — предлог, дальше -ing."
+      "explanation_ru": "Be used to = be familiar with; here to is a preposition, so -ing follows."
     },
     {
       "id": "assess-themed-last-bus-q47",
@@ -1734,7 +1735,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs18"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q47-b1",
@@ -1747,11 +1748,11 @@
           "rule_refs": [
             "content/theory/08-reported.md#rs18"
           ],
-          "explanation_ru": "После suggest нужна форма на -ing."
+          "explanation_ru": "After suggest we use the -ing form."
         }
       ],
       "answer_text": "Glenn suggested waiting until morning, as nobody could see the road any more.",
-      "explanation_ru": "После suggest нужна форма на -ing."
+      "explanation_ru": "After suggest we use the -ing form."
     },
     {
       "id": "assess-themed-last-bus-q48",
@@ -1771,7 +1772,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q48-b1",
@@ -1784,11 +1785,11 @@
           "rule_refs": [
             "content/theory/06-comparison.md#degrees-of-comparison"
           ],
-          "explanation_ru": "Сравнительная степень дважды: всё слабее и слабее."
+          "explanation_ru": "Two comparatives together: the bridge was losing strength all the time."
         }
       ],
       "answer_text": "The river was rising fast, and the old bridge was getting weaker and weaker every minute.",
-      "explanation_ru": "Сравнительная степень дважды: всё слабее и слабее."
+      "explanation_ru": "Two comparatives together: the bridge was losing strength all the time."
     },
     {
       "id": "assess-themed-last-bus-q49",
@@ -1808,7 +1809,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-continuous"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q49-b1",
@@ -1822,11 +1823,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-continuous"
           ],
-          "explanation_ru": "Происходит прямо сейчас, на глазах у героев."
+          "explanation_ru": "It is happening right now, in front of them."
         }
       ],
       "answer_text": "Turn off the torch and don't move! They are coming up the stairs.",
-      "explanation_ru": "Происходит прямо сейчас, на глазах у героев."
+      "explanation_ru": "It is happening right now, in front of them."
     },
     {
       "id": "assess-themed-last-bus-q50",
@@ -1846,7 +1847,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q50-b1",
@@ -1859,11 +1860,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
           ],
-          "explanation_ru": "Too + прилагательное + for кого + to."
+          "explanation_ru": "Too + adjective + for somebody + to."
         }
       ],
       "answer_text": "The room was too dark for Rick to see who was standing by the window.",
-      "explanation_ru": "Too + прилагательное + for кого + to."
+      "explanation_ru": "Too + adjective + for somebody + to."
     },
     {
       "id": "assess-themed-last-bus-q51",
@@ -1883,7 +1884,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-time"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q51-b1",
@@ -1897,11 +1898,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-time"
           ],
-          "explanation_ru": "It's high time + прошедшая форма: давно пора."
+          "explanation_ru": "It's high time + past form: we should already be doing it."
         }
       ],
       "answer_text": "It's high time we left this place: the front door won't last much longer.",
-      "explanation_ru": "It's high time + прошедшая форма: давно пора."
+      "explanation_ru": "It's high time + past form: we should already be doing it."
     },
     {
       "id": "assess-themed-last-bus-q52",
@@ -1921,7 +1922,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs09"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "would the door hold",
         "if would the door hold",
@@ -1930,7 +1931,7 @@
       ],
       "correct_option_index": 3,
       "answer": "if the door would hold",
-      "explanation_ru": "Общий вопрос передаём через if и прямой порядок слов."
+      "explanation_ru": "We report a yes/no question with if and normal word order."
     },
     {
       "id": "assess-themed-last-bus-q53",
@@ -1950,7 +1951,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -1965,11 +1966,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "К рассвету свечи уже израсходуют: Future Perfect Passive."
+          "explanation_ru": "Somebody will use the candles before sunrise: Future Perfect Passive."
         }
       ],
       "answer_text": "By the time the sun rises tomorrow, all our candles will have been used, so we need another source of light.",
-      "explanation_ru": "К рассвету свечи уже израсходуют: Future Perfect Passive."
+      "explanation_ru": "Somebody will use the candles before sunrise: Future Perfect Passive."
     },
     {
       "id": "assess-themed-last-bus-q54",
@@ -1989,7 +1990,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs04"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "must to stay",
         "has to stay",
@@ -1998,7 +1999,7 @@
       ],
       "correct_option_index": 2,
       "answer": "had to stay",
-      "explanation_ru": "Must после told превращается в had to."
+      "explanation_ru": "Must changes to had to after told."
     },
     {
       "id": "assess-themed-last-bus-q55",
@@ -2018,7 +2019,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "the longest night",
         "the longest nights",
@@ -2027,7 +2028,7 @@
       ],
       "correct_option_index": 1,
       "answer": "the longest nights",
-      "explanation_ru": "One of + the + превосходная степень + множественное число."
+      "explanation_ru": "One of + the + superlative + plural noun."
     },
     {
       "id": "assess-themed-last-bus-q56",
@@ -2047,7 +2048,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-but-for"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "But for",
         "Unless",
@@ -2056,7 +2057,7 @@
       ],
       "correct_option_index": 0,
       "answer": "But for",
-      "explanation_ru": "But for + существительное: если бы не свет."
+      "explanation_ru": "But for + noun means \"if it had not been for\"."
     },
     {
       "id": "assess-themed-last-bus-q57",
@@ -2066,7 +2067,7 @@
       "content_version": "themed-last-bus.1",
       "assessment_id": "themed-last-bus",
       "response_contract": "bounded-v1",
-      "prompt": "This is the first time Biscuit (see) the sea, and he is barking at every wave.",
+      "prompt": "This is the first time Carl (see) the sea, and he can't stop smiling.",
       "practice_tenses": [
         "present_perfect"
       ],
@@ -2076,7 +2077,7 @@
       "rule_refs": [
         "content/tenses/02-present.md#present-perfect-simple"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q57-b1",
@@ -2092,11 +2093,11 @@
           "rule_refs": [
             "content/tenses/02-present.md#present-perfect-simple"
           ],
-          "explanation_ru": "This is the first time требует Present Perfect."
+          "explanation_ru": "This is the first time needs the Present Perfect."
         }
       ],
-      "answer_text": "This is the first time Biscuit has seen the sea, and he is barking at every wave.",
-      "explanation_ru": "This is the first time требует Present Perfect."
+      "answer_text": "This is the first time Carl has seen the sea, and he can't stop smiling.",
+      "explanation_ru": "This is the first time needs the Present Perfect."
     },
     {
       "id": "assess-themed-last-bus-q58",
@@ -2116,7 +2117,7 @@
       "rule_refs": [
         "content/theory/06-comparison.md#degrees-of-comparison"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q58-b1",
@@ -2129,11 +2130,11 @@
           "rule_refs": [
             "content/theory/06-comparison.md#degrees-of-comparison"
           ],
-          "explanation_ru": "By far усиливает превосходную степень; перед ней нужен the."
+          "explanation_ru": "By far makes a superlative stronger, and it needs the."
         }
       ],
       "answer_text": "The island is by far the safest place they have heard of since the trouble began.",
-      "explanation_ru": "By far усиливает превосходную степень; перед ней нужен the."
+      "explanation_ru": "By far makes a superlative stronger, and it needs the."
     },
     {
       "id": "assess-themed-last-bus-q59",
@@ -2153,7 +2154,7 @@
       "rule_refs": [
         "content/theory/08-reported.md#rs10"
       ],
-      "title": "Выберите один правильный ответ.",
+      "title": "Choose the correct answer.",
       "options": [
         "when does the ferry leave",
         "when leaves the ferry",
@@ -2162,7 +2163,7 @@
       ],
       "correct_option_index": 3,
       "answer": "when the ferry leaves",
-      "explanation_ru": "После could you tell me прямой порядок слов."
+      "explanation_ru": "After could you tell me we use normal word order."
     },
     {
       "id": "assess-themed-last-bus-q60",
@@ -2182,7 +2183,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q60-b1",
@@ -2195,11 +2196,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
           ],
-          "explanation_ru": "Persuade + кого-то + to."
+          "explanation_ru": "Persuade + person + to."
         }
       ],
       "answer_text": "It took an hour, but in the end Michonne persuaded Negan to leave his motorbike on the shore.",
-      "explanation_ru": "Persuade + кого-то + to."
+      "explanation_ru": "Persuade + person + to."
     },
     {
       "id": "assess-themed-last-bus-q61",
@@ -2219,7 +2220,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -2233,11 +2234,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "While — процесс в прошлом; ящики несли, значит пассив."
+          "explanation_ru": "While shows a process in the past; people carried the boxes, so it is passive."
         }
       ],
       "answer_text": "While the last boxes were being carried on board, Carl fell asleep on a pile of old coats.",
-      "explanation_ru": "While — процесс в прошлом; ящики несли, значит пассив."
+      "explanation_ru": "While shows a process in the past; people carried the boxes, so it is passive."
     },
     {
       "id": "assess-themed-last-bus-q62",
@@ -2257,7 +2258,7 @@
       "rule_refs": [
         "content/conditionals/12-conditionals-rule.html#cd-wish-would"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q62-b1",
@@ -2271,11 +2272,11 @@
           "rule_refs": [
             "content/conditionals/12-conditionals-rule.html#cd-wish-would"
           ],
-          "explanation_ru": "Раздражает чужое поведение: wish + would."
+          "explanation_ru": "Somebody's behaviour annoys us: wish + would."
         }
       ],
       "answer_text": "Negan has been singing for two hours, and nobody can sleep. I wish he would stop!",
-      "explanation_ru": "Раздражает чужое поведение: wish + would."
+      "explanation_ru": "Somebody's behaviour annoys us: wish + would."
     },
     {
       "id": "assess-themed-last-bus-q63",
@@ -2295,7 +2296,7 @@
       "rule_refs": [
         "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q63-b1",
@@ -2308,11 +2309,11 @@
           "rule_refs": [
             "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
           ],
-          "explanation_ru": "После worth нужна форма на -ing."
+          "explanation_ru": "After worth we use the -ing form."
         }
       ],
       "answer_text": "The journey was terrible, but Maggie believes the island is worth fighting for.",
-      "explanation_ru": "После worth нужна форма на -ing."
+      "explanation_ru": "After worth we use the -ing form."
     },
     {
       "id": "assess-themed-last-bus-q64",
@@ -2332,7 +2333,7 @@
       "rule_refs": [
         "content/passive/07-passive.md#pv-table"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "answer_profile": "english-standard-v2",
       "blanks": [
         {
@@ -2349,11 +2350,11 @@
           "rule_refs": [
             "content/passive/07-passive.md#pv-table"
           ],
-          "explanation_ru": "Общее правило; дом получает семья, значит пассив."
+          "explanation_ru": "A general rule; the family receives the house, so it is passive."
         }
       ],
       "answer_text": "According to the rules of the island, every new family is given a small house on arrival.",
-      "explanation_ru": "Общее правило; дом получает семья, значит пассив."
+      "explanation_ru": "A general rule; the family receives the house, so it is passive."
     },
     {
       "id": "assess-themed-last-bus-q65",
@@ -2373,7 +2374,7 @@
       "rule_refs": [
         "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
       ],
-      "title": "Раскройте скобки.",
+      "title": "Open the brackets.",
       "blanks": [
         {
           "id": "assess-themed-last-bus-q65-b1",
@@ -2387,11 +2388,11 @@
           "rule_refs": [
             "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
           ],
-          "explanation_ru": "By next spring — результат к моменту в будущем."
+          "explanation_ru": "By next spring: a result before a future moment."
         }
       ],
       "answer_text": "Life on the island won't be easy, but by next spring they will have built thirty new houses.",
-      "explanation_ru": "By next spring — результат к моменту в будущем."
+      "explanation_ru": "By next spring: a result before a future moment."
     }
   ]
 }

@@ -69,7 +69,7 @@ body[data-themed] .site-footer{visibility:hidden}
 .tt-page .test-note{margin:12px 0;padding:14px 18px;border:1px solid #cdb88f;border-radius:6px;background:#f6eedd;box-shadow:0 14px 34px rgba(0,0,0,.42)}
 
 /* «Последний рейс»: чёрно-белый комикс с одним красным. Картинки и герои авторские. */
-@font-face{font-family:'Rubik Dirt';src:url(themed/rubik-dirt-lat.woff2)format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:'Rubik Dirt';src:url(themed/rubik-dirt-lat.woff2?v=2)format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:'Rubik Dirt';src:url(themed/rubik-dirt-cyr.woff2)format('woff2');font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 body[data-themed=lastbus],[data-themed=lastbus] .tt-stage{background:#0f0e10}
 [data-themed=lastbus] .tt-shade{background:linear-gradient(180deg,rgba(15,14,16,.55),rgba(15,14,16,0) 30%,rgba(15,14,16,0) 65%,rgba(15,14,16,.45))}

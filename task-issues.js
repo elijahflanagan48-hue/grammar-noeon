@@ -3,7 +3,7 @@
 function mountTaskIssueButton(container, context) {
   if(!container||!context?.practiceId||!Number.isInteger(context.index)||!account.user)return;
   const button=document.createElement('button');
-  button.type='button';button.className='button task-issue-trigger';button.textContent='Сообщить о проблеме в задании';
+  button.type='button';button.className='button task-issue-trigger';button.textContent=container.closest('.tt-page[lang=en]')?'Report a problem with this question':'Сообщить о проблеме в задании';
   container.append(button);
   button.addEventListener('click',()=>{
     if(document.querySelector('#task-issue-dialog'))return;
