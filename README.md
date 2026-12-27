@@ -23,7 +23,7 @@
 | `translation_ru_en` | Перевод | 100 |
 | `word_order` | Сборка цепочки | 214 |
 
-Сложность: basic — 4924, medium — 6366, advanced — 4494.
+Сложность: basic — 4924, medium — 6364, advanced — 4496.
 
 Разделы: comparison — 1100, tenses — 4479, passive — 1228, modals — 1140, reported — 1099, nouns — 1102, speaking — 1099, infinitive — 1278, conditionals — 1106, inversion — 1100, participles — 1053.
 
