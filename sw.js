@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v148-themed-scenes';
+const CACHE = 'grammar-v149-participles';
 const FILES = [
   "./",
   "styles.css",
@@ -52,6 +52,12 @@ const FILES = [
   "inversion-map-data.js",
   "inversion-map.js",
   "inversion-map.css",
+  "participles.js",
+  "participles.css",
+  "content/theory/14-participles-rule.html",
+  "participles-map-data.js",
+  "participles-map.js",
+  "participles-map.css",
   "reported-map-data.js",
   "reported-map.js",
   "reported-map.css",

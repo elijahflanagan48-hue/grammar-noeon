@@ -111,8 +111,8 @@ def main() -> None:
             assert item.get("answer") is not None, item["id"]
 
     theory = json.loads((ROOT / "data/theory.json").read_text(encoding="utf-8"))
-    assert len(theory) == 14
-    assert {entry['id'] for entry in theory} == {'foundations', 'present', 'past', 'future', 'contrasts', 'comparison', 'passive', 'modals', 'reported', 'nouns', 'speaking', 'infinitive', 'conditionals', 'inversion'}
+    assert len(theory) == 15
+    assert {entry['id'] for entry in theory} == {'foundations', 'present', 'past', 'future', 'contrasts', 'comparison', 'passive', 'modals', 'reported', 'nouns', 'speaking', 'infinitive', 'conditionals', 'inversion', 'participles'}
     assert all(entry["id"] != "sources" for entry in theory)
     assert not (ROOT / "content/theory/SOURCES.md").exists()
     for entry in theory:
