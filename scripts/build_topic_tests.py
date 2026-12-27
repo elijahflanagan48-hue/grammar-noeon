@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Five sealed, parallel assessment forms per topic (Modals, Reported, Nouns, Speaking, Infinitive, Conditionals).
+"""Five sealed, parallel assessment forms per topic (Modals, Reported, Nouns, Speaking, Infinitive, Conditionals, Participles).
 
 Source: content/assessments/<topic>-authored.txt, one question per line:
   OB|level|tag|anchor|prompt with one (bracket)|key~accepted alternative|explanation_ru
@@ -19,6 +19,7 @@ TOPICS={
  'speaking':dict(prefix='sp',rule='content/theory/10-speaking-verbs-rule.html',theory='10-speaking-verbs-rule.html',ob=16,mc=9),
  'infinitive':dict(prefix='ig',rule='content/infinitive/11-infinitive-gerund-rule.html',theory='11-infinitive-gerund-rule.html',ob=20,mc=5),
  'conditionals':dict(prefix='cd',rule='content/conditionals/12-conditionals-rule.html',theory='12-conditionals-rule.html',ob=20,mc=5),
+ 'participles':dict(prefix='pt',rule='content/participles/14-participles-rule.html',theory='14-participles-rule.html',ob=17,mc=8,day='2026-12-27'),
 }
 LEVELS=dict(basic=8,medium=12,advanced=5)
 norm=lambda s:' '.join(re.findall(r'[^\W_]+',s.casefold()))
@@ -41,7 +42,7 @@ def read_authored(topic):
   cur.append(parts)
  return tests
 def build(topic,seen):
- c=TOPICS[topic];V=f'assessment-{topic}-{DAY}.1';theory=(R/'content/theory'/c['theory']).read_text()
+ c=TOPICS[topic];day=c.get('day',DAY);V=f'assessment-{topic}-{day}.1';theory=(R/'content/theory'/c['theory']).read_text()
  raw=read_authored(topic);assert len(raw)==5,(topic,len(raw))
  shape=[(p[0],p[1],p[2]) for p in raw[0]]
  tests=[];ledger=[]
@@ -79,7 +80,7 @@ def build(topic,seen):
  if lock.exists() and '--reseal' not in sys.argv:assert json.loads(lock.read_text())==seal,f'{topic}: sealed assessment changed; review and run with --reseal (only before publication).'
  else:lock.write_text(json.dumps(seal,indent=2)+'\n')
  (R/f'content/assessments/{topic}.json').write_text(payload)
- out=R/f'docs/review/{topic.upper()}-TESTS-{DAY}';out.mkdir(parents=True,exist_ok=True)
+ out=R/f'docs/review/{topic.upper()}-TESTS-{day}';out.mkdir(parents=True,exist_ok=True)
  with (out/'blueprint.csv').open('w') as f:
   w=csv.DictWriter(f,fieldnames=ledger[0]);w.writeheader();w.writerows(ledger)
  print(f'{topic}: 5 sealed parallel forms / 125 questions / {c["ob"]}+{c["mc"]} / 8-12-5 levels / {len(set(r["tag"] for r in ledger))} subtopics.')

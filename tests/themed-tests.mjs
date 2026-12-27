@@ -59,6 +59,6 @@ try{
   assert.equal((await teacher.ok('themed-tests')).tests[0].note.length>0,true);assert.deepEqual(Object.keys((await teacher.ok('tests')).notes).sort(),['passive-2',tid].sort());
   assert(!JSON.stringify(await student.ok('account')).includes('в январе'));
   await teacher.ok('tests/passive-2/note',{text:' '});assert.equal((await teacher.ok('tests/passive-2/note')).note,'');
-  assert.equal((await teacher.ok('tests')).tests.length,45);
+  assert.equal((await teacher.ok('tests')).tests.length,50);
   console.log(`Themed tests: ${tests.length} sealed, keys, teacher-only library, assignment, repeat and hidden answers passed.`);
 }finally{await mf.dispose();fs.rmSync(tmp,{recursive:true,force:true});}

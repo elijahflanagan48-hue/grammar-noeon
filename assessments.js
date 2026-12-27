@@ -9,6 +9,7 @@ const ASSESSMENT_SECTIONS = {
   speaking:{title:'Say · Tell · Speak · Talk',openBrackets:16,multipleChoice:9},
   infinitive:{title:'to do · do · doing',openBrackets:20,multipleChoice:5},
   conditionals:{title:'Conditionals',openBrackets:20,multipleChoice:5},
+  participles:{title:'Participles',openBrackets:17,multipleChoice:8},
 };
 function assessmentSection(id){return String(id||'').startsWith('themed-')?'themed':Object.keys(ASSESSMENT_SECTIONS).find(topic=>String(id||'').startsWith(topic+'-'))||'comparison';}
 function assessmentTitle(id){return ASSESSMENT_SECTIONS[assessmentSection(id)].title+' — Тест '+String(id).split('-').at(-1);}

@@ -1,4 +1,4 @@
-// Sealed parallel assessments for Modals, Reported, Nouns, Speaking, Infinitive and Conditionals (2026-12-02).
+// Sealed parallel assessments for Modals, Reported, Nouns, Speaking, Infinitive, Conditionals (2026-12-02) and Participles (2026-12-27).
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -10,13 +10,13 @@ const published=JSON.parse(fs.readFileSync('cloudflare/generated/assessments.jso
 const seen=new Set(bank.flatMap(i=>[i.prompt,i.answer_text].filter(Boolean).map(norm)));
 for(const t of ['tenses','comparison','passive'])for(const f of JSON.parse(fs.readFileSync(`content/assessments/${t}.json`,'utf8')))for(const i of f.items)for(const s of [i.prompt,i.answer_text].filter(Boolean))seen.add(norm(s));
 let questions=0,keys=0;
-for(const topic of ['modals','reported','nouns','speaking','infinitive','conditionals']){
+for(const topic of ['modals','reported','nouns','speaking','infinitive','conditionals','participles']){
   const raw=fs.readFileSync(`content/assessments/${topic}.json`);const forms=JSON.parse(raw);
   const lock=JSON.parse(fs.readFileSync(`content/assessments/${topic}.lock.json`,'utf8'));
   assert.equal(createHash('sha256').update(raw).digest('hex'),lock.sha256,topic+': sealed forms changed');
   assert.equal(forms.length,5);assert.deepEqual(forms.map(f=>f.id),[1,2,3,4,5].map(n=>`${topic}-${n}`));
   const cfg=ASSESSMENT_SECTIONS[topic];assert(cfg,topic+' is listed on the site');
-  const THEORY={modals:'08-modals.html',reported:'08-reported-rule.html',nouns:'09-nouns-rule.html',speaking:'10-speaking-verbs-rule.html',infinitive:'11-infinitive-gerund-rule.html',conditionals:'12-conditionals-rule.html'};
+  const THEORY={modals:'08-modals.html',reported:'08-reported-rule.html',nouns:'09-nouns-rule.html',speaking:'10-speaking-verbs-rule.html',infinitive:'11-infinitive-gerund-rule.html',conditionals:'12-conditionals-rule.html',participles:'14-participles-rule.html'};
   const theory=fs.readFileSync('content/theory/'+THEORY[topic],'utf8');
   const shape=forms[0].items.map(i=>[i.type,i.level,i.practice_tenses[0]].join('|'));
   for(const form of forms){
@@ -43,4 +43,4 @@ for(const topic of ['modals','reported','nouns','speaking','infinitive','conditi
     const pos=form.items.filter(i=>i.options).map(i=>i.correct_option_index);assert(new Set(pos).size>=3,form.id+': answer positions vary');
   }
 }
-console.log(`Topic assessments: 6 topics × 5 sealed parallel forms, ${questions} questions, ${keys} accepted keys graded, wrong cues rejected, anchors, no overlap with the bank or other tests.`);
+console.log(`Topic assessments: 7 topics × 5 sealed parallel forms, ${questions} questions, ${keys} accepted keys graded, wrong cues rejected, anchors, no overlap with the bank or other tests.`);

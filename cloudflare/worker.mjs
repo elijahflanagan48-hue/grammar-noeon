@@ -584,7 +584,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     return [{tests:themedTests.map(t=>({note:notes[t.id]||'',id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
       assigned:rows.filter(r=>r.testId===t.id&&!r.cancelled).map(({studentId,name,created,practiceId,completed,score,maxScore})=>({studentId,name,created,practiceId,completed:!!completed,score,maxScore}))}))},{}];
   }
-  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign|note))?$/);
+  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals|participles)-[1-5])(?:\/(start|assign|note))?$/);
   if(testMatch) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     const test=isThemed(testMatch[1])?themedTest(testMatch[1]):assessments.find(t=>t.id===testMatch[1]);

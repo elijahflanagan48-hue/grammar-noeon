@@ -1,3 +1,7 @@
+# 27 декабря 2026. Participles: проверочные тесты
+
+Пять параллельных вариантов по 25 вопросов (17 скобок + 8 на выбор, уровни 8 / 12 / 5). Исходник content/assessments/participles-authored.txt. NOEON QA: PASS 125. PWA: grammar-v153-participles-tests.
+
 # 27 декабря 2026. Participles: практика
 
 Раздел Participles: практика — 1053 авторских задания (participles-2026-12-27.1), 16 подтем, 6 форматов, уровни basic / medium / advanced. Исходники: scripts/participles_bank/*.txt, сборка scripts/build_participles_bank.py. NOEON QA: PASS 1053. Теория перепроверена и опубликована. Ссылка на пункт правила открывает его и на уже открытой странице темы. PWA: grammar-v152-participles-bank.
