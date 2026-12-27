@@ -358,7 +358,7 @@ async function history(db, id, cursor) {
   const page = rows.slice(0, 25), last = page.at(-1);
   const legacy=page.filter(row=>row.topic_summary===null);
   if(legacy.length){await materialize(db,legacy.map(row=>row.id));const refreshed=await all(db,`SELECT ${summarySelect} FROM practice WHERE id IN (SELECT value FROM json_each(?))`,[JSON.stringify(legacy.map(row=>row.id))]);const byId=new Map(refreshed.map(row=>[row.id,row]));for(const row of page)if(byId.has(row.id))Object.assign(row,byId.get(row.id));}
-  const candidates=page.filter(row=>row.total_items===25);
+  const candidates=page.filter(row=>row.total_items>=25&&row.total_items%5===0);
   if(candidates.length){const labels=await all(db,"SELECT id,json_extract(items,'$[0].assessment_id') AS assessmentId FROM practice WHERE id IN (SELECT value FROM json_each(?))",[JSON.stringify(candidates.map(r=>r.id))]);const names=new Map(labels.map(r=>[r.id,r.assessmentId]));for(const r of page)if(names.get(r.id))r.assessmentId=names.get(r.id);}
   return { history: page.map(summaryView), nextCursor: rows.length > 25 ? btoa(JSON.stringify([last.created, last.id])) : null };
 }
@@ -579,7 +579,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     const rows=await all(db,`SELECT json_extract(p.items,'$[0].assessment_id') AS testId,a.student_id AS studentId,u.name,a.created,p.id AS practiceId,p.completed,p.score,p.max_score AS maxScore,COALESCE(c.cancelled,0) AS cancelled
       FROM assignments a JOIN practice p ON p.id=a.practice_id JOIN users u ON u.id=a.student_id LEFT JOIN assignment_controls c ON c.assignment_id=a.id
-      WHERE a.teacher_id=? AND u.teacher_id=? AND p.total_items=25 AND json_extract(p.items,'$[0].assessment_id') LIKE 'themed-%' ORDER BY a.created DESC LIMIT 500`,[user.id,user.id]);
+      WHERE a.teacher_id=? AND u.teacher_id=? AND json_extract(p.items,'$[0].assessment_id') LIKE 'themed-%' ORDER BY a.created DESC LIMIT 500`,[user.id,user.id]);
     const notes=await testNotes();
     return [{tests:themedTests.map(t=>({note:notes[t.id]||'',id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
       assigned:rows.filter(r=>r.testId===t.id&&!r.cancelled).map(({studentId,name,created,practiceId,completed,score,maxScore})=>({studentId,name,created,practiceId,completed:!!completed,score,maxScore}))}))},{}];
@@ -641,10 +641,10 @@ async function route(db, env, request, url, data, responseHeaders) {
     }
     const isSkipped=(i,n)=>i.options?responses[n]===null:!responses[n][0].trim();
     const unanswered=items.filter(isSkipped).length;
-    if(unanswered&&data.allowIncomplete!==true)throw new Problem(`Не отвечено: ${unanswered} из 25. Подтвердите сдачу с пропусками.`,409);
+    if(unanswered&&data.allowIncomplete!==true)throw new Problem(`Не отвечено: ${unanswered} из ${items.length}. Подтвердите сдачу с пропусками.`,409);
     const answers=items.map((i,n)=>isSkipped(i,n)?{id:i.id,submitted:responses[n],correct:false,skipped:true,fields:[{submitted:i.options?null:responses[n][0],correct:false,verified:true,skipped:true}],item:i,checker:3}:grade(i,responses[n]));
     const score=answers.filter(a=>a.correct).length;
-    const r=await run(db,'UPDATE practice SET answers=?,draft=NULL,revision=revision+1,completed=?,score=?,max_score=25,pending_count=0,total_items=?,answered_count=?,topic_summary=?,levels_json=?,types_json=? WHERE id=? AND revision=? AND completed IS NULL'+guard,[JSON.stringify(answers),now(),score,...metadata(items,answers),row.id,row.revision]);
+    const r=await run(db,'UPDATE practice SET answers=?,draft=NULL,revision=revision+1,completed=?,score=?,max_score=?,pending_count=0,total_items=?,answered_count=?,topic_summary=?,levels_json=?,types_json=? WHERE id=? AND revision=? AND completed IS NULL'+guard,[JSON.stringify(answers),now(),score,items.length,...metadata(items,answers),row.id,row.revision]);
     if(!r.meta.changes)throw changedElsewhere();return [view(await one(db,'SELECT * FROM practice WHERE id=?',[row.id])),{}];
   }
 
