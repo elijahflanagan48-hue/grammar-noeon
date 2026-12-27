@@ -233,7 +233,7 @@ class GrammarApp:
             if not row or (student and row['assignment_id'] and row['assignment_teacher']!=user['id']):raise Problem('Задание не найдено.',404)
             can_resume=not student and not row['completed'] and not row['cancelled'] and (user['role']=='teacher' or (row['assignment_id'] and row['assignment_teacher']==user['teacher_id']))
             assignment={'id':row['assignment_id'],'version':row['assignment_version'],'cancelled':bool(row['cancelled'])} if student and row['assignment_id'] else None
-            return {'title':row['title'] or 'Тренировка','attempt':self.practice_view(row),'student':public(student) if student else None,'canResume':bool(can_resume),'assignment':assignment},[]
+            return {'title':row['title'] or 'Тренировка','attempt':self.practice_view(row),'student':public(student) if student else None,'canResume':bool(can_resume),'assignment':assignment,**({'items':json.loads(row['items'])} if student else {})},[]
         own_report=re.fullmatch(r'/api/reports/([\w-]+)',path)
         if own_report and method=='GET':
             row=db.execute('SELECT p.*,a.title FROM practice p LEFT JOIN assignments a ON a.practice_id=p.id WHERE p.id=? AND p.user_id=? AND p.completed IS NOT NULL',(own_report[1],user['id'])).fetchone()

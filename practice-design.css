@@ -215,3 +215,27 @@
 .exercise-card.result-ok::after{background:var(--ok)}
 .exercise-card.result-partial::after{background:var(--warn)}
 .exercise-card.result-wrong::after{background:var(--bad)}
+
+/* Задания внутри отчёта и просмотр назначенного набора */
+details.report-topics{margin:28px 0}
+.report-topics>summary{cursor:pointer;padding:6px 0}
+.issued-tasks{max-width:1120px;margin:28px auto 0}
+.issued-task{border:1px solid var(--line);border-radius:18px;background:var(--surf);padding:18px 20px;margin:0 0 12px;overflow-wrap:anywhere}
+.issued-task p{margin:0 0 8px}
+.issued-task-meta{font-size:14px;color:var(--mut)}
+.issued-task-meta strong{color:var(--tx)}
+.issued-task-prompt{font-size:1.15rem;line-height:1.5;white-space:pre-line}
+.issued-task summary,.report-why summary{cursor:pointer;color:var(--mut);font-size:14px;font-weight:700}
+.report-answer .report-why summary{padding:8px 0;display:list-item}
+.task-part{margin:0 0 8px}
+.task-part>span:first-child{color:var(--mut);font-size:14px}
+.task-part ol{margin:4px 0 0;padding-left:22px}
+.task-options{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px}
+.task-options li{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:12px}
+.task-options li>span{min-width:0;overflow-wrap:anywhere}
+.task-options b{flex:none;width:24px;text-align:center;color:var(--mut)}
+.task-options small{margin-left:auto;color:var(--mut)}
+.task-options .is-right{border-color:var(--ok);background:var(--ok-soft)}
+.task-options .is-right b{color:var(--ok)}
+.task-options .is-missed{border-color:var(--bad);background:var(--bad-soft)}
+.task-options .is-missed b{color:var(--bad)}

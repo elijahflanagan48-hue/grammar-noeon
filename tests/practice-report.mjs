@@ -19,8 +19,8 @@ assert.equal(s.percent,50);assert.equal(s.checked,2);assert.equal(s.pending,1);a
 const markup=ctx.reportMarkup(attempt,'<script>alert(1)</script>','<svg/onload=alert(1)>');
 assert.ok(markup.includes('&lt;script&gt;'));assert.ok(!markup.includes('<script>'));assert.ok(!markup.includes('<img src=x'));
 assert.ok(markup.includes('data-report-filter="mistakes"'));assert.ok(markup.includes('Почему так?'));
-assert.ok(markup.includes('<details class="report-review">'),'exercise list collapsed by default');
-assert.ok(!/<details class="report-answer"[^>]*\sopen(?:\s|>)/.test(markup),'no answers auto-expanded');
+assert.ok(markup.includes('<details class="report-review" open>'),'tasks are visible as soon as the report opens');
+assert.equal((markup.match(/<details class="report-answer"[^>]*\sopen>/g)||[]).length,3,'every task is expanded');
 assert.ok(markup.includes('Моя практика'));assert.ok(!markup.includes('Новая тренировка →'));
 assert.equal(ctx.reportSummary({...attempt,answers:[]}).percent,null);
 assert.ok(ctx.reportMarkup({...attempt,answers:[]}).includes('Сохранённая работа'));

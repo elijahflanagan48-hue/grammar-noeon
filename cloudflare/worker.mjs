@@ -737,7 +737,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     const row=await one(db,'SELECT p.*,a.id AS assignment_id,a.title,a.teacher_id AS assignment_teacher,COALESCE(c.cancelled,0) AS cancelled,COALESCE(c.version,0) AS assignment_version FROM practice p LEFT JOIN assignments a ON a.practice_id=p.id LEFT JOIN assignment_controls c ON c.assignment_id=a.id WHERE p.id=? AND p.user_id=?',[work[2],target]);
     if(!row||(student&&row.assignment_id&&row.assignment_teacher!==user.id))throw new Problem('Задание не найдено.',404);
     const canResume=!student&&!row.completed&&!row.cancelled&&(user.role==='teacher'||row.source==='self'||(row.assignment_id&&row.assignment_teacher===user.teacher_id));
-    return [{title:row.title||'Тренировка',attempt:practiceView(row,user.role==='student'),student:student?teacherUser(student):null,canResume:!!canResume,assignment:student&&row.assignment_id?{id:row.assignment_id,version:row.assignment_version,cancelled:!!row.cancelled}:null},{}];
+    return [{title:row.title||'Тренировка',attempt:practiceView(row,user.role==='student'),...(student?{items:JSON.parse(row.items)}:{}),student:student?teacherUser(student):null,canResume:!!canResume,assignment:student&&row.assignment_id?{id:row.assignment_id,version:row.assignment_version,cancelled:!!row.cancelled}:null},{}];
   }
   const ownReport=path.match(/^\/api\/reports\/([\w-]+)$/);
   if(ownReport&&method==='GET') {

@@ -62,6 +62,11 @@ function assignmentList(assignments = [], owner = false, studentId = "") {
   if (!assignments.length) return '<p class="subtle">Назначенных заданий пока нет.</p>';
   return assignments.map(item=>compactWorkCard({...item,date:item.created},studentId?`#student-work/${encodeURIComponent(studentId)}/${encodeURIComponent(item.practiceId)}`:`#work/${encodeURIComponent(item.practiceId)}`,item.title)).join('');
 }
+// Finished work gets its own section so the student can always come back to it.
+function studentAssignmentSections(assignments = []) {
+  const done=assignments.filter(a=>a.status==='completed'),open=assignments.filter(a=>a.status!=='completed');
+  return `<section class="account-section"><h2>Задания от учителя</h2>${open.length||!done.length?assignmentList(open,true):'<p class="subtle">Все назначенные задания выполнены.</p>'}</section>${done.length?`<section class="account-section" id="completed-work"><h2>Выполненные задания (${done.length})</h2><p class="subtle">Откройте работу, чтобы снова посмотреть задания, свои ответы и разбор.</p>${assignmentList(done,true)}</section>`:''}`;
+}
 function workCardTitle(attempt,title) {
   if(title&&title!=='Тренировка')return title;
   const entries=Object.entries(attempt.topic_summary||{}).sort((x,y)=>y[1][1]-x[1][1]);
@@ -75,7 +80,7 @@ function compactWorkCard(attempt,href,title='Тренировка',deletable=fal
   const date=when.toLocaleDateString('ru-RU',{day:'numeric',month:'short'})+', '+when.toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
   const percent=attempt.maxScore?Math.round(attempt.score/attempt.maxScore*100):null,tone=percent===null?'':percent>=85?'ok':percent>=65?'warn':'bad';
   const kind=attempt.status==='completed'?'done':'open';
-  const card=`<a class="work-card" href="${escapeHtml(href)}"><div class="work-card-main"><strong>${escapeHtml(workCardTitle(attempt,title))}</strong>${attempt.source==='self'?'<span class="work-card-origin">самостоятельно</span>':''}<span class="work-card-meta"><span>${escapeHtml(date)}</span><span>Выполнено: ${attempt.index}/${attempt.total}</span>${(()=>{const chip=typeof dueChip==='function'?dueChip(attempt.due,attempt.status):null;return chip?`<span class="wc-due ${chip.tone}">${escapeHtml(chip.text)}</span>`:'';})()}</span></div>${percent===null?'':`<span class="wc-score ${tone}">${percent}%</span>`}<span class="work-card-status">${status}</span><span class="work-card-arrow">${attempt.status==='completed'?'Отчёт':'Открыть'}</span></a>`;
+  const card=`<a class="work-card" href="${escapeHtml(href)}"><div class="work-card-main"><strong>${escapeHtml(workCardTitle(attempt,title))}</strong>${attempt.source==='self'?'<span class="work-card-origin">самостоятельно</span>':''}<span class="work-card-meta"><span>${escapeHtml(date)}</span><span>Выполнено: ${attempt.index}/${attempt.total}</span>${(()=>{const chip=typeof dueChip==='function'?dueChip(attempt.due,attempt.status):null;return chip?`<span class="wc-due ${chip.tone}">${escapeHtml(chip.text)}</span>`:'';})()}</span></div>${percent===null?'':`<span class="wc-score ${tone}">${percent}%</span>`}<span class="work-card-status">${status}</span><span class="work-card-arrow">${attempt.status==='completed'?'Посмотреть':'Открыть'}</span></a>`;
   return `<div class="wc-wrap" data-wc-kind="${kind}">${card}${deletable&&attempt.source==='self'?`<button type="button" class="wc-del" data-wc-delete="${escapeHtml(attempt.id)}" aria-label="Удалить тренировку" title="Удалить">✕</button>`:''}</div>`;
 }
 async function renderStudentPractice(topic) {
@@ -85,7 +90,7 @@ async function renderStudentPractice(topic) {
   const data=await accountRequest('account');
   if(account.user?.id!==owner || location.hash!==routeAtStart)return;
   if(data.freePracticeAllowed && GRAMMAR_SECTIONS[topic]) return renderPractice(null,topic,true);
-  app.innerHTML=`<h1>Практика</h1><section class="account-section"><h2>Свободная тренировка</h2>${data.freePracticeAllowed?'<p>Выберите раздел и настройте тренировку.</p><a class="button primary" href="#practice/tenses">Времена</a> <a class="button" href="#practice/comparison">Степени сравнения</a> <a class="button" href="#practice/passive">Пассивный залог</a> <a class="button" href="#practice/reported">Косвенная речь</a> <a class="button" href="#practice/modals">Модальные глаголы</a>':'<p>Учитель пока не разрешил свободную тренировку. Назначенные задания доступны ниже.</p>'}</section><section class="account-section"><h2>Задания от учителя</h2>${assignmentList(data.assignments,true)}</section>${separateHistorySection(data)}<a class="button" href="#theory/foundations">Изучить теорию</a>`;
+  app.innerHTML=`<h1>Практика</h1><section class="account-section"><h2>Свободная тренировка</h2>${data.freePracticeAllowed?'<p>Выберите раздел и настройте тренировку.</p><a class="button primary" href="#practice/tenses">Времена</a> <a class="button" href="#practice/comparison">Степени сравнения</a> <a class="button" href="#practice/passive">Пассивный залог</a> <a class="button" href="#practice/reported">Косвенная речь</a> <a class="button" href="#practice/modals">Модальные глаголы</a>':'<p>Учитель пока не разрешил свободную тренировку. Назначенные задания доступны ниже.</p>'}</section>${studentAssignmentSections(data.assignments)}${separateHistorySection(data)}<a class="button" href="#theory/foundations">Изучить теорию</a>`;
   bindAccountHistory();
 }
 // Reconcile only the same unanswered question. Server grades and navigation win.
@@ -309,7 +314,7 @@ async function renderAccount() {
     const displayOwner=account.user.id;
 
     if(location.hash!==routeAtStart || account.user?.id!==displayOwner)return;
-    app.innerHTML=`${accountNotice()}<div class="eyebrow">${user.role==="teacher"?"Кабинет учителя":"Кабинет ученика"}</div><div class="account-title"><div><h1>${escapeHtml(user.name)}</h1><p>${escapeHtml(user.email)}</p></div><button class="button" id="account-logout">Выйти</button></div>${user.role==="student"?`<section class="account-section"><h2>Задания от учителя</h2>${assignmentList(data.assignments,true)}</section>`:""}${user.role!=="teacher"?`<section class="account-section"><div id="all-time-topics"></div><a class="button primary" href="#practice">${user.role==="student"?"Задания и практика":"Начать тренировку"}</a></section>${separateHistorySection(data)}`:""}`;
+    app.innerHTML=`${accountNotice()}<div class="eyebrow">${user.role==="teacher"?"Кабинет учителя":"Кабинет ученика"}</div><div class="account-title"><div><h1>${escapeHtml(user.name)}</h1><p>${escapeHtml(user.email)}</p></div><button class="button" id="account-logout">Выйти</button></div>${user.role==="student"?studentAssignmentSections(data.assignments):""}${user.role!=="teacher"?`<section class="account-section"><div id="all-time-topics"></div><a class="button primary" href="#practice">${user.role==="student"?"Задания и практика":"Начать тренировку"}</a></section>${separateHistorySection(data)}`:""}`;
     if(user.role==='teacher')app.insertAdjacentHTML('beforeend',reviewQueueEntry()+teacherWorkspaceEntry());
     if(user.role==='student')initialiseResultTopics([],false);
     if(user.role!=='teacher'&&typeof notificationEntry==='function')app.insertAdjacentHTML('afterbegin',notificationEntry());

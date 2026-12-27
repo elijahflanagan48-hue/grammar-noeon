@@ -49,7 +49,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
       assert(student.url().endsWith('/answer/0/field/0'));assert((await student.locator('.report-submitted.review-focus').innerText()).includes('Преподаватель: зачтено'));checks++;
       await student.reload();await student.waitForSelector('.report-submitted.review-focus');assert((await student.locator('.report-metrics').innerText()).includes('1 из 2'));
       const teacherReport=base+'/#report/'+work.studentId+'/'+work.practiceId;
-      await teacher.goto(teacherReport);await teacher.waitForSelector('.practice-report');await teacher.locator('.report-review-toggle').click();await teacher.locator('[data-answer-index="0"] > summary').click();
+      await teacher.goto(teacherReport);await teacher.waitForSelector('.practice-report');assert(await teacher.locator('[data-answer-index="0"]').getAttribute('open')!==null);
       const correction=teacher.locator('[data-review-answer="0"]');await correction.locator('textarea').fill('Уточняю оценку: исправьте порядок слов.');await correction.locator('[data-review-decision="incorrect"]').click();
       await teacher.waitForFunction(()=>document.querySelector('[data-review-answer="0"] .manual-review-status')?.textContent.includes('Решение сохранено'));
       await student.goto(base+'/#notifications');await student.waitForSelector('[data-notification-kind="reviewed"]');

@@ -328,7 +328,7 @@ try{
     const unstarted=await student.ok(workRoute);assert.equal(unstarted.canResume,true);assert.deepEqual(unstarted.attempt.answers,[]);
     assert.equal(unstarted.attempt.items,undefined);assert.ok(!JSON.stringify(unstarted).includes('accepted_answers'));
     assert.equal((await student.call(teacherWork)).status,403);
-    const teacherUnstarted=await teacher.ok(teacherWork);assert.equal(teacherUnstarted.canResume,false);assert.ok(teacherUnstarted.assignment);
+    const teacherUnstarted=await teacher.ok(teacherWork);assert.equal(teacherUnstarted.canResume,false);assert.ok(teacherUnstarted.assignment);assert.deepEqual(teacherUnstarted.items.map(i=>i.id),[current.id],'teacher reads the issued set');assert.equal(unstarted.items,undefined,'learner gets no unanswered items');
     await db.prepare('UPDATE practice SET items=?,draft=? WHERE id=?').bind(JSON.stringify([legacy]),JSON.stringify('Archived old draft'),p.id).run();
     const report='reports/'+p.id,endpoint='practice/'+p.id+'/automatic';
     assert.equal((await student.call(report)).status,404);
