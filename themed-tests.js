@@ -8,10 +8,14 @@ const NoeonThemed=(()=>{
       sea:{at:'58% 50%',air:'sand',accent:'#f0b980'},
       edge:{at:'22% 50%',air:'snow',accent:'#7fd6d0'},
       night:{at:'50% 70%',air:'embers',accent:'#f59a4a'},
-    }},
+      hearth:{at:'58% 60%',air:'embers',accent:'#f59a4a'},
+      table:{at:'52% 60%',air:'motes',accent:'#f2b56b'},
+      map:{at:'34% 50%',air:'motes',accent:'#f0b980'},
+      letter:{at:'48% 60%',air:'motes',accent:'#a9cbe6'},
+    },rests:[['hearth','Дорога на юг'],['table','Дорога к морю'],['map','Дорога к холоду'],['letter','Последний вечер']]},
   };
   const pack=theme=>PACKS[theme]?theme:'winter';
-  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=1`;
+  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=3`;
   const look=(theme,scene)=>PACKS[pack(theme)].scenes[scene]||Object.values(PACKS[pack(theme)].scenes)[0];
   const esc=v=>escapeHtml(String(v??''));
   const ROMAN=['I','II','III','IV','V','VI','VII'];
@@ -65,10 +69,10 @@ const NoeonThemed=(()=>{
   }
   /* Глава, до которой долистали, выбирает сцену и отметку на дорожке. */
   function follow(root,theme,chapters){
-    const s=mountStage(theme,chapters.map(c=>c.scene)),sections=[...root.querySelectorAll('.tt-chapter')],marks=[...root.querySelectorAll('.tt-trail button')];
+    const rests=PACKS[pack(theme)].rests||[],s=mountStage(theme,chapters.flatMap((c,k)=>rests[k]&&k<chapters.length-1?[c.scene,rests[k][0]]:[c.scene])),steps=[...root.querySelectorAll('.tt-chapter,.tt-rest')],sections=steps.filter(el=>el.matches('.tt-chapter')),marks=[...root.querySelectorAll('.tt-trail button')];
     const header=document.querySelector('.site-header'),fit=()=>root.style.setProperty('--tt-top',(header?.offsetHeight||0)+'px');fit();
     let frame=0;
-    const look=()=>{frame=0;let n=0;sections.forEach((el,k)=>{if(el.getBoundingClientRect().top<innerHeight*.6)n=k;});s.show(n);marks.forEach((b,k)=>{if(k===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});};
+    const look=()=>{frame=0;let n=0,step=0;steps.forEach((el,k)=>{if(el.getBoundingClientRect().top<innerHeight*.6){step=k;n=sections.includes(el)?sections.indexOf(el):n;}});s.show(step);marks.forEach((b,k)=>{if(k===n)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});};
     const scroll=()=>{if(!frame)frame=requestAnimationFrame(look);};
     addEventListener('scroll',scroll,{passive:true});addEventListener('resize',fit);look();
     marks.forEach((b,k)=>b.addEventListener('click',()=>sections[k].scrollIntoView({block:'start',behavior:calm()?'instant':'smooth'})));
@@ -79,15 +83,17 @@ const NoeonThemed=(()=>{
   const trail=chapters=>`<nav class="tt-trail" aria-label="Главы теста">${chapters.map((c,k)=>`<button type="button"><i></i><b aria-hidden="true">${ROMAN[k]}</b><span>${esc(c.title)}</span><small data-tt-count="${k}">0/5</small></button>`).join('')}</nav>`;
   const chapter=(c,k,inner)=>`<section class="tt-chapter" aria-labelledby="tt-ch-${k}"><div class="tt-title"><span aria-hidden="true">${ROMAN[k]}</span><h2 id="tt-ch-${k}">${esc(c.title)}</h2><p>${esc(c.caption)}</p></div>${inner}</section>`;
   // topic:'passive' даёт всем вопросам одинаковые круглые скобки: разные скобки подсказывали бы, где пассив.
+  // Пауза между главами: только картинка и одна строка, вопросов здесь нет.
+  const rest=(t,k)=>{const r=(PACKS[pack(t.theme)].rests||[])[k];return r&&k<t.chapters.length-1?`<div class="tt-rest"><p>${esc(r[1])}</p></div>`:'';};
   const five=(items,k,preview)=>items.slice(k*5,k*5+5).map((i,n)=>assessmentQuestion({...i,topic:'passive'},k*5+n,preview)).join('');
 
   function attempt(app,saved){
     const t=saved.themed;
-    app.innerHTML=`<div class="assessment-page tt-page">${cover(t,saved.title,'<p class="tt-note">Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.</p>')}${trail(t.chapters)}<form id="assessment-form">${t.chapters.map((c,k)=>chapter(c,k,five(saved.items,k,false))).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из 25</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
+    app.innerHTML=`<div class="assessment-page tt-page">${cover(t,saved.title,'<p class="tt-note">Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.</p>')}${trail(t.chapters)}<form id="assessment-form">${t.chapters.map((c,k)=>chapter(c,k,five(saved.items,k,false))+rest(t,k)).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из 25</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
     follow(app.querySelector('.tt-page'),t.theme,t.chapters);
   }
-  function preview(app,test){
-    app.innerHTML=`<div class="assessment-page tt-page tt-preview">${cover(test,test.title,'<p class="tt-note">Просмотр для учителя: ответы раскрываются под каждым вопросом.</p><p><a class="button" href="#tests/themed">← К тематическим тестам</a></p>')}${trail(test.chapters)}${test.chapters.map((c,k)=>chapter(c,k,five(test.items,k,true))).join('')}</div>`;
+  function preview(app,test,note=''){
+    app.innerHTML=`<div class="assessment-page tt-page tt-preview">${cover(test,test.title,'<p class="tt-note">Просмотр для учителя: ответы раскрываются под каждым вопросом.</p><p><a class="button" href="#tests/themed">← К тематическим тестам</a></p>')}${testNoteMarkup(test.id,note)}${trail(test.chapters)}${test.chapters.map((c,k)=>chapter(c,k,five(test.items,k,true))+rest(test,k)).join('')}</div>`;
     follow(app.querySelector('.tt-page'),test.theme,test.chapters);
   }
   function progress(form,values){
@@ -111,6 +117,7 @@ const NoeonThemed=(()=>{
     if(account.user?.role!=='teacher'){location.hash='practice';return;}
     const owner=account.user.id,at=location.hash,active=()=>account.user?.id===owner&&location.hash===at;
     app.innerHTML='<h1>Тематические тесты</h1><p role="status">Загружаем тесты…</p>';
+    await flushTestNotes();
     const [{tests},{students}]=await Promise.all([accountRequest('themed-tests'),accountRequest('teacher/students')]);
     if(!active())return;
     const pupils=students.filter(s=>s.active!==false&&s.active!==0),day=v=>new Date(v*1000).toLocaleDateString('ru-RU',{day:'numeric',month:'short'});
@@ -118,7 +125,8 @@ const NoeonThemed=(()=>{
     app.innerHTML=`<div class="tt-library"><h1>Тематические тесты</h1><p class="lead">Нестандартные тесты со своим сюжетом и оформлением. Раздел видите только вы: ученик получает тест, когда вы его назначите. Один тест можно назначать разным ученикам в любое время.</p>${tests.map(t=>`<article class="tt-card" data-themed="${esc(t.id)}">
       <div class="tt-art" style="background-image:linear-gradient(180deg,rgba(8,12,22,.05) 30%,rgba(8,12,22,.82)),url('${art(t.theme,t.scenes[0])}')"><p class="tt-kicker">${esc(t.topics)} · ${esc(t.level)}</p><h2>${esc(t.title)}</h2></div>
       <div class="tt-body"><p>${esc(t.summary)}</p><div class="actions"><button type="button" class="button primary" data-tt-open aria-expanded="false">Назначить</button><a class="button" href="#test-preview/${esc(t.id)}">Просмотреть с ответами</a><button type="button" class="button" data-tt-start>Пройти самому</button></div>
-      <form hidden><fieldset><legend>Кому назначить</legend>${pupils.length?`<div class="level-options">${pupils.map(s=>{const had=t.assigned.some(a=>a.studentId===s.id);return `<label><input type="checkbox" name="student" value="${esc(s.id)}"${s.id===studentId?' checked':''}><span>${esc(s.name)}${had?' · уже был':''}</span></label>`;}).join('')}</div>`:'<p>Активных учеников пока нет.</p>'}</fieldset>${dueFieldMarkup('due-'+t.id,null)}<button class="button primary" type="submit">Отправить тест</button></form><p role="status" data-tt-status></p>${given(t)}</div></article>`).join('')}</div>`;
+      <form hidden><fieldset><legend>Кому назначить</legend>${pupils.length?`<div class="level-options">${pupils.map(s=>{const had=t.assigned.some(a=>a.studentId===s.id);return `<label><input type="checkbox" name="student" value="${esc(s.id)}"${s.id===studentId?' checked':''}><span>${esc(s.name)}${had?' · уже был':''}</span></label>`;}).join('')}</div>`:'<p>Активных учеников пока нет.</p>'}</fieldset>${dueFieldMarkup('due-'+t.id,null)}<button class="button primary" type="submit">Отправить тест</button></form><p role="status" data-tt-status></p>${given(t)}${testNoteMarkup(t.id,t.note)}</div></article>`).join('')}</div>`;
+    bindTestNotes(app);
     for(const card of app.querySelectorAll('.tt-card')){
       const id=card.dataset.themed,form=card.querySelector('form'),open=card.querySelector('[data-tt-open]'),status=card.querySelector('[data-tt-status]');
       bindDueClear(card);

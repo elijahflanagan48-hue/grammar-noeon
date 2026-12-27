@@ -829,3 +829,8 @@ mark.rule-hit.is-current { background:#ffd666; color:#1c1c1c; outline:2px solid 
 
 .test-resume{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 .assessment-question{scroll-margin-top:90px}
+.test-note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.test-note summary{cursor:pointer;font-weight:700;min-height:32px}
+.test-note textarea{display:block;width:100%;margin-top:10px;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--surf);color:var(--tx);line-height:1.5;resize:vertical;field-sizing:content;min-height:110px}
+.test-note p{margin:6px 0 0;font-size:.88rem}
+@media print{.test-note{display:none}}

@@ -13,14 +13,39 @@ const ASSESSMENT_SECTIONS = {
 function assessmentSection(id){return String(id||'').startsWith('themed-')?'themed':Object.keys(ASSESSMENT_SECTIONS).find(topic=>String(id||'').startsWith(topic+'-'))||'comparison';}
 function assessmentTitle(id){return ASSESSMENT_SECTIONS[assessmentSection(id)].title+' — Тест '+String(id).split('-').at(-1);}
 let disposeAssessment = null;
+/* Личные заметки учителя к тесту: сохраняются сами, видны только автору. */
+let testNoteSaving = Promise.resolve();
+const testNotePending = new Set();
+async function flushTestNotes(){for(const save of [...testNotePending])save();await testNoteSaving;}
+function testNoteMarkup(id,note=''){return `<details class="test-note" data-test-note="${escapeHtml(id)}"${note?' open':''}><summary>Мои заметки</summary><textarea rows="4" maxlength="5000" aria-label="Мои заметки к тесту" placeholder="Кому давали, что поправить, на что обратить внимание…">${escapeHtml(note)}</textarea><p class="subtle" role="status">Видите только вы. Сохраняются сами.</p></details>`;}
+function bindTestNotes(root){
+  const owner=account.user?.id;
+  for(const box of root.querySelectorAll('[data-test-note]')){
+    const area=box.querySelector('textarea'),status=box.querySelector('[role=status]');let timer=null,saved=area.value;
+    const save=()=>{
+      clearTimeout(timer);timer=null;testNotePending.delete(save);
+      testNoteSaving=testNoteSaving.then(async()=>{
+        const text=area.value;if(text===saved||account.user?.id!==owner)return;
+        try{await accountRequest(`tests/${box.dataset.testNote}/note`,{text});saved=text;if(!timer)status.textContent='Сохранено.';}
+        catch(error){status.textContent='Не сохранено: '+error.message+' Попробуем ещё раз.';if(box.isConnected){clearTimeout(timer);timer=setTimeout(save,6000);}}
+      });
+    };
+    area.addEventListener('input',()=>{status.textContent='Сохраняем…';testNotePending.add(save);clearTimeout(timer);timer=setTimeout(save,700);});
+    area.addEventListener('change',save);
+    const hidden=()=>{if(!box.isConnected){document.removeEventListener('visibilitychange',hidden);return;}if(document.hidden&&timer)save();};
+    document.addEventListener('visibilitychange',hidden);
+  }
+}
 let assessmentTopic = 'comparison';
 async function renderAssessmentCatalog(topic='comparison') {
   if(account.user?.role!=='teacher'){location.hash='practice';return;}
   const owner=account.user.id,routeAtStart=location.hash;
   app.innerHTML='<h1>Проверочные тесты</h1><p role="status">Загружаем тесты…</p>';
+  await flushTestNotes();
   const [catalog,roster]=await Promise.all([accountRequest('tests'),accountRequest('teacher/students')]);
   if(account.user?.id!==owner||location.hash!==routeAtStart)return;
-  app.innerHTML=`<div class="reading"><h1>${ASSESSMENT_SECTIONS[topic].title}: проверочные тесты</h1><p>Пять постоянных вариантов по 25 вопросов. Состав и порядок не меняются. Эти задания не используются в тренировках.</p><div class="field"><label for="test-student">Ученик для назначения</label><select id="test-student"><option value="">Выберите ученика</option>${roster.students.filter(s=>s.active!==false&&s.active!==0).map(s=>`<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)}</option>`).join('')}</select></div><div class="grammar-sections">${catalog.tests.filter(t=>t.id.startsWith(topic+'-')).map(t=>`<article class="card"><h2>${escapeHtml(t.title)}</h2><p>25 вопросов · ${ASSESSMENT_SECTIONS[topic].openBrackets} со скобками · ${ASSESSMENT_SECTIONS[topic].multipleChoice} с выбором ответа</p><div class="actions"><a class="button" href="#test-preview/${escapeHtml(t.id)}">Просмотреть</a><button class="button" data-test-start="${escapeHtml(t.id)}">Пройти самому</button><button class="button primary" data-test-assign="${escapeHtml(t.id)}">Назначить ученику</button></div></article>`).join('')}</div><p id="test-catalog-status" role="status"></p></div>`;
+  app.innerHTML=`<div class="reading"><h1>${ASSESSMENT_SECTIONS[topic].title}: проверочные тесты</h1><p>Пять постоянных вариантов по 25 вопросов. Состав и порядок не меняются. Эти задания не используются в тренировках.</p><div class="field"><label for="test-student">Ученик для назначения</label><select id="test-student"><option value="">Выберите ученика</option>${roster.students.filter(s=>s.active!==false&&s.active!==0).map(s=>`<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)}</option>`).join('')}</select></div><div class="grammar-sections">${catalog.tests.filter(t=>t.id.startsWith(topic+'-')).map(t=>`<article class="card"><h2>${escapeHtml(t.title)}</h2><p>25 вопросов · ${ASSESSMENT_SECTIONS[topic].openBrackets} со скобками · ${ASSESSMENT_SECTIONS[topic].multipleChoice} с выбором ответа</p><div class="actions"><a class="button" href="#test-preview/${escapeHtml(t.id)}">Просмотреть</a><button class="button" data-test-start="${escapeHtml(t.id)}">Пройти самому</button><button class="button primary" data-test-assign="${escapeHtml(t.id)}">Назначить ученику</button></div>${testNoteMarkup(t.id,catalog.notes?.[t.id])}</article>`).join('')}</div><p id="test-catalog-status" role="status"></p></div>`;
+  bindTestNotes(app);
   for(const button of app.querySelectorAll('[data-test-start],[data-test-assign]'))button.addEventListener('click',async()=>{
     const assign=!!button.dataset.testAssign,id=button.dataset.testAssign||button.dataset.testStart,studentId=app.querySelector('#test-student').value;
     if(assign&&!studentId){app.querySelector('#test-catalog-status').textContent='Сначала выберите ученика.';toast('Сначала выберите ученика.');return;}
@@ -37,10 +62,12 @@ function assessmentQuestion(item,n,preview=false) {
 async function renderAssessmentPreview(id) {
   if(account.user?.role!=='teacher'){location.hash='practice';return;}
   const owner=account.user.id,routeAtStart=location.hash;
-  const test=await accountRequest('tests/'+encodeURIComponent(id));
+  await flushTestNotes();
+  const [test,{note}]=await Promise.all([accountRequest('tests/'+encodeURIComponent(id)),accountRequest(`tests/${encodeURIComponent(id)}/note`)]);
   if(account.user?.id!==owner||location.hash!==routeAtStart)return;
-  if(test.theme){NoeonThemed.preview(app,test);return;}
-  app.innerHTML=`<div class="assessment-page"><a class="button" href="#tests/${assessmentSection(id)}">← К тестам</a><h1>${escapeHtml(test.title)} · ${ASSESSMENT_SECTIONS[assessmentSection(id)].title}</h1><p>Постоянный вариант · 25 вопросов · 25 баллов. Просмотр для учителя.</p>${test.items.map((i,n)=>assessmentQuestion(i,n,true)).join('')}</div>`;
+  if(test.theme){NoeonThemed.preview(app,test,note);bindTestNotes(app);return;}
+  app.innerHTML=`<div class="assessment-page"><a class="button" href="#tests/${assessmentSection(id)}">← К тестам</a><h1>${escapeHtml(test.title)} · ${ASSESSMENT_SECTIONS[assessmentSection(id)].title}</h1><p>Постоянный вариант · 25 вопросов · 25 баллов. Просмотр для учителя.</p>${testNoteMarkup(id,note)}${test.items.map((i,n)=>assessmentQuestion(i,n,true)).join('')}</div>`;
+  bindTestNotes(app);
 }
 async function renderAssessmentAttempt(id) {
   if(!account.user){location.hash='profile';return;}

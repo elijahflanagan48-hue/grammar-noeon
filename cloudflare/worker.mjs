@@ -566,10 +566,13 @@ async function route(db, env, request, url, data, responseHeaders) {
     await run(db, 'DELETE FROM sessions WHERE token=?', [digest(cookieToken(request))]);
     return [{ ok: true }, { 'Set-Cookie': 'grammar_session=; HttpOnly; SameSite=Lax; Secure; Path=/; Max-Age=0' }];
   }
+  // Личные заметки учителя к тестам: строка в app_meta на учителя и тест, ученикам не отдаются никогда.
+  const noteKey=id=>`test-note:${user.id}:${id}`;
+  const testNotes=async()=>Object.fromEntries((await all(db,'SELECT name,value FROM app_meta WHERE name>=? AND name<?',[noteKey(''),noteKey('')+'~'])).map(r=>[r.name.slice(noteKey('').length),r.value]));
   // Fixed assessment forms remain outside the practice bank and its filters.
   if(path==='/api/tests'&&method==='GET') {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
-    return [{tests:assessments.map(({id,number,title,version,items})=>({id,number,title,version,count:items.length}))},{}];
+    return [{tests:assessments.map(({id,number,title,version,items})=>({id,number,title,version,count:items.length})),notes:await testNotes()},{}];
   }
   // Тематические тесты: библиотека видна только учителю; ученик получает тест только через назначение.
   if(path==='/api/themed-tests'&&method==='GET') {
@@ -577,15 +580,23 @@ async function route(db, env, request, url, data, responseHeaders) {
     const rows=await all(db,`SELECT json_extract(p.items,'$[0].assessment_id') AS testId,a.student_id AS studentId,u.name,a.created,p.id AS practiceId,p.completed,p.score,p.max_score AS maxScore,COALESCE(c.cancelled,0) AS cancelled
       FROM assignments a JOIN practice p ON p.id=a.practice_id JOIN users u ON u.id=a.student_id LEFT JOIN assignment_controls c ON c.assignment_id=a.id
       WHERE a.teacher_id=? AND u.teacher_id=? AND p.total_items=25 AND json_extract(p.items,'$[0].assessment_id') LIKE 'themed-%' ORDER BY a.created DESC LIMIT 500`,[user.id,user.id]);
-    return [{tests:themedTests.map(t=>({id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
+    const notes=await testNotes();
+    return [{tests:themedTests.map(t=>({note:notes[t.id]||'',id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
       assigned:rows.filter(r=>r.testId===t.id&&!r.cancelled).map(({studentId,name,created,practiceId,completed,score,maxScore})=>({studentId,name,created,practiceId,completed:!!completed,score,maxScore}))}))},{}];
   }
-  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign))?$/);
+  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign|note))?$/);
   if(testMatch) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     const test=isThemed(testMatch[1])?themedTest(testMatch[1]):assessments.find(t=>t.id===testMatch[1]);
     if(!test)throw new Problem('Тест не найден.',404);
     if(method==='GET'&&!testMatch[2])return [test,{}];
+    if(testMatch[2]==='note') {
+      if(method==='GET')return [{note:(await one(db,'SELECT value FROM app_meta WHERE name=?',[noteKey(test.id)]))?.value||''},{}];
+      if(method!=='POST'||typeof data.text!=='string'||data.text.length>5000)throw new Problem('Заметка слишком длинная: не больше 5000 знаков.');
+      if(data.text.trim())await run(db,'INSERT INTO app_meta(name,value) VALUES(?,?) ON CONFLICT(name) DO UPDATE SET value=excluded.value',[noteKey(test.id),data.text]);
+      else await run(db,'DELETE FROM app_meta WHERE name=?',[noteKey(test.id)]);
+      return [{ok:true},{}];
+    }
     if(method!=='POST'||!testMatch[2])throw new Problem('Метод не поддерживается.',405);
     const recipient=testMatch[2]==='assign'?await ownStudent(db,user,clean(data.studentId)):user;
     if(recipient.active===0)throw new Problem('Кабинет ученика отключён.',409);

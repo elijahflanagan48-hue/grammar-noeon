@@ -9,6 +9,7 @@ for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')&&!f.endsWith('.
   assert.equal(createHash('sha256').update(raw).digest('hex'),lock.sha256,f+': sealed test changed');tests.push(t);
   assert.equal(t.items.length,25);assert.equal(t.chapters.length,5);assert.match(js,new RegExp(`\\b${t.theme}:\\{`));
   for(const c of t.chapters)assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${c.scene}.webp`)),c.scene);
+  for(const [,scene] of js.matchAll(/\['([a-z]+)','[А-Я]/g))assert(fs.existsSync(path.join(root,'cloudflare/public/themed',`${t.theme}-${scene}.webp`)),scene);
   for(const i of t.items){
     assert.equal(i.assessment_id,t.id);
     if(i.options)for(let n=0;n<4;n++)assert.equal(grade(i,n).correct,n===i.correct_option_index,i.id);
@@ -48,6 +49,14 @@ try{
     assert.equal((await teacher.ok('teacher/students/'+sid+'/reports/'+made.id)).title,t.title);
     await teacher.ok('teacher/students/'+sid+'/statistics');
   }
+  const tid=tests[0].id;for(const id of [tid,'passive-2']){
+    assert.equal((await teacher.ok(`tests/${id}/note`)).note,'');await teacher.ok(`tests/${id}/note`,{text:'Дать Ане 😀\nв январе'});assert.equal((await teacher.ok(`tests/${id}/note`)).note,'Дать Ане 😀\nв январе');
+    assert.equal((await student.call(`tests/${id}/note`)).status,403);assert.equal((await student.call(`tests/${id}/note`,{text:'x'})).status,403);
+  }
+  assert.equal((await teacher.call(`tests/${tid}/note`,{text:'x'.repeat(5001)})).status,400);
+  assert.equal((await teacher.ok('themed-tests')).tests[0].note.length>0,true);assert.deepEqual(Object.keys((await teacher.ok('tests')).notes).sort(),['passive-2',tid].sort());
+  assert(!JSON.stringify(await student.ok('account')).includes('в январе'));
+  await teacher.ok('tests/passive-2/note',{text:' '});assert.equal((await teacher.ok('tests/passive-2/note')).note,'');
   assert.equal((await teacher.ok('tests')).tests.length,45);
   console.log(`Themed tests: ${tests.length} sealed, keys, teacher-only library, assignment, repeat and hidden answers passed.`);
 }finally{await mf.dispose();fs.rmSync(tmp,{recursive:true,force:true});}
