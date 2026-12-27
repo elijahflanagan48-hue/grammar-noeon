@@ -1,0 +1,44 @@
+# Тематический тест. Все предложения авторские: цитат из книг и сериала нет.
+# OB/MC|level|tag|anchor|prompt|key~accepted (или correct~distractor~distractor~distractor)|explanation_ru
+@id themed-winter-throne
+@title Долгая зима: времена и пассив
+@theme winter
+@level B1+
+@topics Времена + Passive Voice
+@summary По мотивам «Игры престолов». Путь с севера на юг, за море и обратно: пять глав, 25 вопросов.
+@intro Пять глав, 25 вопросов. В каждом предложении решите сами, какое время нужно и кто действует: сам герой (актив) или действие направлено на него (пассив).
+
+CHAPTER north|Север|Снег, старый замок и семья, которая ещё не знает, что её ждёт.
+OB|basic|present_simple|present-simple|Every morning, Arya (practise) with her sword before the others get up.|practises~practices|Every morning — привычка, поэтому Present Simple.
+OB|basic|pv_past_simple|pv-table|Yesterday Bran (catch) by his mother on the castle roof.|was caught~got caught|Yesterday, и поймали его самого: Past Simple Passive.
+MC|basic|past_continuous|past-continuous|When the messenger arrived, Ned ___ to his sons in the yard.|was talking~is talking~has talked~talks|Разговор уже шёл в тот момент, когда приехал гонец.
+OB|medium|pv_present_perfect|pv-table|Look at the dust in these rooms! Nothing (touch) since the family left for the south.|has been touched|Since связывает прошлое с настоящим; вещи не трогали, значит пассив.
+OB|medium|past_perfect|past-perfect-simple|By the time Catelyn reached the inn, the man she was looking for (leave).|had left~had already left|Он уехал раньше, чем она добралась до места.
+
+CHAPTER capital|Столица|Тёплое солнце, красивые залы и двери, за которыми всегда кто-то стоит.
+OB|basic|pv_present_simple|pv-table|Every day, hundreds of private letters (open) by Varys's spies.|are opened~get opened|Every day — обычное дело; письма вскрывают, значит пассив.
+MC|medium|pv_present_continuous|pv-table|The guests have to wait outside because the hall ___ for the king's wedding right now.|is being decorated~is decorating~has decorated~decorates|Right now, и зал украшают: Present Continuous Passive.
+OB|basic|present_continuous|present-continuous|Be quiet! Cersei (listen) to us from behind the door.|is listening|Действие происходит прямо сейчас.
+OB|medium|present_perfect|present-perfect-simple|Tyrion (read) nearly two hundred books so far, and he is already asking for more.|has read|So far — результат к настоящему моменту.
+OB|medium|pv_D3|pv-modals|Sansa knows that her letters may (read) by the queen, so she never writes the truth.|be read~get read|После may нужен инфинитив; письма читают, значит be + V3.
+
+CHAPTER sea|За морем|Пустыня, чужие города и долгий путь под солнцем.
+OB|medium|present_perfect_continuous|present-perfect-continuous|Daenerys is very tired: she (ride) across the desert since sunrise, and there is still no water.|has been riding~has ridden|Since sunrise — действие началось утром и всё ещё длится.
+OB|basic|pv_past_simple|pv-table|How many eggs (give) to Daenerys as a wedding present?|were given|Яйца подарили: Past Simple Passive, множественное число.
+MC|medium|pv_future_simple|pv-table|Don't worry, all the prisoners ___ as soon as our ships arrive tomorrow.|will be freed~will free~were freed~are freeing|Tomorrow — будущее; пленных освободят, значит пассив.
+OB|medium|past_continuous|past-continuous|At midnight, Jorah (still / look) for water, so nobody in the camp could go to sleep.|was still looking|At midnight — действие было в процессе в этот момент.
+OB|medium|pv_present_perfect|pv-table|Since the spring, three cities (free) by Daenerys's army, and a fourth is now asking for help.|have been freed|Since the spring — период до настоящего; города освободили.
+
+CHAPTER edge|На краю света|Мороз, длинные ночи и люди, которые стоят на посту.
+OB|basic|past_simple|past-simple|Jon (join) the Night's Watch when he was still very young.|joined|Законченное событие в прошлом.
+OB|advanced|future_perfect|future-perfect-simple-will-have-v3|Half of the tower is still in ruins. If you come back in a year, the men (already / rebuild) it.|will have already rebuilt~will already have rebuilt~will have rebuilt|Через год работа будет уже закончена: Future Perfect.
+MC|medium|pv_past_continuous|pv-table|Sam couldn't use the library yesterday morning because it ___ at that time.|was being cleaned~was cleaning~cleaned~has cleaned|At that time — процесс в прошлом; библиотеку убирали, значит пассив.
+OB|medium|past_perfect|past-perfect-simple|Jon couldn't believe his eyes because he (never / see) a giant before.|had never seen|Опыт до момента в прошлом: Past Perfect.
+OB|advanced|pv_past_perfect|pv-table|The men were very hungry when they finally came back, but all the food in their camp (already / steal).|had already been stolen|Еду украли раньше, чем они вернулись: Past Perfect Passive.
+
+CHAPTER night|Перед битвой|Огни во дворе, последние приготовления и утро, которое наступит не для всех.
+OB|basic|future_simple|future-simple-will-v1|I'm sure Brienne (keep) her promise, whatever happens next.|will keep~is going to keep|I'm sure — уверенное предсказание о будущем.
+OB|advanced|pv_future_perfect|pv-table|By the time the enemy arrives tomorrow night, all the bridges (destroy), so nobody will be able to cross the river.|will have been destroyed|К этому моменту мосты уже разрушат: Future Perfect Passive.
+MC|advanced|pv_D5|pv-reporting|Arya ___ to be one of the best fighters in the North, and even the oldest soldiers are afraid of her.|is said~says~has said~is saying|Be said to be — «говорят, что она…»: мнение людей об Арье.
+OB|medium|past_simple|past-simple|The battle (end) two days ago, but the soldiers still can't sleep at night.|ended|Two days ago — законченное время в прошлом.
+OB|advanced|past_perfect_continuous|past-perfect-continuous|When help finally came at sunrise, the two armies (fight) for seven hours without a break.|had been fighting~had fought|For seven hours до момента в прошлом: важна длительность.

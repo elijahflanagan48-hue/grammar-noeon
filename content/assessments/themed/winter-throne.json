@@ -1,0 +1,966 @@
+{
+  "id": "themed-winter-throne",
+  "title": "Долгая зима: времена и пассив",
+  "theme": "winter",
+  "level": "B1+",
+  "topics": "Времена + Passive Voice",
+  "summary": "По мотивам «Игры престолов». Путь с севера на юг, за море и обратно: пять глав, 25 вопросов.",
+  "intro": "Пять глав, 25 вопросов. В каждом предложении решите сами, какое время нужно и кто действует: сам герой (актив) или действие направлено на него (пассив).",
+  "version": "themed-winter-throne.1",
+  "chapters": [
+    {
+      "scene": "north",
+      "title": "Север",
+      "caption": "Снег, старый замок и семья, которая ещё не знает, что её ждёт."
+    },
+    {
+      "scene": "capital",
+      "title": "Столица",
+      "caption": "Тёплое солнце, красивые залы и двери, за которыми всегда кто-то стоит."
+    },
+    {
+      "scene": "sea",
+      "title": "За морем",
+      "caption": "Пустыня, чужие города и долгий путь под солнцем."
+    },
+    {
+      "scene": "edge",
+      "title": "На краю света",
+      "caption": "Мороз, длинные ночи и люди, которые стоят на посту."
+    },
+    {
+      "scene": "night",
+      "title": "Перед битвой",
+      "caption": "Огни во дворе, последние приготовления и утро, которое наступит не для всех."
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-winter-throne-q01",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Every morning, Arya (practise) with her sword before the others get up.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q01-b1",
+          "base_verb": "practise",
+          "answer": "practises",
+          "accepted_answers": [
+            "practises",
+            "practices",
+            "practizes"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Every morning — привычка, поэтому Present Simple."
+        }
+      ],
+      "answer_text": "Every morning, Arya practises with her sword before the others get up.",
+      "explanation_ru": "Every morning — привычка, поэтому Present Simple."
+    },
+    {
+      "id": "assess-themed-winter-throne-q02",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Yesterday Bran (catch) by his mother on the castle roof.",
+      "practice_tenses": [
+        "pv_past_simple"
+      ],
+      "tags": [
+        "pv_past_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q02-b1",
+          "base_verb": "catch",
+          "answer": "was caught",
+          "accepted_answers": [
+            "was caught",
+            "got caught"
+          ],
+          "tense_or_construction": "pv_past_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Yesterday, и поймали его самого: Past Simple Passive."
+        }
+      ],
+      "answer_text": "Yesterday Bran was caught by his mother on the castle roof.",
+      "explanation_ru": "Yesterday, и поймали его самого: Past Simple Passive."
+    },
+    {
+      "id": "assess-themed-winter-throne-q03",
+      "type": "multiple_choice",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "When the messenger arrived, Ned ___ to his sons in the yard.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "is talking",
+        "was talking",
+        "has talked",
+        "talks"
+      ],
+      "correct_option_index": 1,
+      "answer": "was talking",
+      "explanation_ru": "Разговор уже шёл в тот момент, когда приехал гонец."
+    },
+    {
+      "id": "assess-themed-winter-throne-q04",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Look at the dust in these rooms! Nothing (touch) since the family left for the south.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q04-b1",
+          "base_verb": "touch",
+          "answer": "has been touched",
+          "accepted_answers": [
+            "has been touched",
+            "'s been touched"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since связывает прошлое с настоящим; вещи не трогали, значит пассив."
+        }
+      ],
+      "answer_text": "Look at the dust in these rooms! Nothing has been touched since the family left for the south.",
+      "explanation_ru": "Since связывает прошлое с настоящим; вещи не трогали, значит пассив."
+    },
+    {
+      "id": "assess-themed-winter-throne-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "By the time Catelyn reached the inn, the man she was looking for (leave).",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q05-b1",
+          "base_verb": "leave",
+          "answer": "had left",
+          "accepted_answers": [
+            "had left",
+            "had already left",
+            "'d left",
+            "'d already left"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "Он уехал раньше, чем она добралась до места."
+        }
+      ],
+      "answer_text": "By the time Catelyn reached the inn, the man she was looking for had left.",
+      "explanation_ru": "Он уехал раньше, чем она добралась до места."
+    },
+    {
+      "id": "assess-themed-winter-throne-q06",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Every day, hundreds of private letters (open) by Varys's spies.",
+      "practice_tenses": [
+        "pv_present_simple"
+      ],
+      "tags": [
+        "pv_present_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q06-b1",
+          "base_verb": "open",
+          "answer": "are opened",
+          "accepted_answers": [
+            "are opened",
+            "get opened",
+            "'re opened"
+          ],
+          "tense_or_construction": "pv_present_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Every day — обычное дело; письма вскрывают, значит пассив."
+        }
+      ],
+      "answer_text": "Every day, hundreds of private letters are opened by Varys's spies.",
+      "explanation_ru": "Every day — обычное дело; письма вскрывают, значит пассив."
+    },
+    {
+      "id": "assess-themed-winter-throne-q07",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "The guests have to wait outside because the hall ___ for the king's wedding right now.",
+      "practice_tenses": [
+        "pv_present_continuous"
+      ],
+      "tags": [
+        "pv_present_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "is being decorated",
+        "is decorating",
+        "has decorated",
+        "decorates"
+      ],
+      "correct_option_index": 0,
+      "answer": "is being decorated",
+      "explanation_ru": "Right now, и зал украшают: Present Continuous Passive."
+    },
+    {
+      "id": "assess-themed-winter-throne-q08",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Be quiet! Cersei (listen) to us from behind the door.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q08-b1",
+          "base_verb": "listen",
+          "answer": "is listening",
+          "accepted_answers": [
+            "is listening",
+            "'s listening"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Действие происходит прямо сейчас."
+        }
+      ],
+      "answer_text": "Be quiet! Cersei is listening to us from behind the door.",
+      "explanation_ru": "Действие происходит прямо сейчас."
+    },
+    {
+      "id": "assess-themed-winter-throne-q09",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Tyrion (read) nearly two hundred books so far, and he is already asking for more.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q09-b1",
+          "base_verb": "read",
+          "answer": "has read",
+          "accepted_answers": [
+            "has read",
+            "'s read"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "So far — результат к настоящему моменту."
+        }
+      ],
+      "answer_text": "Tyrion has read nearly two hundred books so far, and he is already asking for more.",
+      "explanation_ru": "So far — результат к настоящему моменту."
+    },
+    {
+      "id": "assess-themed-winter-throne-q10",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Sansa knows that her letters may (read) by the queen, so she never writes the truth.",
+      "practice_tenses": [
+        "pv_D3"
+      ],
+      "tags": [
+        "pv_D3"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-modals"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q10-b1",
+          "base_verb": "read",
+          "answer": "be read",
+          "accepted_answers": [
+            "be read",
+            "get read"
+          ],
+          "tense_or_construction": "pv_modal",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-modals"
+          ],
+          "explanation_ru": "После may нужен инфинитив; письма читают, значит be + V3."
+        }
+      ],
+      "answer_text": "Sansa knows that her letters may be read by the queen, so she never writes the truth.",
+      "explanation_ru": "После may нужен инфинитив; письма читают, значит be + V3."
+    },
+    {
+      "id": "assess-themed-winter-throne-q11",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Daenerys is very tired: she (ride) across the desert since sunrise, and there is still no water.",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q11-b1",
+          "base_verb": "ride",
+          "answer": "has been riding",
+          "accepted_answers": [
+            "has been riding",
+            "has ridden",
+            "'s been riding",
+            "'s ridden"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Since sunrise — действие началось утром и всё ещё длится."
+        }
+      ],
+      "answer_text": "Daenerys is very tired: she has been riding across the desert since sunrise, and there is still no water.",
+      "explanation_ru": "Since sunrise — действие началось утром и всё ещё длится."
+    },
+    {
+      "id": "assess-themed-winter-throne-q12",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "How many eggs (give) to Daenerys as a wedding present?",
+      "practice_tenses": [
+        "pv_past_simple"
+      ],
+      "tags": [
+        "pv_past_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q12-b1",
+          "base_verb": "give",
+          "answer": "were given",
+          "accepted_answers": [
+            "were given"
+          ],
+          "tense_or_construction": "pv_past_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Яйца подарили: Past Simple Passive, множественное число."
+        }
+      ],
+      "answer_text": "How many eggs were given to Daenerys as a wedding present?",
+      "explanation_ru": "Яйца подарили: Past Simple Passive, множественное число."
+    },
+    {
+      "id": "assess-themed-winter-throne-q13",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Don't worry, all the prisoners ___ as soon as our ships arrive tomorrow.",
+      "practice_tenses": [
+        "pv_future_simple"
+      ],
+      "tags": [
+        "pv_future_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "will free",
+        "were freed",
+        "are freeing",
+        "will be freed"
+      ],
+      "correct_option_index": 3,
+      "answer": "will be freed",
+      "explanation_ru": "Tomorrow — будущее; пленных освободят, значит пассив."
+    },
+    {
+      "id": "assess-themed-winter-throne-q14",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "At midnight, Jorah (still / look) for water, so nobody in the camp could go to sleep.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q14-b1",
+          "base_verb": "still / look",
+          "answer": "was still looking",
+          "accepted_answers": [
+            "was still looking"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "At midnight — действие было в процессе в этот момент."
+        }
+      ],
+      "answer_text": "At midnight, Jorah was still looking for water, so nobody in the camp could go to sleep.",
+      "explanation_ru": "At midnight — действие было в процессе в этот момент."
+    },
+    {
+      "id": "assess-themed-winter-throne-q15",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Since the spring, three cities (free) by Daenerys's army, and a fourth is now asking for help.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q15-b1",
+          "base_verb": "free",
+          "answer": "have been freed",
+          "accepted_answers": [
+            "have been freed",
+            "'ve been freed"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since the spring — период до настоящего; города освободили."
+        }
+      ],
+      "answer_text": "Since the spring, three cities have been freed by Daenerys's army, and a fourth is now asking for help.",
+      "explanation_ru": "Since the spring — период до настоящего; города освободили."
+    },
+    {
+      "id": "assess-themed-winter-throne-q16",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Jon (join) the Night's Watch when he was still very young.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q16-b1",
+          "base_verb": "join",
+          "answer": "joined",
+          "accepted_answers": [
+            "joined"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Законченное событие в прошлом."
+        }
+      ],
+      "answer_text": "Jon joined the Night's Watch when he was still very young.",
+      "explanation_ru": "Законченное событие в прошлом."
+    },
+    {
+      "id": "assess-themed-winter-throne-q17",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Half of the tower is still in ruins. If you come back in a year, the men (already / rebuild) it.",
+      "practice_tenses": [
+        "future_perfect"
+      ],
+      "tags": [
+        "future_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q17-b1",
+          "base_verb": "already / rebuild",
+          "answer": "will have already rebuilt",
+          "accepted_answers": [
+            "will have already rebuilt",
+            "will already have rebuilt",
+            "will have rebuilt",
+            "'ll have already rebuilt",
+            "'ll already have rebuilt",
+            "'ll have rebuilt"
+          ],
+          "tense_or_construction": "future_perfect",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+          ],
+          "explanation_ru": "Через год работа будет уже закончена: Future Perfect."
+        }
+      ],
+      "answer_text": "Half of the tower is still in ruins. If you come back in a year, the men will have already rebuilt it.",
+      "explanation_ru": "Через год работа будет уже закончена: Future Perfect."
+    },
+    {
+      "id": "assess-themed-winter-throne-q18",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Sam couldn't use the library yesterday morning because it ___ at that time.",
+      "practice_tenses": [
+        "pv_past_continuous"
+      ],
+      "tags": [
+        "pv_past_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "was cleaning",
+        "cleaned",
+        "was being cleaned",
+        "has cleaned"
+      ],
+      "correct_option_index": 2,
+      "answer": "was being cleaned",
+      "explanation_ru": "At that time — процесс в прошлом; библиотеку убирали, значит пассив."
+    },
+    {
+      "id": "assess-themed-winter-throne-q19",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Jon couldn't believe his eyes because he (never / see) a giant before.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q19-b1",
+          "base_verb": "never / see",
+          "answer": "had never seen",
+          "accepted_answers": [
+            "had never seen",
+            "'d never seen"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "Опыт до момента в прошлом: Past Perfect."
+        }
+      ],
+      "answer_text": "Jon couldn't believe his eyes because he had never seen a giant before.",
+      "explanation_ru": "Опыт до момента в прошлом: Past Perfect."
+    },
+    {
+      "id": "assess-themed-winter-throne-q20",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "The men were very hungry when they finally came back, but all the food in their camp (already / steal).",
+      "practice_tenses": [
+        "pv_past_perfect"
+      ],
+      "tags": [
+        "pv_past_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q20-b1",
+          "base_verb": "already / steal",
+          "answer": "had already been stolen",
+          "accepted_answers": [
+            "had already been stolen",
+            "'d already been stolen"
+          ],
+          "tense_or_construction": "pv_past_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Еду украли раньше, чем они вернулись: Past Perfect Passive."
+        }
+      ],
+      "answer_text": "The men were very hungry when they finally came back, but all the food in their camp had already been stolen.",
+      "explanation_ru": "Еду украли раньше, чем они вернулись: Past Perfect Passive."
+    },
+    {
+      "id": "assess-themed-winter-throne-q21",
+      "type": "open_brackets",
+      "level": "basic",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "I'm sure Brienne (keep) her promise, whatever happens next.",
+      "practice_tenses": [
+        "future_simple"
+      ],
+      "tags": [
+        "future_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-simple-will-v1"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q21-b1",
+          "base_verb": "keep",
+          "answer": "will keep",
+          "accepted_answers": [
+            "will keep",
+            "is going to keep",
+            "'ll keep",
+            "'s going to keep"
+          ],
+          "tense_or_construction": "future_simple",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-simple-will-v1"
+          ],
+          "explanation_ru": "I'm sure — уверенное предсказание о будущем."
+        }
+      ],
+      "answer_text": "I'm sure Brienne will keep her promise, whatever happens next.",
+      "explanation_ru": "I'm sure — уверенное предсказание о будущем."
+    },
+    {
+      "id": "assess-themed-winter-throne-q22",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "By the time the enemy arrives tomorrow night, all the bridges (destroy), so nobody will be able to cross the river.",
+      "practice_tenses": [
+        "pv_future_perfect"
+      ],
+      "tags": [
+        "pv_future_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q22-b1",
+          "base_verb": "destroy",
+          "answer": "will have been destroyed",
+          "accepted_answers": [
+            "will have been destroyed",
+            "'ll have been destroyed"
+          ],
+          "tense_or_construction": "pv_future_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "К этому моменту мосты уже разрушат: Future Perfect Passive."
+        }
+      ],
+      "answer_text": "By the time the enemy arrives tomorrow night, all the bridges will have been destroyed, so nobody will be able to cross the river.",
+      "explanation_ru": "К этому моменту мосты уже разрушат: Future Perfect Passive."
+    },
+    {
+      "id": "assess-themed-winter-throne-q23",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "Arya ___ to be one of the best fighters in the North, and even the oldest soldiers are afraid of her.",
+      "practice_tenses": [
+        "pv_D5"
+      ],
+      "tags": [
+        "pv_D5"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-reporting"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "says",
+        "is said",
+        "has said",
+        "is saying"
+      ],
+      "correct_option_index": 1,
+      "answer": "is said",
+      "explanation_ru": "Be said to be — «говорят, что она…»: мнение людей об Арье."
+    },
+    {
+      "id": "assess-themed-winter-throne-q24",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "The battle (end) two days ago, but the soldiers still can't sleep at night.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q24-b1",
+          "base_verb": "end",
+          "answer": "ended",
+          "accepted_answers": [
+            "ended"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Two days ago — законченное время в прошлом."
+        }
+      ],
+      "answer_text": "The battle ended two days ago, but the soldiers still can't sleep at night.",
+      "explanation_ru": "Two days ago — законченное время в прошлом."
+    },
+    {
+      "id": "assess-themed-winter-throne-q25",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "tenses",
+      "content_version": "themed-winter-throne.1",
+      "assessment_id": "themed-winter-throne",
+      "response_contract": "bounded-v1",
+      "prompt": "When help finally came at sunrise, the two armies (fight) for seven hours without a break.",
+      "practice_tenses": [
+        "past_perfect_continuous"
+      ],
+      "tags": [
+        "past_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-winter-throne-q25-b1",
+          "base_verb": "fight",
+          "answer": "had been fighting",
+          "accepted_answers": [
+            "had been fighting",
+            "had fought",
+            "'d been fighting",
+            "'d fought"
+          ],
+          "tense_or_construction": "past_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-continuous"
+          ],
+          "explanation_ru": "For seven hours до момента в прошлом: важна длительность."
+        }
+      ],
+      "answer_text": "When help finally came at sunrise, the two armies had been fighting for seven hours without a break.",
+      "explanation_ru": "For seven hours до момента в прошлом: важна длительность."
+    }
+  ]
+}

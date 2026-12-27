@@ -1,11 +1,16 @@
 import { statistics } from './statistics.mjs';
 import { handleTeacherLibrary } from './teacher-library.mjs';
 import { handleTaskIssues } from './task-issues.mjs';
-import { assessmentTitle } from './generated/assessment-config.mjs';
+import { assessmentTitle as fixedAssessmentTitle } from './generated/assessment-config.mjs';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { BANK_CHUNKS, preloaded } from './generated/bank-source.mjs';
 import bankKeyIndex from './generated/bank-keys.json' with { type: 'json' };
 import assessments from './generated/assessments.json' with {type:'json'};
+import themedTests from './generated/themed-tests.json' with {type:'json'};
+const themedTest=id=>themedTests.find(t=>t.id===id);
+const isThemed=id=>String(id||'').startsWith('themed-');
+function assessmentTitle(id){return isThemed(id)?themedTest(id)?.title||'Тематический тест':fixedAssessmentTitle(id);}
+const themedLook=t=>t&&{id:t.id,theme:t.theme,level:t.level,topics:t.topics,intro:t.intro,chapters:t.chapters};
 import { updatedPracticeSettings, balancedPractice, exerciseTenses, PRACTICE_TENSES, exerciseSection, targetSection, supportedResponseContract } from './generated/selection.mjs';
 import { grade } from './generated/checker.mjs';
 import { reportFieldTopics, storedTopicSummary, reviewableTranslationField } from './generated/topics.mjs';
@@ -566,10 +571,20 @@ async function route(db, env, request, url, data, responseHeaders) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
     return [{tests:assessments.map(({id,number,title,version,items})=>({id,number,title,version,count:items.length}))},{}];
   }
-  const testMatch=path.match(/^\/api\/tests\/((?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign))?$/);
+  // Тематические тесты: библиотека видна только учителю; ученик получает тест только через назначение.
+  if(path==='/api/themed-tests'&&method==='GET') {
+    if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
+    const rows=await all(db,`SELECT json_extract(p.items,'$[0].assessment_id') AS testId,a.student_id AS studentId,u.name,a.created,p.id AS practiceId,p.completed,p.score,p.max_score AS maxScore,COALESCE(c.cancelled,0) AS cancelled
+      FROM assignments a JOIN practice p ON p.id=a.practice_id JOIN users u ON u.id=a.student_id LEFT JOIN assignment_controls c ON c.assignment_id=a.id
+      WHERE a.teacher_id=? AND u.teacher_id=? AND p.total_items=25 AND json_extract(p.items,'$[0].assessment_id') LIKE 'themed-%' ORDER BY a.created DESC LIMIT 500`,[user.id,user.id]);
+    return [{tests:themedTests.map(t=>({id:t.id,title:t.title,theme:t.theme,level:t.level,topics:t.topics,summary:t.summary,count:t.items.length,scenes:t.chapters.map(c=>c.scene),
+      assigned:rows.filter(r=>r.testId===t.id&&!r.cancelled).map(({studentId,name,created,practiceId,completed,score,maxScore})=>({studentId,name,created,practiceId,completed:!!completed,score,maxScore}))}))},{}];
+  }
+  const testMatch=path.match(/^\/api\/tests\/(themed-[a-z0-9-]+|(?:comparison|tenses|passive|modals|reported|nouns|speaking|infinitive|conditionals)-[1-5])(?:\/(start|assign))?$/);
   if(testMatch) {
     if(user.role!=='teacher')throw new Problem('Тесты назначает учитель.',403);
-    const test=assessments.find(t=>t.id===testMatch[1]);
+    const test=isThemed(testMatch[1])?themedTest(testMatch[1]):assessments.find(t=>t.id===testMatch[1]);
+    if(!test)throw new Problem('Тест не найден.',404);
     if(method==='GET'&&!testMatch[2])return [test,{}];
     if(method!=='POST'||!testMatch[2])throw new Problem('Метод не поддерживается.',405);
     const recipient=testMatch[2]==='assign'?await ownStudent(db,user,clean(data.studentId)):user;
@@ -594,7 +609,7 @@ async function route(db, env, request, url, data, responseHeaders) {
       if(method!=='GET')throw new Problem('Ответы сохраняет только ученик.',403);
     }
     if(user.role==='student'&&!await one(db,'SELECT a.id FROM assignments a LEFT JOIN assignment_controls c ON c.assignment_id=a.id WHERE a.practice_id=? AND a.student_id=? AND a.teacher_id=? AND COALESCE(c.cancelled,0)=0',[row.id,user.id,user.teacher_id]))throw new Problem('Тест снят или не назначен.',403);
-    const view=r=>({id:r.id,title:assessmentTitle(items[0].assessment_id),assessmentId:items[0].assessment_id,revision:r.revision,completed:!!r.completed,items:r.completed?items:items.map(learnerItem),draft:r.draft?JSON.parse(r.draft):null,...(r.completed?{attempt:practiceView(r)}:{})});
+    const view=r=>({id:r.id,title:assessmentTitle(items[0].assessment_id),assessmentId:items[0].assessment_id,...(isThemed(items[0].assessment_id)?{themed:themedLook(themedTest(items[0].assessment_id))}:{}),revision:r.revision,completed:!!r.completed,items:r.completed?items:items.map(learnerItem),draft:r.draft?JSON.parse(r.draft):null,...(r.completed?{attempt:practiceView(r)}:{})});
     if(method==='GET'&&!testAttempt[2])return [view(row),{}];
     if(method!=='POST'||!testAttempt[2])throw new Problem('Метод не поддерживается.',405);
     if(row.completed) {
@@ -610,7 +625,7 @@ async function route(db, env, request, url, data, responseHeaders) {
     }
     const guard=' AND NOT EXISTS(SELECT 1 FROM assignments a JOIN assignment_controls c ON c.assignment_id=a.id WHERE a.practice_id=practice.id AND c.cancelled=1)';
     if(testAttempt[2]==='draft') {
-      const r=await run(db,'UPDATE practice SET draft=?,revision=revision+1 WHERE id=? AND revision=? AND completed IS NULL'+guard,[JSON.stringify(responses),row.id,row.revision]);
+      const r=await run(db,'UPDATE practice SET draft=?,answered_count=?,revision=revision+1 WHERE id=? AND revision=? AND completed IS NULL'+guard,[JSON.stringify(responses),responses.filter(v=>Array.isArray(v)?v[0].trim():v!==null).length,row.id,row.revision]);
       if(!r.meta.changes)throw changedElsewhere();return [{revision:row.revision+1},{}];
     }
     const isSkipped=(i,n)=>i.options?responses[n]===null:!responses[n][0].trim();

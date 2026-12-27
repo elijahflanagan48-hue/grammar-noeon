@@ -1,10 +1,12 @@
 "use strict";
-const CACHE = 'grammar-v146-work-review';
+const CACHE = 'grammar-v147-themed-tests';
 const FILES = [
   "./",
   "styles.css",
   "practice-report.js",
   "assessments.js",
+  "themed-tests.js",
+  "themed-tests.css",
   "accounts.js",
   "students-roster.js",
   "students-roster.css",

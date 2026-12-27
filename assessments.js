@@ -10,7 +10,7 @@ const ASSESSMENT_SECTIONS = {
   infinitive:{title:'to do · do · doing',openBrackets:20,multipleChoice:5},
   conditionals:{title:'Conditionals',openBrackets:20,multipleChoice:5},
 };
-function assessmentSection(id){return Object.keys(ASSESSMENT_SECTIONS).find(topic=>String(id||'').startsWith(topic+'-'))||'comparison';}
+function assessmentSection(id){return String(id||'').startsWith('themed-')?'themed':Object.keys(ASSESSMENT_SECTIONS).find(topic=>String(id||'').startsWith(topic+'-'))||'comparison';}
 function assessmentTitle(id){return ASSESSMENT_SECTIONS[assessmentSection(id)].title+' — Тест '+String(id).split('-').at(-1);}
 let disposeAssessment = null;
 let assessmentTopic = 'comparison';
@@ -39,6 +39,7 @@ async function renderAssessmentPreview(id) {
   const owner=account.user.id,routeAtStart=location.hash;
   const test=await accountRequest('tests/'+encodeURIComponent(id));
   if(account.user?.id!==owner||location.hash!==routeAtStart)return;
+  if(test.theme){NoeonThemed.preview(app,test);return;}
   app.innerHTML=`<div class="assessment-page"><a class="button" href="#tests/${assessmentSection(id)}">← К тестам</a><h1>${escapeHtml(test.title)} · ${ASSESSMENT_SECTIONS[assessmentSection(id)].title}</h1><p>Постоянный вариант · 25 вопросов · 25 баллов. Просмотр для учителя.</p>${test.items.map((i,n)=>assessmentQuestion(i,n,true)).join('')}</div>`;
 }
 async function renderAssessmentAttempt(id) {
@@ -49,26 +50,62 @@ async function renderAssessmentAttempt(id) {
   assessmentTopic=assessmentSection(saved.assessmentId);
   if(account.user?.id!==owner||location.hash!==routeAtStart)return;
   document.title=saved.title+' — Grammar NOEON';
-  if(saved.completed){app.innerHTML=reportMarkup(saved.attempt,saved.title);bindPracticeReport();return;}
-  let revision=saved.revision,pending=Promise.resolve(),timer=null,submitting=false,failed=false;
+  if(saved.completed){app.innerHTML=reportMarkup(saved.attempt,saved.title);bindPracticeReport();NoeonThemed.report(app,saved);return;}
+  let revision=saved.revision,pending=Promise.resolve(),timer=null,retry=null,submitting=false,failed=false,unsaved=false,lastSent=null;
   const items=saved.items;
-  app.innerHTML=`<div class="assessment-page"><h1>${escapeHtml(saved.title)}</h1><p>25 вопросов · 25 баллов. Ответы и результат появятся после сдачи всего теста.</p><form id="assessment-form">${items.map((i,n)=>assessmentQuestion(i,n)).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из 25</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
+  if(saved.themed)NoeonThemed.attempt(app,saved);
+  else app.innerHTML=`<div class="assessment-page"><h1>${escapeHtml(saved.title)}</h1><p>25 вопросов · 25 баллов. Ответы и результат появятся после сдачи всего теста.</p><form id="assessment-form">${items.map((i,n)=>assessmentQuestion(i,n)).join('')}<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из 25</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div></form></div>`;
   const form=app.querySelector('#assessment-form'),status=form.querySelector('#test-save-status');
   if(typeof mountTaskIssueButton==='function')form.querySelectorAll('[data-test-question]').forEach((node,index)=>mountTaskIssueButton(node,{practiceId:id,index}));
   const responses=()=>items.map((i,n)=>i.options?(form.querySelector(`[name="test-${n}"]:checked`)?Number(form.querySelector(`[name="test-${n}"]:checked`).value):null):[form.elements['test-'+n].value]);
-  if(saved.draft)saved.draft.forEach((v,n)=>{if(items[n].options){if(v!==null)form.querySelector(`[name="test-${n}"][value="${v}"]`).checked=true;}else form.elements['test-'+n].value=v[0];});
-  const progress=()=>{const done=responses().filter(v=>Array.isArray(v)?v[0].trim():v!==null).length;form.querySelector('#assessment-progress').textContent=`Заполнено ${done} из 25`;};progress();
+  const filled=v=>Array.isArray(v)?!!v[0].trim():v!==null&&v!==undefined;
+  // Копия на устройстве: переживает закрытие страницы и обрыв связи. Если на сервере уже более новый черновик, копия дополняет только пустые ответы.
+  const backupKey=`noeon-test-draft:${owner}:${id}`;
+  const remember=values=>{try{localStorage.setItem(backupKey,JSON.stringify({revision,values}));}catch{}};
+  const forget=()=>{try{localStorage.removeItem(backupKey);}catch{}};
+  let backup=null;try{backup=JSON.parse(localStorage.getItem(backupKey)||'null');}catch{}
+  const server=saved.draft||items.map(i=>i.options?null:['']);let start=server;
+  if(Array.isArray(backup?.values)&&backup.values.length===items.length)start=server.map((v,n)=>backup.revision===revision||!filled(v)?backup.values[n]:v);
+  start.forEach((v,n)=>{if(!filled(v))return;if(items[n].options){const radio=form.querySelector(`[name="test-${n}"][value="${Number(v)}"]`);if(radio)radio.checked=true;}else form.elements['test-'+n].value=String(v[0]);});
+  const progress=()=>{const done=responses().filter(v=>Array.isArray(v)?v[0].trim():v!==null).length;form.querySelector('#assessment-progress').textContent=`Заполнено ${done} из 25`;NoeonThemed.progress(form,responses());};progress();
   const queueSave=()=>{
-    clearTimeout(timer);timer=null;const values=responses();
+    clearTimeout(timer);clearTimeout(retry);timer=null;const values=responses();
     pending=pending.then(async()=>{
       if(account.user?.id!==owner||failed)return;
-      const result=await accountRequest(`test-attempts/${id}/draft`,{revision,responses:values});revision=result.revision;if(status.isConnected)status.textContent='Черновик сохранён.';
-    }).catch(error=>{failed=true;if(status.isConnected)status.textContent=error.message+' Обновите страницу перед продолжением.';});
+      const text=JSON.stringify(values);
+      try{
+        let result;
+        try{result=await accountRequest(`test-attempts/${id}/draft`,{revision,responses:values});}
+        catch(error){
+          if(error.status!==409)throw error;
+          // Сервер мог сохранить прошлую отправку, а ответ до нас не дошёл: тогда продолжаем с его номера версии.
+          const now=await accountRequest('test-attempts/'+encodeURIComponent(id));
+          if(now.completed||![text,lastSent].includes(JSON.stringify(now.draft)))throw error;
+          revision=now.revision;result=await accountRequest(`test-attempts/${id}/draft`,{revision,responses:values});
+        }
+        revision=result.revision;unsaved=false;
+        if(JSON.stringify(responses())===text||!form.isConnected)forget();else remember(responses());
+        if(status.isConnected&&!timer)status.textContent='Черновик сохранён.';
+      }catch(error){
+        lastSent=text;unsaved=true;
+        if(error.status===409||error.status===403||error.status===404){failed=true;if(status.isConnected)status.textContent=error.message+' Обновите страницу перед продолжением.';return;}
+        if(status.isConnected){status.textContent='Нет связи с сервером. Ответы сохранены на этом устройстве и отправятся, когда связь появится.';clearTimeout(retry);retry=setTimeout(queueSave,6000);}
+      }
+    });
     return pending;
   };
-  form.addEventListener('input',()=>{progress();status.textContent='Сохраняем черновик…';clearTimeout(timer);timer=setTimeout(queueSave,500);});
+  form.addEventListener('input',()=>{progress();remember(responses());status.textContent='Сохраняем черновик…';clearTimeout(timer);timer=setTimeout(queueSave,500);});
   form.querySelector('#test-save').addEventListener('click',queueSave);
-  disposeAssessment=()=>{clearTimeout(timer);if(!submitting&&!failed&&account.user?.id===owner&&form.isConnected)void queueSave();};
+  const online=()=>{if(unsaved)void queueSave();},hidden=()=>{if(document.hidden&&timer)void queueSave();};
+  window.addEventListener('online',online);document.addEventListener('visibilitychange',hidden);
+  disposeAssessment=()=>{const dirty=timer||unsaved;clearTimeout(timer);clearTimeout(retry);window.removeEventListener('online',online);document.removeEventListener('visibilitychange',hidden);if(dirty&&!submitting&&!failed&&account.user?.id===owner&&form.isConnected)void queueSave();};
+  if(JSON.stringify(start)!==JSON.stringify(server))void queueSave();
+  const done=start.filter(filled).length,next=start.findIndex(v=>!filled(v));
+  if(done){
+    const note=document.createElement('p');note.className='test-resume';note.innerHTML=`<span>Продолжаем: заполнено ${done} из 25.</span> <button class="button primary" type="button">${next<0?'К сдаче теста':'К вопросу '+(next+1)}</button>`;
+    note.querySelector('button').addEventListener('click',()=>{const target=next<0?form.querySelector('.assessment-actions'):form.querySelector(`[data-test-question="${next}"]`);target.scrollIntoView({block:'start',behavior:'smooth'});});
+    (app.querySelector('.tt-cover')||form.parentElement).insertBefore(note,app.querySelector('.tt-cover')?null:form);
+  }
   form.addEventListener('submit',async event=>{
     event.preventDefault();if(submitting)return;submitting=true;
     const values=responses(),missing=values.map((v,n)=>({v,n})).filter(({v})=>Array.isArray(v)?!v[0].trim():v===null);
@@ -76,7 +113,7 @@ async function renderAssessmentAttempt(id) {
     if(missing.length){allowIncomplete=await confirmIncompleteAssessment(missing.length);if(!allowIncomplete){submitting=false;if(form.isConnected){const control=form.querySelector(`[name="test-${missing[0].n}"]`);control?.focus();control?.scrollIntoView({block:'center',behavior:'smooth'});}return;}}
     if(account.user?.id!==owner||location.hash!==routeAtStart)return;
     clearTimeout(timer);const button=form.querySelector('[type=submit]');button.disabled=true;
-    try{await queueSave();if(failed)throw Error('Черновик изменился. Обновите страницу.');const result=await accountRequest(`test-attempts/${id}/submit`,{revision,responses:responses(),allowIncomplete});if(account.user?.id!==owner||location.hash!==routeAtStart)return;disposeAssessment=null;app.innerHTML=reportMarkup(result.attempt,result.title);bindPracticeReport();window.scrollTo({top:0,behavior:'instant'});}
+    try{await queueSave();if(failed)throw Error('Черновик изменился. Обновите страницу.');if(unsaved)throw Error('Нет связи с сервером. Ответы сохранены на этом устройстве; сдайте тест, когда связь появится.');const result=await accountRequest(`test-attempts/${id}/submit`,{revision,responses:responses(),allowIncomplete});if(account.user?.id!==owner||location.hash!==routeAtStart)return;disposeAssessment?.();disposeAssessment=null;forget();app.innerHTML=reportMarkup(result.attempt,result.title);bindPracticeReport();NoeonThemed.report(app,result);window.scrollTo({top:0,behavior:'instant'});}
     catch(error){submitting=false;if(button.isConnected){button.disabled=false;status.textContent=error.message;}}
   });
 }

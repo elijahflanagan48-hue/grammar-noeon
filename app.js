@@ -278,7 +278,7 @@ function grammarSectionForTheory(id) { return ["comparison","passive","modals","
 function renderGrammar(topic = "", practice = false, student = null) {
   syncRouteNav();
   const sections = GRAMMAR_SECTIONS[topic] ? [[topic, GRAMMAR_SECTIONS[topic]]] : Object.entries(GRAMMAR_SECTIONS);
-  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && !practice && !student && typeof topicSearchHtml === "function" ? topicSearchHtml() : ""}<div class="grammar-sections gs-grid">${(practice||student)&&!topic&&account.user?.role==='teacher'?mixCardHtml(student):''}${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
+  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && !practice && !student && typeof topicSearchHtml === "function" ? topicSearchHtml() : ""}<div class="grammar-sections gs-grid">${(practice||student)&&!topic&&account.user?.role==='teacher'?mixCardHtml(student)+(typeof NoeonThemed==='undefined'?'':NoeonThemed.card(student)):''}${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
   document.title = `${student ? "Назначить задание" : practice ? "Практика" : GRAMMAR_SECTIONS[topic]?.title || "Грамматика"} — Grammar NOEON`;
 }
 function theoryCards() {
@@ -2289,6 +2289,7 @@ async function route() {
     syncScreenChrome();return;
   }
   openedTheory = null;
+  if(typeof NoeonThemed!=="undefined")NoeonThemed.clear();
   if(typeof disposeAssessment!=="undefined"){disposeAssessment?.();disposeAssessment=null;}
   disposeTenseMap?.();
   if (ruleModal?.dialog.open) ruleModal.dialog.close();
@@ -2313,6 +2314,7 @@ async function route() {
     else if (section === "grammar") renderGrammar(parts[1]);
     else if (section === "theory") await renderTheory(parts);
     else if (section === "practice") await renderPractice();
+    else if (section === "tests" && parts[1] === "themed") await NoeonThemed.library(app,parts[2] || "");
     else if (section === "tests") await renderAssessmentCatalog(ASSESSMENT_SECTIONS[parts[1]]?parts[1]:'comparison');
     else if (section === "test-preview") await renderAssessmentPreview(parts[1]);
     else if (section === "test-attempt") await renderAssessmentAttempt(parts[1]);
