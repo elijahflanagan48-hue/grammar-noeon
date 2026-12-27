@@ -1,0 +1,2397 @@
+{
+  "id": "themed-last-bus",
+  "title": "Последний рейс: большая проверка",
+  "theme": "lastbus",
+  "level": "B2–C1",
+  "topics": "Времена · Сравнение · Пассив · Косвенная речь · Conditionals · Infinitive и -ing",
+  "summary": "Мрачный зомби-комикс. Команда старого автобуса едет к морю, а по дороге ей встречаются Рик, Ниган, Дэрил, Мишонн и другие. Восемь глав, 65 вопросов, шесть тем вперемешку.",
+  "intro": "Город опустел. Нора, Айрис, Том, Феликс и пёс Бисквит едут к морю на последнем автобусе, а по дороге к ним присоединяются Рик, Мишонн, Дэрил, Ниган и другие. Восемь глав, 65 вопросов. Темы идут вперемешку: форму подсказывает контекст.",
+  "version": "themed-last-bus.1",
+  "chapters": [
+    {
+      "scene": "street",
+      "title": "Пустой город",
+      "caption": "Свет погас во всём городе. На улице кто-то есть, но это уже не люди.",
+      "count": 8
+    },
+    {
+      "scene": "hospital",
+      "title": "Больница",
+      "caption": "Длинный коридор, мигающая лампа и шкаф с лекарствами в самом конце.",
+      "count": 8
+    },
+    {
+      "scene": "road",
+      "title": "Шоссе",
+      "caption": "Брошенные машины до горизонта. Автобус едет медленно, но едет.",
+      "count": 8
+    },
+    {
+      "scene": "radio",
+      "title": "Голос в эфире",
+      "caption": "Старая радиовышка. Сквозь шум пробивается чужой голос.",
+      "count": 8
+    },
+    {
+      "scene": "forest",
+      "title": "Туманный лес",
+      "caption": "Между деревьями кто-то стоит. Не один и не двое.",
+      "count": 8
+    },
+    {
+      "scene": "bridge",
+      "title": "Старый мост",
+      "caption": "Река внизу, ржавое железо и единственная дорога на другой берег.",
+      "count": 8
+    },
+    {
+      "scene": "lighthouse",
+      "title": "Ночь у маяка",
+      "caption": "До рассвета шесть часов. Внизу уже стучат в дверь.",
+      "count": 8
+    },
+    {
+      "scene": "harbour",
+      "title": "Рассвет",
+      "caption": "Красное солнце, холодная вода и белый корабль у края причала.",
+      "count": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-last-bus-q01",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "When the lights finally went out, Nora (drive) the ambulance for eleven hours without a break.",
+      "practice_tenses": [
+        "past_perfect_continuous"
+      ],
+      "tags": [
+        "past_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q01-b1",
+          "base_verb": "drive",
+          "answer": "had been driving",
+          "accepted_answers": [
+            "had been driving",
+            "had driven",
+            "'d been driving",
+            "'d driven"
+          ],
+          "tense_or_construction": "past_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-continuous"
+          ],
+          "explanation_ru": "For eleven hours до момента в прошлом: важна длительность."
+        }
+      ],
+      "answer_text": "When the lights finally went out, Nora had been driving the ambulance for eleven hours without a break.",
+      "explanation_ru": "For eleven hours до момента в прошлом: важна длительность."
+    },
+    {
+      "id": "assess-themed-last-bus-q02",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The city is ___ it was a month ago: you can hear a bottle fall three streets away.",
+      "practice_tenses": [
+        "cp_modifier_comparative"
+      ],
+      "tags": [
+        "cp_modifier_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "far more quiet as",
+        "far quieter than",
+        "much quiet than",
+        "the quietest than"
+      ],
+      "correct_option_index": 1,
+      "answer": "far quieter than",
+      "explanation_ru": "Far усиливает сравнительную степень, а сравниваем через than."
+    },
+    {
+      "id": "assess-themed-last-bus-q03",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Rick tried four shops on Mill Street, but everything useful (already / take) before he got there.",
+      "practice_tenses": [
+        "pv_past_perfect"
+      ],
+      "tags": [
+        "pv_past_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q03-b1",
+          "base_verb": "already / take",
+          "answer": "had already been taken",
+          "accepted_answers": [
+            "had already been taken",
+            "'d already been taken"
+          ],
+          "tense_or_construction": "pv_past_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Вещи забрали раньше, чем пришёл Рик: Past Perfect Passive."
+        }
+      ],
+      "answer_text": "Rick tried four shops on Mill Street, but everything useful had already been taken before he got there.",
+      "explanation_ru": "Вещи забрали раньше, чем пришёл Рик: Past Perfect Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q04",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If I (be) you, Carl, I wouldn't open that door without a torch.",
+      "practice_tenses": [
+        "cd_second"
+      ],
+      "tags": [
+        "cd_second"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q04-b1",
+          "base_verb": "be",
+          "answer": "were",
+          "accepted_answers": [
+            "were",
+            "was"
+          ],
+          "tense_or_construction": "cd_second",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-if-i-were-you"
+          ],
+          "explanation_ru": "Совет через воображаемую ситуацию: If I were you."
+        }
+      ],
+      "answer_text": "If I were you, Carl, I wouldn't open that door without a torch.",
+      "explanation_ru": "Совет через воображаемую ситуацию: If I were you."
+    },
+    {
+      "id": "assess-themed-last-bus-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "They were all thirsty, so Daryl stopped the van (fill) their bottles at an old fountain.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q05-b1",
+          "base_verb": "fill",
+          "answer": "to fill",
+          "accepted_answers": [
+            "to fill"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
+          ],
+          "explanation_ru": "Остановился с целью наполнить бутылки, поэтому to + глагол."
+        }
+      ],
+      "answer_text": "They were all thirsty, so Daryl stopped the van to fill their bottles at an old fountain.",
+      "explanation_ru": "Остановился с целью наполнить бутылки, поэтому to + глагол."
+    },
+    {
+      "id": "assess-themed-last-bus-q06",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan (not / say) a word since breakfast, which is very unusual for him.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q06-b1",
+          "base_verb": "not / say",
+          "answer": "hasn't said",
+          "accepted_answers": [
+            "hasn't said",
+            "has not said",
+            "'s not said"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Since breakfast — период от утра до настоящего момента."
+        }
+      ],
+      "answer_text": "Negan hasn't said a word since breakfast, which is very unusual for him.",
+      "explanation_ru": "Since breakfast — период от утра до настоящего момента."
+    },
+    {
+      "id": "assess-themed-last-bus-q07",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Maggie was furious and accused Negan of (eat) the last tin of soup.",
+      "practice_tenses": [
+        "rp_verb_prep_ing"
+      ],
+      "tags": [
+        "rp_verb_prep_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q07-b1",
+          "base_verb": "eat",
+          "answer": "eating",
+          "accepted_answers": [
+            "eating",
+            "having eaten"
+          ],
+          "tense_or_construction": "rp_verb_prep_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "После accuse somebody of нужна форма на -ing."
+        }
+      ],
+      "answer_text": "Maggie was furious and accused Negan of eating the last tin of soup.",
+      "explanation_ru": "После accuse somebody of нужна форма на -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q08",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The infected hear everything, so you will have to walk much (quietly) than that, Glenn.",
+      "practice_tenses": [
+        "cp_adverb"
+      ],
+      "tags": [
+        "cp_adverb"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q08-b1",
+          "base_verb": "quietly",
+          "answer": "more quietly",
+          "accepted_answers": [
+            "more quietly",
+            "quieter"
+          ],
+          "tense_or_construction": "cp_adverb",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Than требует сравнительной степени; сравниваем, как идти, то есть наречие."
+        }
+      ],
+      "answer_text": "The infected hear everything, so you will have to walk much more quietly than that, Glenn.",
+      "explanation_ru": "Than требует сравнительной степени; сравниваем, как идти, то есть наречие."
+    },
+    {
+      "id": "assess-themed-last-bus-q09",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "There was no time to lose, so Michonne asked Carl ___ the keys to the medicine room.",
+      "practice_tenses": [
+        "rp_question_wh"
+      ],
+      "tags": [
+        "rp_question_wh"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs10"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "where he had hidden",
+        "where had he hidden",
+        "where did he hide",
+        "that where he hid"
+      ],
+      "correct_option_index": 0,
+      "answer": "where he had hidden",
+      "explanation_ru": "В косвенном вопросе прямой порядок слов, без did."
+    },
+    {
+      "id": "assess-themed-last-bus-q10",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Nobody answered the radio at midnight because Glenn (look) for bandages two floors below.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q10-b1",
+          "base_verb": "look",
+          "answer": "was looking",
+          "accepted_answers": [
+            "was looking"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "At midnight — действие было в процессе в этот момент."
+        }
+      ],
+      "answer_text": "Nobody answered the radio at midnight because Glenn was looking for bandages two floors below.",
+      "explanation_ru": "At midnight — действие было в процессе в этот момент."
+    },
+    {
+      "id": "assess-themed-last-bus-q11",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The bandages are gone! They ___ by another group, because there are fresh tyre marks outside.",
+      "practice_tenses": [
+        "pv_D3"
+      ],
+      "tags": [
+        "pv_D3"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-modals"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "must have taken",
+        "must be taking",
+        "must take",
+        "must have been taken"
+      ],
+      "correct_option_index": 3,
+      "answer": "must have been taken",
+      "explanation_ru": "Уверенный вывод о прошлом, бинты забрали: must have been + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q12",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Nora will never forget (see) those long rows of empty beds for the first time.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q12-b1",
+          "base_verb": "see",
+          "answer": "seeing",
+          "accepted_answers": [
+            "seeing",
+            "having seen"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-forget"
+          ],
+          "explanation_ru": "Воспоминание о том, что уже было, поэтому -ing."
+        }
+      ],
+      "answer_text": "Nora will never forget seeing those long rows of empty beds for the first time.",
+      "explanation_ru": "Воспоминание о том, что уже было, поэтому -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q13",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If the electricity hadn't failed last week, the medicine in the fridge (not / go) bad.",
+      "practice_tenses": [
+        "cd_third"
+      ],
+      "tags": [
+        "cd_third"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-third"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q13-b1",
+          "base_verb": "not / go",
+          "answer": "wouldn't have gone",
+          "accepted_answers": [
+            "wouldn't have gone",
+            "would not have gone",
+            "'d not have gone"
+          ],
+          "tense_or_construction": "cd_third",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-third"
+          ],
+          "explanation_ru": "Нереальное прошлое: в главной части would have + V3."
+        }
+      ],
+      "answer_text": "If the electricity hadn't failed last week, the medicine in the fridge wouldn't have gone bad.",
+      "explanation_ru": "Нереальное прошлое: в главной части would have + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q14",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "There were ___ bandages in the cupboard than Nora had hoped, but it was better than nothing.",
+      "practice_tenses": [
+        "cp_fewer_less"
+      ],
+      "tags": [
+        "cp_fewer_less"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "less",
+        "few",
+        "fewer",
+        "little"
+      ],
+      "correct_option_index": 2,
+      "answer": "fewer",
+      "explanation_ru": "Bandages исчисляемое, и дальше than: fewer."
+    },
+    {
+      "id": "assess-themed-last-bus-q15",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Carol (find) this torch in the hospital two days ago, and she hasn't lent it to anyone since.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q15-b1",
+          "base_verb": "find",
+          "answer": "found",
+          "accepted_answers": [
+            "found"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Two days ago — законченное время в прошлом."
+        }
+      ],
+      "answer_text": "Carol found this torch in the hospital two days ago, and she hasn't lent it to anyone since.",
+      "explanation_ru": "Two days ago — законченное время в прошлом."
+    },
+    {
+      "id": "assess-themed-last-bus-q16",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Please remember (lock) the back door when you leave, or we will all have visitors tonight.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q16-b1",
+          "base_verb": "lock",
+          "answer": "to lock",
+          "accepted_answers": [
+            "to lock"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+          ],
+          "explanation_ru": "Не забыть сделать в будущем: remember + to."
+        }
+      ],
+      "answer_text": "Please remember to lock the back door when you leave, or we will all have visitors tonight.",
+      "explanation_ru": "Не забыть сделать в будущем: remember + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q17",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The whole bus smells of oil because Iris (repair) the engine since dawn, and she still hasn't finished.",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q17-b1",
+          "base_verb": "repair",
+          "answer": "has been repairing",
+          "accepted_answers": [
+            "has been repairing",
+            "'s been repairing"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Since dawn, и работа ещё не закончена."
+        }
+      ],
+      "answer_text": "The whole bus smells of oil because Iris has been repairing the engine since dawn, and she still hasn't finished.",
+      "explanation_ru": "Since dawn, и работа ещё не закончена."
+    },
+    {
+      "id": "assess-themed-last-bus-q18",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The (far) Rick and the others got from the city, the safer they felt.",
+      "practice_tenses": [
+        "cp_the_the"
+      ],
+      "tags": [
+        "cp_the_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q18-b1",
+          "base_verb": "far",
+          "answer": "further",
+          "accepted_answers": [
+            "further",
+            "farther"
+          ],
+          "tense_or_construction": "cp_the_the",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "The… the…: обе части в сравнительной степени."
+        }
+      ],
+      "answer_text": "The further Rick and the others got from the city, the safer they felt.",
+      "explanation_ru": "The… the…: обе части в сравнительной степени."
+    },
+    {
+      "id": "assess-themed-last-bus-q19",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Look in the mirror! We (follow) by a grey van with no lights on.",
+      "practice_tenses": [
+        "pv_present_continuous"
+      ],
+      "tags": [
+        "pv_present_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q19-b1",
+          "base_verb": "follow",
+          "answer": "are being followed",
+          "accepted_answers": [
+            "are being followed",
+            "'re being followed"
+          ],
+          "tense_or_construction": "pv_present_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Происходит прямо сейчас, и едут за нами: Present Continuous Passive."
+        }
+      ],
+      "answer_text": "Look in the mirror! We are being followed by a grey van with no lights on.",
+      "explanation_ru": "Происходит прямо сейчас, и едут за нами: Present Continuous Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q20",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "We won't reach the coast by Friday ___ Daryl finds some diesel today.",
+      "practice_tenses": [
+        "cd_conj"
+      ],
+      "tags": [
+        "cd_conj"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-unless"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "if",
+        "unless",
+        "provided",
+        "in case"
+      ],
+      "correct_option_index": 1,
+      "answer": "unless",
+      "explanation_ru": "Unless = if not: не доедем, если он не найдёт топливо."
+    },
+    {
+      "id": "assess-themed-last-bus-q21",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "At night Tom avoids (use) the front lights, because they bring the infected out of the fields.",
+      "practice_tenses": [
+        "ig_verb_ing"
+      ],
+      "tags": [
+        "ig_verb_ing"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q21-b1",
+          "base_verb": "use",
+          "answer": "using",
+          "accepted_answers": [
+            "using"
+          ],
+          "tense_or_construction": "ig_verb_ing",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+          ],
+          "explanation_ru": "После avoid нужна форма на -ing."
+        }
+      ],
+      "answer_text": "At night Tom avoids using the front lights, because they bring the infected out of the fields.",
+      "explanation_ru": "После avoid нужна форма на -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q22",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan refused (push) the bus up the hill, although everyone else was already pushing it.",
+      "practice_tenses": [
+        "rp_verb_to_inf"
+      ],
+      "tags": [
+        "rp_verb_to_inf"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs16"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q22-b1",
+          "base_verb": "push",
+          "answer": "to push",
+          "accepted_answers": [
+            "to push"
+          ],
+          "tense_or_construction": "rp_verb_to_inf",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs16"
+          ],
+          "explanation_ru": "После refuse нужен to + глагол."
+        }
+      ],
+      "answer_text": "Negan refused to push the bus up the hill, although everyone else was already pushing it.",
+      "explanation_ru": "После refuse нужен to + глагол."
+    },
+    {
+      "id": "assess-themed-last-bus-q23",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's getting late, so we'll stop for the night as soon as Rick (find) a safe place.",
+      "practice_tenses": [
+        "future_time_clause"
+      ],
+      "tags": [
+        "future_time_clause"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-time-clauses"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q23-b1",
+          "base_verb": "find",
+          "answer": "finds",
+          "accepted_answers": [
+            "finds",
+            "has found",
+            "'s found"
+          ],
+          "tense_or_construction": "future_time_clause",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-time-clauses"
+          ],
+          "explanation_ru": "После as soon as о будущем говорим без will."
+        }
+      ],
+      "answer_text": "It's getting late, so we'll stop for the night as soon as Rick finds a safe place.",
+      "explanation_ru": "После as soon as о будущем говорим без will."
+    },
+    {
+      "id": "assess-themed-last-bus-q24",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The bus is making a terrible noise, so Tom is going to have the brakes (check) by Iris tonight.",
+      "practice_tenses": [
+        "pv_D7"
+      ],
+      "tags": [
+        "pv_D7"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-causative"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q24-b1",
+          "base_verb": "check",
+          "answer": "checked",
+          "accepted_answers": [
+            "checked"
+          ],
+          "tense_or_construction": "pv_causative",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-causative"
+          ],
+          "explanation_ru": "Have something done: тормоза проверит не он сам, а Айрис."
+        }
+      ],
+      "answer_text": "The bus is making a terrible noise, so Tom is going to have the brakes checked by Iris tonight.",
+      "explanation_ru": "Have something done: тормоза проверит не он сам, а Айрис."
+    },
+    {
+      "id": "assess-themed-last-bus-q25",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "“Don't use the main road after dark!” The voice on the radio told Glenn (not / use) the main road after dark.",
+      "practice_tenses": [
+        "rp_command"
+      ],
+      "tags": [
+        "rp_command"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs12"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q25-b1",
+          "base_verb": "not / use",
+          "answer": "not to use",
+          "accepted_answers": [
+            "not to use"
+          ],
+          "tense_or_construction": "rp_command",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs12"
+          ],
+          "explanation_ru": "Запрет передаём через tell + кому + not to."
+        }
+      ],
+      "answer_text": "“Don't use the main road after dark!” The voice on the radio told Glenn not to use the main road after dark.",
+      "explanation_ru": "Запрет передаём через tell + кому + not to."
+    },
+    {
+      "id": "assess-themed-last-bus-q26",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The signal was bad yesterday, but today it is even (bad), and Felix can catch only every third word.",
+      "practice_tenses": [
+        "cp_even_still"
+      ],
+      "tags": [
+        "cp_even_still"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q26-b1",
+          "base_verb": "bad",
+          "answer": "worse",
+          "accepted_answers": [
+            "worse"
+          ],
+          "tense_or_construction": "cp_even_still",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Even усиливает сравнительную степень; bad — особая форма."
+        }
+      ],
+      "answer_text": "The signal was bad yesterday, but today it is even worse, and Felix can catch only every third word.",
+      "explanation_ru": "Even усиливает сравнительную степень; bad — особая форма."
+    },
+    {
+      "id": "assess-themed-last-bus-q27",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The man on the radio said that one ferry ___ two days before, but another would come soon.",
+      "practice_tenses": [
+        "rp_backshift_past"
+      ],
+      "tags": [
+        "rp_backshift_past"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs04"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "had left",
+        "has left",
+        "leaves",
+        "is leaving"
+      ],
+      "correct_option_index": 0,
+      "answer": "had left",
+      "explanation_ru": "Рассказ о прошлом после said: сдвиг в Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q28",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Carl lost their only map yesterday, and now he wishes he (be) more careful with it.",
+      "practice_tenses": [
+        "cd_wish"
+      ],
+      "tags": [
+        "cd_wish"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q28-b1",
+          "base_verb": "be",
+          "answer": "had been",
+          "accepted_answers": [
+            "had been",
+            "'d been"
+          ],
+          "tense_or_construction": "cd_wish",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-wish-main"
+          ],
+          "explanation_ru": "Сожаление о вчерашнем: wish + Past Perfect."
+        }
+      ],
+      "answer_text": "Carl lost their only map yesterday, and now he wishes he had been more careful with it.",
+      "explanation_ru": "Сожаление о вчерашнем: wish + Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q29",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The lighthouse (send) the same message every six hours, so write it down when it comes again.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q29-b1",
+          "base_verb": "send",
+          "answer": "sends",
+          "accepted_answers": [
+            "sends"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "Every six hours — регулярное действие."
+        }
+      ],
+      "answer_text": "The lighthouse sends the same message every six hours, so write it down when it comes again.",
+      "explanation_ru": "Every six hours — регулярное действие."
+    },
+    {
+      "id": "assess-themed-last-bus-q30",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Good news, Michonne! Two more messages (receive) from the lighthouse since we last spoke.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q30-b1",
+          "base_verb": "receive",
+          "answer": "have been received",
+          "accepted_answers": [
+            "have been received",
+            "'ve been received"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since связывает прошлое с настоящим; сообщения получены, значит пассив."
+        }
+      ],
+      "answer_text": "Good news, Michonne! Two more messages have been received from the lighthouse since we last spoke.",
+      "explanation_ru": "Since связывает прошлое с настоящим; сообщения получены, значит пассив."
+    },
+    {
+      "id": "assess-themed-last-bus-q31",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The voice on the radio is very weak now: the man seems (lose) all hope some time last week.",
+      "practice_tenses": [
+        "ig_forms"
+      ],
+      "tags": [
+        "ig_forms"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q31-b1",
+          "base_verb": "lose",
+          "answer": "to have lost",
+          "accepted_answers": [
+            "to have lost"
+          ],
+          "tense_or_construction": "ig_forms",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-perf-inf"
+          ],
+          "explanation_ru": "Кажется сейчас, а потерял раньше: to have + V3."
+        }
+      ],
+      "answer_text": "The voice on the radio is very weak now: the man seems to have lost all hope some time last week.",
+      "explanation_ru": "Кажется сейчас, а потерял раньше: to have + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q32",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Look at those black clouds over the radio tower! It (rain) any minute now.",
+      "practice_tenses": [
+        "going_to"
+      ],
+      "tags": [
+        "going_to"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#be-going-to"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q32-b1",
+          "base_verb": "rain",
+          "answer": "is going to rain",
+          "accepted_answers": [
+            "is going to rain",
+            "'s going to rain"
+          ],
+          "tense_or_construction": "going_to",
+          "rule_refs": [
+            "content/tenses/04-future.md#be-going-to"
+          ],
+          "explanation_ru": "Прогноз по тому, что видно сейчас: be going to."
+        }
+      ],
+      "answer_text": "Look at those black clouds over the radio tower! It is going to rain any minute now.",
+      "explanation_ru": "Прогноз по тому, что видно сейчас: be going to."
+    },
+    {
+      "id": "assess-themed-last-bus-q33",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The fire was still warm, so somebody (leave) the camp only minutes before they arrived.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q33-b1",
+          "base_verb": "leave",
+          "answer": "had left",
+          "accepted_answers": [
+            "had left",
+            "'d left"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "Ушли раньше, чем приехал автобус: Past Perfect."
+        }
+      ],
+      "answer_text": "The fire was still warm, so somebody had left the camp only minutes before they arrived.",
+      "explanation_ru": "Ушли раньше, чем приехал автобус: Past Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q34",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Michonne made everyone ___ their shoes off before they walked across the dry leaves.",
+      "practice_tenses": [
+        "ig_bare"
+      ],
+      "tags": [
+        "ig_bare"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-make-let"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "to take",
+        "taking",
+        "taken",
+        "take"
+      ],
+      "correct_option_index": 3,
+      "answer": "take",
+      "explanation_ru": "Make + кого-то + глагол без to."
+    },
+    {
+      "id": "assess-themed-last-bus-q35",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "During the first week of the disaster last spring, forty people are believed (escape) through this forest.",
+      "practice_tenses": [
+        "pv_D5"
+      ],
+      "tags": [
+        "pv_D5"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-reporting"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q35-b1",
+          "base_verb": "escape",
+          "answer": "to have escaped",
+          "accepted_answers": [
+            "to have escaped"
+          ],
+          "tense_or_construction": "pv_reporting_inf",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-reporting"
+          ],
+          "explanation_ru": "Считают сейчас, а спаслись раньше, поэтому перфектный инфинитив."
+        }
+      ],
+      "answer_text": "During the first week of the disaster last spring, forty people are believed to have escaped through this forest.",
+      "explanation_ru": "Считают сейчас, а спаслись раньше, поэтому перфектный инфинитив."
+    },
+    {
+      "id": "assess-themed-last-bus-q36",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Daryl looked at the floor and finally admitted (fall) asleep on guard the night before.",
+      "practice_tenses": [
+        "rp_verb_ing"
+      ],
+      "tags": [
+        "rp_verb_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q36-b1",
+          "base_verb": "fall",
+          "answer": "falling",
+          "accepted_answers": [
+            "falling",
+            "having fallen",
+            "to falling",
+            "to having fallen"
+          ],
+          "tense_or_construction": "rp_verb_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "После admit нужна форма на -ing."
+        }
+      ],
+      "answer_text": "Daryl looked at the floor and finally admitted falling asleep on guard the night before.",
+      "explanation_ru": "После admit нужна форма на -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q37",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "If Iris hadn't learned to fix engines years ago, they (still / walk) through this forest now.",
+      "practice_tenses": [
+        "cd_mixed"
+      ],
+      "tags": [
+        "cd_mixed"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-mixed"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q37-b1",
+          "base_verb": "still / walk",
+          "answer": "would still be walking",
+          "accepted_answers": [
+            "would still be walking",
+            "might still be walking",
+            "'d still be walking"
+          ],
+          "tense_or_construction": "cd_mixed",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-mixed"
+          ],
+          "explanation_ru": "Условие в прошлом, а результат сейчас: would be + -ing."
+        }
+      ],
+      "answer_text": "If Iris hadn't learned to fix engines years ago, they would still be walking through this forest now.",
+      "explanation_ru": "Условие в прошлом, а результат сейчас: would be + -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q38",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "“Why are your boots so wet, Carl?” “Because I (look) for the dog by the river all morning.”",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q38-b1",
+          "base_verb": "look",
+          "answer": "have been looking",
+          "accepted_answers": [
+            "have been looking",
+            "'ve been looking"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Долгое действие до настоящего момента, его след виден сейчас."
+        }
+      ],
+      "answer_text": "“Why are your boots so wet, Carl?” “Because I have been looking for the dog by the river all morning.”",
+      "explanation_ru": "Долгое действие до настоящего момента, его след виден сейчас."
+    },
+    {
+      "id": "assess-themed-last-bus-q39",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The forest road is not ___ the motorway, but at least it is empty.",
+      "practice_tenses": [
+        "cp_not_as_as"
+      ],
+      "tags": [
+        "cp_not_as_as"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "so wide than",
+        "wider as",
+        "as wide as",
+        "as wider as"
+      ],
+      "correct_option_index": 2,
+      "answer": "as wide as",
+      "explanation_ru": "Not as + обычная форма + as."
+    },
+    {
+      "id": "assess-themed-last-bus-q40",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's too dark in here, Carl. I'd rather you (not / go) any further on your own.",
+      "practice_tenses": [
+        "cd_unreal"
+      ],
+      "tags": [
+        "cd_unreal"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-rather"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q40-b1",
+          "base_verb": "not / go",
+          "answer": "didn't go",
+          "accepted_answers": [
+            "didn't go",
+            "did not go"
+          ],
+          "tense_or_construction": "cd_unreal",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-rather"
+          ],
+          "explanation_ru": "Would rather + другой человек: дальше прошедшая форма."
+        }
+      ],
+      "answer_text": "It's too dark in here, Carl. I'd rather you didn't go any further on your own.",
+      "explanation_ru": "Would rather + другой человек: дальше прошедшая форма."
+    },
+    {
+      "id": "assess-themed-last-bus-q41",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Get some sleep while you can, Maggie: at this time tomorrow, we (cross) the old railway bridge.",
+      "practice_tenses": [
+        "future_continuous"
+      ],
+      "tags": [
+        "future_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q41-b1",
+          "base_verb": "cross",
+          "answer": "will be crossing",
+          "accepted_answers": [
+            "will be crossing",
+            "'ll be crossing"
+          ],
+          "tense_or_construction": "future_continuous",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+          ],
+          "explanation_ru": "At this time tomorrow — процесс в точный момент в будущем."
+        }
+      ],
+      "answer_text": "Get some sleep while you can, Maggie: at this time tomorrow, we will be crossing the old railway bridge.",
+      "explanation_ru": "At this time tomorrow — процесс в точный момент в будущем."
+    },
+    {
+      "id": "assess-themed-last-bus-q42",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The new bridge is twice ___ the old one, but half of it has fallen into the river.",
+      "practice_tenses": [
+        "cp_multiples"
+      ],
+      "tags": [
+        "cp_multiples"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "so long than",
+        "as long as",
+        "as longer as",
+        "longer as"
+      ],
+      "correct_option_index": 1,
+      "answer": "as long as",
+      "explanation_ru": "Twice + as … as: вдвое длиннее."
+    },
+    {
+      "id": "assess-themed-last-bus-q43",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Biscuit can't stand (leave) alone, so he barks every time the others go out without him.",
+      "practice_tenses": [
+        "pv_D4"
+      ],
+      "tags": [
+        "pv_D4"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-nonfinite"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q43-b1",
+          "base_verb": "leave",
+          "answer": "being left",
+          "accepted_answers": [
+            "being left"
+          ],
+          "tense_or_construction": "pv_nonfinite",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-nonfinite"
+          ],
+          "explanation_ru": "После can't stand нужен -ing, а оставляют его самого: being + V3."
+        }
+      ],
+      "answer_text": "Biscuit can't stand being left alone, so he barks every time the others go out without him.",
+      "explanation_ru": "После can't stand нужен -ing, а оставляют его самого: being + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q44",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "___ that the bridge was about to fall, they would have taken the longer road through the hills.",
+      "practice_tenses": [
+        "cd_inversion"
+      ],
+      "tags": [
+        "cd_inversion"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-inversion"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "Had they known",
+        "Have they known",
+        "If they have known",
+        "Did they know"
+      ],
+      "correct_option_index": 0,
+      "answer": "Had they known",
+      "explanation_ru": "Условие без if: Had + подлежащее + V3."
+    },
+    {
+      "id": "assess-themed-last-bus-q45",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "For a full minute after the bridge fell, nobody (speak); then Negan began to laugh.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q45-b1",
+          "base_verb": "speak",
+          "answer": "spoke",
+          "accepted_answers": [
+            "spoke"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "Законченный период в прошлом, события идут по порядку."
+        }
+      ],
+      "answer_text": "For a full minute after the bridge fell, nobody spoke; then Negan began to laugh.",
+      "explanation_ru": "Законченный период в прошлом, события идут по порядку."
+    },
+    {
+      "id": "assess-themed-last-bus-q46",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "After three months on the road, Carol is used to (sleep) with one eye open.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q46-b1",
+          "base_verb": "sleep",
+          "answer": "sleeping",
+          "accepted_answers": [
+            "sleeping"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+          ],
+          "explanation_ru": "Be used to = привыкнуть; здесь to — предлог, дальше -ing."
+        }
+      ],
+      "answer_text": "After three months on the road, Carol is used to sleeping with one eye open.",
+      "explanation_ru": "Be used to = привыкнуть; здесь to — предлог, дальше -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q47",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Glenn suggested (wait) until morning, as nobody could see the road any more.",
+      "practice_tenses": [
+        "rp_suggest"
+      ],
+      "tags": [
+        "rp_suggest"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs18"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q47-b1",
+          "base_verb": "wait",
+          "answer": "waiting",
+          "accepted_answers": [
+            "waiting"
+          ],
+          "tense_or_construction": "rp_suggest",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs18"
+          ],
+          "explanation_ru": "После suggest нужна форма на -ing."
+        }
+      ],
+      "answer_text": "Glenn suggested waiting until morning, as nobody could see the road any more.",
+      "explanation_ru": "После suggest нужна форма на -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q48",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The river was rising fast, and the old bridge was getting weaker and (weak) every minute.",
+      "practice_tenses": [
+        "cp_double_comparative"
+      ],
+      "tags": [
+        "cp_double_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q48-b1",
+          "base_verb": "weak",
+          "answer": "weaker",
+          "accepted_answers": [
+            "weaker"
+          ],
+          "tense_or_construction": "cp_double_comparative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Сравнительная степень дважды: всё слабее и слабее."
+        }
+      ],
+      "answer_text": "The river was rising fast, and the old bridge was getting weaker and weaker every minute.",
+      "explanation_ru": "Сравнительная степень дважды: всё слабее и слабее."
+    },
+    {
+      "id": "assess-themed-last-bus-q49",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Turn off the torch and don't move! They (come) up the stairs.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q49-b1",
+          "base_verb": "come",
+          "answer": "are coming",
+          "accepted_answers": [
+            "are coming",
+            "'re coming"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Происходит прямо сейчас, на глазах у героев."
+        }
+      ],
+      "answer_text": "Turn off the torch and don't move! They are coming up the stairs.",
+      "explanation_ru": "Происходит прямо сейчас, на глазах у героев."
+    },
+    {
+      "id": "assess-themed-last-bus-q50",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The room was too dark for Rick (see) who was standing by the window.",
+      "practice_tenses": [
+        "ig_adj"
+      ],
+      "tags": [
+        "ig_adj"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q50-b1",
+          "base_verb": "see",
+          "answer": "to see",
+          "accepted_answers": [
+            "to see"
+          ],
+          "tense_or_construction": "ig_adj",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-too"
+          ],
+          "explanation_ru": "Too + прилагательное + for кого + to."
+        }
+      ],
+      "answer_text": "The room was too dark for Rick to see who was standing by the window.",
+      "explanation_ru": "Too + прилагательное + for кого + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q51",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It's high time we (leave) this place: the front door won't last much longer.",
+      "practice_tenses": [
+        "cd_unreal"
+      ],
+      "tags": [
+        "cd_unreal"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-time"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q51-b1",
+          "base_verb": "leave",
+          "answer": "left",
+          "accepted_answers": [
+            "left",
+            "were leaving"
+          ],
+          "tense_or_construction": "cd_unreal",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-time"
+          ],
+          "explanation_ru": "It's high time + прошедшая форма: давно пора."
+        }
+      ],
+      "answer_text": "It's high time we left this place: the front door won't last much longer.",
+      "explanation_ru": "It's high time + прошедшая форма: давно пора."
+    },
+    {
+      "id": "assess-themed-last-bus-q52",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Maggie looked at the broken lock and asked Daryl ___ until sunrise.",
+      "practice_tenses": [
+        "rp_question_yesno"
+      ],
+      "tags": [
+        "rp_question_yesno"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs09"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "would the door hold",
+        "if would the door hold",
+        "that the door would hold",
+        "if the door would hold"
+      ],
+      "correct_option_index": 3,
+      "answer": "if the door would hold",
+      "explanation_ru": "Общий вопрос передаём через if и прямой порядок слов."
+    },
+    {
+      "id": "assess-themed-last-bus-q53",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "By the time the sun rises tomorrow, all our candles (use), so we need another source of light.",
+      "practice_tenses": [
+        "pv_future_perfect"
+      ],
+      "tags": [
+        "pv_future_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q53-b1",
+          "base_verb": "use",
+          "answer": "will have been used",
+          "accepted_answers": [
+            "will have been used",
+            "'ll have been used"
+          ],
+          "tense_or_construction": "pv_future_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "К рассвету свечи уже израсходуют: Future Perfect Passive."
+        }
+      ],
+      "answer_text": "By the time the sun rises tomorrow, all our candles will have been used, so we need another source of light.",
+      "explanation_ru": "К рассвету свечи уже израсходуют: Future Perfect Passive."
+    },
+    {
+      "id": "assess-themed-last-bus-q54",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Rick told Carl that he ___ upstairs until everything was quiet again.",
+      "practice_tenses": [
+        "rp_modal_change"
+      ],
+      "tags": [
+        "rp_modal_change"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs04"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "must to stay",
+        "has to stay",
+        "had to stay",
+        "had stay"
+      ],
+      "correct_option_index": 2,
+      "answer": "had to stay",
+      "explanation_ru": "Must после told превращается в had to."
+    },
+    {
+      "id": "assess-themed-last-bus-q55",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It was one of ___ of Rick's life, yet nobody in the tower was hurt.",
+      "practice_tenses": [
+        "cp_one_of_the"
+      ],
+      "tags": [
+        "cp_one_of_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "the longest night",
+        "the longest nights",
+        "longest nights",
+        "the most long nights"
+      ],
+      "correct_option_index": 1,
+      "answer": "the longest nights",
+      "explanation_ru": "One of + the + превосходная степень + множественное число."
+    },
+    {
+      "id": "assess-themed-last-bus-q56",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "___ the light from the tower, they would never have found the harbour in the dark.",
+      "practice_tenses": [
+        "cd_implied"
+      ],
+      "tags": [
+        "cd_implied"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-but-for"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "But for",
+        "Unless",
+        "If not",
+        "In case"
+      ],
+      "correct_option_index": 0,
+      "answer": "But for",
+      "explanation_ru": "But for + существительное: если бы не свет."
+    },
+    {
+      "id": "assess-themed-last-bus-q57",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "This is the first time Biscuit (see) the sea, and he is barking at every wave.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q57-b1",
+          "base_verb": "see",
+          "answer": "has seen",
+          "accepted_answers": [
+            "has seen",
+            "has ever seen",
+            "'s seen",
+            "'s ever seen"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "This is the first time требует Present Perfect."
+        }
+      ],
+      "answer_text": "This is the first time Biscuit has seen the sea, and he is barking at every wave.",
+      "explanation_ru": "This is the first time требует Present Perfect."
+    },
+    {
+      "id": "assess-themed-last-bus-q58",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The island is by far (safe) place they have heard of since the trouble began.",
+      "practice_tenses": [
+        "cp_modifier_superlative"
+      ],
+      "tags": [
+        "cp_modifier_superlative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q58-b1",
+          "base_verb": "safe",
+          "answer": "the safest",
+          "accepted_answers": [
+            "the safest"
+          ],
+          "tense_or_construction": "cp_modifier_superlative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "By far усиливает превосходную степень; перед ней нужен the."
+        }
+      ],
+      "answer_text": "The island is by far the safest place they have heard of since the trouble began.",
+      "explanation_ru": "By far усиливает превосходную степень; перед ней нужен the."
+    },
+    {
+      "id": "assess-themed-last-bus-q59",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Could you tell me ___, please? We have been waiting here since sunrise.",
+      "practice_tenses": [
+        "rp_question_embedded"
+      ],
+      "tags": [
+        "rp_question_embedded"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs10"
+      ],
+      "title": "Выберите один правильный ответ.",
+      "options": [
+        "when does the ferry leave",
+        "when leaves the ferry",
+        "when is the ferry leaving",
+        "when the ferry leaves"
+      ],
+      "correct_option_index": 3,
+      "answer": "when the ferry leaves",
+      "explanation_ru": "После could you tell me прямой порядок слов."
+    },
+    {
+      "id": "assess-themed-last-bus-q60",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "It took an hour, but in the end Michonne persuaded Negan (leave) his motorbike on the shore.",
+      "practice_tenses": [
+        "ig_object"
+      ],
+      "tags": [
+        "ig_object"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q60-b1",
+          "base_verb": "leave",
+          "answer": "to leave",
+          "accepted_answers": [
+            "to leave"
+          ],
+          "tense_or_construction": "ig_object",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+          ],
+          "explanation_ru": "Persuade + кого-то + to."
+        }
+      ],
+      "answer_text": "It took an hour, but in the end Michonne persuaded Negan to leave his motorbike on the shore.",
+      "explanation_ru": "Persuade + кого-то + to."
+    },
+    {
+      "id": "assess-themed-last-bus-q61",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "While the last boxes (carry) on board, Carl fell asleep on a pile of old coats.",
+      "practice_tenses": [
+        "pv_past_continuous"
+      ],
+      "tags": [
+        "pv_past_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q61-b1",
+          "base_verb": "carry",
+          "answer": "were being carried",
+          "accepted_answers": [
+            "were being carried"
+          ],
+          "tense_or_construction": "pv_past_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "While — процесс в прошлом; ящики несли, значит пассив."
+        }
+      ],
+      "answer_text": "While the last boxes were being carried on board, Carl fell asleep on a pile of old coats.",
+      "explanation_ru": "While — процесс в прошлом; ящики несли, значит пассив."
+    },
+    {
+      "id": "assess-themed-last-bus-q62",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "conditionals",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Negan has been singing for two hours, and nobody can sleep. I wish he (stop)!",
+      "practice_tenses": [
+        "cd_wish"
+      ],
+      "tags": [
+        "cd_wish"
+      ],
+      "rule_refs": [
+        "content/conditionals/12-conditionals-rule.html#cd-wish-would"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q62-b1",
+          "base_verb": "stop",
+          "answer": "would stop",
+          "accepted_answers": [
+            "would stop",
+            "'d stop"
+          ],
+          "tense_or_construction": "cd_wish",
+          "rule_refs": [
+            "content/conditionals/12-conditionals-rule.html#cd-wish-would"
+          ],
+          "explanation_ru": "Раздражает чужое поведение: wish + would."
+        }
+      ],
+      "answer_text": "Negan has been singing for two hours, and nobody can sleep. I wish he would stop!",
+      "explanation_ru": "Раздражает чужое поведение: wish + would."
+    },
+    {
+      "id": "assess-themed-last-bus-q63",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "The journey was terrible, but Maggie believes the island is worth (fight) for.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q63-b1",
+          "base_verb": "fight",
+          "answer": "fighting",
+          "accepted_answers": [
+            "fighting"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-worth"
+          ],
+          "explanation_ru": "После worth нужна форма на -ing."
+        }
+      ],
+      "answer_text": "The journey was terrible, but Maggie believes the island is worth fighting for.",
+      "explanation_ru": "После worth нужна форма на -ing."
+    },
+    {
+      "id": "assess-themed-last-bus-q64",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "According to the rules of the island, every new family (give) a small house on arrival.",
+      "practice_tenses": [
+        "pv_present_simple"
+      ],
+      "tags": [
+        "pv_present_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Раскройте скобки.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q64-b1",
+          "base_verb": "give",
+          "answer": "is given",
+          "accepted_answers": [
+            "is given",
+            "will be given",
+            "'s given",
+            "'ll be given"
+          ],
+          "tense_or_construction": "pv_present_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Общее правило; дом получает семья, значит пассив."
+        }
+      ],
+      "answer_text": "According to the rules of the island, every new family is given a small house on arrival.",
+      "explanation_ru": "Общее правило; дом получает семья, значит пассив."
+    },
+    {
+      "id": "assess-themed-last-bus-q65",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "tenses",
+      "content_version": "themed-last-bus.1",
+      "assessment_id": "themed-last-bus",
+      "response_contract": "bounded-v1",
+      "prompt": "Life on the island won't be easy, but by next spring they (build) thirty new houses.",
+      "practice_tenses": [
+        "future_perfect"
+      ],
+      "tags": [
+        "future_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      ],
+      "title": "Раскройте скобки.",
+      "blanks": [
+        {
+          "id": "assess-themed-last-bus-q65-b1",
+          "base_verb": "build",
+          "answer": "will have built",
+          "accepted_answers": [
+            "will have built",
+            "'ll have built"
+          ],
+          "tense_or_construction": "future_perfect",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+          ],
+          "explanation_ru": "By next spring — результат к моменту в будущем."
+        }
+      ],
+      "answer_text": "Life on the island won't be easy, but by next spring they will have built thirty new houses.",
+      "explanation_ru": "By next spring — результат к моменту в будущем."
+    }
+  ]
+}

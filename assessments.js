@@ -94,7 +94,7 @@ async function renderAssessmentAttempt(id) {
   const server=saved.draft||items.map(i=>i.options?null:['']);let start=server;
   if(Array.isArray(backup?.values)&&backup.values.length===items.length)start=server.map((v,n)=>backup.revision===revision||!filled(v)?backup.values[n]:v);
   start.forEach((v,n)=>{if(!filled(v))return;if(items[n].options){const radio=form.querySelector(`[name="test-${n}"][value="${Number(v)}"]`);if(radio)radio.checked=true;}else form.elements['test-'+n].value=String(v[0]);});
-  const progress=()=>{const done=responses().filter(v=>Array.isArray(v)?v[0].trim():v!==null).length;form.querySelector('#assessment-progress').textContent=`Заполнено ${done} из 25`;NoeonThemed.progress(form,responses());};progress();
+  const progress=()=>{const done=responses().filter(v=>Array.isArray(v)?v[0].trim():v!==null).length;form.querySelector('#assessment-progress').textContent=`Заполнено ${done} из ${items.length}`;NoeonThemed.progress(form,responses());};progress();
   const queueSave=()=>{
     clearTimeout(timer);clearTimeout(retry);timer=null;const values=responses();
     pending=pending.then(async()=>{
@@ -129,7 +129,7 @@ async function renderAssessmentAttempt(id) {
   if(JSON.stringify(start)!==JSON.stringify(server))void queueSave();
   const done=start.filter(filled).length,next=start.findIndex(v=>!filled(v));
   if(done){
-    const note=document.createElement('p');note.className='test-resume';note.innerHTML=`<span>Продолжаем: заполнено ${done} из 25.</span> <button class="button primary" type="button">${next<0?'К сдаче теста':'К вопросу '+(next+1)}</button>`;
+    const note=document.createElement('p');note.className='test-resume';note.innerHTML=`<span>Продолжаем: заполнено ${done} из ${items.length}.</span> <button class="button primary" type="button">${next<0?'К сдаче теста':'К вопросу '+(next+1)}</button>`;
     note.querySelector('button').addEventListener('click',()=>{const target=next<0?form.querySelector('.assessment-actions'):form.querySelector(`[data-test-question="${next}"]`);target.scrollIntoView({block:'start',behavior:'smooth'});});
     (app.querySelector('.tt-cover')||form.parentElement).insertBefore(note,app.querySelector('.tt-cover')?null:form);
   }
@@ -137,7 +137,7 @@ async function renderAssessmentAttempt(id) {
     event.preventDefault();if(submitting)return;submitting=true;
     const values=responses(),missing=values.map((v,n)=>({v,n})).filter(({v})=>Array.isArray(v)?!v[0].trim():v===null);
     let allowIncomplete=false;
-    if(missing.length){allowIncomplete=await confirmIncompleteAssessment(missing.length);if(!allowIncomplete){submitting=false;if(form.isConnected){const control=form.querySelector(`[name="test-${missing[0].n}"]`);control?.focus();control?.scrollIntoView({block:'center',behavior:'smooth'});}return;}}
+    if(missing.length){allowIncomplete=await confirmIncompleteAssessment(missing.length,items.length);if(!allowIncomplete){submitting=false;if(form.isConnected){const control=form.querySelector(`[name="test-${missing[0].n}"]`);control?.focus();control?.scrollIntoView({block:'center',behavior:'smooth'});}return;}}
     if(account.user?.id!==owner||location.hash!==routeAtStart)return;
     clearTimeout(timer);const button=form.querySelector('[type=submit]');button.disabled=true;
     try{await queueSave();if(failed)throw Error('Черновик изменился. Обновите страницу.');if(unsaved)throw Error('Нет связи с сервером. Ответы сохранены на этом устройстве; сдайте тест, когда связь появится.');const result=await accountRequest(`test-attempts/${id}/submit`,{revision,responses:responses(),allowIncomplete});if(account.user?.id!==owner||location.hash!==routeAtStart)return;disposeAssessment?.();disposeAssessment=null;forget();app.innerHTML=reportMarkup(result.attempt,result.title);bindPracticeReport();NoeonThemed.report(app,result);window.scrollTo({top:0,behavior:'instant'});}
@@ -145,10 +145,10 @@ async function renderAssessmentAttempt(id) {
   });
 }
 
-function confirmIncompleteAssessment(count) {
+function confirmIncompleteAssessment(count,total=25) {
   return new Promise(resolve=>{
     const dialog=document.createElement('dialog');dialog.className='assessment-confirm';dialog.setAttribute('aria-labelledby','test-confirm-title');
-    dialog.innerHTML=`<h2 id="test-confirm-title">Сдать тест с пропусками?</h2><p>Не отвечено: <strong>${count} из 25</strong>. За эти вопросы будет 0 баллов. После сдачи изменить ответы нельзя.</p><div class="actions"><button class="button" type="button" data-test-return>Вернуться к вопросам</button><button class="button primary" type="button" data-test-finish>Всё равно сдать</button></div>`;
+    dialog.innerHTML=`<h2 id="test-confirm-title">Сдать тест с пропусками?</h2><p>Не отвечено: <strong>${count} из ${total}</strong>. За эти вопросы будет 0 баллов. После сдачи изменить ответы нельзя.</p><div class="actions"><button class="button" type="button" data-test-return>Вернуться к вопросам</button><button class="button primary" type="button" data-test-finish>Всё равно сдать</button></div>`;
     const finish=value=>{dialog.close();dialog.remove();resolve(value);};
     dialog.addEventListener('cancel',event=>{event.preventDefault();finish(false);});dialog.querySelector('[data-test-return]').onclick=()=>finish(false);dialog.querySelector('[data-test-finish]').onclick=()=>finish(true);
     document.body.append(dialog);dialog.showModal();dialog.querySelector('[data-test-return]').focus();
