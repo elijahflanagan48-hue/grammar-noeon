@@ -76,7 +76,7 @@ const PT_TRAPS = [
   ['With my computer breaking, I can’t work.', 'With my computer <b>broken</b>, I can’t work.', 'Компьютер уже сломан — результат, V3.'],
 ];
 const PT_QUIZ = [
-  ['Be careful with that ___ water!', ['boiling', 'boiled', 'boil'], 'Вода кипит сейчас — процесс, -ing.', 'pt-before'],
+  ['Look at the bubbles! Don’t touch that ___ water.', ['boiling', 'boiled', 'boil'], 'Вода кипит сейчас — процесс, -ing.', 'pt-before'],
   ['The police are looking for two ___ prisoners.', ['escaped', 'escaping from', 'being escaped'], 'Escaped = которые сбежали. V3 без пассива.', 'pt-active-v3'],
   ['The trip was long, and we were all ___.', ['tired', 'tiring', 'tire'], 'Что чувствуем — V3.', 'pt-feelings'],
   ['The woman ___ next to Paul is his boss.', ['sitting', 'sat', 'is sitting'], 'Полностью: who is sitting. Сидит сама — V-ing.', 'pt-after'],
@@ -111,7 +111,7 @@ function ptSections() {
       ['i', 'cooking', 'V-ing', 'сам готовит, сейчас или в то же время'], ['p', 'being cooked', 'being + V3', 'это готовят прямо сейчас'], ['d', 'cooked', 'V3', 'уже приготовлено'], ['h', 'having cooked', 'having + V3', 'сам приготовил, раньше'], ['h', 'having been cooked', 'having been + V3', 'было приготовлено, раньше'],
     ].map(([k, a, b, c]) => `<div class="pt-form pt-f-${k}"><b lang="en">${a}</b><span>${b}</span><small>${c}</small></div>`).join('')}</div>
     ${PT_ROWS(
-      ['-ing', 'cd-r', 'pt-spell-ing', 'Как писать -ing', 'удвоение, -e, -ie', ['make → making · write → writing', 'run → running · stop → stopping · begin → beginning', 'lie → lying · die → dying · tie → tying', 'study → studying · play → playing', 'see → seeing · agree → agreeing', '✗ writting · studing · comeing'], 'Последняя согласная удваивается после одной ударной гласной: be<b>gin</b> → beginning, но <b>vi</b>sit → visiting. В британском варианте -l удваивается всегда: travelling.'],
+      ['-ing', 'cd-r', 'pt-spell-ing', 'Как писать -ing', 'удвоение, -e, -ie', ['make → making · write → writing', 'run → running · stop → stopping · begin → beginning', 'lie → lying · die → dying · tie → tying', 'study → studying · play → playing', 'see → seeing · agree → agreeing', '✗ writting · studing · comeing'], 'Удваиваем последнюю согласную после одной ударной гласной: be<b>gin</b> → beginning, но <b>vi</b>sit → visiting. Буквы w, x, y не удваиваются: showing, fixing, playing. В британском варианте -l после одной гласной удваивается и без ударения: travel → travelling, но feel → feeling.'],
       ['V3', 'cd-u', 'pt-spell-ed', 'Как образовать V3', '-ed или третья форма', ['cook → cooked · bake → baked · fry → fried · stop → stopped', 'break → broken · write → written · make → made · cut → cut'], 'Не путайте вторую и третью форму: <i>He <b>broke</b> it</i>, но <i>a <b>broken</b> cup</i>.'],
       ['not', 'cd-g', 'pt-not-form', 'Отрицание', 'not и never — перед причастием', ['Not knowing the answer, I said nothing.', 'Not having slept, he looked awful.', 'Never having been abroad, she was excited.', '✗ Knowing not the answer, I said nothing.']],
       ['be + …', 'cd-g', 'pt-in-tenses', 'Причастия внутри времён и пассива', 'здесь это часть сказуемого', ['She is <b>cooking</b>. — Continuous', 'She has <b>cooked</b> dinner. — Perfect', 'Dinner is <b>cooked</b> at six. — Passive'], 'Об этих формах — в разделах <a href="#theory/foundations">Tenses</a> и <a href="#theory/passive">Passive Voice</a>. Здесь речь о причастиях без be и have.'],
@@ -216,7 +216,7 @@ function ptSections() {
   const object = PT_SEC('pt-object', 12, 'm', 'Глагол + кого / что + причастие', 'Вижу, как он идёт. Держу дверь открытой. Чиню машину в сервисе.', `
     ${PT_LINE(['v', 'I saw'], ['n', 'him'], ['i', 'crossing'], ['v', 'the road.'])}${PT_LINE(['v', 'I had'], ['n', 'my car'], ['d', 'repaired.'])}
     ${PT_ROWS(
-      ['see', 'cd-r', 'pt-senses', 'See, hear, watch, feel, notice, smell', '-ing — застал процесс', ['I heard someone crying.', 'Can you smell something burning?', 'I felt my hands shaking.'], '<i>I saw him <b>cross</b> the road</i> — видел всё от начала до конца. <i>I saw him <b>crossing</b></i> — увидел в процессе. Smell — только с -ing.'],
+      ['see', 'cd-r', 'pt-senses', 'See, hear, watch, feel, notice, smell', '-ing — застал процесс', ['I heard someone crying.', 'Can you smell something burning?', 'I felt my hands shaking.'], '<i>I saw him <b>cross</b> the road</i> — видел всё от начала до конца. <i>I saw him <b>crossing</b></i> — увидел в процессе. После can see, can hear, can smell — только -ing: <i>I can hear her singing</i>.'],
       ['see + V3', 'cd-u', 'pt-senses-v3', 'Увидел или услышал, как что-то сделали', 'V3', ['I heard my name called.', 'We saw the old tower destroyed.', 'I’ve never seen him beaten.']],
       ['find', 'cd-r', 'pt-find', 'Find, catch, leave, keep', 'в каком состоянии', ['I found him sleeping on the floor.', 'They caught a boy stealing apples.', 'Don’t leave the engine running.', 'Sorry to keep you waiting.', 'Keep the door locked. · We found the window broken.']],
       ['have', 'cd-u', 'pt-have-done', 'Have / get something done', 'делает мастер или случилась неприятность', ['I’m having my hair cut at three.', 'We need to get the roof repaired.', 'She had her bag stolen.', '✗ I cut my hair at the salon. — если стриг мастер'], 'Порядок важен: <i>I <b>had</b> my car <b>washed</b></i> — помыли мне. <i>I <b>had washed</b> my car</i> — помыл сам, раньше.'],
@@ -259,7 +259,7 @@ function ptSections() {
 
   const exams = PT_SEC('pt-exams', 17, '', 'Причастия на экзаменах', 'Где чаще всего проверяют эту тему.', PT_ROWS(
       ['ЕГЭ', 'cd-u', 'pt-ege', 'Грамматика и словообразование', 'из начальной формы получить причастие или прилагательное', ['a cup ___ (MAKE) in China → <b>made</b>', 'the girl ___ (STAND) by the door → <b>standing</b>', 'a very ___ (INTEREST) story → <b>interesting</b>'], 'Сначала проверьте, есть ли в предложении главный глагол. Если есть и нет союза, в пропуске, скорее всего, причастие.'],
-      ['IELTS', 'cd-u', 'pt-ielts', 'Описание графика', 'второе действие — через -ing', ['Sales rose sharply, <b>reaching</b> 60% in 2010.', 'The number fell, <b>followed</b> by a slow recovery.', '<b>Compared</b> with 2005, the figure was twice as high.']],
+      ['IELTS', 'cd-u', 'pt-ielts', 'Описание графика', 'второе действие — через -ing', ['Sales rose sharply, <b>reaching</b> two million in 2010.', 'The number fell, <b>followed</b> by a slow recovery.', '<b>Compared</b> with 2005, the figure was twice as high.']],
       ['эссе', 'cd-u', 'pt-essay', 'Эссе', 'одного-двух оборотов достаточно', ['<b>Given</b> these facts, the answer is clear.', 'Many people work from home, <b>saving</b> time and money.', '<b>All things considered</b>, the plan has more advantages.']],
       ['C1 · C2', 'cd-u', 'pt-c1', 'Преобразование предложений', 'закончить фразу с ключевым словом', ['HAVING · After he had lost his job, he moved. → <b>Having lost his job</b>, he moved.', 'WITH · My arm was broken, so I couldn’t write. → I couldn’t write <b>with my arm broken</b>.']],
     ));
