@@ -73,6 +73,9 @@ async function restoreTeacherLibraryDraft(form) {
     let payload=serverPayload;
     if(local&&(!saved||local.baseRevision===saved.revision||teacherDraftSignature(local)===teacherDraftSignature(serverPayload)))payload=local;
     if(!payload)return false;
+    if(form.dataset.pickedTopic){
+      const notice=document.createElement('p');notice.className='account-section';notice.innerHTML=`Есть неотправленный черновик для этого ученика. <a href="#assign/${encodeURIComponent(form.dataset.assignmentStudent)}/${encodeURIComponent(payload.filters.topic)}">Открыть черновик</a>`;form.before(notice);return false;
+    }
     if(payload.filters.topic!==form.elements.topic.value){
       const notice=document.createElement('p');notice.className='account-section';notice.innerHTML=`Есть сохранённый черновик в другом разделе. <a href="#assign/${encodeURIComponent(form.dataset.assignmentStudent)}/${encodeURIComponent(payload.filters.topic)}">Восстановить подборку</a>`;form.before(notice);return false;
     }
@@ -114,13 +117,14 @@ async function renderTeacherLibrary(id=location.hash.split('/')[1]) {
     const pupils=roster.students.filter(pupil=>pupil.active);
     app.innerHTML=`<a class="button" href="#teacher-library">← Мои наборы</a><h1>${escapeHtml(set.title)}</h1><p>${set.count} заданий. Сохранённые редакции упражнений используются без изменения. Результаты учеников не влияют на шаблон.</p><form id="library-assign-form"><div class="field"><label for="library-title">Название назначения</label><input id="library-title" name="title" required maxlength="160" value="${escapeHtml(set.title)}"></div><fieldset><legend>Кому назначить</legend>${pupils.length?`<div class="level-options">${pupils.map(pupil=>`<label><input type="checkbox" name="student" value="${escapeHtml(pupil.id)}"><span>${escapeHtml(pupil.name)}</span></label>`).join('')}</div>`:'<p>Активных учеников пока нет. <a href="#students">Добавить ученика</a></p>'}</fieldset><label><input type="checkbox" name="repeat"> Разрешить повтор предложений, уже назначенных выбранным ученикам</label><p>Без этого разрешения повторное назначение блокируется. Каждое новое назначение имеет отдельный результат.</p><button type="submit" class="button primary" ${pupils.length?'':'disabled'}>Назначить выбранным ученикам</button><p id="library-assign-status" role="status"></p></form><details class="account-section"><summary>Упражнения и ответы для преподавателя</summary>${set.items.map((item,index)=>`<article><h3>Задание ${index+1} · ${escapeHtml(item.id)}</h3><p>${escapeHtml(item.prompt)}</p><p>Версия: ${escapeHtml(item.content_version||'архивная')}</p><details><summary>Ответы</summary><p>${escapeHtml(item.options?item.options[item.correct_option_index]:(item.blanks||[]).map(blank=>blank.answer).join(' / ')||item.answer||item.answer_text||'См. условие')}</p></details></article>`).join('')}</details>`;
     const form=document.querySelector('#library-assign-form');let requestId=crypto.randomUUID();
+    if(typeof mountStudentFilter==='function')mountStudentFilter(form.querySelector('.level-options'),pupils);
     form.addEventListener('change',()=>requestId=crypto.randomUUID());
     form.addEventListener('input',()=>requestId=crypto.randomUUID());
     form.addEventListener('submit',async event=>{
       event.preventDefault();const output=form.querySelector('#library-assign-status'),button=form.querySelector('[type=submit]');
       const studentIds=[...form.querySelectorAll('[name=student]:checked')].map(input=>input.value);if(!studentIds.length){output.textContent='Выберите хотя бы одного ученика.';return;}
       button.disabled=true;form.querySelectorAll('input').forEach(input=>input.disabled=true);output.textContent='Назначаем набор…';
-      try{const result=await accountRequest('teacher/library/'+encodeURIComponent(id)+'/assign',{title:form.elements.title.value,studentIds,allowRepeat:form.elements.repeat.checked,requestId});if(active()){output.textContent=`Набор назначен: ${result.deliveries.length}. У каждого ученика отдельная работа.`;form.querySelectorAll('input').forEach(input=>input.disabled=true);button.textContent='Назначено';}}
+      try{const result=await accountRequest('teacher/library/'+encodeURIComponent(id)+'/assign',{title:form.elements.title.value,studentIds,allowRepeat:form.elements.repeat.checked,requestId});if(typeof rememberStudents==='function')rememberStudents(studentIds);if(active()){output.textContent=`Набор назначен: ${result.deliveries.length}. У каждого ученика отдельная работа.`;form.querySelectorAll('input').forEach(input=>input.disabled=true);button.textContent='Назначено';}}
       catch(error){if(active()){output.textContent=error.message;button.disabled=false;form.querySelectorAll('input').forEach(input=>input.disabled=false);}}
     });
   }catch(error){if(active())app.innerHTML=`<h1>Мои наборы</h1><p role="alert">${escapeHtml(error.message)}</p><a class="button primary" href="#teacher-library">Попробовать снова</a>`;}

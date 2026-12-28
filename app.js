@@ -280,7 +280,7 @@ function grammarSectionForTheory(id) { return ["comparison","passive","modals","
 function renderGrammar(topic = "", practice = false, student = null) {
   syncRouteNav();
   const sections = GRAMMAR_SECTIONS[topic] ? [[topic, GRAMMAR_SECTIONS[topic]]] : Object.entries(GRAMMAR_SECTIONS);
-  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && !practice && !student && typeof topicSearchHtml === "function" ? topicSearchHtml() : ""}<div class="grammar-sections gs-grid">${!topic&&account.user?.role==='teacher'?(practice||student?mixCardHtml(student):'')+(typeof NoeonThemed==='undefined'?'':NoeonThemed.card(student)):''}${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
+  app.innerHTML = `<div class="reading"><div class="eyebrow">${practice ? "Выберите раздел практики" : "Самостоятельные разделы"}</div><h1>${GRAMMAR_SECTIONS[topic]?.title || (practice ? "Практика" : "Темы")}</h1><p class="lead">${student ? "Выберите раздел для назначения ученику " + escapeHtml(student.name) + "." : "У каждого раздела — своя теория, темы и отдельные настройки практики."}</p>${!topic && typeof topicSearchHtml === "function" ? (practice || student ? topicSearchHtml("practice", student?.id || "") : topicSearchHtml()) : ""}<div class="grammar-sections gs-grid">${!topic&&account.user?.role==='teacher'?(practice||student?mixCardHtml(student):'')+(typeof NoeonThemed==='undefined'?'':NoeonThemed.card(student)):''}${grammarSectionsHtml(sections, { practice, student })}</div></div>`;
   document.title = `${student ? "Назначить задание" : practice ? "Практика" : GRAMMAR_SECTIONS[topic]?.title || "Грамматика"} — Grammar NOEON`;
 }
 function theoryCards() {
@@ -1128,6 +1128,7 @@ function renderMixPractice(student=null){
   }
   form.elements.count.addEventListener('input',refresh);
   form.addEventListener('submit',startSession);
+  if(typeof mountTopicFilter==='function')mountTopicFilter(form.querySelector('.practice-mix'));
   loadExercises().then(async()=>{if(form.isConnected){updateAvailable();if(typeof restoreTeacherLibraryDraft==='function'&&student&&!student.assignmentEdit){await restoreTeacherLibraryDraft(form);sections.forEach(syncHead);updateAvailable();}}}).catch(error=>{if(form.isConnected)showError(error);});
 }
 
@@ -1408,7 +1409,7 @@ function renderPractice(student = null, topic = location.hash.split("/")[1], stu
   if(student&&!student.assignmentEdit&&topic==="nouns")form.elements.title.value="Практика существительных";
   if(student&&!student.assignmentEdit&&topic==="reported")form.elements.title.value="Косвенная речь";
   if(student&&!student.assignmentEdit&&topic==="modals")form.elements.title.value="Практика модальных глаголов";
-  const requested=decodeAnchor(location.hash.split('/')[2]||'');
+  const assigning=location.hash.startsWith('#assign/'),requested=decodeAnchor(location.hash.split('/')[assigning?3:2]||'');
   if(topic==='passive'&&(/^pv_D(?:[1-9]|10|11)$/.test(requested)||requested==='special')){
     const ids=requested==='special'?['pv_D3','pv_D4','pv_D5','pv_D6','pv_D7','pv_D8']:[requested];
     form.querySelectorAll('[name="tense"]').forEach(input=>input.checked=ids.includes(input.value));
@@ -1427,7 +1428,10 @@ function renderPractice(student = null, topic = location.hash.split("/")[1], stu
     form.querySelectorAll('[name="tense"]').forEach(input=>input.checked=topic==='comparison'?comparisonPracticeTargets([requested]).includes(input.value):topic==='reported'?reportedPracticeTargets([requested]).includes(input.value):topic==='nouns'?nounPracticeTargets([requested]).includes(input.value):topic==='speaking'?speakingPracticeTargets([requested]).includes(input.value):input.value===requested);
     form.querySelectorAll('[name="level"]').forEach(input=>input.checked=!input.disabled);
     setPracticeFormats(form,'all');
+    // Topic picked in the search for this student: name the assignment after it and keep an older draft out of the way.
+    if(student&&assigning){form.dataset.pickedTopic=requested;form.elements.title.value=PRACTICE_TENSES.find(t=>t.id===requested).label;}
   }
+  if(typeof mountTopicFilter==='function')mountTopicFilter(form.querySelector('.practice-tenses'));
   if (account.user.role === "student") updateAvailable();
   else loadExercises().then(async()=>{if(form.isConnected){updateAvailable();if(typeof restoreTeacherLibraryDraft==='function')await restoreTeacherLibraryDraft(form);}}).catch(error=>{if(form.isConnected&&account.user?.role==='teacher')showError(error);});
 }
@@ -2348,7 +2352,7 @@ async function route() {
     else if (section === "theory") await renderTheory(parts);
     else if (section === "practice") await renderPractice();
     else if (section === "tests" && parts[1] === "themed") await NoeonThemed.library(app,parts[2] || "");
-    else if (section === "tests") await renderAssessmentCatalog(ASSESSMENT_SECTIONS[parts[1]]?parts[1]:'comparison');
+    else if (section === "tests") await renderAssessmentCatalog(ASSESSMENT_SECTIONS[parts[1]]?parts[1]:'comparison',parts[2] || '');
     else if (section === "test-preview") await renderAssessmentPreview(parts[1]);
     else if (section === "test-attempt") await renderAssessmentAttempt(parts[1]);
     else if (section === "session") { if(account.user?.role === "student") await renderStudentSession(); else renderSession(); }
@@ -2357,6 +2361,7 @@ async function route() {
     else if (section === "join") await renderJoin(parts[1] || "");
     else if (section === "reset") await renderReset(parts[1] || "");
     else if (section === "student") await renderStudentAccount(parts[1] || "");
+    else if (section === "assign" && !parts[1]) await renderAssignStart();
     else if (section === "assign") await renderAssignmentForm(parts[1] || "", parts[2]);
     else if (section === "edit") await renderAssignmentEditor(parts[1] || "",parts[2] || "");
     else { location.hash = "home"; }

@@ -194,6 +194,7 @@ const NoeonThemed=(()=>{
     for(const card of app.querySelectorAll('.tt-card')){
       const id=card.dataset.themedId,form=card.querySelector('form'),open=card.querySelector('[data-tt-open]'),status=card.querySelector('[data-tt-status]');
       bindDueClear(card);
+      if(typeof mountStudentFilter==='function')mountStudentFilter(form.querySelector('.level-options'),pupils);
       const toggle=on=>{form.hidden=!on;open.setAttribute('aria-expanded',String(on));};
       open.addEventListener('click',()=>toggle(form.hidden));if(studentId&&pupils.some(s=>s.id===studentId))toggle(true);
       card.querySelector('[data-tt-start]').addEventListener('click',async event=>{
@@ -206,7 +207,8 @@ const NoeonThemed=(()=>{
         if(due!==null&&!(due>Date.now()/1000+300)){status.textContent='Срок выполнения должен быть позже текущего времени.';return;}
         button.disabled=true;const sent=[];
         try{
-          for(const input of chosen){await accountRequest(`tests/${id}/assign`,{studentId:input.value,due});input.checked=false;sent.push(input.parentElement.textContent.replace(' · уже был','').trim());}
+          for(const input of chosen){await accountRequest(`tests/${id}/assign`,{studentId:input.value,due});input.checked=false;sent.push(pupils.find(s=>s.id===input.value)?.name||'');}
+          if(typeof rememberStudents==='function')rememberStudents(chosen.map(input=>input.value));
           if(!active())return;const text='Тест назначен: '+sent.join(', ')+'.';toast(text);await library(app,'');if(active())app.querySelector(`[data-themed-id="${id}"] [data-tt-status]`).textContent=text;
         }catch(error){if(active()){button.disabled=false;status.textContent=(sent.length?'Назначен: '+sent.join(', ')+'. Остальным не отправлен. ':'')+error.message;}}
       });

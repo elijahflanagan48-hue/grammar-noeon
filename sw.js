@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v159-discussion';
+const CACHE = 'grammar-v160-pickers';
 const FILES = [
   "./",
   "styles.css",
@@ -70,6 +70,7 @@ const FILES = [
   "theory-ui.js",
   "home-design.js",
   "today-design.js",
+  "pickers.js",
   "topic-search.js",
   "nav-glass.js",
   "results-design.js",
