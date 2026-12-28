@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v158-discussion';
+const CACHE = 'grammar-v159-discussion';
 const FILES = [
   "./",
   "styles.css",
@@ -135,7 +135,8 @@ self.addEventListener('fetch', event => {
       if (hit) return hit;
       try {
         const response = await fetch(request);
-        if (response.ok) await cache.put(request.url, response.clone());
+        // no-store = версия файла не совпала с адресом (идёт выкладка): показываем, но не запоминаем.
+        if (response.ok && !/no-store/.test(response.headers?.get?.('Cache-Control') || '')) await cache.put(request.url, response.clone());
         return response;
       } catch { return await cache.match(url.pathname) || Response.error(); }
     }

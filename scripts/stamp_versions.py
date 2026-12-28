@@ -12,7 +12,8 @@ REF = re.compile(r'((?:src|href)="([^"?#:]+)\?v=)[^"]*(")')
 
 
 def digest(path: Path) -> str:
-    return hashlib.sha1(path.read_bytes()).hexdigest()[:10]
+    # The Worker checks this same digest before it lets browsers keep the file (cloudflare/worker.mjs).
+    return hashlib.sha256(path.read_bytes()).hexdigest()[:12]
 
 
 def stamp_index(index: Path, root: Path = ROOT) -> bool:

@@ -1140,6 +1140,14 @@ export default {
         return response;
       }
       if((asset.ok||asset.status===304)&&(/\.(?:woff2|png|svg)$/i.test(path)||url.searchParams.has('v'))) {
+        // While a release spreads, a new page can still reach the previous file. Never let that mismatch be kept for a year.
+        const stamp=url.searchParams.get('v');
+        if(asset.ok&&request.method==='GET'&&/^[0-9a-f]{12}$/.test(stamp||'')) {
+          const body=await asset.arrayBuffer(),response=new Response(body,asset);
+          const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',body)).slice(0,6)].map(b=>b.toString(16).padStart(2,'0')).join('');
+          response.headers.set('Cache-Control',hash===stamp?'public, max-age=31536000, immutable':'no-store');
+          return response;
+        }
         const response=new Response(asset.body,asset);
         response.headers.set('Cache-Control','public, max-age=31536000, immutable');
         return response;
