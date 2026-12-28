@@ -18,3 +18,16 @@
 | observatory | Герард Доу, Astronomer by Candlelight, конец 1650-х (фрагмент) |
 | forest | Каспар Давид Фридрих, Abtei im Eichwald, 1809–1810 |
 | sunrise | Каспар Давид Фридрих, Mondaufgang am Meer, 1822 |
+
+«Dust and Neon» (`desert/`): фотографии с Wikimedia Commons (общественное достояние или CC0). `python3 desert/ink.py <папка с исходниками> ../../themed` превращает их в комикс: плоские тона, растр, тушь, палитра главы. Героев, кадров, предметов и логотипов Breaking Bad на картинках нет.
+
+| Сцена | Файл на Commons |
+|---|---|
+| road | Open Road and Open Sky (Unsplash).jpg |
+| motel | Ambassador Motel.jpg (название, рисунки и надписи вывески закрыты) |
+| city | City lights from air at night 1.jpg |
+| noon | Desert Empty Highway (Unsplash).jpg |
+| night | Night Desert Drives (Unsplash).jpg |
+| storm | Storm cloud over desert grassland and highway, Grant County, New Mexico.jpg |
+| snow | Road in snowy forest (Unsplash).jpg |
+| sunset | Sunset at Monument Valley (Unsplash).jpg |

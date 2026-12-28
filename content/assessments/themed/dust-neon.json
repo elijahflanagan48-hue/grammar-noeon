@@ -1,0 +1,2671 @@
+{
+  "id": "themed-dust-neon",
+  "lang": "en",
+  "title": "Dust and Neon",
+  "theme": "desert",
+  "level": "B2+",
+  "topics": "Tenses · Comparison · Passive · Reported Speech · Modal Verbs · Say, tell, speak, talk · Infinitive and -ing",
+  "summary": "Walt, Jesse and everyone around them, from Albuquerque to New Hampshire. Eight chapters, 75 questions, seven topics mixed together.",
+  "intro": "A long road, a cheap motel and a plan that sounded better last night. You will travel with Walt, Jesse, Skyler, Hank, Saul, Mike and Gus. Eight chapters, 75 questions. The topics are mixed, so let the context tell you which form you need. If you see two verbs in brackets, choose one and put it in the right form.",
+  "version": "themed-dust-neon.1",
+  "chapters": [
+    {
+      "scene": "road",
+      "title": "The Desert Road",
+      "caption": "Fifty miles of nothing, and the engine is making a new noise.",
+      "count": 9
+    },
+    {
+      "scene": "motel",
+      "title": "The Motel",
+      "caption": "Room nine. The sign outside never goes off, and the walls are thin.",
+      "count": 9
+    },
+    {
+      "scene": "city",
+      "title": "Albuquerque",
+      "caption": "From up here it looks quiet. Down there, everyone is hiding something.",
+      "count": 9
+    },
+    {
+      "scene": "noon",
+      "title": "High Noon",
+      "caption": "No shade, no signal and one bottle of warm water for three people.",
+      "count": 9
+    },
+    {
+      "scene": "night",
+      "title": "To'hajiilee",
+      "caption": "The meeting is at nine. Two cars are already waiting without lights.",
+      "count": 9
+    },
+    {
+      "scene": "storm",
+      "title": "Before the Storm",
+      "caption": "The sky has turned the wrong colour, and there is only one road out.",
+      "count": 10
+    },
+    {
+      "scene": "snow",
+      "title": "New Hampshire",
+      "caption": "Two feet of snow, one radio station and nobody to talk to.",
+      "count": 10
+    },
+    {
+      "scene": "sunset",
+      "title": "The Way Back",
+      "caption": "He has walked this far. There is only one direction left.",
+      "count": 10
+    }
+  ],
+  "items": [
+    {
+      "id": "assess-themed-dust-neon-q01",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Look behind us, Jesse! A white car (follow) us with its lights off.",
+      "practice_tenses": [
+        "present_continuous"
+      ],
+      "tags": [
+        "present_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q01-b1",
+          "base_verb": "follow",
+          "answer": "is following",
+          "accepted_answers": [
+            "is following",
+            "'s following"
+          ],
+          "tense_or_construction": "present_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-continuous"
+          ],
+          "explanation_ru": "Look behind us: it is happening right now."
+        }
+      ],
+      "answer_text": "Look behind us, Jesse! A white car is following us with its lights off.",
+      "explanation_ru": "Look behind us: it is happening right now."
+    },
+    {
+      "id": "assess-themed-dust-neon-q02",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse's old van uses ___ petrol as Hank's new car.",
+      "practice_tenses": [
+        "cp_multiples"
+      ],
+      "tags": [
+        "cp_multiples"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "twice as many",
+        "twice as much",
+        "twice more",
+        "two times much"
+      ],
+      "correct_option_index": 1,
+      "answer": "twice as much",
+      "explanation_ru": "Petrol is uncountable, and the pattern is twice as much … as."
+    },
+    {
+      "id": "assess-themed-dust-neon-q03",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The van (leave) in the desert overnight, so the engine was full of sand in the morning.",
+      "practice_tenses": [
+        "pv_past_simple"
+      ],
+      "tags": [
+        "pv_past_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q03-b1",
+          "base_verb": "leave",
+          "answer": "was left",
+          "accepted_answers": [
+            "was left"
+          ],
+          "tense_or_construction": "pv_past_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Somebody left the van there, and it is a finished past event: Past Simple Passive."
+        }
+      ],
+      "answer_text": "The van was left in the desert overnight, so the engine was full of sand in the morning.",
+      "explanation_ru": "Somebody left the van there, and it is a finished past event: Past Simple Passive."
+    },
+    {
+      "id": "assess-themed-dust-neon-q04",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt's phone is dead, and there is no charger in his bag. He ___ it at home.",
+      "practice_tenses": [
+        "mv_S10"
+      ],
+      "tags": [
+        "mv_S10"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r4"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "must have left",
+        "must leave",
+        "can't have left",
+        "should have left"
+      ],
+      "correct_option_index": 0,
+      "answer": "must have left",
+      "explanation_ru": "A strong guess about the past: must have + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q05",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Nobody in the van (speak / talk) Spanish, so they couldn't read the road signs.",
+      "practice_tenses": [
+        "sp_language"
+      ],
+      "tags": [
+        "sp_language"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-speak-ability"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q05-b1",
+          "base_verb": "speak / talk",
+          "answer": "spoke",
+          "accepted_answers": [
+            "spoke"
+          ],
+          "tense_or_construction": "sp_language",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-speak-ability"
+          ],
+          "explanation_ru": "We use speak with languages, and the story is in the past."
+        }
+      ],
+      "answer_text": "Nobody in the van spoke Spanish, so they couldn't read the road signs.",
+      "explanation_ru": "We use speak with languages, and the story is in the past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q06",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "After two hours in the heat, Jesse decided (walk) to the nearest petrol station.",
+      "practice_tenses": [
+        "ig_verb_to"
+      ],
+      "tags": [
+        "ig_verb_to"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-decide"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q06-b1",
+          "base_verb": "walk",
+          "answer": "to walk",
+          "accepted_answers": [
+            "to walk"
+          ],
+          "tense_or_construction": "ig_verb_to",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-decide"
+          ],
+          "explanation_ru": "After decide we use to + verb."
+        }
+      ],
+      "answer_text": "After two hours in the heat, Jesse decided to walk to the nearest petrol station.",
+      "explanation_ru": "After decide we use to + verb."
+    },
+    {
+      "id": "assess-themed-dust-neon-q07",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt and Jesse (drive) since four in the morning, and they are still on the road.",
+      "practice_tenses": [
+        "present_perfect_continuous"
+      ],
+      "tags": [
+        "present_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q07-b1",
+          "base_verb": "drive",
+          "answer": "have been driving",
+          "accepted_answers": [
+            "have been driving",
+            "have driven",
+            "'ve been driving",
+            "'ve driven"
+          ],
+          "tense_or_construction": "present_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-continuous"
+          ],
+          "explanation_ru": "Since four in the morning, and the journey is still going on."
+        }
+      ],
+      "answer_text": "Walt and Jesse have been driving since four in the morning, and they are still on the road.",
+      "explanation_ru": "Since four in the morning, and the journey is still going on."
+    },
+    {
+      "id": "assess-themed-dust-neon-q08",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt said that the map (be) wrong and that he knew a quicker way.",
+      "practice_tenses": [
+        "rp_backshift_present"
+      ],
+      "tags": [
+        "rp_backshift_present"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs02"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q08-b1",
+          "base_verb": "be",
+          "answer": "was",
+          "accepted_answers": [
+            "was"
+          ],
+          "tense_or_construction": "rp_backshift_present",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs02"
+          ],
+          "explanation_ru": "Said is in the past, so the present moves back to the past."
+        }
+      ],
+      "answer_text": "Walt said that the map was wrong and that he knew a quicker way.",
+      "explanation_ru": "Said is in the past, so the present moves back to the past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q09",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "That was the (bad) breakfast Jesse had ever eaten, but he finished every bit of it.",
+      "practice_tenses": [
+        "cp_superlative"
+      ],
+      "tags": [
+        "cp_superlative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q09-b1",
+          "base_verb": "bad",
+          "answer": "worst",
+          "accepted_answers": [
+            "worst"
+          ],
+          "tense_or_construction": "cp_superlative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "The … ever needs a superlative, and bad is irregular."
+        }
+      ],
+      "answer_text": "That was the worst breakfast Jesse had ever eaten, but he finished every bit of it.",
+      "explanation_ru": "The … ever needs a superlative, and bad is irregular."
+    },
+    {
+      "id": "assess-themed-dust-neon-q10",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse didn't hear the phone at eight because he (have) a shower.",
+      "practice_tenses": [
+        "past_continuous"
+      ],
+      "tags": [
+        "past_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q10-b1",
+          "base_verb": "have",
+          "answer": "was having",
+          "accepted_answers": [
+            "was having"
+          ],
+          "tense_or_construction": "past_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-continuous"
+          ],
+          "explanation_ru": "The action was in progress when the phone rang."
+        }
+      ],
+      "answer_text": "Jesse didn't hear the phone at eight because he was having a shower.",
+      "explanation_ru": "The action was in progress when the phone rang."
+    },
+    {
+      "id": "assess-themed-dust-neon-q11",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "All room keys ___ to the front desk before eleven, or you will pay for another night.",
+      "practice_tenses": [
+        "pv_D3"
+      ],
+      "tags": [
+        "pv_D3"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-modals"
+      ],
+      "title": "Choose the correct answer.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "must return",
+        "must be returning",
+        "must have returned",
+        "must be returned"
+      ],
+      "correct_option_index": 3,
+      "answer": "must be returned",
+      "explanation_ru": "People return the keys, so we need must be + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q12",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The room is already paid for, so you ___ give the manager any money.",
+      "practice_tenses": [
+        "mv_S20"
+      ],
+      "tags": [
+        "mv_S20"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r7"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "mustn't",
+        "must",
+        "don't have to",
+        "had to"
+      ],
+      "correct_option_index": 2,
+      "answer": "don't have to",
+      "explanation_ru": "It is not necessary to pay, but it is not forbidden."
+    },
+    {
+      "id": "assess-themed-dust-neon-q13",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Saul suggested ___ at a cheap motel where nobody asks any questions.",
+      "practice_tenses": [
+        "ig_verb_ing"
+      ],
+      "tags": [
+        "ig_verb_ing"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-suggest"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "to stay",
+        "staying",
+        "stay",
+        "to staying"
+      ],
+      "correct_option_index": 1,
+      "answer": "staying",
+      "explanation_ru": "After suggest we use the -ing form."
+    },
+    {
+      "id": "assess-themed-dust-neon-q14",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The woman at the front desk ___ Jesse that the car park closed at midnight.",
+      "practice_tenses": [
+        "sp_tell_pattern"
+      ],
+      "tags": [
+        "sp_tell_pattern"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-tell"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "correct_option_index": 0,
+      "answer": "told",
+      "explanation_ru": "The person comes straight after the verb: tell somebody that."
+    },
+    {
+      "id": "assess-themed-dust-neon-q15",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "When Skyler rang the motel, Walt (already / leave), so she spoke to the manager.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q15-b1",
+          "base_verb": "already / leave",
+          "answer": "had already left",
+          "accepted_answers": [
+            "had already left",
+            "'d already left"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "He left before she rang: an earlier past."
+        }
+      ],
+      "answer_text": "When Skyler rang the motel, Walt had already left, so she spoke to the manager.",
+      "explanation_ru": "He left before she rang: an earlier past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q16",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Room nine isn't ___ it looked in the photos, but at least the door has a lock.",
+      "practice_tenses": [
+        "cp_not_as_as"
+      ],
+      "tags": [
+        "cp_not_as_as"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "so clean than",
+        "cleaner as",
+        "as clean than",
+        "as clean as"
+      ],
+      "correct_option_index": 3,
+      "answer": "as clean as",
+      "explanation_ru": "Not as … as takes the normal form of the adjective."
+    },
+    {
+      "id": "assess-themed-dust-neon-q17",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The manager asked Jesse ___ another night.",
+      "practice_tenses": [
+        "rp_question_yesno"
+      ],
+      "tags": [
+        "rp_question_yesno"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs09"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "did he want to stay",
+        "that he wanted to stay",
+        "if he wanted to stay",
+        "if did he want to stay"
+      ],
+      "correct_option_index": 2,
+      "answer": "if he wanted to stay",
+      "explanation_ru": "A reported yes/no question: if and normal word order."
+    },
+    {
+      "id": "assess-themed-dust-neon-q18",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse isn't used to (sleep) with the lights on, so he put a towel over the window.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q18-b1",
+          "base_verb": "sleep",
+          "answer": "sleeping",
+          "accepted_answers": [
+            "sleeping"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-to-prep"
+          ],
+          "explanation_ru": "In be used to, to is a preposition, so we use -ing."
+        }
+      ],
+      "answer_text": "Jesse isn't used to sleeping with the lights on, so he put a towel over the window.",
+      "explanation_ru": "In be used to, to is a preposition, so we use -ing."
+    },
+    {
+      "id": "assess-themed-dust-neon-q19",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Marie (work) at a hospital across the city, and she usually gets home before Hank.",
+      "practice_tenses": [
+        "present_simple"
+      ],
+      "tags": [
+        "present_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q19-b1",
+          "base_verb": "work",
+          "answer": "works",
+          "accepted_answers": [
+            "works"
+          ],
+          "tense_or_construction": "present_simple",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-simple"
+          ],
+          "explanation_ru": "A permanent job and usually: Present Simple."
+        }
+      ],
+      "answer_text": "Marie works at a hospital across the city, and she usually gets home before Hank.",
+      "explanation_ru": "A permanent job and usually: Present Simple."
+    },
+    {
+      "id": "assess-themed-dust-neon-q20",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The windows of Saul's office (break) three times since the beginning of the year.",
+      "practice_tenses": [
+        "pv_present_perfect"
+      ],
+      "tags": [
+        "pv_present_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q20-b1",
+          "base_verb": "break",
+          "answer": "have been broken",
+          "accepted_answers": [
+            "have been broken",
+            "'ve been broken"
+          ],
+          "tense_or_construction": "pv_present_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Since: a period up to now, and somebody else breaks the windows."
+        }
+      ],
+      "answer_text": "The windows of Saul's office have been broken three times since the beginning of the year.",
+      "explanation_ru": "Since: a period up to now, and somebody else breaks the windows."
+    },
+    {
+      "id": "assess-themed-dust-neon-q21",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Hank thinks the case is far (complicated) than his boss wants to admit.",
+      "practice_tenses": [
+        "cp_modifier_comparative"
+      ],
+      "tags": [
+        "cp_modifier_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q21-b1",
+          "base_verb": "complicated",
+          "answer": "more complicated",
+          "accepted_answers": [
+            "more complicated"
+          ],
+          "tense_or_construction": "cp_modifier_comparative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "Far makes a comparative stronger, and than follows."
+        }
+      ],
+      "answer_text": "Hank thinks the case is far more complicated than his boss wants to admit.",
+      "explanation_ru": "Far makes a comparative stronger, and than follows."
+    },
+    {
+      "id": "assess-themed-dust-neon-q22",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "You should have (tell) me about the money, Walt. I had to hear it from the bank!",
+      "practice_tenses": [
+        "mv_S13"
+      ],
+      "tags": [
+        "mv_S13"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r5"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q22-b1",
+          "base_verb": "tell",
+          "answer": "told",
+          "accepted_answers": [
+            "told"
+          ],
+          "tense_or_construction": "mv_S13",
+          "rule_refs": [
+            "content/modals/08-modals.html#mv-r5"
+          ],
+          "explanation_ru": "Criticism about the past: should have + V3."
+        }
+      ],
+      "answer_text": "You should have told me about the money, Walt. I had to hear it from the bank!",
+      "explanation_ru": "Criticism about the past: should have + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q23",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walter Junior always (say / tell) goodbye to his mum before he leaves for school.",
+      "practice_tenses": [
+        "sp_say_collocation"
+      ],
+      "tags": [
+        "sp_say_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-things-say"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q23-b1",
+          "base_verb": "say / tell",
+          "answer": "says",
+          "accepted_answers": [
+            "says"
+          ],
+          "tense_or_construction": "sp_say_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-things-say"
+          ],
+          "explanation_ru": "A fixed phrase: say goodbye; always shows a habit."
+        }
+      ],
+      "answer_text": "Walter Junior always says goodbye to his mum before he leaves for school.",
+      "explanation_ru": "A fixed phrase: say goodbye; always shows a habit."
+    },
+    {
+      "id": "assess-themed-dust-neon-q24",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Skyler apologised to Marie for (miss) her birthday dinner.",
+      "practice_tenses": [
+        "rp_verb_prep_ing"
+      ],
+      "tags": [
+        "rp_verb_prep_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs17"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q24-b1",
+          "base_verb": "miss",
+          "answer": "missing",
+          "accepted_answers": [
+            "missing",
+            "having missed"
+          ],
+          "tense_or_construction": "rp_verb_prep_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs17"
+          ],
+          "explanation_ru": "After apologise for we use the -ing form."
+        }
+      ],
+      "answer_text": "Skyler apologised to Marie for missing her birthday dinner.",
+      "explanation_ru": "After apologise for we use the -ing form."
+    },
+    {
+      "id": "assess-themed-dust-neon-q25",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Hank's doctor advised him (take) two weeks off work.",
+      "practice_tenses": [
+        "ig_object"
+      ],
+      "tags": [
+        "ig_object"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q25-b1",
+          "base_verb": "take",
+          "answer": "to take",
+          "accepted_answers": [
+            "to take"
+          ],
+          "tense_or_construction": "ig_object",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-obj-to"
+          ],
+          "explanation_ru": "The pattern is advise somebody to do something."
+        }
+      ],
+      "answer_text": "Hank's doctor advised him to take two weeks off work.",
+      "explanation_ru": "The pattern is advise somebody to do something."
+    },
+    {
+      "id": "assess-themed-dust-neon-q26",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Hank (buy) his first box of rocks a year ago, and now the garage is full of them.",
+      "practice_tenses": [
+        "past_simple"
+      ],
+      "tags": [
+        "past_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q26-b1",
+          "base_verb": "buy",
+          "answer": "bought",
+          "accepted_answers": [
+            "bought"
+          ],
+          "tense_or_construction": "past_simple",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-simple"
+          ],
+          "explanation_ru": "A year ago is a finished time in the past."
+        }
+      ],
+      "answer_text": "Hank bought his first box of rocks a year ago, and now the garage is full of them.",
+      "explanation_ru": "A year ago is a finished time in the past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q27",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The longer Saul talks, ___ his clients understand.",
+      "practice_tenses": [
+        "cp_the_the"
+      ],
+      "tags": [
+        "cp_the_the"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "less",
+        "the less",
+        "the least",
+        "the little"
+      ],
+      "correct_option_index": 1,
+      "answer": "the less",
+      "explanation_ru": "The… the…: both parts need a comparative."
+    },
+    {
+      "id": "assess-themed-dust-neon-q28",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "It's the first time Jesse (see) a snake this close, and he is afraid to move.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q28-b1",
+          "base_verb": "see",
+          "answer": "has seen",
+          "accepted_answers": [
+            "has seen",
+            "has ever seen",
+            "'s seen",
+            "'s ever seen"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "After it's the first time we use the Present Perfect."
+        }
+      ],
+      "answer_text": "It's the first time Jesse has seen a snake this close, and he is afraid to move.",
+      "explanation_ru": "After it's the first time we use the Present Perfect."
+    },
+    {
+      "id": "assess-themed-dust-neon-q29",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt is having his car windows (repair) in town, so they are using Jesse's old car today.",
+      "practice_tenses": [
+        "pv_D7"
+      ],
+      "tags": [
+        "pv_D7"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-causative"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q29-b1",
+          "base_verb": "repair",
+          "answer": "repaired",
+          "accepted_answers": [
+            "repaired"
+          ],
+          "tense_or_construction": "pv_causative",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-causative"
+          ],
+          "explanation_ru": "Have something done: Walt is not repairing them himself."
+        }
+      ],
+      "answer_text": "Walt is having his car windows repaired in town, so they are using Jesse's old car today.",
+      "explanation_ru": "Have something done: Walt is not repairing them himself."
+    },
+    {
+      "id": "assess-themed-dust-neon-q30",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "You ___ touch that wire, Jesse! It could kill you.",
+      "practice_tenses": [
+        "mv_S19"
+      ],
+      "tags": [
+        "mv_S19"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r7"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "needn't",
+        "might not"
+      ],
+      "correct_option_index": 0,
+      "answer": "mustn't",
+      "explanation_ru": "It is dangerous, so it is forbidden: mustn't."
+    },
+    {
+      "id": "assess-themed-dust-neon-q31",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Mike told Jesse (not / touch) anything until he came back.",
+      "practice_tenses": [
+        "rp_command"
+      ],
+      "tags": [
+        "rp_command"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs11"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q31-b1",
+          "base_verb": "not / touch",
+          "answer": "not to touch",
+          "accepted_answers": [
+            "not to touch"
+          ],
+          "tense_or_construction": "rp_command",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs11"
+          ],
+          "explanation_ru": "An order not to do something: tell somebody not to do."
+        }
+      ],
+      "answer_text": "Mike told Jesse not to touch anything until he came back.",
+      "explanation_ru": "An order not to do something: tell somebody not to do."
+    },
+    {
+      "id": "assess-themed-dust-neon-q32",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt's plan for today is ___ yesterday's, and that one went badly wrong.",
+      "practice_tenses": [
+        "cp_same_as"
+      ],
+      "tags": [
+        "cp_same_as"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "the same like",
+        "same as",
+        "the same that",
+        "the same as"
+      ],
+      "correct_option_index": 3,
+      "answer": "the same as",
+      "explanation_ru": "The fixed pattern is the same as."
+    },
+    {
+      "id": "assess-themed-dust-neon-q33",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "After thirty years outdoors, Mike can (say / tell) the time by looking at the sun.",
+      "practice_tenses": [
+        "sp_tell_collocation"
+      ],
+      "tags": [
+        "sp_tell_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-tell-fixed"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q33-b1",
+          "base_verb": "say / tell",
+          "answer": "tell",
+          "accepted_answers": [
+            "tell"
+          ],
+          "tense_or_construction": "sp_tell_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-tell-fixed"
+          ],
+          "explanation_ru": "A fixed phrase: tell the time."
+        }
+      ],
+      "answer_text": "After thirty years outdoors, Mike can tell the time by looking at the sun.",
+      "explanation_ru": "A fixed phrase: tell the time."
+    },
+    {
+      "id": "assess-themed-dust-neon-q34",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "They were completely lost, so Walt stopped the car ___ the map again.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-stop"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "checking",
+        "check",
+        "to check",
+        "to checking"
+      ],
+      "correct_option_index": 2,
+      "answer": "to check",
+      "explanation_ru": "He stopped the car in order to check the map: to + verb."
+    },
+    {
+      "id": "assess-themed-dust-neon-q35",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse's face was red because he (sit) in the sun for hours without a hat.",
+      "practice_tenses": [
+        "past_perfect_continuous"
+      ],
+      "tags": [
+        "past_perfect_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-continuous"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q35-b1",
+          "base_verb": "sit",
+          "answer": "had been sitting",
+          "accepted_answers": [
+            "had been sitting",
+            "had sat",
+            "'d been sitting",
+            "'d sat"
+          ],
+          "tense_or_construction": "past_perfect_continuous",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-continuous"
+          ],
+          "explanation_ru": "For hours before a past moment, and we can see the result."
+        }
+      ],
+      "answer_text": "Jesse's face was red because he had been sitting in the sun for hours without a hat.",
+      "explanation_ru": "For hours before a past moment, and we can see the result."
+    },
+    {
+      "id": "assess-themed-dust-neon-q36",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Please (say / tell) something, Walt! You haven't opened your mouth all day.",
+      "practice_tenses": [
+        "sp_say_collocation"
+      ],
+      "tags": [
+        "sp_say_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-things-say"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q36-b1",
+          "base_verb": "say / tell",
+          "answer": "say",
+          "accepted_answers": [
+            "say"
+          ],
+          "tense_or_construction": "sp_say_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-things-say"
+          ],
+          "explanation_ru": "Say something: there is no person after the verb."
+        }
+      ],
+      "answer_text": "Please say something, Walt! You haven't opened your mouth all day.",
+      "explanation_ru": "Say something: there is no person after the verb."
+    },
+    {
+      "id": "assess-themed-dust-neon-q37",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Get out of there, Jesse! That wall (fall) on you!",
+      "practice_tenses": [
+        "going_to"
+      ],
+      "tags": [
+        "going_to"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#be-going-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q37-b1",
+          "base_verb": "fall",
+          "answer": "is going to fall",
+          "accepted_answers": [
+            "is going to fall",
+            "'s going to fall"
+          ],
+          "tense_or_construction": "going_to",
+          "rule_refs": [
+            "content/tenses/04-future.md#be-going-to"
+          ],
+          "explanation_ru": "A prediction from what we can see now: be going to."
+        }
+      ],
+      "answer_text": "Get out of there, Jesse! That wall is going to fall on you!",
+      "explanation_ru": "A prediction from what we can see now: be going to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q38",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The missing money ___ to be somewhere near the old road, but nobody has found it.",
+      "practice_tenses": [
+        "pv_D5"
+      ],
+      "tags": [
+        "pv_D5"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-reporting"
+      ],
+      "title": "Choose the correct answer.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "believes",
+        "is believed",
+        "is believing",
+        "has believed"
+      ],
+      "correct_option_index": 1,
+      "answer": "is believed",
+      "explanation_ru": "People think so: is believed to be."
+    },
+    {
+      "id": "assess-themed-dust-neon-q39",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "That ___ be Hank's car. His is black, and this one is yellow.",
+      "practice_tenses": [
+        "mv_S09"
+      ],
+      "tags": [
+        "mv_S09"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r4"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "can't",
+        "mustn't",
+        "needn't",
+        "must"
+      ],
+      "correct_option_index": 0,
+      "answer": "can't",
+      "explanation_ru": "We are sure it is not true: can't be."
+    },
+    {
+      "id": "assess-themed-dust-neon-q40",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Gus promised that nobody (follow) them, but a car was waiting behind the rocks.",
+      "practice_tenses": [
+        "rp_backshift_future"
+      ],
+      "tags": [
+        "rp_backshift_future"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs02"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q40-b1",
+          "base_verb": "follow",
+          "answer": "would follow",
+          "accepted_answers": [
+            "would follow",
+            "'d follow"
+          ],
+          "tense_or_construction": "rp_backshift_future",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs02"
+          ],
+          "explanation_ru": "Promised is in the past, so will becomes would."
+        }
+      ],
+      "answer_text": "Gus promised that nobody would follow them, but a car was waiting behind the rocks.",
+      "explanation_ru": "Promised is in the past, so will becomes would."
+    },
+    {
+      "id": "assess-themed-dust-neon-q41",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Good morning. Could I ___ to Mr Goodman, please? It's about my case.",
+      "practice_tenses": [
+        "sp_speak_talk"
+      ],
+      "tags": [
+        "sp_speak_talk"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-phone"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "say",
+        "tell",
+        "discuss",
+        "speak"
+      ],
+      "correct_option_index": 3,
+      "answer": "speak",
+      "explanation_ru": "A polite request on the phone: speak to somebody."
+    },
+    {
+      "id": "assess-themed-dust-neon-q42",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "It was stupid of them (arrive) two hours early with no water.",
+      "practice_tenses": [
+        "ig_adj"
+      ],
+      "tags": [
+        "ig_adj"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-adj-to"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q42-b1",
+          "base_verb": "arrive",
+          "answer": "to arrive",
+          "accepted_answers": [
+            "to arrive"
+          ],
+          "tense_or_construction": "ig_adj",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-adj-to"
+          ],
+          "explanation_ru": "After it was stupid of somebody we use to + verb."
+        }
+      ],
+      "answer_text": "It was stupid of them to arrive two hours early with no water.",
+      "explanation_ru": "After it was stupid of somebody we use to + verb."
+    },
+    {
+      "id": "assess-themed-dust-neon-q43",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "This time tomorrow Jesse (lie) on a beach a thousand miles from here.",
+      "practice_tenses": [
+        "future_continuous"
+      ],
+      "tags": [
+        "future_continuous"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q43-b1",
+          "base_verb": "lie",
+          "answer": "will be lying",
+          "accepted_answers": [
+            "will be lying",
+            "'ll be lying"
+          ],
+          "tense_or_construction": "future_continuous",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-continuous-will-be-v-ing"
+          ],
+          "explanation_ru": "This time tomorrow: the action will be in progress."
+        }
+      ],
+      "answer_text": "This time tomorrow Jesse will be lying on a beach a thousand miles from here.",
+      "explanation_ru": "This time tomorrow: the action will be in progress."
+    },
+    {
+      "id": "assess-themed-dust-neon-q44",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The second phone call was ___ than the first, and Walt sat in silence for a while.",
+      "practice_tenses": [
+        "cp_modifier_comparative"
+      ],
+      "tags": [
+        "cp_modifier_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "even bad",
+        "more worse",
+        "even worse",
+        "the worst"
+      ],
+      "correct_option_index": 2,
+      "answer": "even worse",
+      "explanation_ru": "Than needs a comparative, and even makes it stronger."
+    },
+    {
+      "id": "assess-themed-dust-neon-q45",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "By the time Mike reached the meeting point, the bags (already / take) away.",
+      "practice_tenses": [
+        "pv_past_perfect"
+      ],
+      "tags": [
+        "pv_past_perfect"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q45-b1",
+          "base_verb": "already / take",
+          "answer": "had already been taken",
+          "accepted_answers": [
+            "had already been taken",
+            "'d already been taken"
+          ],
+          "tense_or_construction": "pv_past_perfect",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "Somebody took the bags before he arrived: Past Perfect Passive."
+        }
+      ],
+      "answer_text": "By the time Mike reached the meeting point, the bags had already been taken away.",
+      "explanation_ru": "Somebody took the bags before he arrived: Past Perfect Passive."
+    },
+    {
+      "id": "assess-themed-dust-neon-q46",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "We'll leave the farm as soon as the rain (stop).",
+      "practice_tenses": [
+        "future_time_clause"
+      ],
+      "tags": [
+        "future_time_clause"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-time-clauses"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q46-b1",
+          "base_verb": "stop",
+          "answer": "stops",
+          "accepted_answers": [
+            "stops",
+            "has stopped",
+            "'s stopped"
+          ],
+          "tense_or_construction": "future_time_clause",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-time-clauses"
+          ],
+          "explanation_ru": "After as soon as we talk about the future without will."
+        }
+      ],
+      "answer_text": "We'll leave the farm as soon as the rain stops.",
+      "explanation_ru": "After as soon as we talk about the future without will."
+    },
+    {
+      "id": "assess-themed-dust-neon-q47",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "If the storm gets any stronger, the only road to the city (close) by the police.",
+      "practice_tenses": [
+        "pv_future_simple"
+      ],
+      "tags": [
+        "pv_future_simple"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q47-b1",
+          "base_verb": "close",
+          "answer": "will be closed",
+          "accepted_answers": [
+            "will be closed",
+            "'ll be closed"
+          ],
+          "tense_or_construction": "pv_future_simple",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "The police will close the road: will be + V3."
+        }
+      ],
+      "answer_text": "If the storm gets any stronger, the only road to the city will be closed by the police.",
+      "explanation_ru": "The police will close the road: will be + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q48",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse was supposed (be) here at noon, but it's three o'clock and his phone is off.",
+      "practice_tenses": [
+        "mv_S24"
+      ],
+      "tags": [
+        "mv_S24"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r8"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q48-b1",
+          "base_verb": "be",
+          "answer": "to be",
+          "accepted_answers": [
+            "to be"
+          ],
+          "tense_or_construction": "mv_S24",
+          "rule_refs": [
+            "content/modals/08-modals.html#mv-r8"
+          ],
+          "explanation_ru": "Be supposed to: it was arranged, but it did not happen."
+        }
+      ],
+      "answer_text": "Jesse was supposed to be here at noon, but it's three o'clock and his phone is off.",
+      "explanation_ru": "Be supposed to: it was arranged, but it did not happen."
+    },
+    {
+      "id": "assess-themed-dust-neon-q49",
+      "type": "multiple_choice",
+      "level": "advanced",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Hank looked at the sky and suggested that they ___ for the storm to pass.",
+      "practice_tenses": [
+        "rp_suggest"
+      ],
+      "tags": [
+        "rp_suggest"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs14"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "to wait",
+        "wait",
+        "waiting",
+        "are waiting"
+      ],
+      "correct_option_index": 1,
+      "answer": "wait",
+      "explanation_ru": "Suggest that + subject + verb without to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q50",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "It's getting (dark) and darker, and nobody has brought a torch.",
+      "practice_tenses": [
+        "cp_double_comparative"
+      ],
+      "tags": [
+        "cp_double_comparative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q50-b1",
+          "base_verb": "dark",
+          "answer": "darker",
+          "accepted_answers": [
+            "darker"
+          ],
+          "tense_or_construction": "cp_double_comparative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "We repeat the comparative to show that something keeps changing."
+        }
+      ],
+      "answer_text": "It's getting darker and darker, and nobody has brought a torch.",
+      "explanation_ru": "We repeat the comparative to show that something keeps changing."
+    },
+    {
+      "id": "assess-themed-dust-neon-q51",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Skyler didn't shout. She just wanted Walt to (say / tell) the truth for once.",
+      "practice_tenses": [
+        "sp_tell_collocation"
+      ],
+      "tags": [
+        "sp_tell_collocation"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-tell-fixed"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q51-b1",
+          "base_verb": "say / tell",
+          "answer": "tell",
+          "accepted_answers": [
+            "tell"
+          ],
+          "tense_or_construction": "sp_tell_collocation",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-tell-fixed"
+          ],
+          "explanation_ru": "A fixed phrase: tell the truth."
+        }
+      ],
+      "answer_text": "Skyler didn't shout. She just wanted Walt to tell the truth for once.",
+      "explanation_ru": "A fixed phrase: tell the truth."
+    },
+    {
+      "id": "assess-themed-dust-neon-q52",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "I clearly remember (close) the garage door last night, but it's wide open now.",
+      "practice_tenses": [
+        "ig_meaning"
+      ],
+      "tags": [
+        "ig_meaning"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q52-b1",
+          "base_verb": "close",
+          "answer": "closing",
+          "accepted_answers": [
+            "closing",
+            "having closed"
+          ],
+          "tense_or_construction": "ig_meaning",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-remember"
+          ],
+          "explanation_ru": "A memory of something already done, so we use -ing."
+        }
+      ],
+      "answer_text": "I clearly remember closing the garage door last night, but it's wide open now.",
+      "explanation_ru": "A memory of something already done, so we use -ing."
+    },
+    {
+      "id": "assess-themed-dust-neon-q53",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Those bags look heavy, Skyler. Wait a second, I (help) you.",
+      "practice_tenses": [
+        "future_simple"
+      ],
+      "tags": [
+        "future_simple"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-simple-will-v1"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q53-b1",
+          "base_verb": "help",
+          "answer": "will help",
+          "accepted_answers": [
+            "will help",
+            "'ll help"
+          ],
+          "tense_or_construction": "future_simple",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-simple-will-v1"
+          ],
+          "explanation_ru": "A decision made at the moment of speaking: will."
+        }
+      ],
+      "answer_text": "Those bags look heavy, Skyler. Wait a second, I will help you.",
+      "explanation_ru": "A decision made at the moment of speaking: will."
+    },
+    {
+      "id": "assess-themed-dust-neon-q54",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The sky is turning black. We ___ find somewhere to stay before the road floods.",
+      "practice_tenses": [
+        "mv_S25"
+      ],
+      "tags": [
+        "mv_S25"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r8"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "had better",
+        "had better to",
+        "would better",
+        "have better"
+      ],
+      "correct_option_index": 0,
+      "answer": "had better",
+      "explanation_ru": "Urgent advice: had better + verb without to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q55",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Mike hates (tell) what to do, especially by people half his age.",
+      "practice_tenses": [
+        "pv_D4"
+      ],
+      "tags": [
+        "pv_D4"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-nonfinite"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q55-b1",
+          "base_verb": "tell",
+          "answer": "being told",
+          "accepted_answers": [
+            "being told",
+            "to be told"
+          ],
+          "tense_or_construction": "pv_nonfinite",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-nonfinite"
+          ],
+          "explanation_ru": "Other people tell him, so we need a passive form after hate."
+        }
+      ],
+      "answer_text": "Mike hates being told what to do, especially by people half his age.",
+      "explanation_ru": "Other people tell him, so we need a passive form after hate."
+    },
+    {
+      "id": "assess-themed-dust-neon-q56",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt (not / speak) to anyone since the snow started, and the silence is driving him mad.",
+      "practice_tenses": [
+        "present_perfect"
+      ],
+      "tags": [
+        "present_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/02-present.md#present-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q56-b1",
+          "base_verb": "not / speak",
+          "answer": "hasn't spoken",
+          "accepted_answers": [
+            "hasn't spoken",
+            "has not spoken",
+            "'s not spoken"
+          ],
+          "tense_or_construction": "present_perfect",
+          "rule_refs": [
+            "content/tenses/02-present.md#present-perfect-simple"
+          ],
+          "explanation_ru": "Since the snow started: a period up to now."
+        }
+      ],
+      "answer_text": "Walt hasn't spoken to anyone since the snow started, and the silence is driving him mad.",
+      "explanation_ru": "Since the snow started: a period up to now."
+    },
+    {
+      "id": "assess-themed-dust-neon-q57",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "There are ___ shops here than in Albuquerque: just one, and it only opens on Fridays.",
+      "practice_tenses": [
+        "cp_fewer_less"
+      ],
+      "tags": [
+        "cp_fewer_less"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "less",
+        "few",
+        "fewest",
+        "fewer"
+      ],
+      "correct_option_index": 3,
+      "answer": "fewer",
+      "explanation_ru": "Shops are countable and than follows, so we need fewer."
+    },
+    {
+      "id": "assess-themed-dust-neon-q58",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The driver explained that he (bring) the wrong newspapers the week before.",
+      "practice_tenses": [
+        "rp_backshift_perfect"
+      ],
+      "tags": [
+        "rp_backshift_perfect"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs02"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q58-b1",
+          "base_verb": "bring",
+          "answer": "had brought",
+          "accepted_answers": [
+            "had brought",
+            "brought",
+            "'d brought"
+          ],
+          "tense_or_construction": "rp_backshift_perfect",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs02"
+          ],
+          "explanation_ru": "The week before: it happened before he explained it."
+        }
+      ],
+      "answer_text": "The driver explained that he had brought the wrong newspapers the week before.",
+      "explanation_ru": "The week before: it happened before he explained it."
+    },
+    {
+      "id": "assess-themed-dust-neon-q59",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "It took him an hour, but in the end Walt ___ light a fire with wet wood.",
+      "practice_tenses": [
+        "mv_S11"
+      ],
+      "tags": [
+        "mv_S11"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r5"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "could",
+        "managed",
+        "was able to",
+        "can"
+      ],
+      "correct_option_index": 2,
+      "answer": "was able to",
+      "explanation_ru": "One successful result in the past: was able to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q60",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The heating ___ at the moment, so the whole house is freezing.",
+      "practice_tenses": [
+        "pv_present_continuous"
+      ],
+      "tags": [
+        "pv_present_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Choose the correct answer.",
+      "answer_profile": "english-standard-v2",
+      "options": [
+        "is repairing",
+        "is being repaired",
+        "is repaired",
+        "has repaired"
+      ],
+      "correct_option_index": 1,
+      "answer": "is being repaired",
+      "explanation_ru": "The repair is happening right now: is being + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q61",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "In his letter, Walt ___ that he missed his family more than ever.",
+      "practice_tenses": [
+        "sp_say_that"
+      ],
+      "tags": [
+        "sp_say_that"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-say"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "said",
+        "told",
+        "spoke",
+        "talked"
+      ],
+      "correct_option_index": 0,
+      "answer": "said",
+      "explanation_ru": "There is no person after the verb, only that: say that."
+    },
+    {
+      "id": "assess-themed-dust-neon-q62",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The town is only eight miles away, but Walt can't risk (go) there.",
+      "practice_tenses": [
+        "ig_verb_ing"
+      ],
+      "tags": [
+        "ig_verb_ing"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q62-b1",
+          "base_verb": "go",
+          "answer": "going",
+          "accepted_answers": [
+            "going"
+          ],
+          "tense_or_construction": "ig_verb_ing",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-avoid"
+          ],
+          "explanation_ru": "After risk we use the -ing form."
+        }
+      ],
+      "answer_text": "The town is only eight miles away, but Walt can't risk going there.",
+      "explanation_ru": "After risk we use the -ing form."
+    },
+    {
+      "id": "assess-themed-dust-neon-q63",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "By the end of March, Walt (spend) four months alone in this house.",
+      "practice_tenses": [
+        "future_perfect"
+      ],
+      "tags": [
+        "future_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q63-b1",
+          "base_verb": "spend",
+          "answer": "will have spent",
+          "accepted_answers": [
+            "will have spent",
+            "'ll have spent"
+          ],
+          "tense_or_construction": "future_perfect",
+          "rule_refs": [
+            "content/tenses/04-future.md#future-perfect-simple-will-have-v3"
+          ],
+          "explanation_ru": "By the end of March: a result before a future moment."
+        }
+      ],
+      "answer_text": "By the end of March, Walt will have spent four months alone in this house.",
+      "explanation_ru": "By the end of March: a result before a future moment."
+    },
+    {
+      "id": "assess-themed-dust-neon-q64",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "comparison",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "This is by far the (cold) place Walt has ever lived in.",
+      "practice_tenses": [
+        "cp_modifier_superlative"
+      ],
+      "tags": [
+        "cp_modifier_superlative"
+      ],
+      "rule_refs": [
+        "content/theory/06-comparison.md#degrees-of-comparison"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q64-b1",
+          "base_verb": "cold",
+          "answer": "coldest",
+          "accepted_answers": [
+            "coldest"
+          ],
+          "tense_or_construction": "cp_modifier_superlative",
+          "rule_refs": [
+            "content/theory/06-comparison.md#degrees-of-comparison"
+          ],
+          "explanation_ru": "By far the … ever needs a superlative."
+        }
+      ],
+      "answer_text": "This is by far the coldest place Walt has ever lived in.",
+      "explanation_ru": "By far the … ever needs a superlative."
+    },
+    {
+      "id": "assess-themed-dust-neon-q65",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Last night the lights went out, and Walt (have to) look for candles in the dark.",
+      "practice_tenses": [
+        "mv_S22"
+      ],
+      "tags": [
+        "mv_S22"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r8"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q65-b1",
+          "base_verb": "have to",
+          "answer": "had to",
+          "accepted_answers": [
+            "had to",
+            "'d to"
+          ],
+          "tense_or_construction": "mv_S22",
+          "rule_refs": [
+            "content/modals/08-modals.html#mv-r8"
+          ],
+          "explanation_ru": "Something was necessary in the past: had to."
+        }
+      ],
+      "answer_text": "Last night the lights went out, and Walt had to look for candles in the dark.",
+      "explanation_ru": "Something was necessary in the past: had to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q66",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "tenses",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Skyler recognised the car at once because she (see) it outside the house the day before.",
+      "practice_tenses": [
+        "past_perfect"
+      ],
+      "tags": [
+        "past_perfect"
+      ],
+      "rule_refs": [
+        "content/tenses/03-past.md#past-perfect-simple"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q66-b1",
+          "base_verb": "see",
+          "answer": "had seen",
+          "accepted_answers": [
+            "had seen",
+            "'d seen"
+          ],
+          "tense_or_construction": "past_perfect",
+          "rule_refs": [
+            "content/tenses/03-past.md#past-perfect-simple"
+          ],
+          "explanation_ru": "She saw it before she recognised it: an earlier past."
+        }
+      ],
+      "answer_text": "Skyler recognised the car at once because she had seen it outside the house the day before.",
+      "explanation_ru": "She saw it before she recognised it: an earlier past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q67",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walter Junior wanted to know ___ home.",
+      "practice_tenses": [
+        "rp_question_wh"
+      ],
+      "tags": [
+        "rp_question_wh"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs09"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "when was his dad coming",
+        "that his dad was coming",
+        "when did his dad come",
+        "when his dad was coming"
+      ],
+      "correct_option_index": 3,
+      "answer": "when his dad was coming",
+      "explanation_ru": "A reported question has normal word order."
+    },
+    {
+      "id": "assess-themed-dust-neon-q68",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt never (say / tell) anyone where he was going that morning.",
+      "practice_tenses": [
+        "sp_tell_pattern"
+      ],
+      "tags": [
+        "sp_tell_pattern"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-tell"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q68-b1",
+          "base_verb": "say / tell",
+          "answer": "told",
+          "accepted_answers": [
+            "told"
+          ],
+          "tense_or_construction": "sp_tell_pattern",
+          "rule_refs": [
+            "content/theory/10-speaking-verbs-rule.html#sv-tell"
+          ],
+          "explanation_ru": "The person, anyone, comes after the verb, and the story is in the past."
+        }
+      ],
+      "answer_text": "Walt never told anyone where he was going that morning.",
+      "explanation_ru": "The person, anyone, comes after the verb, and the story is in the past."
+    },
+    {
+      "id": "assess-themed-dust-neon-q69",
+      "type": "open_brackets",
+      "level": "advanced",
+      "topic": "passive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Skyler shut the car wash for three days while the walls (paint).",
+      "practice_tenses": [
+        "pv_past_continuous"
+      ],
+      "tags": [
+        "pv_past_continuous"
+      ],
+      "rule_refs": [
+        "content/passive/07-passive.md#pv-table"
+      ],
+      "title": "Open the brackets.",
+      "answer_profile": "english-standard-v2",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q69-b1",
+          "base_verb": "paint",
+          "answer": "were being painted",
+          "accepted_answers": [
+            "were being painted"
+          ],
+          "tense_or_construction": "pv_past_continuous",
+          "rule_refs": [
+            "content/passive/07-passive.md#pv-table"
+          ],
+          "explanation_ru": "The painting was in progress during that time: were being + V3."
+        }
+      ],
+      "answer_text": "Skyler shut the car wash for three days while the walls were being painted.",
+      "explanation_ru": "The painting was in progress during that time: were being + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q70",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Saul talked for an hour, but nothing could make Skyler ___ her mind.",
+      "practice_tenses": [
+        "ig_bare"
+      ],
+      "tags": [
+        "ig_bare"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-make-let"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "to change",
+        "changing",
+        "change",
+        "changed"
+      ],
+      "correct_option_index": 2,
+      "answer": "change",
+      "explanation_ru": "The pattern is make somebody do, without to."
+    },
+    {
+      "id": "assess-themed-dust-neon-q71",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "modals",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "You ___ have cooked dinner, Marie. We had chicken at Los Pollos Hermanos on the way.",
+      "practice_tenses": [
+        "mv_S14"
+      ],
+      "tags": [
+        "mv_S14"
+      ],
+      "rule_refs": [
+        "content/modals/08-modals.html#mv-r5"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "mustn't",
+        "needn't",
+        "can't",
+        "couldn't"
+      ],
+      "correct_option_index": 1,
+      "answer": "needn't",
+      "explanation_ru": "She did it, but it was not necessary: needn't have + V3."
+    },
+    {
+      "id": "assess-themed-dust-neon-q72",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Saul offered (drive) Jesse to the station, but only for two hundred dollars.",
+      "practice_tenses": [
+        "rp_verb_to_inf"
+      ],
+      "tags": [
+        "rp_verb_to_inf"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs16"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q72-b1",
+          "base_verb": "drive",
+          "answer": "to drive",
+          "accepted_answers": [
+            "to drive"
+          ],
+          "tense_or_construction": "rp_verb_to_inf",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs16"
+          ],
+          "explanation_ru": "After offer we use to + verb."
+        }
+      ],
+      "answer_text": "Saul offered to drive Jesse to the station, but only for two hundred dollars.",
+      "explanation_ru": "After offer we use to + verb."
+    },
+    {
+      "id": "assess-themed-dust-neon-q73",
+      "type": "multiple_choice",
+      "level": "medium",
+      "topic": "speaking",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "The line was so bad that Skyler could hardly hear what Walt was ___.",
+      "practice_tenses": [
+        "sp_choose_verb"
+      ],
+      "tags": [
+        "sp_choose_verb"
+      ],
+      "rule_refs": [
+        "content/theory/10-speaking-verbs-rule.html#sv-say"
+      ],
+      "title": "Choose the correct answer.",
+      "options": [
+        "saying",
+        "telling",
+        "speaking",
+        "talking"
+      ],
+      "correct_option_index": 0,
+      "answer": "saying",
+      "explanation_ru": "Say something: what is the thing he says."
+    },
+    {
+      "id": "assess-themed-dust-neon-q74",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "infinitive",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Walt got into the car and left without (look) back once.",
+      "practice_tenses": [
+        "ig_prep"
+      ],
+      "tags": [
+        "ig_prep"
+      ],
+      "rule_refs": [
+        "content/infinitive/11-infinitive-gerund-rule.html#ig-prep-free"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q74-b1",
+          "base_verb": "look",
+          "answer": "looking",
+          "accepted_answers": [
+            "looking"
+          ],
+          "tense_or_construction": "ig_prep",
+          "rule_refs": [
+            "content/infinitive/11-infinitive-gerund-rule.html#ig-prep-free"
+          ],
+          "explanation_ru": "After the preposition without we use the -ing form."
+        }
+      ],
+      "answer_text": "Walt got into the car and left without looking back once.",
+      "explanation_ru": "After the preposition without we use the -ing form."
+    },
+    {
+      "id": "assess-themed-dust-neon-q75",
+      "type": "open_brackets",
+      "level": "medium",
+      "topic": "reported",
+      "content_version": "themed-dust-neon.1",
+      "assessment_id": "themed-dust-neon",
+      "response_contract": "bounded-v1",
+      "prompt": "Jesse denied (take) the car keys, but they were in his pocket.",
+      "practice_tenses": [
+        "rp_verb_ing"
+      ],
+      "tags": [
+        "rp_verb_ing"
+      ],
+      "rule_refs": [
+        "content/theory/08-reported.md#rs14"
+      ],
+      "title": "Open the brackets.",
+      "blanks": [
+        {
+          "id": "assess-themed-dust-neon-q75-b1",
+          "base_verb": "take",
+          "answer": "taking",
+          "accepted_answers": [
+            "taking",
+            "having taken"
+          ],
+          "tense_or_construction": "rp_verb_ing",
+          "rule_refs": [
+            "content/theory/08-reported.md#rs14"
+          ],
+          "explanation_ru": "After deny we use the -ing form."
+        }
+      ],
+      "answer_text": "Jesse denied taking the car keys, but they were in his pocket.",
+      "explanation_ru": "After deny we use the -ing form."
+    }
+  ]
+}
