@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v156-lantern-school';
+const CACHE = 'grammar-v157-hogwarts';
 const FILES = [
   "./",
   "styles.css",
