@@ -166,7 +166,7 @@ function rpmBelt(svg, onStep) {
   const slide = (to, ms, onFrame, end) => {
     cancelAnimationFrame(raf); const from = x, t0 = performance.now();
     if (calm() || Math.abs(to - from) < 2) { at(to); onFrame?.(to); end?.(); return; }
-    const tick = t => { const p = Math.min(1, (t - t0) / ms), e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; at(from + (to - from) * e); onFrame?.(x); if (p < 1) raf = requestAnimationFrame(tick); else { raf = 0; end?.(); } };
+    const tick = t => { const p = Math.max(0, Math.min(1, (t - t0) / ms)), e = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2; at(from + (to - from) * e); onFrame?.(x); if (p < 1) raf = requestAnimationFrame(tick); else { raf = 0; end?.(); } };
     raf = requestAnimationFrame(tick);
   };
   const visit = (k, onFrame, next) => slide(RPM.stops[k], 1000, onFrame, () => {

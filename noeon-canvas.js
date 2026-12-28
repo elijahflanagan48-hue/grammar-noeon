@@ -64,7 +64,7 @@ function initialiseNoeonCanvas(box, { W, H, signal, minK = 0.12, maxK = 1.8, mar
     stop(); const s = { ...v }, t0 = performance.now();
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const step = now => {
-      const p = reduce ? 1 : Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - p, 3);
+      const p = reduce ? 1 : Math.max(0, Math.min(1, (now - t0) / ms)) /* время кадра бывает раньше t0: без max карта мелькает перевёрнутой */, e = 1 - Math.pow(1 - p, 3);
       v.k = s.k + (tk - s.k) * e; v.x = s.x + (tx - s.x) * e; v.y = s.y + (ty - s.y) * e; apply(); moving();
       if (p < 1) anim = requestAnimationFrame(step); else { anim = 0; done?.(); }
     };
@@ -176,7 +176,7 @@ function initialiseNoeonCanvas(box, { W, H, signal, minK = 0.12, maxK = 1.8, mar
       let vx = (last.x - first.x) / (last.t - first.t), vy = (last.y - first.y) / (last.t - first.t);
       if (Math.hypot(vx, vy) > 0.25 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         let t = performance.now();
-        const step = n => { const dt = Math.min(32, n - t); t = n; v.x += vx * dt; v.y += vy * dt; vx *= Math.pow(0.94, dt / 16); vy *= Math.pow(0.94, dt / 16); apply(); moving();
+        const step = n => { const dt = Math.max(0, Math.min(32, n - t)); t = n; v.x += vx * dt; v.y += vy * dt; vx *= Math.pow(0.94, dt / 16); vy *= Math.pow(0.94, dt / 16); apply(); moving();
           if (Math.hypot(vx, vy) > 0.02) inertia = requestAnimationFrame(step); else inertia = 0; };
         inertia = requestAnimationFrame(step);
       }

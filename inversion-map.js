@@ -216,7 +216,7 @@ function ivmRide(svg, onStep) {
     const centre = d => !loopLen ? c0 + (c3 - c0) * ease(d / dur) : d < L[0] ? herm(c0, inAt, 0, v, L[0], d / L[0]) : d < L[0] + L[1] ? inAt + v * (d - L[0]) : herm(inAt + loopLen, c3, v, 0, L[2], (d - L[0] - L[1]) / L[2]);
     const sw0 = inAt + loopLen * 0.1, sw1 = inAt + loopLen * 0.5;
     const tick = t => {
-      const d = t - t0; let head = from;
+      const d = Math.max(0, t - t0); let head = from;
       if (d < W[0]) place(from, 'A', 'M', 0);
       else if (d < W[0] + W[1]) { say(1); const e = ease((d - W[0]) / W[1]); place(from, 'A', 'M', e, Math.sin(Math.PI * e) * 190); }
       else if (d < go) { say(2); place(from, 'A', 'M', 1); }
