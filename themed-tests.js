@@ -14,14 +14,14 @@ const NoeonThemed=(()=>{
       letter:{at:'48% 60%',air:'motes',accent:'#a9cbe6'},
     },rests:[['hearth','Дорога на юг'],['table','Дорога к морю'],['map','Дорога к холоду'],['letter','Последний вечер']]},
     lantern:{scenes:{
-      boats:{at:'44% 50%',air:'motes',accent:'#d8b878'},
-      tree:{at:'49% 50%',air:'motes',accent:'#d8b878'},
-      library:{at:'49% 60%',air:'motes',accent:'#d8b878'},
-      glasshouse:{at:'54% 60%',air:'fireflies',accent:'#b9c890'},
-      bottles:{at:'38% 60%',air:'motes',accent:'#d8b878'},
-      observatory:{at:'44% 60%',air:'motes',accent:'#d8b878'},
-      whale:{at:'54% 50%',air:'motes',accent:'#a9c0cc'},
-      sunrise:{at:'50% 60%',air:'motes',accent:'#d89a68'},
+      boats:{at:'68% 45%',air:'motes',accent:'#d8b878'},
+      school:{at:'62% 30%',air:'motes',accent:'#d8b878'},
+      library:{at:'50% 41%',air:'motes',accent:'#d8b878'},
+      glasshouse:{at:'40% 60%',air:'fireflies',accent:'#b9c890'},
+      bottles:{at:'62% 62%',air:'motes',accent:'#d8b878'},
+      observatory:{at:'46% 51%',air:'motes',accent:'#d8b878'},
+      forest:{at:'52% 70%',air:'motes',accent:'#a9c0cc'},
+      sunrise:{at:'44% 12%',air:'motes',accent:'#d89a68'},
     }},
     lastbus:{scenes:{
       street:{at:'52% 100%',air:'ash',accent:'#ff5a45'},
@@ -38,7 +38,7 @@ const NoeonThemed=(()=>{
       sounds:{2:'Щёлк!',4:'Кхе-кхе!',6:'Вжух!',10:'Дзы-ы-ынь!',14:'Бум!',16:'Ой…',19:'Плюх!',21:'Кап-кап!',22:'Ля-ля-ля!',25:'Тик-так!'}},
   };
   const pack=theme=>PACKS[theme]?theme:'winter';
-  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=5`;
+  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=6`;
   const look=(theme,scene)=>PACKS[pack(theme)].scenes[scene]||Object.values(PACKS[pack(theme)].scenes)[0];
   const esc=v=>escapeHtml(String(v??''));
   const ROMAN=['I','II','III','IV','V','VI','VII','VIII','IX','X'];

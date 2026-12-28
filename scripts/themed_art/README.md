@@ -6,4 +6,15 @@
 
 Набор coast (комикс): `python3 panels.py q01 pan/q01.png` (q01–q25, keys, motel, city, swamp, highway), контур и цвет делает `comic.py`; итог сохраняется как `themed/coast-<имя>.webp`, качество 80.
 
-«The Lantern School» (`lantern/`): `python3 lantern/night.py <сцена> out/<сцена>.png` (boats, tree, library, glasshouse, bottles, observatory, whale, sunrise; черновик: `--draft`), затем `python3 lantern/oil.py out ../../themed`: мазки, лак, зерно холста. Школа в дереве над облаками придумана для этого теста; замок, герои, гербы, предметы и логотипы «Гарри Поттера» не используются.
+«The Lantern School» (`lantern/`): фоны — репродукции старых картин, все в общественном достоянии (авторы умерли больше ста лет назад), взяты с Wikimedia Commons. `python3 lantern/prepare.py <папка с исходниками> ../../themed` обрезает их и приводит к одному тёмному тону. Замок, герои, гербы, предметы и логотипы «Гарри Поттера» на картинках не используются, отсылки есть только в тексте вопросов.
+
+| Сцена | Картина |
+|---|---|
+| boats | Иван Айвазовский, Passing Ship on a Moonlit Night, 1868 |
+| school | Карл Фридрих Шинкель, Gotischer Dom am Wasser, 1813 (чёрно-белая репродукция, тонирована) |
+| library | Карл Шпицвег, Der Bücherwurm, около 1850 (потолок сверху продолжен отражением) |
+| glasshouse | Карл Блехен, Das Innere des Palmenhauses auf der Pfaueninsel, 1834 (фрагмент) |
+| bottles | Джозеф Райт из Дерби, The Alchymist, 1771 |
+| observatory | Герард Доу, Astronomer by Candlelight, конец 1650-х (фрагмент) |
+| forest | Каспар Давид Фридрих, Abtei im Eichwald, 1809–1810 |
+| sunrise | Каспар Давид Фридрих, Mondaufgang am Meer, 1822 |
