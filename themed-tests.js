@@ -16,7 +16,7 @@ const NoeonThemed=(()=>{
     lantern:{scenes:{
       boats:{at:'68% 45%',air:'motes',accent:'#d8b878'},
       school:{at:'62% 30%',air:'motes',accent:'#d8b878'},
-      library:{at:'50% 41%',air:'motes',accent:'#d8b878'},
+      library:{at:'50% 48%',air:'motes',accent:'#d8b878'},
       glasshouse:{at:'40% 60%',air:'fireflies',accent:'#b9c890'},
       bottles:{at:'62% 62%',air:'motes',accent:'#d8b878'},
       observatory:{at:'46% 51%',air:'motes',accent:'#d8b878'},
@@ -38,7 +38,7 @@ const NoeonThemed=(()=>{
       sounds:{2:'Щёлк!',4:'Кхе-кхе!',6:'Вжух!',10:'Дзы-ы-ынь!',14:'Бум!',16:'Ой…',19:'Плюх!',21:'Кап-кап!',22:'Ля-ля-ля!',25:'Тик-так!'}},
   };
   const pack=theme=>PACKS[theme]?theme:'winter';
-  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=6`;
+  const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=7`;
   const look=(theme,scene)=>PACKS[pack(theme)].scenes[scene]||Object.values(PACKS[pack(theme)].scenes)[0];
   const esc=v=>escapeHtml(String(v??''));
   const ROMAN=['I','II','III','IV','V','VI','VII','VIII','IX','X'];

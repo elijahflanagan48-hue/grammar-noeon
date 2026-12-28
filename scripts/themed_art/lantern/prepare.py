@@ -1,4 +1,4 @@
-"""Готовит картины старых мастеров (общественное достояние) для теста The Lantern School.
+"""Готовит картины старых мастеров (общественное достояние) для теста One Night at Hogwarts.
 python3 prepare.py <папка с исходниками *.png> <папка themed>. Источники и авторы — в README."""
 import sys,cv2,numpy as np
 src,out=sys.argv[1:3]
@@ -17,7 +17,7 @@ for k,(x0,y0,x1,y1,g,b,s,t) in P.items():
         h,ww=im.shape[:2]; m=np.zeros((h,ww),np.uint8); cv2.ellipse(m,(ww//2,560),(ww//2-22,520),0,180,360,255,-1); m[560:]=255
         m=cv2.GaussianBlur(m,(0,0),14)[:,:,None]/255.; im=(im*m+np.float32([14,17,20])*(1-m)).astype(np.uint8)
     if k=='library': # запас потолка сверху, чтобы заголовок не ложился на лицо
-        n=560; top=cv2.GaussianBlur(im[:n][::-1],(0,0),7)*np.linspace(.35,1,n)[:,None,None]
+        n=760; top=cv2.GaussianBlur(im[:n][::-1],(0,0),7)*np.linspace(.35,1,n)[:,None,None]
         im=np.vstack([top.astype(np.uint8),im])
     w=1650 if im.shape[1]>1650 else im.shape[1]
     im=cv2.resize(im,(w,round(im.shape[0]*w/im.shape[1])),interpolation=cv2.INTER_AREA).astype(np.float32)/255
