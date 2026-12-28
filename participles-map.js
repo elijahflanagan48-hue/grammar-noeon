@@ -23,10 +23,11 @@ function ptmLayout() {
     const inner = Math.max(...list.map(l => l.n)) * PTM_ROW;
     list.forEach(({ d, span, per, n }) => {
       const x = ptmColX(d.col), w = span * PTM_COL_W + (span - 1) * PTM_GAP, chipW = (w - 60 - (per - 1) * 24) / per, pitch = Math.min(inner / n, PTM_ROW * 1.5);
-      zones.push({ ...d, x, y: top, w, h: PTM_HEAD + inner + 24 });
+      const forms = PTM_FORMS[d.key].split(' ').map(t => t.split(':'));
+      zones.push({ ...d, id: 'z' + zones.length, x, y: top, w, h: PTM_HEAD + inner + 24 });
       d.chips.forEach((r, i) => {
         const [name, pat, mean, e1, t1, plain, e2, t2, check, note = '', ref = ''] = r;
-        items.push({ id: 'c' + items.length, zone: d.key, zoneTitle: d.title, zoneIcon: d.icon, ref: ref || d.ref, target: d.target, trap: d.key === 'traps',
+        items.push({ id: 'c' + items.length, zone: d.key, zoneTitle: d.title, zoneIcon: d.icon, ref: ref || d.ref, target: d.target, trap: d.key === 'traps', form: forms[i][0], scene: forms[i][1] || '', n: i + 1, of: d.chips.length,
           x: x + 30 + (i % per) * (chipW + 24), y: top + PTM_HEAD + Math.floor(i / per) * pitch, w: chipW, h: pitch - 16, name, pat, mean, ex: [[e1, t1], [e2, t2]].filter(e => e[0]), plain, check, note });
       });
     });
@@ -43,7 +44,7 @@ function ptmClip(text, max) { return text.length > max ? text.slice(0, max - 1).
 function ptmLines(text, max) { const lines = ['']; text.split(' ').forEach(w => { if ((lines.at(-1) + ' ' + w).trim().length > max) lines.push(''); lines[lines.length - 1] = (lines.at(-1) + ' ' + w).trim(); }); return lines; }
 function ptmChip(it) {
   const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 13.2);
-  return `<g class="ptm-st ptm-chip ptm-z-${it.zone}${it.trap ? ' ptm-trap' : ''}${it.plain ? ' ptm-has-plain' : ''}" data-st="${it.id}" tabindex="-1"><rect class="ptm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="20"/><rect class="ptm-stripe" x="${it.x}" y="${it.y}" width="12" height="${it.h}" rx="6"/>
+  return `<g class="ptm-st ptm-chip ptm-z-${it.zone}${it.trap ? ' ptm-trap' : ''}${it.plain ? ' ptm-has-plain' : ''} ptm-has-${[...it.form].join(' ptm-has-')}" data-st="${it.id}" tabindex="-1"><rect class="ptm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="20"/>${it.form === 'id' ? `<path class="ptm-stripe ptm-s-i" d="M${it.x} ${cy}V${it.y + 7}a7 7 0 0 1 14 0V${cy}z"/><path class="ptm-stripe ptm-s-d" d="M${it.x} ${cy}V${it.y + it.h - 7}a7 7 0 0 0 14 0V${cy}z"/>` : `<rect class="ptm-stripe ptm-s-${it.form}" x="${it.x}" y="${it.y}" width="14" height="${it.h}" rx="7"/>`}<g class="ptm-ok" transform="translate(${it.x + it.w - 8} ${it.y + 8})"><circle r="24"/><path d="M-10 0l7 8l14 -16"/></g>
     <text class="ptm-tn" x="${it.x + 34}" y="${cy - 6}" font-size="${ptmFit(it.name, 25, 34)}">${ptmEsc(it.name)}</text><text class="ptm-tp ptm-a" x="${it.x + 34}" y="${cy + 31}">${ptmEsc(ptmClip(it.pat, max))}</text>${it.plain ? `<text class="ptm-tp ptm-b" x="${it.x + 34}" y="${cy + 31}">${ptmEsc(ptmClip(it.plain, max))}</text>` : ''}</g>`;
 }
 // Стол с клетчатой скатертью: один стол — одна подтема.
@@ -51,8 +52,8 @@ function ptmZone(z) {
   const s = z.w / Math.round(z.w / 42), n = Math.round(z.w / s), y = z.y;
   let d = ''; for (let r = 0; r < 2; r++) for (let i = r; i < n; i += 2) d += `M${(z.x + i * s).toFixed(1)} ${y + r * 30}h${s.toFixed(1)}v30h${(-s).toFixed(1)}z`;
   const id = 'ptm-cl-' + z.key;
-  return `<g class="ptm-zone ptm-z-${z.key}"><clipPath id="${id}"><rect x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/></clipPath><rect class="ptm-zr" x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/><g clip-path="url(#${id})"><rect class="ptm-ck1" x="${z.x}" y="${y}" width="${z.w}" height="60"/><path class="ptm-ck2" d="${d}"/></g>
-    <text class="ptm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ptm-zt${z.title.length > 19 && !(z.span > 1) ? ' ptm-long' : ''}" x="${z.x + 156}" y="${y + 154}" font-size="${z.title.length > 24 && !(z.span > 1) ? 60 : 72}">${ptmEsc(z.title)}</text>
+  return `<g class="ptm-zone ptm-z-${z.key}" data-st="${z.id}"><clipPath id="${id}"><rect x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/></clipPath><rect class="ptm-zr" x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/><g clip-path="url(#${id})"><rect class="ptm-ck1" x="${z.x}" y="${y}" width="${z.w}" height="60"/><path class="ptm-ck2" d="${d}"/></g>
+    <g class="ptm-vapour">${[0, 1, 2].map(i => `<path class="ptm-steam" style="animation-delay:${i * -0.8}s" d="M${z.x + 56 + i * 30} ${y + 92}c-14 -18 14 -30 0 -50s14 -30 0 -50"/>`).join('')}</g><text class="ptm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ptm-zn" x="${z.x + z.w - 34}" y="${y + 150}" text-anchor="end"></text><text class="ptm-zt${z.title.length > 19 && !(z.span > 1) ? ' ptm-long' : ''}" x="${z.x + 156}" y="${y + 154}" font-size="${z.title.length > 24 && !(z.span > 1) ? 60 : 72}">${ptmEsc(z.title)}</text>
     <text class="ptm-zs" x="${z.x + 158}" y="${y + 198}">${ptmEsc(ptmClip(`${z.sub} · «${z.park}»`, z.span > 1 ? 130 : 66))}</text>${[1, 2, 3].map(i => `<circle class="ptm-lv${i <= z.lv ? ' on' : ''}" cx="${z.x + z.w - 130 + i * 30}" cy="${y + 96}" r="10"/>`).join('')}</g>`;
 }
 function ptmJar({ id, j, x, y, w, h }) {
@@ -116,7 +117,7 @@ function ptmBoard(b) {
 }
 function ptmLegend() {
   const l = PTM.legend, x = l.x, y = l.y;
-  const rows = [['🫙', 'банки на полке — пять форм причастия'], ['●', 'точки — уровень: базовый, средний, продвинутый'], ['↔', 'режим «Полная фраза» — то же с who, because, if'], ['🎮', 'восемь игр и быстрая тренировка']];
+  const rows = [['🫙', 'банки на полке — пять форм причастия'], ['▌', 'цвет полоски — форма, как у банок на полке'], ['✓', 'ответили на вопрос в карточке — она отмечена'], ['🎮', 'восемь игр и быстрая тренировка']];
   return `<g class="ptm-legend"><rect x="${x}" y="${y}" width="${l.w}" height="${l.h}" rx="40"/><text class="ptm-bi" x="${x + 40}" y="${y + 106}">🗺</text><text class="ptm-bh" x="${x + 172}" y="${y + 100}">Подсказки</text>${rows.map(([i, t], n) => `<text class="ptm-li" x="${x + 70}" y="${y + 188 + n * 62}" text-anchor="middle">${i}</text><text class="ptm-lt" x="${x + 112}" y="${y + 188 + n * 62}">${t}</text>`).join('')}</g>`;
 }
 function participlesMapSvg() {
@@ -132,7 +133,8 @@ function participlesMapHtml() {
   const modes = `<span class="ptm-modes" role="group" aria-label="Режим карты">${[['all', '👁', 'Всё'], ['plain', '↔', 'Полная фраза'], ['game', '🎮', 'Игры']].map(([m, i, t], n) => `<button type="button" data-ptm-mode="${m}" aria-pressed="${!n}" title="${t}"><i aria-hidden="true">${i}</i><span>${t}</span></button>`).join('')}</span>`;
   const search = `<label class="ptm-search"><span class="sr-only">Найти конструкцию на карте</span><i class="ptm-s-ic" aria-hidden="true">🔍</i><input type="search" placeholder="Найти: bored, having, with, сделав…" autocomplete="off" spellcheck="false"><span class="nc-results ptm-results" hidden></span></label>`;
   return `<section class="ptm-wrap" id="pt-kitchen" aria-labelledby="ptm-title">
-    <div class="ptm-head"><p class="eyebrow">Карта правила</p><h2 id="ptm-title">Кухня причастий</h2><p>Вода кипит — boiling water. Уже вскипятили — boiled water. Переключайте блюда, уваривайте длинные фразы, а ниже на карте найдёте все случаи.</p></div>
+    <div class="ptm-head"><p class="eyebrow">Карта правила</p><h2 id="ptm-title">Кухня причастий</h2><p>Вода кипит — boiling water. Уже вскипятили — boiled water. Переключайте блюда, уваривайте длинные фразы, а ниже на карте найдёте все случаи.</p>
+      <div class="ptm-prog" hidden><span class="ptm-prog-t"></span><span class="ptm-prog-b"><i></i></span></div></div>
     ${noeonCanvasShell('ptm-canvas', 'Карта правила «Кухня причастий». Перетаскивайте, масштабируйте колесом или щипком', search + modes, 'Тяните карту · колесо или щипок — масштаб · нажмите на карточку')}
   </section>`;
 }
@@ -149,6 +151,32 @@ const ptmMarked = t => ptmEsc(t).replace(/\[([^\]]+)\]/g, '<mark>$1</mark>');
 function ptmFlipBlock(short, plain, ru = '') {
   return `<div class="ptm-flipbox"><p class="ptm-fl-b"><span class="ptm-pill ptm-pill-b">полностью</span>${ptmEsc(plain)}</p><p class="ptm-fl-a"><span class="ptm-pill ptm-pill-a">коротко</span>${ptmEsc(short)}</p>${ru ? `<p class="ptm-ru">${ptmEsc(ru)}</p>` : ''}<button type="button" class="ptm-flip" aria-pressed="false">↔ Полная фраза</button></div>`;
 }
+// Схема карточки: кто действует и когда. Рисуется один раз, кнопка повторяет.
+const PTM_SCENES = {
+  Ni: 'Делает это само', Nd: 'Это сделали с ним', Ns: 'Само уже это сделало', Np: 'Это делают с ним прямо сейчас', F: '-ing вызывает чувство, -ed его испытывает',
+  Ti: 'Два действия идут вместе', Ts: 'Одно сразу за другим', Th: 'Сначала это, потом главное', Tb: 'Сначала это сделали с ним, потом главное', Td: 'Это делают с подлежащим', Tr: 'Первая часть привела к результату',
+};
+function ptmSceneSvg(kind) {
+  if (!PTM_SCENES[kind]) return '';
+  const box = (x, w, t, c) => `<g class="ptm-sc-box ptm-s-${c}"><rect x="${x}" y="28" width="${w}" height="40" rx="11"/><text x="${x + w / 2}" y="54" text-anchor="middle">${t}</text></g>`;
+  const arrow = (x1, x2, c, n = 1) => `<g class="ptm-sc-go ptm-s-${c}" style="--n:${n}"><path pathLength="1" d="M${x1} 48H${x2 - 5}"/><path class="ptm-sc-tip" d="M${x2 - 13} 39l11 9l-11 9"/></g>`;
+  const bar = (x, w, row, t, c, n) => `<g class="ptm-sc-bar ptm-s-${c}" style="--n:${n}"><rect x="${x}" y="${8 + row * 38}" width="${w}" height="30" rx="9"/><text x="${x + w / 2}" y="${28 + row * 38}" text-anchor="middle">${t}</text></g>`;
+  const art = {
+    Ni: () => box(8, 110, 'кто · что', 'o') + arrow(124, 196, 'i') + box(202, 110, 'V-ing', 'i'),
+    Nd: () => box(8, 110, 'V3', 'd') + arrow(124, 196, 'd') + box(202, 110, 'кто · что', 'o'),
+    Ns: () => box(8, 110, 'кто · что', 'o') + arrow(124, 196, 'd') + box(202, 110, 'V3 ✓', 'd'),
+    Np: () => box(8, 122, 'being + V3', 'p') + arrow(136, 196, 'p') + box(202, 110, 'кто · что', 'o') + '<circle class="ptm-sc-now" cx="166" cy="24" r="6"/>',
+    F: () => box(8, 118, 'что · -ing', 'i') + arrow(132, 188, 'i') + box(194, 118, 'кто · -ed', 'd'),
+    Ti: () => bar(8, 304, 0, 'V-ing', 'i', 1) + bar(90, 150, 1, 'главное действие', 'o', 1),
+    Ts: () => bar(8, 130, 0, 'V-ing', 'i', 1) + bar(142, 170, 1, 'главное действие', 'o', 2),
+    Th: () => bar(8, 140, 0, 'раньше', 'h', 1) + bar(156, 156, 1, 'главное действие', 'o', 2),
+    Tb: () => bar(8, 140, 0, 'с ним, раньше', 'h', 1) + bar(156, 156, 1, 'главное действие', 'o', 2),
+    Td: () => box(8, 110, 'V3', 'd') + arrow(124, 188, 'd') + box(194, 118, 'подлежащее', 'o'),
+    Tr: () => bar(8, 150, 0, 'первая часть', 'o', 1) + bar(162, 150, 1, 'V-ing: результат', 'i', 2),
+  }[kind]();
+  return `<button type="button" class="ptm-scene2" aria-label="${PTM_SCENES[kind]}. Показать ещё раз"><svg viewBox="0 0 320 ${kind[0] === 'T' && kind !== 'Td' ? 84 : 78}" aria-hidden="true">${art}</svg><span>${PTM_SCENES[kind]}</span></button>`;
+}
+const PTM_FORM_NAME = { i: 'V-ing', d: 'V3', p: 'being + V3', h: 'having + V3', b: 'having been + V3' }, PTM_JAR_FORM = ['i', 'p', 'd', 'h', 'b'];
 const ptmReady = () => typeof GRAMMAR_SECTIONS !== 'undefined' && GRAMMAR_SECTIONS.participles && !GRAMMAR_SECTIONS.participles.soon;
 const ptmLinks = (target, ref) => `${ptmReady() ? `<a class="button primary ptm-practice" href="#practice/participles/${target}">Практика →</a>` : ''}<a class="ptm-rule" href="#theory/participles/${ref}" data-ptm-rule="${ref}">Подробно в правиле →</a>`;
 function ptmPanelHtml(id) {
@@ -159,14 +187,16 @@ function ptmPanelHtml(id) {
   }
   if (id[0] === 'f') {
     const [form, pat, mean, ex, ru, full, check, ref, k] = PTM_JARS[+id.slice(1)];
-    return `<header><span class="ptm-badge ptm-f-${k}">🫙 Пять форм</span><h3>${form}</h3><p class="ptm-pat">${pat}</p><p class="ptm-mean">${mean}</p></header>${ptmFlipBlock(ex, full, ru)}${ptmCheck(check)}<a class="ptm-rule" href="#theory/participles/${ref}" data-ptm-rule="${ref}">Подробно в правиле →</a>`;
+    const f = PTM_JAR_FORM[+id.slice(1)], n = PTM.items.filter(i => i.form.includes(f)).length;
+    return `<header><span class="ptm-badge ptm-f-${k}">🫙 Пять форм</span><h3>${form}</h3><p class="ptm-pat">${pat}</p><p class="ptm-mean">${mean}</p></header>${ptmFlipBlock(ex, full, ru)}<button type="button" class="ptm-find ptm-f-${k}" data-form="${f}">Показать на карте: ${n}</button>${ptmCheck(check)}<a class="ptm-rule" href="#theory/participles/${ref}" data-ptm-rule="${ref}">Подробно в правиле →</a>`;
   }
   const it = PTM.items[+id.slice(1)];
   const note = it.note ? `<p class="ptm-note">${ptmEsc(it.note)}</p>` : '';
   const exs = it.trap ? `<ul class="ptm-exs"><li class="ptm-bad"><span class="ptm-ex">${ptmEsc(it.ex[0][0])}</span></li><li class="ptm-good"><span class="ptm-ex">${ptmEsc(it.ex[1][0])}</span></li></ul>`
     : `${it.plain ? ptmFlipBlock(it.ex[0][0], it.plain, it.ex[0][1]) : ''}<ul class="ptm-exs">${it.ex.slice(it.plain ? 1 : 0).map(([e, r]) => `<li><span class="ptm-ex">${ptmEsc(e)}</span><span class="ptm-ru">${ptmEsc(r)}</span></li>`).join('')}</ul>`;
   return `<header><span class="ptm-badge ptm-z-${it.zone}">${it.zoneIcon} ${ptmEsc(it.zoneTitle)}</span><h3>${ptmEsc(it.name)}</h3><p class="ptm-pat">${it.trap ? '✓ ' : ''}${ptmEsc(it.pat)}</p><p class="ptm-mean">${ptmEsc(it.mean)}</p></header>
-    ${exs}${note}${ptmCheck(it.check)}${ptmLinks(it.target, it.ref)}`;
+    ${ptmSceneSvg(it.scene)}${exs}${note}${ptmCheck(it.check)}${ptmLinks(it.target, it.ref)}
+    <nav class="ptm-nav" aria-label="Соседние случаи"><button type="button" data-near="-1" aria-label="Предыдущий случай"${it.n === 1 ? ' disabled' : ''}>←</button><span>${it.n} из ${it.of}</span><button type="button" data-near="1" aria-label="Следующий случай"${it.n === it.of ? ' disabled' : ''}>→</button></nav>`;
 }
 
 /* ---------- кастрюля: слова фразы на каждом шаге ---------- */
@@ -196,7 +226,7 @@ function initialiseParticiplesMap(root) {
   const body = guide.querySelector('.ptm-gd-body'), svg = world.querySelector('svg'), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const game$ = { on: false, kind: null, answered: false, decks: {} };
   const st = { tab: 'dish', dish: 0, done: false, pot: 0, step: 0 };
-  let api = null, guideOff = false, autoT = 0;
+  let api = null, guideOff = false, autoT = 0, now = '';
   signal.addEventListener('abort', () => clearTimeout(autoT));
   const mobile = () => box.clientWidth < 700;
   const showGuide = on => { const v = on && !guideOff && !game$.on && panel.hidden; guide.hidden = !v; box.classList.toggle('ptm-guided', v); };
@@ -251,17 +281,33 @@ function initialiseParticiplesMap(root) {
   const openStand = t => { close(); guideOff = false; tab(t); showGuide(true); goStand(); };
 
   const panelSpace = () => panel.hidden ? {} : mobile() ? { bottom: panel.offsetHeight } : { right: panel.offsetWidth + 16 };
-  const obj = id => id[0] === 'f' ? PTM.jars[+id.slice(1)] : id[0] === 't' ? PTM.boards[+id.slice(1)] : PTM.items[+id.slice(1)];
+  const obj = id => id[0] === 'f' ? PTM.jars[+id.slice(1)] : id[0] === 't' ? PTM.boards[+id.slice(1)] : id[0] === 'z' ? PTM.zones[+id.slice(1)] : PTM.items[+id.slice(1)];
   const bump = el => { if (!el) return; el.classList.remove('ptm-jump'); void el.getBBox(); el.classList.add('ptm-jump'); };
-  const off = () => svg.querySelectorAll('.ptm-st.is-on:not(.ptm-ticket)').forEach(n => n.classList.remove('is-on'));
+  const off = () => svg.querySelectorAll('.ptm-st.is-on:not(.ptm-ticket),.ptm-zone.is-live').forEach(n => n.classList.remove('is-on', 'is-live'));
+  /* что уже проверено: ответ на вопрос в карточке */
+  const done = new Set(); try { JSON.parse(localStorage.getItem('ptm-done') || '[]').forEach(n => done.add(n)); } catch {}
+  const zoneEl = key => svg.querySelector('.ptm-zone.ptm-z-' + key);
+  const drawDone = () => {
+    PTM.items.forEach(it => svg.querySelector(`[data-st="${it.id}"]`).classList.toggle('is-ok', done.has(it.name)));
+    PTM.zones.forEach(z => { const l = PTM.items.filter(i => i.zone === z.key), n = l.filter(i => done.has(i.name)).length, el = zoneEl(z.key); el.querySelector('.ptm-zn').textContent = n ? `${n}/${l.length}` : ''; el.classList.toggle('is-full', n === l.length); });
+    const n = PTM.items.filter(i => done.has(i.name)).length, bar = root.querySelector('.ptm-prog'); if (!bar) return;
+    bar.hidden = !n; bar.querySelector('.ptm-prog-t').textContent = `Проверено ${n} из ${PTM.items.length}`; bar.querySelector('i').style.width = n / PTM.items.length * 100 + '%';
+  };
+  const learnt = id => { const it = PTM.items[+id.slice(1)]; if (id[0] !== 'c' || done.has(it.name)) return; done.add(it.name); try { localStorage.setItem('ptm-done', JSON.stringify([...done])); } catch {} drawDone();
+    if (PTM.items.every(i => i.zone !== it.zone || done.has(i.name))) api.say(`Группа «${it.zoneTitle}» пройдена целиком`, 2600); };
+  /* одна форма по всей карте */
+  const pill = add('div', 'nc-ui ptm-only'); pill.hidden = true; let only = '';
+  const showOnly = f => { only = f; ['i', 'd', 'p', 'h', 'b'].forEach(x => box.classList.toggle('ptm-only-' + x, x === f)); pill.hidden = !f; if (!f) return;
+    close(); pill.innerHTML = `<b class="ptm-s-${f}">${PTM_FORM_NAME[f]}</b><span>карточек: ${PTM.items.filter(i => i.form.includes(f)).length}</span><button type="button" aria-label="Показать все формы">✕</button>`; const k = mobile() ? (box.clientWidth - 16) / PTM.W : Math.min(box.clientWidth / (PTM.W - 40), 0.24), z = PTM.zones[0]; guide.hidden = true; box.classList.remove('ptm-guided'); api.animateTo((box.clientWidth - PTM.W * k) / 2, 118 - z.y * k, k, 600); };
+  pill.addEventListener('click', e => { if (e.target.closest('button')) showOnly(''); }, { signal });
   const open = (id, fly = true) => {
-    clearTimeout(autoT); off(); const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
+    clearTimeout(autoT); off(); const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el); now = id; if (id[0] === 'c') zoneEl(PTM.items[+id.slice(1)].zone).classList.add('is-live');
     panel.innerHTML = `<button type="button" class="ptm-close" aria-label="Закрыть">✕</button>${ptmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0; showGuide(false);
     if (box.classList.contains('ptm-mode-plain')) panel.querySelectorAll('.ptm-flip').forEach(f => f.click());
-    if (fly) { const it = obj(id); api.flyTo(it.x + it.w / 2, it.y + it.h / 2, Math.min(Math.max(api.v.k, mobile() ? 0.5 : 0.6), (box.clientWidth - 16) / (it.w + 60)), panelSpace()); }
+    if (fly) { const it = obj(id); api.focus(it, panelSpace()); }
   };
   const inScene = () => { if (api) showGuide((box.clientHeight / 2 - api.v.y) / api.v.k < PTM.SB + 60); };
-  function close() { panel.hidden = true; off(); inScene(); }
+  function close() { const was = !panel.hidden; panel.hidden = true; off(); if (was) api?.back(); inScene(); }
   let settleT = 0; const settle = () => { clearTimeout(settleT); settleT = setTimeout(() => { if (!signal.aborted) inScene(); }, 350); };
   box.addEventListener('pointerdown', () => clearTimeout(autoT), { signal, capture: true });
   box.addEventListener('pointerup', settle, { signal }); box.addEventListener('wheel', settle, { signal, passive: true });
@@ -279,14 +325,15 @@ function initialiseParticiplesMap(root) {
     act[b.dataset.act]?.();
   }, { signal });
   let lodT = 0, lodT0 = 0;
-  tab('dish'); drawPot(true);
+  tab('dish'); drawPot(true); drawDone();
   api = initialiseNoeonCanvas(box, {
     W: PTM.W, H: PTM.H, signal, minK: 0.05, maxK: 1.6,
     onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { box.classList.toggle('lod-low', k < 0.22); box.classList.toggle('lod-tiny', k < 0.12); }, lodT0 ? 220 : 0); lodT0 = 1; },
     onTap: e => {
       const s = e.target?.closest?.('[data-st]');
       if (!s) { if (!panel.hidden) close(); return; }
-      const id = s.dataset.st; if (game$.on) { if (/^[cft]/.test(id) && (!game$.kind || game$.answered)) open(id); return; }
+      const id = s.dataset.st; if (id[0] === 'z') { if (game$.on) return; close(); const z = obj(id), m = mobile(), k = Math.min((box.clientWidth - 16) / (z.w + 40), (box.clientHeight - 90) / (z.h + 20), 0.4); if (k > api.v.k * 1.05) api.flyTo(z.x + z.w / 2, z.y + z.h / 2 - 30 / k, k); return; }
+      if (game$.on) { if (/^[cft]/.test(id) && (!game$.kind || game$.answered)) open(id); return; }
       if (id === 'switch') { st.done = !st.done; openStand('dish'); }
       else if (id[0] === 'd') { st.dish = +id.slice(1); st.done = false; openStand('dish'); }
       else if (id[0] === 'p') { st.pot = +id.slice(1); st.step = 0; words.innerHTML = ''; openStand('pot'); }
@@ -299,10 +346,13 @@ function initialiseParticiplesMap(root) {
 
   panel.addEventListener('click', e => {
     if (e.target.closest('.ptm-close')) { close(); return; }
+    const near = e.target.closest('[data-near]'); if (near) { open('c' + (+now.slice(1) + +near.dataset.near)); return; }
+    const find = e.target.closest('[data-form]'); if (find) { showOnly(find.dataset.form); return; }
+    const sc = e.target.closest('.ptm-scene2'); if (sc) { const g = sc.querySelector('svg'); g.replaceWith(g.cloneNode(true)); return; }
     const flip = e.target.closest('.ptm-flip');
     if (flip) { const on = flip.getAttribute('aria-pressed') !== 'true'; flip.setAttribute('aria-pressed', String(on)); flip.closest('.ptm-flipbox').classList.toggle('is-plain', on); flip.textContent = on ? '↔ Короткая фраза' : '↔ Полная фраза'; return; }
     const opt = e.target.closest('.ptm-ch-o button');
-    if (opt) { const c = opt.closest('.ptm-check'); if (c.classList.contains('done')) return; const ok = opt.hasAttribute('data-ok'); c.classList.add('done', ok ? 'ok' : 'bad');
+    if (opt) { const c = opt.closest('.ptm-check'); if (c.classList.contains('done')) return; const ok = opt.hasAttribute('data-ok'); c.classList.add('done', ok ? 'ok' : 'bad'); if (ok) learnt(now);
       c.querySelectorAll('button').forEach(b => { b.disabled = true; if (b.hasAttribute('data-ok')) b.classList.add('right'); }); if (!ok) opt.classList.add('wrong');
       c.querySelector('.ptm-gap').textContent = c.querySelector('[data-ok]').textContent; return; }
     const rule = e.target.closest('[data-ptm-rule]');
@@ -362,7 +412,7 @@ function initialiseParticiplesMap(root) {
   const deal = k => { const pool = GAMES[k].pool(), out = []; while (out.length < Math.min(10, pool.length)) { let d = game$.decks[k]; if (!d?.length) d = game$.decks[k] = ptmShuffle(pool.map((_, i) => i)); const i = d.pop(); if (!out.includes(i)) out.push(i); } return out.map(i => pool[i]); };
   const startGame = k => { game$.kind = k; game$.list = deal(k); game$.i = 0; game$.log = []; close(); ask(); };
   const verdict = (ok, q) => { game$.answered = true; game$.log.push({ ok, full: q.full || q.src, why: q.why }); game.classList.add(ok ? 'ptm-pop' : 'ptm-shake'); if (!ok) try { navigator.vibrate?.(30); } catch {}
-    game.insertAdjacentHTML('beforeend', `<div class="ptm-g-r ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ Верно' : '✗ Нет'}</b>${q.full ? `<p lang="en">${ptmEsc(q.full)}</p>` : ''}<p>${ptmEsc(q.why)}</p></div><button type="button" class="ptm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (q.open && !mobile()) open(q.open); game.scrollTop = game.scrollHeight; };
+    game.insertAdjacentHTML('beforeend', `<div class="ptm-g-r ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ Верно' : '✗ Нет'}</b>${q.full ? `<p lang="en">${ptmEsc(q.full)}</p>` : ''}<p>${ptmEsc(q.why)}</p></div><button type="button" class="ptm-g-next">${game$.i + 1 < game$.list.length ? 'Дальше →' : 'Итог'}</button>`); if (ok && q.open) learnt(q.open); if (q.open && !mobile()) open(q.open); game.scrollTop = game.scrollHeight; };
   game.addEventListener('click', e => {
     if (e.target.closest('[data-ng-open]')) { quick(); return; }
     if (e.target.closest('.ptm-g-end')) { setMode('all'); return; }
@@ -382,6 +432,7 @@ function initialiseParticiplesMap(root) {
     const ok = b.dataset.g === q.right; if (!ok) b.classList.add('wrong'); verdict(ok, q);
   }, { signal });
   function setMode(m) {
+    if (only) showOnly('');
     clearTimeout(autoT); box.querySelectorAll('[data-ptm-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.ptmMode === m)));
     box.classList.toggle('ptm-mode-plain', m === 'plain'); if (m === 'plain') { close(); api.say('На карточках — та же мысль полной фразой', 2400); if ((box.clientHeight / 2 - api.v.y) / api.v.k < PTM.SB) toZones(); }
     game$.on = m === 'game'; game.hidden = !game$.on; if (!game$.on && ng) { ng.destroy(); ng = null; } box.classList.toggle('ptm-mode-game', game$.on);

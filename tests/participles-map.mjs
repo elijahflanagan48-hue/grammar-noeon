@@ -33,6 +33,17 @@ for (const t of T) assert(ids.has(t[6]) && t[7].length >= 4, t[2]);
 for (const d of D) { assert(typeof art[d[1]] === 'function', d[0]); for (const s of [true, false]) assert(!/undefined|NaN/.test(art[d[1]](s)), d[0]); for (const s of [d[2], d[3]]) assert.equal(s.length, 4); for (const x of [d[2], d[3]]) assert(x[2].toLowerCase().includes(x[0].toLowerCase().replace(/^(?:a|an|the) /, '')), d[0]); }
 const short = ['The boy sitting by the window is my son.', 'The cake made by Anna was great.', 'Anyone wanting to help can come in.', 'Not knowing the recipe, she called her mum.', 'Having washed the rice, he cooked it.', 'Cooked slowly, the meat gets soft.', 'Leo stood by the oven, singing a song.', 'The guests having left, we washed the plates.'];
 K.forEach((k, i) => { assert.equal(final(k), short[i]); assert(ids.has(k[4])); const roles = k[2].map(s => s[0]).join(''); for (const w of k[1]) if (w[1]) assert(roles.includes(w[1]), k[0] + ': шаг для «' + w[0] + '»'); assert.equal(stage(k, 0).filter(w => w.out).length, 0); });
+// форма и схема на каждой карточке согласованы с подписью
+const scenes = new Set(vm.runInContext('Object.keys(PTM_SCENES)', ctx)), count = {};
+for (const it of PTM.items) {
+  assert(/^(i|d|p|h|b|id|x)$/.test(it.form), it.name); for (const f of it.form) count[f] = (count[f] || 0) + 1;
+  assert(!it.scene || scenes.has(it.scene), it.name + ': ' + it.scene); assert(!/undefined|NaN/.test(panel(it.id)), it.name); assert(panel(it.id).includes(`${it.n} из ${it.of}`));
+  if (it.trap || it.form === 'x') continue;
+  const must = /having been/.test(it.pat) ? 'b' : /having \+ V3/.test(it.pat) ? 'h' : /being \+ V3/.test(it.pat) ? 'p' : /V-ing/.test(it.pat) ? 'i' : /V3/.test(it.pat) && !/Past Simple/.test(it.pat) ? 'd' : '';
+  if (must) assert(it.form.includes(must), `${it.name}: ${it.pat} отмечено как ${it.form}`);
+}
+for (const f of 'idphb') assert(count[f] >= 1, f);
+for (const j of PTM.jars) assert(/data-form="[ipdhb]"/.test(panel(j.id)));
 // игры
 for (const [k, l] of [['pick', ctx.d.pick], ['form', ctx.d.form]]) { assert(l.length >= 36, k); for (const x of l) { const [t, why] = x.split('::'); uniq(gap(t, x), x); assert(cyr.test(why), x); } }
 for (const w of ctx.d.who) { assert(w[2].length === 3 && w[2].includes(W) && new Set(w[2]).size === 3 && cyr.test(w[3]), w[0]); uniq((w[0] + w[1]).toLowerCase(), w[0]); if (w[2][0] === W) assert(/Верно: /.test(w[3]), 'нет исправления: ' + w[0]); }

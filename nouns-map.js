@@ -463,9 +463,9 @@ function initialiseNounsMap(root) {
     svg.querySelectorAll('.nm-st.is-on').forEach(n => n.classList.remove('is-on'));
     svg.querySelector(`[data-st="${id}"]`)?.classList.add('is-on');
     panel.innerHTML = `<button type="button" class="nm-close" aria-label="Закрыть">✕</button>${nmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0;
-    if (fly) { const c = centre(NM.items[+id.slice(1)]); api.flyTo(c.x, c.y, Math.max(api.v.k, mobile() ? 0.7 : 0.8), panelSpace()); }
+    if (fly) { api.focus(NM.items[+id.slice(1)], panelSpace(), 0.52); }
   };
-  const close = () => { panel.hidden = true; svg.querySelectorAll('.nm-st.is-on').forEach(n => n.classList.remove('is-on')); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; svg.querySelectorAll('.nm-st.is-on').forEach(n => n.classList.remove('is-on')); };
   const api = initialiseNoeonCanvas(box, {
     W: NM.W, H: NM.H, signal, minK: 0.08, maxK: 1.6,
     onZoom: k => { box.classList.toggle('lod-low', k < 0.3); box.classList.toggle('lod-mid', k >= 0.3 && k < 0.5); },

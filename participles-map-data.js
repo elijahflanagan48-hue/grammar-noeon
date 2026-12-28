@@ -483,3 +483,27 @@ const PTM_RU = [
   ['раз уж ты здесь', ['seeing that you’re here', 'seen that you’re here', 'to see that you’re here'], 'Seeing that — «раз уж».'],
   ['учитывая цену', ['given the price', 'giving the price', 'gave the price'], 'Given — «учитывая». Можно и considering the price.'],
 ];
+
+/* Форма причастия на каждой карточке, по порядку в столе: i V-ing, d V3, p being + V3, h having + V3, b having been + V3, id обе, x причастия нет.
+   После двоеточия — схема: N кто делает (Ni сам, Nd с ним, Np с ним сейчас), T время (Ti вместе, Ts подряд, Th раньше, Tb раньше и с ним, Td с подлежащим, Tr результат), F чувство. */
+const PTM_FORMS = {
+  'before-ing': 'i:Ni i:Ni i:Ni i:Ni i:Ni i:Ni',
+  'before-v3': 'd:Nd d:Nd d:Ns d:Ns d:Nd d:Nd d:Nd d:Nd',
+  feelings: 'id:F id:F id:F id:F id:F id:F id:F i:F',
+  limits: 'x x x x',
+  after: 'i:Ni i:Ni d:Nd d:Nd p:Np d:Nd d:Ns d:Nd i:Ni i:Ni',
+  subject: 'i:Ti x i:Ts i:Ni',
+  object: 'i:Ni i:Ni d:Nd i:Ni d:Nd i:Ni d:Nd d:Nd d:Nd d:Nd',
+  time: 'i:Ti i:Ti i:Ts i:Ti d:Td d i:Ts i',
+  having: 'h:Th h:Th b:Tb h:Th h:Th i:Th',
+  reason: 'i:Ti i:Ti i:Ti d d:Nd h:Th',
+  cond: 'd:Td d:Td d:Td x i d:Td i:Ti d:Td',
+  result: 'i:Tr i:Tr i:Tr i:Ti i:Ti d',
+  own: 'i:Ni d:Nd d:Nd i:Ni h:Th i i d',
+  phrases: 'i d i i i i i i d id i i i i h i',
+  confuse: 'x x i:Ti d:Nd x x',
+  russian: 'i:Ni x d:Nd p:Np i:Ni i:Ti h:Th d:Td',
+  comma: 'i i:Ni i:Ni i:Ti',
+  exams: 'd:Nd id:F i:Tr d h:Th',
+  traps: 'd d p x x x d i i h d i d d d d',
+};

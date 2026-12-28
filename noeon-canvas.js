@@ -60,13 +60,13 @@ function initialiseNoeonCanvas(box, { W, H, signal, minK = 0.12, maxK = 1.8, mar
   const moving = () => { if (!box.classList.contains('is-moving')) box.classList.add('is-moving'); clearTimeout(movingTimer); movingTimer = setTimeout(() => box.classList.remove('is-moving'), 180); };
   const stop = () => { cancelAnimationFrame(anim); cancelAnimationFrame(inertia); anim = inertia = 0; };
   // Плавный переход к виду (x, y, k) по кривой ease-out; миникарта и границы обновляются на каждом кадре.
-  const animateTo = (tx, ty, tk, ms = 420) => {
+  const animateTo = (tx, ty, tk, ms = 420, done) => {
     stop(); const s = { ...v }, t0 = performance.now();
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const step = now => {
       const p = reduce ? 1 : Math.min(1, (now - t0) / ms), e = 1 - Math.pow(1 - p, 3);
       v.k = s.k + (tk - s.k) * e; v.x = s.x + (tx - s.x) * e; v.y = s.y + (ty - s.y) * e; apply(); moving();
-      if (p < 1) anim = requestAnimationFrame(step); else anim = 0;
+      if (p < 1) anim = requestAnimationFrame(step); else { anim = 0; done?.(); }
     };
     anim = requestAnimationFrame(step);
   };
@@ -81,6 +81,21 @@ function initialiseNoeonCanvas(box, { W, H, signal, minK = 0.12, maxK = 1.8, mar
     const bw = box.clientWidth - (panel.right || 0), bh = box.clientHeight - (panel.bottom || 0), k2 = clampK(k ?? Math.max(v.k, 0.9));
     animateTo(bw / 2 - x * k2, bh / 2 - y * k2, k2);
   };
+  // Показать объект r = {x, y, w, h}, не теряя соседей: масштаб растёт слегка (want — предел), карта сдвигается ровно настолько, чтобы карточка его не закрывала.
+  let ret = null, seenAt = null, shown = 0;
+  const still = () => !seenAt || (Math.abs(v.k / seenAt.k - 1) < 0.02 && Math.hypot(v.x - seenAt.x, v.y - seenAt.y) < 10);
+  const focus = (r, panel = {}, want = 0.4) => {
+    const L = 12, R = Math.max(L + 80, box.clientWidth - (panel.right || 0) - 12), T = 72, B = Math.max(T + 60, box.clientHeight - (panel.bottom || 0) - (panel.bottom ? 14 : 46));
+    const goal = Math.min(want, (R - L) / (r.w * 2.05)), k = clampK(Math.min(v.k >= goal * 0.8 ? v.k : Math.min(goal, Math.max(v.k * 1.8, goal * 0.7)), (R - L) / r.w, Math.max(goal * 0.6, (B - T) / r.h)));
+    const cx = (r.x + r.w / 2) * v.k + v.x, cy = (r.y + r.h / 2) * v.k + v.y, hw = Math.min((R - L) / 2, r.w * k / 2 + 14), hh = Math.min((B - T) / 2, r.h * k / 2 + 14);
+    const far = cx < L || cx > box.clientWidth - 12 || cy < T || cy > box.clientHeight - 12; // объекта не было на экране: ставим по центру
+    const nx = far ? (L + R) / 2 : Math.min(R - hw, Math.max(L + hw, cx)), ny = far ? (T + B) / 2 : Math.min(B - hh, Math.max(T + hh, cy));
+    if (!shown || !still()) ret = { ...v }; else ret = null; // вернёмся назад, только если открывали одну карточку
+    shown++; seenAt = null;
+    animateTo(nx - (r.x + r.w / 2) * k, ny - (r.y + r.h / 2) * k, k, 420, () => { seenAt = { ...v }; });
+  };
+  // Карточку закрыли: если карту после этого не двигали, возвращаем прежний вид.
+  const back = () => { const to = shown && still() ? ret : null; ret = seenAt = null; shown = 0; if (to) animateTo(to.x, to.y, to.k, 360); };
   const say = (text, ms = 1600) => { toast.textContent = text; toast.hidden = false; clearTimeout(say.t); say.t = setTimeout(() => { toast.hidden = true; }, ms); };
   const setActive = on => { active = on; box.classList.toggle('is-active', on); };
   // Полный экран: карта переносится в <body>, иначе position:fixed ловят родители-контейнеры.
@@ -214,7 +229,7 @@ function initialiseNoeonCanvas(box, { W, H, signal, minK = 0.12, maxK = 1.8, mar
   });
   ro.observe(box);
   signal.addEventListener('abort', () => { stop(); cancelAnimationFrame(frame); ro.disconnect(); document.documentElement.classList.remove('nc-lock'); if (isFull()) { box.classList.remove('is-full'); if (home.parentNode) home.replaceWith(box); else box.remove(); } });
-  const api = { v, apply, fit, flyTo, animateTo, zoomAt, say, isFull, setFull, isActive: () => active };
+  const api = { v, apply, fit, flyTo, focus, back, animateTo, zoomAt, say, isFull, setFull, isActive: () => active };
   box.__nc = api;
   requestAnimationFrame(() => { size = [box.clientWidth, box.clientHeight]; if (start) start({ v, apply, fit: () => fit(false), box }); else fit(false); });
   return api;

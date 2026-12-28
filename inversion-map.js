@@ -263,9 +263,9 @@ function initialiseInversionMap(root) {
     off(); const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
     panel.innerHTML = `<button type="button" class="ivm-close" aria-label="Закрыть">✕</button>${ivmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0; showGuide(false);
     if (box.classList.contains('ivm-mode-plain')) panel.querySelectorAll('.ivm-flip').forEach(f => f.click());
-    if (fly) { const it = obj(id); api.flyTo(it.x + it.w / 2, it.y + it.h / 2, Math.min(Math.max(api.v.k, mobile() ? 0.5 : 0.6), (box.clientWidth - 16) / (it.w + 60)), panelSpace()); }
+    if (fly) { const it = obj(id); api.focus(it, panelSpace()); }
   };
-  const close = () => { panel.hidden = true; off(); inScene(); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; off(); inScene(); };
   // Вид на поезд: сцена целиком на компьютере; на телефоне камера едет за поездом. Снизу место занимает пояснение.
   const sceneView = x => {
     const bw = box.clientWidth, bh = box.clientHeight, gh = guide.hidden ? 0 : guide.offsetHeight + 14, room = bh - 64 - gh, m = mobile();

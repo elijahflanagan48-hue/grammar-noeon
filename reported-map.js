@@ -215,12 +215,13 @@ function initialiseReportedMap(root) {
   const bump = el => { if (!el) return; el.classList.remove('rpm-jump'); void el.getBBox(); el.classList.add('rpm-jump'); };
   const off = () => svg.querySelectorAll('.rpm-chip.is-on,.rpm-cell.is-on').forEach(n => n.classList.remove('is-on'));
   const open = (id, fly = true) => {
+    follow = false; autoplay = false; clearTimeout(ride.t);
     off(); const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
     panel.innerHTML = `<button type="button" class="rpm-close" aria-label="Закрыть">✕</button>${rpmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0; showGuide(false);
     if (box.classList.contains('rpm-mode-self')) panel.querySelectorAll('.rpm-pair').forEach(p => p.classList.add('is-hid'));
-    if (fly) { const it = obj(id); api.flyTo(it.x + it.w / 2, it.y + it.h / 2, Math.min(Math.max(api.v.k, mobile() ? 0.5 : 0.6), (box.clientWidth - 16) / (it.w + 60)), panelSpace()); }
+    if (fly) { const it = obj(id); api.focus(it, panelSpace()); }
   };
-  const close = () => { panel.hidden = true; off(); inScene(); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; off(); inScene(); };
   // Вид на ленту: камера едет за письмом. Снизу место занимает пояснение.
   const sceneView = x => {
     const bw = box.clientWidth, bh = box.clientHeight, gh = guide.hidden ? 0 : guide.offsetHeight + 14, room = bh - 64 - gh, y0 = RPM.MY - 20, y1 = RPM.GY + 70, k = Math.min(0.46, room / (y1 - y0), bw / (RPM.LW + 40));

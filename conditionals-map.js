@@ -220,9 +220,9 @@ function initialiseConditionalsMap(root) {
     svg.querySelectorAll('.cdm-st.is-on').forEach(n => n.classList.remove('is-on'));
     const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
     panel.innerHTML = `<button type="button" class="cdm-close" aria-label="Закрыть">✕</button>${cdmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0;
-    if (fly) { const it = obj(id); api.flyTo(it.x + it.w / 2, it.y + it.h / 2, Math.min(Math.max(api.v.k, mobile() ? 0.5 : 0.6), (box.clientWidth - 16) / (it.w + 60)), panelSpace()); }
+    if (fly) { const it = obj(id); api.focus(it, panelSpace()); }
   };
-  const close = () => { panel.hidden = true; svg.querySelectorAll('.cdm-st.is-on').forEach(n => n.classList.remove('is-on')); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; svg.querySelectorAll('.cdm-st.is-on').forEach(n => n.classList.remove('is-on')); };
   const game$ = { on: false, kind: null, answered: false };
   let lodT = 0, lodT0 = 0;
   const api = initialiseNoeonCanvas(box, {

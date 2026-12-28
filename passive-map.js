@@ -209,9 +209,9 @@ function initialisePassiveMap(root) {
     const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
     panel.innerHTML = `<button type="button" class="pvm-close" aria-label="Закрыть">✕</button>${pvmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0;
     if (box.classList.contains('pvm-mode-spot')) panel.querySelectorAll('.pvm-flip').forEach(f => f.click());
-    if (fly) { const it = obj(id); api.flyTo(it.x + it.w / 2, it.y + Math.min(it.h, 400) / 2, Math.min(Math.max(api.v.k, mobile() ? 0.5 : 0.6), (box.clientWidth - 16) / (it.w + 60)), panelSpace()); }
+    if (fly) { const it = obj(id); api.focus({ ...it, h: Math.min(it.h, 400) }, panelSpace()); }
   };
-  const close = () => { panel.hidden = true; svg.querySelectorAll('.pvm-st.is-on').forEach(n => n.classList.remove('is-on')); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; svg.querySelectorAll('.pvm-st.is-on').forEach(n => n.classList.remove('is-on')); };
   const game$ = { on: false, kind: null, answered: false };
   let lodT = 0, lodT0 = 0;
   const api = initialiseNoeonCanvas(box, {

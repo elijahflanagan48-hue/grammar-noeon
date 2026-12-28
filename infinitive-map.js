@@ -398,9 +398,9 @@ function initialiseInfinitiveMap(root) {
     current = id; svg.querySelectorAll('.im-st.is-on').forEach(n => n.classList.remove('is-on'));
     svg.querySelector(`[data-st="${id}"]`)?.classList.add('is-on');
     panel.innerHTML = `<button type="button" class="im-close" aria-label="Закрыть">✕</button>${imPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0;
-    if (fly) { const p = pos(id); api.flyTo(p.x, p.y, Math.max(api.v.k, mobile() ? 0.75 : 0.85), panelSpace()); }
+    if (fly) { const p = pos(id); api.focus({ x: p.x - 170, y: p.y - 60, w: 340, h: 120 }, panelSpace(), 0.55); }
   };
-  const close = () => { panel.hidden = true; current = null; svg.querySelectorAll('.im-st.is-on').forEach(n => n.classList.remove('is-on')); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; current = null; svg.querySelectorAll('.im-st.is-on').forEach(n => n.classList.remove('is-on')); };
   const api = initialiseNoeonCanvas(box, {
     W: IM_W, H: IM_H, signal, minK: 0.1, maxK: 1.6,
     onZoom: k => { box.classList.toggle('lod-low', k < 0.32); box.classList.toggle('lod-mid', k >= 0.32 && k < 0.55); },

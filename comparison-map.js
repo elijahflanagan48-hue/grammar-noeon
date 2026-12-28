@@ -379,9 +379,9 @@ function initialiseComparisonMap(root) {
     svg.querySelectorAll('.cm-st.is-on').forEach(n => n.classList.remove('is-on'));
     const el = svg.querySelector(`[data-st="${id}"]`); el?.classList.add('is-on'); bump(el);
     panel.innerHTML = `<button type="button" class="cm-close" aria-label="Закрыть">✕</button>${cmPanelHtml(id)}`; panel.hidden = false; panel.scrollTop = 0;
-    if (fly) { const it = CM.items[+id.slice(1)], wide = it.kind === 'stair'; api.flyTo(it.x + it.w / 2, it.y + it.h / 2, wide ? (mobile() ? 0.24 : 0.4) : Math.min(Math.max(api.v.k, mobile() ? 0.55 : 0.7), (box.clientWidth - 16) / (it.w + 40)), panelSpace()); }
+    if (fly) { const it = CM.items[+id.slice(1)], wide = it.kind === 'stair'; if (wide) api.flyTo(it.x + it.w / 2, it.y + it.h / 2, mobile() ? 0.24 : 0.32, panelSpace()); else api.focus(it, panelSpace(), 0.46); }
   };
-  const close = () => { panel.hidden = true; svg.querySelectorAll('.cm-st.is-on').forEach(n => n.classList.remove('is-on')); };
+  const close = () => { if (!panel.hidden) api?.back(); panel.hidden = true; svg.querySelectorAll('.cm-st.is-on').forEach(n => n.classList.remove('is-on')); };
   const game$ = { on: false, kind: null, answered: false };
   let lodT = 0, lodT0 = 0;
   const api = initialiseNoeonCanvas(box, {

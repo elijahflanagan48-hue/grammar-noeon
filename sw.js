@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v160-pickers';
+const CACHE = 'grammar-v161-map-focus';
 const FILES = [
   "./",
   "styles.css",
