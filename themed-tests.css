@@ -245,5 +245,5 @@ body[data-themed=desert],[data-themed=desert] .tt-stage{background:#0d0e10}
 .tt-finale.tt-desert{border:4px solid #0d0e10;border-radius:0;padding-top:clamp(240px,48vw,430px)}
 .tt-card.tt-desert .tt-art{min-height:clamp(260px,46vw,430px);background-position:50% 70%}
 .tt-card.tt-desert h2{font-size:clamp(44px,9vw,84px);text-shadow:4px 4px 0 #0d0e10}
-@media(max-width:600px){[data-themed=desert] .tt-page .assessment-question{padding:58px 14px 18px}[data-themed=desert] .tt-page .assessment-question .prompt{padding:12px 14px}[data-themed=desert] .tt-trail b{font-size:15px}}
+@media(max-width:600px){[data-themed=desert] :is([data-chapter-scene=motel],[data-chapter-scene=sunset]) .tt-title{padding-bottom:210px}[data-themed=desert] .tt-page .assessment-question{padding:58px 14px 18px}[data-themed=desert] .tt-page .assessment-question .prompt{padding:12px 14px}[data-themed=desert] .tt-trail b{font-size:15px}}
 @media print{[data-themed=desert] .tt-title{min-height:0}}

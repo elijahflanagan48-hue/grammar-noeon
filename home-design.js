@@ -18,7 +18,7 @@ function grammarSectionCardHtml(id, section, { practice = false, student = null,
   const meta = SECTION_META[id] || { mono: id[0].toUpperCase(), hue: 'green', facts: [] };
   const theory = practice ? '' : `<a class="button" href="#theory/${section.theory}">Теория${id === 'tenses' ? ' и карта времён' : ''} →</a>`;
   const target = student ? `#assign/${encodeURIComponent(student.id)}/${id}` : `#practice/${id}`;
-  const tests = account.user?.role === 'teacher' && typeof ASSESSMENT_SECTIONS !== 'undefined' && ASSESSMENT_SECTIONS[id] ? `<a class="button" href="#tests/${id}">Проверочные тесты →</a>` : '';
+  const tests = account.user?.role === 'teacher' && typeof ASSESSMENT_SECTIONS !== 'undefined' && ASSESSMENT_SECTIONS[id] ? `<a class="button" href="#tests/${id}${student ? '/' + encodeURIComponent(student.id) : ''}">Проверочные тесты →</a>` : '';
   return `<article class="card grammar-section gs gs-${meta.hue}${compact ? ' gs-compact' : ''}" data-grammar-section="${id}">
     <div class="gs-top"><span class="gs-tile" aria-hidden="true">${meta.mono}</span><span class="eyebrow">${escapeHtml(section.subtitle)}</span></div>
     <h2>${escapeHtml(section.title)}</h2>
