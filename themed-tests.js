@@ -25,7 +25,7 @@ const NoeonThemed=(()=>{
     }},
     // Комикс: без сцены на фоне, главы — страницы, у каждого вопроса свой кадр themed/coast-qNN.webp.
     coast:{comic:true,cover:'city',scenes:{keys:{at:'50% 60%'},motel:{at:'35% 50%'},city:{at:'50% 50%'},swamp:{at:'40% 70%'},highway:{at:'55% 60%'}},
-      sounds:{2:'Щёлк!',4:'Кхе-кхе!',6:'Вжух!',10:'Дзы-ы-ынь!',14:'Бум!',16:'Ой…',19:'Плюх!',21:'Кап-кап!',22:'Ля-ля-ля!',25:'Тик-так!'}},
+      sounds:{2:'Click!',4:'Cough!',6:'Whoosh!',10:'Ring-ring!',14:'Thud!',16:'Uh-oh…',19:'Splash!',21:'Drip-drip!',22:'La-la-la!',25:'Tick-tock!'}},
   };
   const pack=theme=>PACKS[theme]?theme:'winter';
   const art=(theme,scene)=>`themed/${pack(theme)}-${scene}.webp?v=5`;
@@ -95,8 +95,8 @@ const NoeonThemed=(()=>{
   }
 
   const WORDS={
-    ru:{chapters:'Главы теста',note:'Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.',save:'Сохранить черновик',send:'Сдать тест',done:n=>`Заполнено 0 из ${n}`,preview:'Просмотр для учителя: ответы раскрываются под каждым вопросом.',back:'← К тематическим тестам',over:'Путь пройден'},
-    en:{chapters:'Chapters',note:'You will see the answers and your score after you hand in the whole test. You can take breaks: your answers are saved automatically.',save:'Save draft',send:'Hand in the test',done:n=>`0 of ${n} answered`,preview:'Teacher preview: open the answer under each question.',back:'← Back to themed tests',over:'You made it'},
+    ru:{chapters:'Главы теста',note:'Ответы и результат появятся после сдачи всего теста. Можно проходить в несколько заходов: ответы сохраняются сами.',save:'Сохранить черновик',send:'Сдать тест',done:n=>`Заполнено 0 из ${n}`,preview:'Просмотр для учителя: ответы раскрываются под каждым вопросом.',back:'← К тематическим тестам',over:'Путь пройден',issue:'Выпуск',questions:'вопросов',prev:'← Назад',next:'Дальше →',page:(k,n)=>`Стр. ${k} из ${n}`,pages:'Страницы',flip:'Листайте страницы в любом порядке. Ответы сохраняются сами, можно вернуться позже. Результат появится после сдачи.'},
+    en:{chapters:'Chapters',note:'You will see the answers and your score after you hand in the whole test. You can take breaks: your answers are saved automatically.',save:'Save draft',send:'Hand in the test',done:n=>`0 of ${n} answered`,preview:'Teacher preview: open the answer under each question.',back:'← Back to themed tests',over:'You made it',issue:'Issue',questions:'questions',prev:'← Back',next:'Next →',page:(k,n)=>`Page ${k} of ${n}`,pages:'Pages',flip:'Read the pages in any order. Your answers are saved automatically, so you can come back later. You will see your score after you hand in the test.'},
   };
   const words=t=>WORDS[t.lang]||WORDS.ru;
   const cover=(t,title,note)=>`<header class="tt-cover"><p class="tt-kicker">${esc(t.topics)} · ${esc(t.level)}</p><h1>${esc(title)}</h1><p class="tt-intro">${esc(t.intro)}</p>${note}</header>`;
@@ -114,17 +114,17 @@ const NoeonThemed=(()=>{
   const comic=theme=>!!PACKS[pack(theme)].comic;
   let turn=null;
   function comicBook(app,t,title,items,isPreview,note=''){
-    const p=pack(t.theme),sounds=PACKS[p].sounds||{},last=t.chapters.length-1;
-    const frame=(i,n)=>`<article class="cx-frame"><div class="cx-art"><img src="${art(p,'q'+String(n+1).padStart(2,'0'))}" width="960" height="640" alt="" loading="lazy" decoding="async">${sounds[n+1]?`<b class="cx-sound" aria-hidden="true">${esc(sounds[n+1])}</b>`:''}</div>${assessmentQuestion({...i,topic:'passive'},n,isPreview)}</article>`;
+    const p=pack(t.theme),sounds=PACKS[p].sounds||{},last=t.chapters.length-1,w=words(t);
+    const frame=(i,n)=>`<article class="cx-frame"><div class="cx-art"><img src="${art(p,'q'+String(n+1).padStart(2,'0'))}" width="960" height="640" alt="" loading="lazy" decoding="async">${sounds[n+1]?`<b class="cx-sound" aria-hidden="true">${esc(sounds[n+1])}</b>`:''}</div>${assessmentQuestion({...i,topic:'passive'},n,isPreview,t.lang)}</article>`;
     const pages=t.chapters.map((c,k)=>`<section class="cx-page" data-cx="${k}" aria-labelledby="cx-${k}"${k?' hidden':''}>
       <header class="cx-splash" style="background-image:url('${art(p,c.scene)}');background-position:${look(p,c.scene).at}"><p class="cx-box">${esc(c.caption)}</p><h2 id="cx-${k}" tabindex="-1">${esc(c.title)}</h2></header>
       <div class="cx-grid">${part(items,t.chapters,k).map((i,n)=>frame(i,from(t.chapters,k)+n)).join('')}</div>
-      <nav class="cx-turn" aria-label="Страницы">${k?`<button type="button" class="button" data-cx-go="${k-1}">← Назад</button>`:'<span></span>'}<span>Стр. ${k+1} из ${last+1}</span>${k<last?`<button type="button" class="button primary" data-cx-go="${k+1}">Дальше →</button>`:'<span></span>'}</nav></section>`).join('');
-    const submit=`<div class="assessment-actions"><p id="assessment-progress" role="status">Заполнено 0 из ${items.length}</p><div class="actions"><button class="button" type="button" id="test-save">Сохранить черновик</button><button class="button primary" type="submit">Сдать тест</button></div><p id="test-save-status" role="status"></p></div>`;
-    app.innerHTML=`<div class="assessment-page tt-page cx${isPreview?' tt-preview':''}">
-      <header class="cx-cover" style="background-image:url('${art(p,PACKS[p].cover)}')"><p class="cx-issue">Выпуск 1<br><b>${esc(t.level)}</b></p><h1>${esc(title)}</h1><p class="cx-burst">${items.length}<small>вопросов</small></p></header>
-      <div class="tt-cover cx-intro"><p>${esc(t.intro)}</p><p class="cx-topics">${esc(t.topics)}</p><p class="cx-small">${isPreview?'Просмотр для учителя: ответы раскрываются под каждым вопросом.':'Листайте страницы в любом порядке. Ответы сохраняются сами, можно вернуться позже. Результат появится после сдачи.'}</p>${isPreview?`<p><a class="button" href="#tests/themed">← К тематическим тестам</a></p>${testNoteMarkup(t.id,note)}`:''}</div>
-      <nav class="cx-tabs" aria-label="Главы теста">${t.chapters.map((c,k)=>`<button type="button" data-cx-go="${k}"${k?'':' aria-current="page"'}><b>${k+1}</b><span>${esc(c.title)}</span><small data-tt-count="${k}" data-size="${size(c)}">0/${size(c)}</small></button>`).join('')}</nav>
+      <nav class="cx-turn" aria-label="${w.pages}">${k?`<button type="button" class="button" data-cx-go="${k-1}">${w.prev}</button>`:'<span></span>'}<span>${w.page(k+1,last+1)}</span>${k<last?`<button type="button" class="button primary" data-cx-go="${k+1}">${w.next}</button>`:'<span></span>'}</nav></section>`).join('');
+    const submit=`<div class="assessment-actions"><p id="assessment-progress" role="status">${w.done(items.length)}</p><div class="actions"><button class="button" type="button" id="test-save">${w.save}</button><button class="button primary" type="submit">${w.send}</button></div><p id="test-save-status" role="status"></p></div>`;
+    app.innerHTML=`<div class="assessment-page tt-page cx${isPreview?' tt-preview':''}" lang="${t.lang||'ru'}">
+      <header class="cx-cover" style="background-image:url('${art(p,PACKS[p].cover)}')"><p class="cx-issue">${w.issue} 1<br><b>${esc(t.level)}</b></p><h1>${esc(title)}</h1><p class="cx-burst">${items.length}<small>${w.questions}</small></p></header>
+      <div class="tt-cover cx-intro"><p>${esc(t.intro)}</p><p class="cx-topics">${esc(t.topics)}</p><p class="cx-small">${isPreview?w.preview:w.flip}</p>${isPreview?`<p><a class="button" href="#tests/themed">${w.back}</a></p>${testNoteMarkup(t.id,note)}`:''}</div>
+      <nav class="cx-tabs" aria-label="${w.chapters}">${t.chapters.map((c,k)=>`<button type="button" data-cx-go="${k}"${k?'':' aria-current="page"'}><b>${k+1}</b><span>${esc(c.title)}</span><small data-tt-count="${k}" data-size="${size(c)}">0/${size(c)}</small></button>`).join('')}</nav>
       ${isPreview?pages:`<form id="assessment-form">${pages}${submit}</form>`}</div>`;
     const root=app.querySelector('.cx'),header=document.querySelector('.site-header'),fit=()=>root.style.setProperty('--tt-top',(header?.offsetHeight||0)+'px');
     clear();document.body.dataset.themed=p;fit();addEventListener('resize',fit);dispose=()=>{removeEventListener('resize',fit);turn=null;};

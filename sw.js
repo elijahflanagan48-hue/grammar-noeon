@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v155-neon-coast';
+const CACHE = 'grammar-v156-neon-coast-en';
 const FILES = [
   "./",
   "styles.css",
