@@ -147,12 +147,13 @@ function taskPartsMarkup(item, answer=null) {
   return `${item.context_ru?`<p class="task-part">${e(item.context_ru)}</p>`:''}${item.prefix?`<p class="task-part" lang="en">${e(item.prefix)} …</p>`:''}${row('Слова:',item.blocks)}${row('Банк слов:',item.word_bank)}${list('Начала:',item.starts)}${list('Окончания:',item.endings)}${row('Группы:',item.groups)}${list('Предложения:',item.sort_items||item.sentences)}${options}`;
 }
 // Read-only view of issued tasks for the teacher, before or while the student works.
-function issuedTasksMarkup(items, from=0) {
+function issuedTaskMarkup(item, label) {
   const e=escapeHtml;
-  return items.slice(from).map((item,n)=>{
-    const answers=item.options?[item.options[item.correct_option_index]??item.answer]:item.blanks?.length?item.blanks.map(b=>[...new Set(b.accepted_answers?.length?b.accepted_answers:[b.answer])].join(' / ')):[...new Set(item.accepted_answers?.length?item.accepted_answers:[correctAnswer(item)])];
-    return `<article class="issued-task"><p class="issued-task-meta"><strong>Задание ${from+n+1}</strong> · ${e(TYPE_LABELS[item.type]||item.type)} · ${e(levelLabel(item.level))}</p>${item.instruction_ru||item.title?`<p class="subtle">${e(item.instruction_ru||item.title)}</p>`:''}<p class="issued-task-prompt" lang="en">${e(taskPromptText(item))}</p>${taskPartsMarkup(item)}<details><summary>Ответ и объяснение</summary>${answers.length>1?`<ol lang="en">${answers.map(a=>`<li>${e(a||'—')}</li>`).join('')}</ol>`:`<p><strong lang="en">${e(answers[0]||'—')}</strong></p>`}<div class="explanation">${explanations(item)}</div></details></article>`;
-  }).join('');
+  const answers=item.options?[item.options[item.correct_option_index]??item.answer]:item.blanks?.length?item.blanks.map(b=>[...new Set(b.accepted_answers?.length?b.accepted_answers:[b.answer])].join(' / ')):[...new Set(item.accepted_answers?.length?item.accepted_answers:[correctAnswer(item)])];
+  return `<article class="issued-task"><p class="issued-task-meta">${label?`<strong>${e(label)}</strong> · `:''}${e(TYPE_LABELS[item.type]||item.type)} · ${e(levelLabel(item.level))}</p>${item.instruction_ru||item.title?`<p class="subtle">${e(item.instruction_ru||item.title)}</p>`:''}<p class="issued-task-prompt" lang="en">${e(taskPromptText(item))}</p>${taskPartsMarkup(item)}<details><summary>Ответ и объяснение</summary>${answers.length>1?`<ol lang="en">${answers.map(a=>`<li>${e(a||'—')}</li>`).join('')}</ol>`:`<p><strong lang="en">${e(answers[0]||'—')}</strong></p>`}<div class="explanation">${explanations(item)}</div></details></article>`;
+}
+function issuedTasksMarkup(items, from=0) {
+  return items.slice(from).map((item,n)=>issuedTaskMarkup(item,`Задание ${from+n+1}`)).join('');
 }
 function reportMarkup(attempt,title='Итоги тренировки',studentName='',showNavigation=true,reviewStudentId='') {
   const s=reportSummary(attempt), e=escapeHtml;
@@ -163,7 +164,7 @@ function reportMarkup(attempt,title='Итоги тренировки',studentNam
   const headline=teacherView&&!unfinished?'Результат работы':unfinished?(attempt.status==='cancelled'?'Задание снято':'Работа в процессе'):s.percent===null?'Сохранённая работа':s.wrong===0?'Отличная работа!':s.percent>=70?'Хорошая основа — закрепим детали':'Есть над чем поработать';
   const date=new Date(attempt.date).toLocaleString('ru-RU');
   const footer=showNavigation?`<div class="report-footer"><a class="button" href="#results">Все результаты</a><a class="button primary" href="#practice">${account.user?.role==='student'?'Моя практика':'Новая тренировка →'}</a></div>`:'';
-  return `<div class="practice-report"${reviewEnabled?` data-review-student="${e(reviewStudentId)}" data-review-work="${e(attempt.id)}" data-review-revision="${attempt.revision}"`:""}><div class="eyebrow">${teacherView?'Отчёт ученика · '+e(studentName):unfinished?'Задание':'Ваш маршрут обучения · отчёт'}</div><h1>${e(title)}</h1>${attempt.source==='self'?'<p class="subtle">самостоятельно</p>':''}<button class="button report-print" type="button">Печать / PDF</button><p class="subtle">${studentName?e(studentName)+' · ':''}${e(date)} · Выполнено: ${attempt.index??s.answers.length}/${attempt.total}</p>
+  return `<div class="practice-report"${!teacherView&&attempt.id&&account.user?.role==='student'?` data-ask-work="${e(attempt.id)}"`:''}${reviewEnabled?` data-review-student="${e(reviewStudentId)}" data-review-work="${e(attempt.id)}" data-review-revision="${attempt.revision}"`:""}><div class="eyebrow">${teacherView?'Отчёт ученика · '+e(studentName):unfinished?'Задание':'Ваш маршрут обучения · отчёт'}</div><h1>${e(title)}</h1>${attempt.source==='self'?'<p class="subtle">самостоятельно</p>':''}<button class="button report-print" type="button">Печать / PDF</button><p class="subtle">${studentName?e(studentName)+' · ':''}${e(date)} · Выполнено: ${attempt.index??s.answers.length}/${attempt.total}</p>
     <section class="report-hero"><div class="report-orbit" style="--result:${s.percent||0}%" aria-label="Точность ${s.percent===null?'не определена':s.percent+'%'}"><span>${s.percent===null?'—':s.percent+'%'}<small>точность</small></span></div><div><h2>${headline}</h2>${teacherView?'':'<p>Это результат этой работы, а не оценка вашего общего уровня английского.</p>'}<div class="report-metrics"><div><strong>${attempt.assessmentId?'Баллов':'Полей верно'}: ${s.correct} из ${s.checked}</strong><span>Полей с ошибкой: ${s.wrong}</span></div><div><strong>Заданий: ${s.answers.length}</strong></div></div></div></section>
     ${attempt.id?remediationActions(attempt,teacherView?reviewStudentId:''):''}
     ${s.pending?`<p class="report-legacy" role="note">Полей, требующих проверки преподавателем: ${s.pending}. Они не включены в процент и не объявлены ошибками. Свободный перевод может иметь другие корректные формулировки.${unfinished?' Завершите работу, чтобы преподаватель получил переводы на проверку.':''}</p>`:''}
@@ -180,6 +181,7 @@ function reportMarkup(attempt,title='Итоги тренировки',studentNam
 }
 function bindPracticeReport() {
   bindRemediation();
+  if(typeof mountTaskIssueButton==='function')app.querySelectorAll('.practice-report[data-ask-work] .report-answer').forEach(card=>mountTaskIssueButton(card.querySelector('.report-answer-body'),{practiceId:card.closest('[data-ask-work]').dataset.askWork,index:Number(card.dataset.answerIndex)}));
   app.querySelectorAll('[data-review-decision]').forEach(button=>button.addEventListener('click',async()=>{
     const card=button.closest('[data-review-answer]'),report=button.closest('.practice-report'),status=card.querySelector('.manual-review-status');
     const studentId=report.dataset.reviewStudent,workId=report.dataset.reviewWork,owner=account.user?.id,route=location.hash;

@@ -92,7 +92,32 @@ try {
   let queue=await teacher.ok('teacher/task-issues');equal(queue.totalOpen,1,'Exactly one report');
   const issue=queue.items[0];equal([issue.itemId,issue.version,issue.prompt],[item.id,item.content_version,item.prompt],'Source id/version/prompt resolved from trusted snapshot, not learner claims');
   equal(issue.comment,payload.comment,'Original comment preserved as data');
-  assert(!/"(?:answer|accepted_answers|correct_option_index|snapshot)"\s*:/.test(JSON.stringify(queue)));checks++;
+  equal(issue.item.id,item.id,'Teacher gets the full task to go over it');equal(issue.fields,[],'No learner answer yet');
+  const own=await student.ok('task-issues');equal([own.items.length,own.items[0].index,own.items[0].prompt],[1,0,item.prompt],'Learner sees own flag');
+  assert(!/"(?:answer|accepted_answers|correct_option_index|snapshot|item)"\s*:/.test(JSON.stringify(own)));checks++;
+  equal((await other.ok('task-issues')).items,[],'Flags are private to their author');equal((await guest.call('task-issues')).status,401,'Guest cannot list flags');
+  const bell=await teacher.ok('notifications'),notice=bell.items.find(n=>n.kind==='issue');equal([notice.studentId,notice.total,notice.read],[sid,1,false],'Teacher is notified');
+  equal((await teacher.ok('teacher/students/'+sid)).openDiscussions,1,'Counter on the student page');
+  // A second send for the same task updates the same flag; a reason alone is enough.
+  equal((await student.call('task-issues',{...payload,comment:'',requestId:'test-request-issues-0010'})).status,400,'Neither reason nor comment');
+  equal((await student.call('task-issues',{...payload,reason:'forged',requestId:'test-request-issues-0010'})).status,400,'Unknown reason');
+  const changed=await student.ok('task-issues',{practiceId:work.practiceId,index:0,reason:'variants',comment:'',requestId:'test-request-issues-0011'});
+  equal(changed.id,a.id,'One open flag per task');queue=await teacher.ok('teacher/task-issues');equal([queue.totalOpen,queue.items[0].reason,queue.items[0].comment],[1,'variants',''],'Reason updated');
+  // Teacher replies; the learner is notified and can no longer withdraw.
+  equal((await student.call('teacher/task-issues/'+a.id+'/reply',{reply:'x'})).status,403,'Learner cannot reply as teacher');
+  equal((await teacher.call('teacher/task-issues/'+a.id+'/reply',{reply:' '})).status,400,'Empty reply rejected');
+  await teacher.ok('teacher/task-issues/'+a.id+'/reply',{reply:'Let us discuss it on Monday.'});
+  const replied=(await student.ok('notifications')).items.filter(n=>n.kind==='replied');equal([replied.length,replied[0].note],[1,'Let us discuss it on Monday.'],'Learner is notified about the reply');
+  await student.ok('notifications/read',{id:replied[0].id});equal((await student.ok('notifications')).items.find(n=>n.kind==='replied').read,true,'Reply notice can be read');
+  equal((await student.call('task-issues/'+a.id+'/withdraw',{})).status,409,'Answered flag stays');
+  // Withdrawal and free messages.
+  const second=await student.ok('messages',{comment:'Can we revise passive?',requestId:'test-request-message-0001'});
+  equal((await student.ok('messages',{comment:'Can we revise passive?',requestId:'test-request-message-0001'})).id,second.id,'Message is idempotent');
+  equal((await teacher.call('messages',{comment:'x',requestId:'test-request-message-0002'})).status,403,'Only learners write messages');
+  queue=await teacher.ok('teacher/task-issues');equal([queue.totalOpen,queue.messages[0].comment],[2,'Can we revise passive?'],'Message reaches the queue');
+  assert((await teacher.ok('notifications')).items.some(n=>n.kind==='message'));checks++;
+  equal((await other.call('messages/'+second.id+'/withdraw',{})).status,409,'Another learner cannot withdraw it');
+  await student.ok('messages/'+second.id+'/withdraw',{});equal((await teacher.ok('teacher/task-issues')).totalOpen,1,'Withdrawn message leaves the queue');
   // Historical issue context remains unchanged even if the practice is later edited.
   await db.prepare('UPDATE practice SET items=? WHERE id=?').bind(JSON.stringify([{...item,prompt:'A later condition',content_version:'later-version'}]),work.practiceId).run();
   queue=await teacher.ok('teacher/task-issues');equal([queue.items[0].prompt,queue.items[0].version],[item.prompt,item.content_version],'Report stores immutable original condition/version');
@@ -100,6 +125,7 @@ try {
   equal((await teacher.call('teacher/task-issues/missing/resolve',{})).status,404,'Unknown issue rejected');
   await teacher.ok('teacher/task-issues/'+a.id+'/resolve',{});await teacher.ok('teacher/task-issues/'+a.id+'/resolve',{});
   queue=await teacher.ok('teacher/task-issues');equal([queue.totalOpen,queue.items.length,queue.recent.length],[0,0,1],'Resolve removes queue entry and retains recent immutable context');
+  await teacher.ok('teacher/task-issues/'+a.id+'/reopen',{});equal((await teacher.ok('teacher/task-issues')).totalOpen,1,'Reopen returns it to the queue');await teacher.ok('teacher/task-issues/'+a.id+'/resolve',{});
   const test=await teacher.ok('tests/tenses-1/assign',{studentId:sid});
   const sent=await student.ok('task-issues',{practiceId:test.id,index:1,comment:'Question in a fixed test.',requestId:'test-request-issues-0002'});
   queue=await teacher.ok('teacher/task-issues');equal(queue.items[0].id,sent.id,'Fixed-test snapshots can be reported before grading');

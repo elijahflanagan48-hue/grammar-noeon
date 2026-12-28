@@ -204,6 +204,8 @@ function drawNotifications(data) {
       if(account.user?.id!==owner||location.hash!=='#notifications')return;
       if(n.kind==='completed')location.hash=`report/${encodeURIComponent(n.studentId)}/${encodeURIComponent(n.practiceId)}`;
       else if(n.kind==='joined'||(n.kind==='overdue'&&n.studentName))location.hash=`student/${encodeURIComponent(n.studentId)}`;
+      else if(n.kind==='issue'||n.kind==='message')location.hash=`task-issues/${encodeURIComponent(n.studentId)}`;
+      else if(n.kind==='replied')location.hash='task-issues';
       else if(n.kind==='reviewed')location.hash=`results/${encodeURIComponent(n.practiceId)}/answer/${Number(n.answerIndex)}/field/${Number(n.fieldIndex)}`;
       else {
         await account.pending.catch(()=>{});
@@ -218,7 +220,10 @@ function drawNotifications(data) {
 }
 function notificationCard(n) {
   const e=escapeHtml,reviewed=n.kind==='reviewed';
-  const extra={joined:['Новый ученик',`<p>${e(n.studentName)} зарегистрировался по вашему приглашению.</p>`,'Открыть ученика'],
+  const extra={issue:['Задания на разбор',`<p>${e(n.studentName)} хочет разобрать задания: ${Number(n.total)}.</p>`,'Открыть разбор'],
+    message:['Сообщение',`<p>${e(n.studentName)}: ${e(n.note||'')}</p>`,'Открыть и ответить'],
+    replied:['Ответ учителя',`<p>${e(n.note||'')}</p>`,'Открыть разбор'],
+    joined:['Новый ученик',`<p>${e(n.studentName)} зарегистрировался по вашему приглашению.</p>`,'Открыть ученика'],
     due_soon:['Скоро срок',`<p>Сдать до <strong>${n.due?formatDue(n.due):''}</strong>. Упражнений: ${Number(n.total)}.</p>`,'Открыть задание'],
     overdue:n.studentName?['Просрочено',`<p>${e(n.studentName)} не сдал(а) задание к сроку (${n.due?formatDue(n.due):''}).</p>`,'Открыть ученика']:['Срок прошёл',`<p>Срок был ${n.due?formatDue(n.due):''}. Задание ещё можно выполнить.</p>`,'Открыть задание']}[n.kind];
   if(extra)return `<article class="notification-card ${n.read?'':'unread'}" data-notification-kind="${e(n.kind)}"><div class="eyebrow">${n.read?'Прочитано':'Новое'} · ${extra[0]}</div><h2>${e(n.title)}</h2>${extra[1]}<time>${new Date(n.created*1000).toLocaleString('ru-RU')}</time><p><button class="button primary" data-open-notification="${e(n.id)}">${extra[2]}</button></p></article>`;

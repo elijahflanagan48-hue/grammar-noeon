@@ -580,7 +580,7 @@
     };
 
     app.innerHTML = `${accountNotice()}<div class="sp" data-sp>
-      <nav class="sp-nav" aria-label="Навигация"><a class="sp-back" href="#students">← Ученики</a>${archived ? '<span class="subtle">Кабинет отключён</span>' : `<a class="button primary" href="#assign/${escape(enc(id))}">Назначить задание</a>`}</nav>
+      <nav class="sp-nav" aria-label="Навигация"><a class="sp-back" href="#students">← Ученики</a>${archived ? '<span class="subtle">Кабинет отключён</span>' : `<a class="button primary" href="#assign/${escape(enc(id))}">Назначить задание</a>`}${data.openDiscussions ? `<a class="button" href="#task-issues/${escape(enc(id))}">На разбор · ${Number(data.openDiscussions)}</a>` : ''}</nav>
       <header class="sp-hero">
         ${avatar(user.name, 'none', 'sp-ava').replace('lvl-none"', 'lvl-none" id="sp-dot"')}
         <div class="sp-id">

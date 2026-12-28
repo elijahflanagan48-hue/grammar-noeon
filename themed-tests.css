@@ -37,7 +37,9 @@ body[data-themed] .site-footer{visibility:hidden}
 .tt-page .answer-input:focus{outline:3px solid #d8a45a;outline-offset:1px}
 .tt-page .choice-list label{padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(255,253,246,.75);cursor:pointer}
 .tt-page .choice-list label:has(:checked){border-color:var(--pri);background:#fffaf0;box-shadow:inset 0 0 0 1px var(--pri)}
-.tt-page .task-issue-trigger{margin-top:14px;min-height:36px;padding:4px 0;border:0;background:none;box-shadow:none;color:var(--mut);font-size:13px;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.tt-page .ask-teacher{border-color:currentColor;background:transparent;color:inherit}
+.tt-page .ask-teacher svg{color:inherit}
+.tt-page .ask-teacher.is-marked{background:#fdf0d4;border-color:#865704;color:#6b4503}
 .tt-page .assessment-actions{margin-top:44px;border:1px solid #cdb88f;border-radius:6px;background:#f6eedd;box-shadow:0 14px 34px rgba(0,0,0,.42)}
 .tt-page .assessment-actions p{margin:0 0 12px}
 .tt-rest{min-height:92svh;display:flex;align-items:flex-end;justify-content:center;padding:0 8px 22svh}
@@ -162,7 +164,6 @@ body[data-themed=coast]{background-color:#17a398;background-image:radial-gradien
 .tt-card.tt-coast .tt-art h2,.tt-finale.tt-coast h2{font:400 clamp(28px,6vw,48px)/1.08 "Dela Gothic",system-ui,sans-serif;color:#ffd23f;paint-order:stroke fill;-webkit-text-stroke:7px #0c101b}
 :is(.tt-card,.tt-finale).tt-coast .tt-kicker{font:700 15px/1.5 Balsamiq,system-ui,sans-serif;letter-spacing:0;color:#fff}
 .tt-finale.tt-coast{border:4px solid #0c101b;border-radius:0;font-family:Balsamiq,system-ui,sans-serif}
-body .tt-page.cx .task-issue-trigger{min-height:36px;padding:4px 0;border:0;background:none;box-shadow:none;font-weight:400;color:#46506a}
 .cx-page{scroll-margin-top:calc(var(--tt-top,72px) + 78px)}
 .cx-turn .button{white-space:nowrap}
 .tt-page.cx .assessment-question{scroll-margin-top:calc(var(--tt-top,72px) + 76px + min(62vw,330px))}

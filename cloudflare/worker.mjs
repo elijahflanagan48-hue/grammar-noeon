@@ -1,6 +1,6 @@
 import { statistics } from './statistics.mjs';
 import { handleTeacherLibrary } from './teacher-library.mjs';
-import { handleTaskIssues } from './task-issues.mjs';
+import { handleTaskIssues, discussionNotices } from './task-issues.mjs';
 import { assessmentTitle as fixedAssessmentTitle } from './generated/assessment-config.mjs';
 import { randomBytes, timingSafeEqual, createHash } from 'node:crypto';
 import { BANK_CHUNKS, preloaded } from './generated/bank-source.mjs';
@@ -240,11 +240,13 @@ function parseDue(value) {
 }
 // Which accounts may receive pushes after a request: the teacher of the acting account and all of that teacher's students.
 const pushScope=new WeakMap();
-const PUSH_TRIGGER=/\/(?:assign|assignments|check|join|review|remediation|edit|restore|due)(?:\/|$)/;
+const PUSH_TRIGGER=/\/(?:assign|assignments|check|join|review|remediation|edit|restore|due|task-issues|messages)(?:\/|$)/;
 export function notificationUrl(n) {
   const id=encodeURIComponent(n.id);
   if(n.kind==='completed')return `/?read=${id}#report/${encodeURIComponent(n.studentId)}/${encodeURIComponent(n.practiceId)}`;
   if(n.kind==='joined'||(n.kind==='overdue'&&n.studentName))return `/?read=${id}#student/${encodeURIComponent(n.studentId)}`;
+  if(n.kind==='issue'||n.kind==='message')return `/?read=${id}#task-issues/${encodeURIComponent(n.studentId)}`;
+  if(n.kind==='replied')return `/?read=${id}#task-issues`;
   if(n.kind==='reviewed')return `/?read=${id}#results/${encodeURIComponent(n.practiceId)}/answer/${Number(n.answerIndex)}/field/${Number(n.fieldIndex)}`;
   return `/?read=${id}#notifications`;
 }
@@ -292,7 +294,7 @@ async function notificationRows(db,user) {
     LEFT JOIN notification_reads r ON r.user_id=? AND r.event_id=? || ':' || a.id
     WHERE ${condition} ORDER BY (r.read_at IS NULL) DESC,${teacher?'p.completed':'a.created'} DESC,a.id DESC`,[user.id,kind,user.id]);
   const items=rows.map(row=>({id:kind+':'+row.id,kind,title:row.title,studentId:row.student_id,studentName:row.name,practiceId:row.practice_id,created:teacher?row.completed:row.created,read:row.read_at!==null,total:row.total,score:row.score,maxScore:row.max_score,pending:row.pending_count,due:row.due??null}));
-  items.push(...await deadlineNotices(db,user));
+  items.push(...await deadlineNotices(db,user),...await discussionNotices({db,user,all}));
   if(teacher){
     // Students who joined by invitation after notices were introduced (older students are not news).
     const joined=await all(db,`SELECT u.id,COALESCE(u.teacher_name,u.name) AS name,u.created,r.read_at FROM users u
@@ -906,7 +908,7 @@ async function route(db, env, request, url, data, responseHeaders) {
   const studentMatch = path.match(/^\/api\/teacher\/students\/([\w-]+)$/);
   if (studentMatch && method === 'GET') {
     const student = await ownStudent(db, user, studentMatch[1]);
-    return [{ user: teacherUser(student), freePracticeAllowed: await freePracticeAllowed(db,student.id), stats: await stats(db, student.id), assignments: await assignments(db, student.id), ...await history(db, student.id, url.searchParams.get('cursor')) }, {}];
+    return [{ user: teacherUser(student), openDiscussions:(await one(db,"SELECT (SELECT COUNT(*) FROM task_issues WHERE reporter_id=?1 AND teacher_id=?2 AND status='open')+(SELECT COUNT(*) FROM student_messages WHERE reporter_id=?1 AND teacher_id=?2 AND status='open') AS n",[student.id,user.id])).n, freePracticeAllowed: await freePracticeAllowed(db,student.id), stats: await stats(db, student.id), assignments: await assignments(db, student.id), ...await history(db, student.id, url.searchParams.get('cursor')) }, {}];
   }
   const permissionMatch=path.match(/^\/api\/teacher\/students\/([\w-]+)\/free-practice$/);
   if(permissionMatch&&method==='POST') {

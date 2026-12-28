@@ -150,7 +150,7 @@ button.roster-kpi:focus-visible { outline: 2px solid var(--pri); outline-offset:
 @media (prefers-reduced-motion: reduce) { .roster-skel-row i, .roster-skel-row b, .sp-skel { animation: none; } }
 
 /* ---------- страница ученика ---------- */
-.sp-nav { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.sp-nav { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; }
 .sp-nav .button { min-height: 40px; padding: 8px 14px; }
 .sp-back { display: inline-flex; align-items: center; min-height: 36px; padding: 0; border: 0; background: none; color: var(--mut); font: inherit; font-size: .9rem; text-decoration: none; cursor: pointer; }
 .sp-back:hover { color: var(--pri); }

@@ -84,6 +84,9 @@ export function pushMessage(n) {
     case 'due_soon': return { title: 'Скоро срок задания', body: `${n.title} — сдать до ${due}` };
     case 'overdue': return n.studentName ? { title: 'Задание просрочено', body: `${n.studentName}: «${n.title}» не сдано к сроку` } : { title: 'Срок задания прошёл', body: `${n.title} — выполните его как можно скорее` };
     case 'reviewed': return { title: 'Перевод проверен', body: `${n.title}: преподаватель ${n.correct ? 'зачёл' : 'не зачёл'} ответ` };
+    case 'issue': return { title: `${n.studentName}: задания на разбор`, body: `${n.title} · отмечено: ${n.total}` };
+    case 'message': return { title: `Сообщение: ${n.studentName}`, body: n.note };
+    case 'replied': return { title: 'Учитель ответил', body: n.note };
     default: return { title: 'Grammar NOEON', body: n.title || 'Новое уведомление' };
   }
 }

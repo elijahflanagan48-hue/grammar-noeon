@@ -2036,7 +2036,7 @@ function renderSession() {
     </article>
   </section>`;
   mountPracticeReference(session);
-  if(typeof mountTaskIssueButton==='function')mountTaskIssueButton(document.querySelector('.exercise-card'),{practiceId:session.remote?.id,index:session.index});
+  if(typeof mountTaskIssueButton==='function')mountTaskIssueButton(document.querySelector('.exercise-card'),{practiceId:session.remote?.id,index:session.index},'head');
   document.querySelector("#answer-form").addEventListener("submit", checkAnswer);
   const form = document.querySelector("#answer-form");
   const value = session.checked ? session.answers[session.index]?.submitted : session.draft;
@@ -2132,6 +2132,10 @@ function explanations(item, fields = []) {
   return specific ? `${specific}<details><summary>Общее правило</summary>${general}</details>` : general;
 }
 
+// The wish to discuss a task usually comes right after seeing the result.
+function mountAskAfterAnswer(feedback, session) {
+  if(typeof mountTaskIssueButton==='function')mountTaskIssueButton(feedback.firstElementChild,{practiceId:session.remote?.id,index:session.index});
+}
 async function checkAnswer(event) {
   event.preventDefault();
   if (!account.user || (account.user.role === "student" && !state.session?.remote)) { location.hash="practice"; return; }
@@ -2247,13 +2251,14 @@ function showFeedback(item, correct) {
   document.querySelector('.session-top span:last-child').textContent=`Верно: ${session.correct}`;
   if(item.grading_mode==='teacher'){
     feedback.innerHTML='<div class="feedback pending"><h2>Перевод сохранён для проверки</h2><p>Оценка появится после проверки. Завершите тренировку — затем перевод появится в очереди преподавателя. До его решения ответ не влияет на процент.</p><button id="next-question" class="button primary" type="button">'+(session.index+1===session.items.length?'Завершить сессию →':'Далее')+'</button></div>';
-    feedback.querySelector('#next-question').addEventListener('click',nextQuestion);feedback.querySelector('#next-question').focus({preventScroll:true});return;
+    feedback.querySelector('#next-question').addEventListener('click',nextQuestion);mountAskAfterAnswer(feedback,session);feedback.querySelector('#next-question').focus({preventScroll:true});return;
   }
   const full=`<p>Один из верных вариантов: <strong lang="en">${escapeHtml(correctAnswer(item))}</strong></p>`;
   const detail=item.type==='context_cloze'?`<ol class="cloze-results">${fields.map((f,i)=>`<li value="${i+1}">${escapeHtml(stripSourceNumber(item.blanks[i].answer))}${!f.correct?` (ваш ответ: ${escapeHtml(f.submitted)})`:''}</li>`).join('')}</ol><details><summary>Полный текст</summary>${full}</details>`:!correct&&!item.options&&fields.length===1?'':full;
   feedback.innerHTML=`<div class="feedback ${pending?'pending':partial?'partial':correct?'':'wrong'}"><h2 class="feedback-title">${partial?`Верно ${right} из ${fields.length}`:correct?'✓ Верно':pending?'Ответ требует отдельной проверки':'× Ответ нужно исправить'}</h2>${detail}${pending?'<p>Ответ сохранён без автоматической оценки. Обсудите его с преподавателем.</p>':''}<div class="explanation">${explanations(item, fields)}</div>${item.review_note_ru?`<details><summary>Редакторская заметка</summary><p>${escapeHtml(item.review_note_ru)}</p></details>`:''}<div class="rule-links"></div><div class="actions"><button id="next-question" class="button primary" type="button">${session.index+1===session.items.length?'Завершить сессию →':'Далее'}</button></div></div>`;
   void labelRuleLinks(feedback.querySelector('.rule-links'),item);
   document.querySelector('#next-question').addEventListener('click',nextQuestion);
+  mountAskAfterAnswer(feedback,session);
   document.querySelector('#next-question').focus({preventScroll:true});
 }
 
@@ -2325,7 +2330,7 @@ async function route() {
   window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   const parts = location.hash.replace(/^#/, "").split("/").filter(Boolean);
   const section = parts[0] || "home";
-  const titles = {"teacher-library":"Библиотека наборов","task-issues":"Сообщения о заданиях",tests:"Тесты","test-preview":"Просмотр теста","test-attempt":"Проверочный тест",home:"Сегодня",grammar:"Темы",practice:"Практика",session:"Задание",results:"Результаты",report:"Отчёт",student:"Ученик",notifications:"Уведомления","review-queue":"Проверка переводов",students:"Ученики",profile:"Профиль",join:"Приглашение",reset:"Новый пароль",assign:"Назначить задание",edit:"Редактировать задание"};
+  const titles = {"teacher-library":"Библиотека наборов","task-issues":"Разбор с учителем",tests:"Тесты","test-preview":"Просмотр теста","test-attempt":"Проверочный тест",home:"Сегодня",grammar:"Темы",practice:"Практика",session:"Задание",results:"Результаты",report:"Отчёт",student:"Ученик",notifications:"Уведомления","review-queue":"Проверка переводов",students:"Ученики",profile:"Профиль",join:"Приглашение",reset:"Новый пароль",assign:"Назначить задание",edit:"Редактировать задание"};
   document.title = `${titles[section] || "Grammar NOEON"} — Grammar NOEON`;
   // Анимация входа стартует сразу (на заглушке), а не после загрузки данных, иначе готовый экран «подпрыгивает».
   app.classList.remove('viewin');void app.offsetWidth;app.classList.add('viewin');
@@ -2333,7 +2338,7 @@ async function route() {
     if (section === "home") await renderHome();
     else if (section === "students") await renderStudents();
     else if (section === "teacher-library") await renderTeacherLibrary();
-    else if (section === "task-issues") await renderTaskIssues();
+    else if (section === "task-issues") await renderTaskIssues(parts[1] || "");
     else if (section === "notifications") await renderNotifications();
     else if (section === "review-queue") await renderReviewQueue();
     else if (section === "report") await renderAssignmentReport(parts[1] || "",parts[2] || "");
@@ -2406,7 +2411,7 @@ function syncScreenChrome() {
   document.getElementById('screen-back').hidden=root;
   document.querySelector('.site-header .brand').hidden=route!=='home';
   title.hidden=route==='home';
-  const names={'teacher-library':'Библиотека наборов','task-issues':'Сообщения о заданиях',tests:'Тесты','test-preview':'Просмотр теста','test-attempt':'Проверочный тест',home:'Сегодня',grammar:'Темы',results:'Результаты',profile:'Профиль',students:'Ученики',student:'Ученик',theory:'Теория',practice:'Практика',report:'Отчёт',work:'Работа','student-work':'Работа ученика',notifications:'Уведомления','review-queue':'Проверка переводов',assign:'Назначить задание',edit:'Изменить задание',join:'Приглашение',reset:"Новый пароль"};
+  const names={'teacher-library':'Библиотека наборов','task-issues':'Разбор',tests:'Тесты','test-preview':'Просмотр теста','test-attempt':'Проверочный тест',home:'Сегодня',grammar:'Темы',results:'Результаты',profile:'Профиль',students:'Ученики',student:'Ученик',theory:'Теория',practice:'Практика',report:'Отчёт',work:'Работа','student-work':'Работа ученика',notifications:'Уведомления','review-queue':'Проверка переводов',assign:'Назначить задание',edit:'Изменить задание',join:'Приглашение',reset:"Новый пароль"};
   const short={reported:'Косвенная речь',foundations:'Основы',present:'Present',past:'Past',future:'Future',contrasts:'Сопоставления',comparison:'Сравнения',passive:'Пассив',modals:'Модальные глаголы',conditionals:'Conditionals',inversion:'Инверсия',participles:'Причастия'};
   const text=route==='session'?document.title.replace(' — Grammar NOEON',''):route==='theory'?short[parts[1]]||'Теория':route==='results'&&parts[1]?'Отчёт':route==='grammar'&&parts[1]?GRAMMAR_SECTIONS[parts[1]]?.title||'Грамматика':names[route]||'Grammar NOEON';
   if(title.textContent!==text)title.textContent=text;
