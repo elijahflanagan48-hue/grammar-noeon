@@ -207,3 +207,43 @@ body[data-themed=lantern],[data-themed=lantern] .tt-stage{background:#0b0d10}
 .tt-card.tt-lantern .tt-art{min-height:clamp(260px,46vw,430px);background-position:50% 50%}
 @media(max-width:600px){[data-themed=lantern] .tt-page .assessment-question{padding:52px 18px 20px}[data-themed=lantern] .tt-page .assessment-question legend{left:18px;top:17px}[data-themed=lantern] .tt-page .assessment-question .prompt{font-size:1.3rem}[data-themed=lantern] .tt-trail b{font-size:15px}}
 @media print{[data-themed=lantern] .tt-title{min-height:0}}
+
+/* Dust and Neon (pack desert): комикс по фотографиям пейзажей из общественного достояния; героев и предметов сериала на картинках нет. */
+@font-face{font-family:Anton;src:url(themed/anton-lat.woff2)format('woff2');font-display:swap}
+body[data-themed=desert],[data-themed=desert] .tt-stage{background:#0d0e10}
+[data-themed=desert] .tt-shade{background:linear-gradient(180deg,rgba(10,11,13,.50),rgba(10,11,13,.12) 42%,rgba(10,11,13,0) 66%,rgba(10,11,13,.5))}
+[data-themed=desert] .tt-page{--surf:#f3ead2;--surf2:#e2d4b0;--tx:#14130f;--mut:#4a4434;--fade:#5a5340;--line:#8f8465;--line2:#14130f;--pri:#0f5a52;--pri-d:#0a423c;--pri-soft:#cfe0cf;--on-pri:#fff;--btn:#14130f;--btn-fg:#f7d774}
+[data-themed=desert] .tt-cover{justify-content:flex-start;align-items:flex-start;text-align:left;padding-top:7svh;min-height:min(98svh,920px)}
+[data-themed=desert] :is(.tt-cover h1,.tt-title h2),.tt-finale.tt-desert h2,.tt-card.tt-desert h2{font-family:Anton,Impact,sans-serif!important;font-weight:400!important;letter-spacing:.005em!important;text-transform:uppercase;color:#f7d774}
+[data-themed=desert] .tt-cover h1{margin:12px 0 18px;font-size:clamp(62px,15vw,148px)!important;line-height:.98;text-shadow:5px 5px 0 #0d0e10,0 0 30px rgba(0,0,0,.6)}
+[data-themed=desert] .tt-kicker,.tt-finale.tt-desert .tt-kicker,.tt-card.tt-desert .tt-kicker{display:inline-block;align-self:flex-start;padding:5px 12px;background:#0d0e10;color:#f3ead2;font:700 14px/1.5 inherit;font-family:inherit;letter-spacing:0;text-shadow:none}
+[data-themed=desert] :is(.tt-intro,.tt-title p){max-width:33rem;margin:0;padding:14px 18px;border:3px solid #0d0e10;background:#f3ead2;color:#14130f;font-size:1.06rem;line-height:1.5;text-align:left;text-shadow:none;box-shadow:6px 6px 0 #0d0e10}
+[data-themed=desert] .tt-note{max-width:33rem;margin:16px 0 0;padding:10px 14px;border:0;border-radius:0;background:#0d0e10;color:#ded3b6;text-align:left;text-shadow:none}
+[data-themed=desert] .tt-title{justify-content:flex-start;align-items:flex-start;text-align:left;min-height:92svh;padding:8svh 4px 40px}
+[data-themed=desert] .tt-title>span{padding:2px 14px;background:#f7d774;color:#0d0e10;font:400 24px/1.45 Anton,Impact,sans-serif;text-shadow:none}
+[data-themed=desert] .tt-title h2{margin:10px 0 18px;font-size:clamp(50px,11vw,104px);line-height:1;text-shadow:4px 4px 0 #0d0e10,0 0 26px rgba(0,0,0,.6)}
+[data-themed=desert] :is([data-chapter-scene=motel],[data-chapter-scene=sunset]) .tt-title{justify-content:flex-end;padding-bottom:clamp(40px,16svh,150px)}
+[data-themed=desert] :is(.tt-intro,.tt-title p){border-radius:0!important}
+[data-themed=desert] .tt-trail{box-shadow:none!important;border:3px solid #0d0e10;border-top:0;border-radius:0;background:#0d0e10}
+[data-themed=desert] .tt-trail button{border-radius:0;color:#ded3b6}
+[data-themed=desert] .tt-trail small{color:#b5ab90}
+[data-themed=desert] .tt-trail span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[data-themed=desert] .tt-trail b{display:block;font:400 17px/1.3 Anton,Impact,sans-serif}
+[data-themed=desert] .tt-trail [aria-current]{background:#f7d774;color:#0d0e10}
+[data-themed=desert] .tt-trail [aria-current] small,[data-themed=desert] .tt-trail [aria-current].done small{color:#3b3420}
+[data-themed=desert] .tt-page :is(.assessment-question,.assessment-actions,.test-note){border:4px solid #0d0e10;border-radius:0;background:#f3ead2;box-shadow:9px 9px 0 rgba(13,14,16,.92)}
+[data-themed=desert] .tt-page .assessment-question{margin-bottom:32px;padding:62px 24px 24px;background:radial-gradient(circle at 1.5px 1.5px,rgba(20,19,15,.12) 1px,transparent 1.4px) 0 0/7px 7px,#f3ead2}
+[data-themed=desert] .tt-page .assessment-question legend{top:-4px;left:-4px;padding:7px 16px;background:#0d0e10;color:#f7d774}
+[data-themed=desert] .tt-page .assessment-question :is(.prompt,.field,.choice-list,details){position:relative}
+[data-themed=desert] .tt-page .assessment-question .prompt{padding:14px 18px;border:3px solid #0d0e10;background:#fffaf0;color:#14130f}
+[data-themed=desert] .tt-page .answer-input{border:3px solid #0d0e10;border-radius:0;background:#fffaf0;color:#14130f}
+[data-themed=desert] .tt-page .answer-input:focus{outline-color:#0f7a6e}
+[data-themed=desert] .tt-page .choice-list label{border:2px solid #0d0e10;border-radius:0;background:#fffaf0}
+[data-themed=desert] .tt-page .choice-list label:has(:checked){border-color:#0f5a52;background:#e3efe2;box-shadow:inset 0 0 0 2px #0f5a52}
+[data-themed=desert] .tt-page .button{border-radius:0}
+[data-themed=desert] .tt-cover .test-resume{border-radius:0;background:#0d0e10}
+.tt-finale.tt-desert{border:4px solid #0d0e10;border-radius:0;padding-top:clamp(240px,48vw,430px)}
+.tt-card.tt-desert .tt-art{min-height:clamp(260px,46vw,430px);background-position:50% 70%}
+.tt-card.tt-desert h2{font-size:clamp(44px,9vw,84px);text-shadow:4px 4px 0 #0d0e10}
+@media(max-width:600px){[data-themed=desert] :is([data-chapter-scene=motel],[data-chapter-scene=sunset]) .tt-title{padding-bottom:210px}[data-themed=desert] .tt-page .assessment-question{padding:58px 14px 18px}[data-themed=desert] .tt-page .assessment-question .prompt{padding:12px 14px}[data-themed=desert] .tt-trail b{font-size:15px}}
+@media print{[data-themed=desert] .tt-title{min-height:0}}

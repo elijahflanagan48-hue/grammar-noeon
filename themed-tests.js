@@ -13,6 +13,16 @@ const NoeonThemed=(()=>{
       map:{at:'34% 50%',air:'motes',accent:'#f0b980'},
       letter:{at:'48% 60%',air:'motes',accent:'#a9cbe6'},
     },rests:[['hearth','Дорога на юг'],['table','Дорога к морю'],['map','Дорога к холоду'],['letter','Последний вечер']]},
+    desert:{scenes:{
+      road:{at:'50% 70%',air:'sand',accent:'#e9b13c'},
+      motel:{at:'56% 6%',air:'motes',accent:'#ff6a4d'},
+      city:{at:'56% 60%',air:'motes',accent:'#e9b13c'},
+      noon:{at:'58% 70%',air:'sand',accent:'#e9b13c'},
+      night:{at:'24% 40%',air:'fireflies',accent:'#8fd0a8'},
+      storm:{at:'50% 30%',air:'rain',accent:'#d8c878'},
+      snow:{at:'47% 70%',air:'snow',accent:'#c3d8de'},
+      sunset:{at:'40% 12%',air:'sand',accent:'#f0913a'},
+    }},
     lantern:{scenes:{
       boats:{at:'68% 45%',air:'motes',accent:'#d8b878'},
       school:{at:'62% 30%',air:'motes',accent:'#d8b878'},
@@ -112,7 +122,7 @@ const NoeonThemed=(()=>{
   const words=t=>WORDS[t.lang]||WORDS.ru;
   const cover=(t,title,note)=>`<header class="tt-cover"><p class="tt-kicker">${esc(t.topics)} · ${esc(t.level)}</p><h1>${esc(title)}</h1><p class="tt-intro">${esc(t.intro)}</p>${note}</header>`;
   const trail=(chapters,t)=>`<nav class="tt-trail" aria-label="${words(t).chapters}" style="--n:${chapters.length}">${chapters.map((c,k)=>`<button type="button"><i></i><b aria-hidden="true">${ROMAN[k]}</b><span>${esc(c.title)}</span><small data-tt-count="${k}" data-size="${c.count||5}">0/${c.count||5}</small></button>`).join('')}</nav>`;
-  const chapter=(c,k,inner)=>`<section class="tt-chapter" aria-labelledby="tt-ch-${k}"><div class="tt-title"><span aria-hidden="true">${ROMAN[k]}</span><h2 id="tt-ch-${k}">${esc(c.title)}</h2><p>${esc(c.caption)}</p></div>${inner}</section>`;
+  const chapter=(c,k,inner)=>`<section class="tt-chapter" data-chapter-scene="${esc(c.scene)}" aria-labelledby="tt-ch-${k}"><div class="tt-title"><span aria-hidden="true">${ROMAN[k]}</span><h2 id="tt-ch-${k}">${esc(c.title)}</h2><p>${esc(c.caption)}</p></div>${inner}</section>`;
   // topic:'passive' даёт всем вопросам одинаковые круглые скобки: разные скобки подсказывали бы, где пассив.
   // Пауза между главами: только картинка и одна строка, вопросов здесь нет.
   const rest=(t,k)=>{const r=(PACKS[pack(t.theme)].rests||[])[k];return r&&k<t.chapters.length-1?`<div class="tt-rest"><p>${esc(r[1])}</p></div>`:'';};
