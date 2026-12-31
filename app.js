@@ -379,7 +379,7 @@ const THEORY_SECTION_LINKS = {
   speaking: [["Что после глагола","speaking","sv-after"],["Say / tell","speaking","sv-say-tell"],["Speak / talk","speaking","sv-speak-talk"],["Выражения","speaking","sv-phrases"],["Ловушки и проверка","speaking","sv-traps"]],
   nouns: [["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"]],
   reported: [["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Reporting verbs", "reported", "rs14"], ["Сложные случаи", "reported", "rs20"]],
-  modals: [['Обзор','modals','mv-r1'],['Значения','modals','mv-r3'],['Обязанность','modals','mv-r7'],['Конструкции','modals','mv-r8']],
+  modals: [['Карта правила','modals','mv-desk'],['Как выбрать · форма','modals','mv-r11'],['Значения · просьбы','modals','mv-r3'],['Нужно · нельзя','modals','mv-r6'],['Догадка · прошлое','modals','mv-r4'],['Will · have to','modals','mv-r9'],['Фразы и проверка','modals','mv-pairs']],
   comparison: [
     ['Формы','comparison','формы-и-орфография'],
     ['Группа и артикли','comparison','превосходная-степень-и-группа'],
@@ -400,7 +400,7 @@ function theorySectionLinks(active) {
 }
 function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
   if(grammarSectionForTheory(active)==='tenses')return links.findIndex(link=>link[1]===active);
-  if(active==='modals'){const n=Number(anchor.replace('mv-r',''));return n>=8?3:n===7?2:n>=3?1:0;}
+  if(active==='modals')return modalsSectionIndex(anchor);
   if(active==='nouns')return nounsSectionIndex(anchor);
   if(active==='speaking')return speakingSectionIndex(anchor);
   if(active==='infinitive')return infinitiveSectionIndex(anchor);
@@ -421,6 +421,12 @@ function speakingSectionIndex(anchor) {
   const groups=[['sv-map','sv-after'],['sv-say-tell','sv-say','sv-tell','sv-reported','sv-orders','sv-direct','sv-tell-fixed','sv-tell-distinguish','sv-say-objects','sv-things-say','sv-hearsay'],['sv-speak-talk','sv-speak','sv-talk','sv-speak-ability','sv-phone','sv-speak-public','sv-talk-topic','sv-talk-chat','sv-talk-sense'],['sv-phrases','sv-phrasal'],['sv-traps','sv-check']];
   const index=groups.findIndex(group=>group.includes(anchor));
   return index<0?0:index;
+}
+function modalsSectionIndex(anchor) {
+  const id=String(anchor||'');if(!id||id==='mv-desk')return 0;
+  const order=['mv-r11','mv-r1','mv-r2','mv-r3','mv-ask','mv-r6','mv-r7','mv-r4','mv-r5','mv-r9','mv-r8'];
+  const el=document.querySelector(`.md [data-modal-id="${CSS.escape(id)}"]`),n=order.indexOf(el?.closest('.mv-sec')?.dataset.modalId||id);
+  return n<0?6:n<3?1:n<5?2:n<7?3:n<9?4:5;
 }
 function participlesSectionIndex(anchor) {
   const id=String(anchor||'');if(!id||id==='pt-kitchen')return 0;

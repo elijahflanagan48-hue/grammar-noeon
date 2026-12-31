@@ -122,3 +122,65 @@
 .mv .mv-table tbody tr:last-child td{border-bottom:0}
 @media(max-width:640px){.mv .mv-grid,.mv .mv-pair,.mv .mv-forms{grid-template-columns:minmax(0,1fr)}}
 @media print{.mv{--mv-bg:#fff;--mv-card:#fff;--mv-ink:#000;--mv-muted:#333;--mv-line:#bbb;--mv-head:#f3f3f3;--mv-zebra:#f3f3f3;--mv-accent:#164a3c;--mv-accent-soft:#edf5ef;--mv-bad:#842315;--mv-good:#164a3c}.mv .mv-scroll{overflow:visible}.mv .mv-table{min-width:0}.mv .mv-sec{break-inside:auto}}
+
+/* ---- Правило Modal Verbs (.md): карточки, подборы, шкалы. Цвета по смыслу, как на карте ---- */
+.md .md-ab{--c:var(--mv-ab);--cb:var(--mv-ab-bg)}.md .md-pe{--c:var(--mv-pe);--cb:var(--mv-pe-bg)}.md .md-du{--c:var(--mv-du);--cb:var(--mv-du-bg)}.md .md-of{--c:var(--mv-of);--cb:var(--mv-of-bg)}
+.md .md-ad{--c:var(--mv-ad);--cb:var(--mv-ad-bg)}.md .md-pr{--c:var(--mv-pr);--cb:var(--mv-pr-bg)}.md .md-rs{--c:var(--cd-rose);--cb:var(--cd-rose-bg)}
+.md .md-lv{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;letter-spacing:0;border-radius:999px;padding:3px 10px}
+.md .md-lb{background:var(--mv-ab-bg);color:var(--mv-ab)}.md .md-lm{background:var(--mv-of-bg);color:var(--mv-of)}.md .md-la{background:var(--mv-du-bg);color:var(--mv-du)}
+.md .md-legend{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0!important}.md .md-legend>span{border-radius:9px;padding:4px 11px;font-size:13px;font-weight:700;background:var(--cb);color:var(--c)}
+.md .cd-h3{margin:20px 0 4px}.md .sv-rows{margin-top:12px}
+.md .md-line{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:7px 0!important;font-size:15px;line-height:1.35}
+.md .md-p{border-radius:9px;padding:5px 10px;font-weight:700;background:var(--cb,var(--mv-card));color:var(--c,var(--mv-ink))}
+.md .md-p.md-n{background:var(--mv-card);border:1px solid var(--mv-line);color:var(--mv-ink);font-weight:600}
+.md .md-worlds .cd-world{background:linear-gradient(160deg,var(--cb),color-mix(in srgb,var(--cb) 55%,var(--mv-card)));border-color:color-mix(in srgb,var(--c) 40%,transparent)}
+.md .md-worlds .cd-wt{color:var(--c)}.md .md-worlds .md-x{background:var(--c);color:var(--mv-card)}.md .md-worlds .md-p.md-n{background:none;border:0;padding-left:3px}
+.md .cd-world small,.md .cd-bout small,.md .md-duo small{color:var(--mv-muted);font-size:14px}
+.md .md-big{font-size:20px;font-weight:700;letter-spacing:-.2px;line-height:1.35;margin:8px 0 4px!important}.md .md-big b,.md .md-sense p b{color:var(--c,var(--mv-accent))}
+.md .md-tip{font-size:14px;border-radius:10px;padding:8px 11px;background:var(--mv-head);margin:8px 0 0!important}
+.md .cd-bout{min-height:128px;align-content:start}
+.md .cd-axis[aria-label="Глагол"] .cd-ax,.md .cd-axis[aria-label="Модальный"] .cd-ax,.md .cd-axis[aria-label="Выражение"] .cd-ax{font-size:15.5px}
+/* пять правил */
+.md .md-rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(166px,1fr));gap:8px;margin:0 0 4px}
+.md .md-rulec{position:relative;border:1px solid var(--mv-line);border-radius:14px;padding:12px 13px;background:var(--mv-head);display:grid;gap:4px;align-content:start}
+.md .md-rulec>span{position:absolute;right:12px;top:8px;font-size:26px;font-weight:900;color:var(--mv-accent);opacity:.22}
+.md .md-rulec>b{font-size:14.5px;padding-right:24px}.md .md-rulec p{font-size:15px}.md .md-ok b{color:var(--mv-ab)}.md .md-no{color:var(--mv-du);font-size:14px!important}
+/* значения глагола */
+.md .md-word{font-size:30px;font-weight:900;letter-spacing:-1px;line-height:1.1}
+.md .md-senses{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:8px;margin-top:8px}
+.md .md-sense{border-radius:13px;padding:10px 12px;background:var(--cb);display:grid;gap:3px;align-content:start}
+.md .md-tag{justify-self:start;font-size:12px;font-weight:800;color:var(--mv-card);background:var(--c);border-radius:7px;padding:2px 8px}
+.md .md-sense p{font-size:15.5px;font-weight:600}.md .md-f{color:var(--c);font-size:14.5px}.md .cd-bout .md-sense small{color:var(--mv-ink);opacity:.82;font-size:13.5px}
+/* вежливость */
+.md .md-meter{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--mv-muted)}.md .md-meter i{width:34px;height:8px;border-radius:9px;background:var(--mv-line)}.md .md-meter i.on{background:var(--mv-pe)}.md .md-meter span{margin-left:6px}
+/* ступеньки */
+.md .md-stairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:end;margin:4px 0 10px}
+.md .md-stair{border-radius:14px 14px 6px 6px;padding:12px;background:var(--cb);border-top:5px solid var(--c);min-height:calc(104px + var(--h)*30px);display:grid;gap:2px;align-content:start}
+.md .md-stair b{color:var(--c);font-size:16.5px;line-height:1.2}.md .md-stair span{font-size:13.5px;font-weight:700}.md .md-stair small{font-size:13px;color:var(--mv-ink);opacity:.82}
+.md .md-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 12px}.md .md-duo>div{border:1px solid var(--mv-line);border-radius:14px;padding:10px 13px;background:var(--mv-head)}.md .md-ex{font-size:16px;margin:5px 0!important}
+/* ситуации */
+.md .md-signs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:0 0 6px}
+.md .md-sign{font:inherit;text-align:center;cursor:pointer;display:grid;gap:4px;justify-items:center;align-content:start;min-height:138px;border-radius:16px;padding:13px 10px;border:1px solid var(--mv-line);background:var(--mv-head);color:var(--mv-ink);transition:border-color .15s,background .2s}
+.md .md-sign:hover{border-color:var(--mv-accent)}.md .md-si{font-size:30px;line-height:1.1}.md .md-ss{font-size:14px;font-weight:600}
+.md .md-sa{display:grid;gap:2px;font-size:15px;font-weight:600;animation:cd-rise .25s ease}.md .md-sa[hidden]{display:none}.md .md-sa b{color:var(--c)}.md .md-sa small{font-size:12.5px;font-weight:500}
+.md .md-sign[aria-expanded="true"]{background:var(--cb);border-color:var(--c)}
+/* шкала уверенности */
+.md .md-fact{font-size:15px}
+.md .md-gauge{position:relative;height:14px;border-radius:99px;margin:14px 12px 2px;background:linear-gradient(90deg,var(--mv-du),var(--mv-of) 48%,var(--mv-ab))}
+.md .md-gauge i{position:absolute;top:50%;width:26px;height:26px;border-radius:50%;background:var(--mv-card);border:5px solid var(--mv-ink);transform:translate(-50%,-50%);animation:md-knob .35s ease}
+@keyframes md-knob{from{transform:translate(-50%,-50%) scale(.3)}}
+.md .md-ends{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mv-muted);margin:4px 0 0!important}
+/* will · would · shall */
+.md .md-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.md .md-three>div{border-radius:14px;padding:12px 14px;background:var(--cb)}.md .md-three b{font-size:22px;color:var(--c);letter-spacing:-.5px}.md .md-three p{font-size:15.5px;font-weight:600}.md .md-three small{font-size:13px}
+.md .ig-pp b{color:var(--c)}.md .md-small{font-size:13px;color:var(--mv-ink);opacity:.82}.md .ig-ru{color:var(--mv-ink);opacity:.82}
+.md .md-chipset{display:grid;grid-template-columns:repeat(auto-fill,minmax(212px,1fr));gap:7px;margin:8px 0 12px}.md .md-chipset>span{display:grid;align-content:start;border-radius:12px;padding:9px 12px;background:var(--cb)}.md .md-chipset b{color:var(--c);font-size:14.5px}.md .md-chipset small{font-size:13px}
+.md .md-src{padding:14px 20px}.md .md-src>summary{cursor:pointer;font-weight:800;min-height:28px}.md .md-src ul{margin-top:8px}
+.md .sv-v{max-width:104px}
+@media(max-width:640px){
+  .md .md-duo{grid-template-columns:1fr}.md .md-rules{grid-template-columns:1fr 1fr}.md .md-rulec:last-child{grid-column:1/-1}.md .md-signs{grid-template-columns:1fr 1fr}.md .md-senses{grid-template-columns:1fr}
+  .md .md-stairs{grid-template-columns:1fr;gap:5px}.md .md-stair{min-height:0;border-radius:12px;border-top:0;border-left:6px solid var(--c);margin-left:calc((3 - var(--h))*12px)}
+  .md .md-three{grid-template-columns:1fr}.md .md-chipset{grid-template-columns:1fr 1fr}.md .md-big{font-size:18.5px}.md .md-lv{font-size:10.5px;padding:2px 8px}
+}
+@media(prefers-reduced-motion:reduce){.md .md-gauge i,.md .md-sa{animation:none}}
+@media print{.md .cd-trap .cd-tg[hidden],.md .md-sa[hidden]{display:grid}}
+.md .ig-pp .ig-ru{color:var(--mv-ink);opacity:.86}

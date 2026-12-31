@@ -82,7 +82,7 @@ const MDM_ZONES = [
     ['be good at', 'be good at + -ing', 'хорошо умею', 'Max is good at drawing.', 'Макс хорошо рисует.', 'I’m not good at remembering names.', 'Я плохо запоминаю имена.', 'She is good at [cooking|cook|to cook].'],
     ['as … as I can', 'as + слово + as I can', 'как только могу', 'I’ll come as soon as I can.', 'Приду, как только смогу.', 'Run as fast as you can!', 'Беги изо всех сил!', 'Please call me as soon as you [can|will can|will be].', 'После as soon as will не ставим.'],
   ] },
-  { key: 'could', title: 'Умел: could', sub: 'умение в прошлом', icon: '🕰', lv: 2, row: 0, col: 1, ref: 'mv-r5', target: 'mv_S11', chips: [
+  { key: 'could', title: 'Умел: could', sub: 'умение в прошлом', icon: '🕰', lv: 2, row: 0, col: 1, ref: 'mv-able-past', target: 'mv_S11', chips: [
     ['could', 'could + глагол', 'умел вообще, в любой день', 'At six, Ada could read well.', 'В шесть лет Ада хорошо читала.', 'My uncle could repair any clock.', 'Мой дядя мог починить любые часы.', 'When I was a student, I [could|can|was able] sleep until noon.'],
     ['couldn’t', 'couldn’t + глагол', 'не умел или не удалось', 'We couldn’t find the hotel.', 'Мы не смогли найти отель.', 'I couldn’t swim until I was ten.', 'Я не умел плавать до десяти лет.', 'I looked everywhere, but I [couldn’t|can’t|didn’t could] find my keys.', 'В отрицании один раз или всегда — неважно.'],
     ['was able to', 'was / were able to + глагол', 'один раз удалось', 'The firemen were able to stop the fire.', 'Пожарные смогли остановить огонь.', 'Luckily, I was able to get a ticket.', 'К счастью, я смог достать билет.', 'The road was icy, but the driver [was able to|could|can] stop in time.', 'Один успешный раз — не could.'],
@@ -92,7 +92,7 @@ const MDM_ZONES = [
     ['could hardly', 'could hardly + глагол', 'едва мог', 'I could hardly hear you.', 'Я едва тебя слышал.', 'She was so tired she could hardly stand.', 'Она так устала, что едва стояла.', 'The bag was so heavy that I [could hardly|couldn’t hardly|hardly can] lift it.', 'Hardly уже отрицание: второго not не нужно.'],
     ['succeeded in', 'succeeded in + -ing', '= managed to, официально', 'They succeeded in saving the ship.', 'Им удалось спасти корабль.', 'He finally succeeded in passing the test.', 'Он наконец сдал экзамен.', 'She succeeded in [finding|find|to find] a cheaper flat.'],
   ] },
-  { key: 'able', title: 'Смогу: be able to', sub: 'там, где у can нет формы', icon: '🚀', lv: 2, row: 0, col: 2, ref: 'mv-r8', target: 'mv_S03', chips: [
+  { key: 'able', title: 'Смогу: be able to', sub: 'там, где у can нет формы', icon: '🚀', lv: 2, row: 0, col: 2, ref: 'mv-missing', target: 'mv_S03', chips: [
     ['will be able to', 'will be able to + глагол', 'смогу', 'You’ll be able to see it from the roof.', 'Ты сможешь увидеть это с крыши.', 'Will she be able to travel?', 'Она сможет путешествовать?', 'When you are eighteen, you [will be able to|will can|can able to] vote.'],
     ['won’t be able to', 'won’t be able to + глагол', 'не смогу', 'I won’t be able to come on Friday.', 'Я не смогу прийти в пятницу.', 'They won’t be able to pay us.', 'Они не смогут нам заплатить.', 'My car is at the garage, so I [won’t be able to|won’t can|don’t can] drive you tomorrow.'],
     ['have been able to', 'have / has been able to', 'могу до сих пор', 'Nobody has been able to explain it.', 'Никто пока не смог это объяснить.', 'I’ve been able to swim since I was five.', 'Я умею плавать с пяти лет.', 'So far nobody has [been able to|could|be able to] open this box.', 'У can нет формы V3.', '', 'mv_S04'],
@@ -102,7 +102,7 @@ const MDM_ZONES = [
     ['without being able to', 'предлог + being able to', 'не имея возможности', 'He left without being able to say goodbye.', 'Он ушёл, не успев попрощаться.', 'I’m tired of not being able to sleep.', 'Я устал от того, что не могу спать.', 'He was worried about not [being able to|can|be able to] pay the rent.', '', '', 'mv_S04'],
     ['be unable to', 'be unable to + глагол', '= not able to, официально', 'We are unable to answer your call.', 'Мы не можем ответить на ваш звонок.', 'The doctor was unable to help him.', 'Врач не смог ему помочь.', 'The office is closed, so we are [unable to|unable|not able] help you today.'],
   ] },
-  { key: 'permit', title: 'Можно ли?', sub: 'просим и даём разрешение', icon: '🔑', lv: 1, row: 0, col: 3, ref: 'mv-r3', target: 'mv_S05', chips: [
+  { key: 'permit', title: 'Можно ли?', sub: 'просим и даём разрешение', icon: '🔑', lv: 1, row: 0, col: 3, ref: 'mv-permit', target: 'mv_S05', chips: [
     ['Can I …?', 'Can I + глагол?', 'можно? — в обычной речи', 'Can I use your pen?', 'Можно твою ручку?', 'Can we sit here?', 'Можно нам сюда сесть?', 'Mum, [can I|I can|do I can] have an apple?'],
     ['Could I …?', 'Could I + глагол?', 'можно? — вежливо', 'Could I leave a bit earlier today?', 'Можно мне сегодня уйти чуть раньше?', 'Could I borrow your umbrella?', 'Можно одолжить ваш зонт?', 'Excuse me, could I [ask|to ask|asking] you something?', 'Это просьба сейчас, а не прошлое.'],
     ['May I …?', 'May I + глагол?', 'разрешите? — официально', 'May I come in?', 'Разрешите войти?', 'May I see your ticket, please?', 'Разрешите ваш билет?', 'Good morning. May I [speak|to speak|speaking] to Mr Hill?'],
@@ -114,7 +114,7 @@ const MDM_ZONES = [
     ['let · be let', 'let + кого + глагол', 'позволять', 'My parents let me stay out late.', 'Родители разрешают мне гулять допоздна.', 'Let me help you.', 'Давай помогу.', 'Dad doesn’t let us [use|to use|using] his computer.', 'После let глагол без to.'],
   ] },
 
-  { key: 'ask', title: 'Просьбы', sub: 'от друга до начальника', icon: '🙏', lv: 1, row: 1, col: 0, ref: 'mv-r3', target: 'mv_S06', chips: [
+  { key: 'ask', title: 'Просьбы', sub: 'от друга до начальника', icon: '🙏', lv: 1, row: 1, col: 0, ref: 'mv-ask', target: 'mv_S06', chips: [
     ['Can you …?', 'Can you + глагол?', 'просьба к своим', 'Can you hold this for a second?', 'Подержишь секунду?', 'Can you turn the music down?', 'Можешь сделать музыку тише?', 'Can you [pass|to pass|passing] the salt?'],
     ['Could you …?', 'Could you + глагол?', 'вежливая просьба', 'Could you say that again?', 'Не могли бы вы повторить?', 'Could you wait outside, please?', 'Не могли бы вы подождать снаружи?', 'Excuse me, [could you|you could|do you could] tell me the time?'],
     ['Will you …?', 'Will you + глагол?', 'попросить о действии сейчас', 'Will you close the door, please?', 'Закрой, пожалуйста, дверь.', 'Will you be quiet!', 'Да тише ты!', 'It’s cold. Will you [shut|to shut|shutting] the window?', 'Звучит твёрже, чем could you.'],
@@ -125,7 +125,7 @@ const MDM_ZONES = [
     ['I’d like you to', 'I’d like + кого + to + глагол', 'я бы хотел, чтобы вы…', 'I’d like you to meet my wife.', 'Познакомьтесь с моей женой.', 'We’d like you to start in June.', 'Мы хотели бы, чтобы вы начали в июне.', 'I’d like [you to read|that you read|you read] this first.', '«Хочу, чтобы ты» — без that.', 'mv-r9', 'mv_S29'],
     ['must в просьбе ✗', 'could you, а не you must', 'в просьбе must звучит как приказ', 'Could you send me the bill?', 'Пришлите мне, пожалуйста, счёт.', 'Could you help me with this box?', 'Поможете мне с этой коробкой?', 'You are talking to a waiter. [Could you|You must|Shall you] bring us some water, please?'],
   ] },
-  { key: 'offer', title: 'Предлагаем помощь', sub: 'shall, can, would you like', icon: '🤲', lv: 1, row: 1, col: 1, ref: 'mv-r9', target: 'mv_S30', chips: [
+  { key: 'offer', title: 'Предлагаем помощь', sub: 'shall, can, would you like', icon: '🤲', lv: 1, row: 1, col: 1, ref: 'mv-offer', target: 'mv_S30', chips: [
     ['Shall I …?', 'Shall I + глагол?', 'мне сделать это?', 'Shall I carry that for you?', 'Давайте я понесу?', 'Shall I make some tea?', 'Сделать чаю?', 'You look tired. [Shall I|Do I|Will I to] cook dinner tonight?'],
     ['Can I …? — помощь', 'Can I + глагол?', 'могу помочь', 'Can I help you with your bags?', 'Помочь вам с сумками?', 'Can I get you a drink?', 'Принести вам попить?', 'Good afternoon. Can I [help|to help|helping] you?', '', 'mv-r3', 'mv_S06'],
     ['Would you like …?', 'Would you like + что?', 'хотите?', 'Would you like some soup?', 'Хотите супа?', 'Would you like a seat?', 'Хотите присесть?', '[Would|Do|Will] you like a cup of tea? The water is hot.', 'Do you like tea? — вопрос о вкусе вообще.', '', 'mv_S29'],
@@ -135,7 +135,7 @@ const MDM_ZONES = [
     ['I could …', 'I could + глагол', 'могу, если хотите', 'I could meet you at the station.', 'Я мог бы встретить тебя на вокзале.', 'I could lend you some money.', 'Я мог бы одолжить тебе денег.', 'If you like, I [could drive|could driving|could to drive] you there.', '', 'mv-r3', 'mv_S07'],
     ['Do you want me to …?', 'Do you want me to + глагол?', 'мне это сделать?', 'Do you want me to stay?', 'Мне остаться?', 'Do you want me to turn it off?', 'Выключить?', 'Do you want [me to wait|I wait|that I wait] for you?', 'В США говорят так чаще, чем shall I.'],
   ] },
-  { key: 'idea', title: 'Предлагаем идею', sub: 'shall we, could, let’s', icon: '💡', lv: 1, row: 1, col: 2, ref: 'mv-r3', target: 'mv_S07', chips: [
+  { key: 'idea', title: 'Предлагаем идею', sub: 'shall we, could, let’s', icon: '💡', lv: 1, row: 1, col: 2, ref: 'mv-idea', target: 'mv_S07', chips: [
     ['Shall we …?', 'Shall we + глагол?', 'давайте?', 'Shall we go for a walk?', 'Пойдём погуляем?', 'Shall we start?', 'Начнём?', 'It’s a lovely day. [Shall|Will|Do] we have lunch outside?', '', 'mv-r9', 'mv_S30'],
     ['We could …', 'we could + глагол', 'можно было бы', 'We could go by boat.', 'Можно поплыть на лодке.', 'We could ask Nina.', 'Можно спросить Нину.', '“What shall we do tonight?” “We [could|must|had to] watch a film, for example.”'],
     ['You could try', 'you could + глагол', 'идея, а не совет', 'You could try the other key.', 'Попробуй другой ключ.', 'You could write to the manager.', 'Можно написать менеджеру.', 'One idea is a book. Or you [could give|could to give|could giving] her flowers.', 'Слабее, чем should.'],
@@ -146,7 +146,7 @@ const MDM_ZONES = [
     ['What shall we do?', 'слово + shall + I / we', 'спрашиваем, что делать', 'What shall we buy her?', 'Что ей купить?', 'Where shall I put this?', 'Куда это поставить?', 'What time [shall we|we shall|do we shall] meet?', '', 'mv-r9', 'mv_S30'],
     ['can always', 'can always + глагол', 'всегда можно…', 'We can always come back later.', 'Всегда можно вернуться позже.', 'You can always call me.', 'Ты всегда можешь мне позвонить.', 'If the shop is closed, we can [always go|always to go|always going] home.'],
   ] },
-  { key: 'advice', title: 'Совет: should', sub: 'should, ought to, вопрос совета', icon: '🧭', lv: 1, row: 1, col: 3, ref: 'mv-r6', target: 'mv_S08', chips: [
+  { key: 'advice', title: 'Совет: should', sub: 'should, ought to, вопрос совета', icon: '🧭', lv: 1, row: 1, col: 3, ref: 'mv-should', target: 'mv_S08', chips: [
     ['should', 'should + глагол', 'стоит, лучше', 'You should drink more water.', 'Тебе стоит пить больше воды.', 'He should be more careful.', 'Ему стоит быть осторожнее.', 'You look ill. You [should see|should to see|should seeing] a doctor.'],
     ['shouldn’t', 'shouldn’t + глагол', 'не стоит', 'You shouldn’t eat so fast.', 'Не стоит есть так быстро.', 'Children shouldn’t watch this film.', 'Детям не стоит смотреть этот фильм.', 'You [shouldn’t|don’t should|not should] drive when you’re tired.'],
     ['ought to', 'ought to + глагол', '= should', 'You ought to thank her.', 'Тебе следует её поблагодарить.', 'We ought to leave soon.', 'Нам пора бы уходить.', 'You ought [to apologise|apologise|apologising] to your aunt.', 'Единственный из этой группы с to.'],
@@ -164,7 +164,7 @@ const MDM_ZONES = [
     ['Do I have to …?', 'do / does + кто + have to?', 'вопрос', 'Do I have to sign this?', 'Мне нужно это подписать?', 'Does she have to leave now?', 'Ей надо уйти сейчас?', '[Do we have to|Have we to|Do we must] pay in cash?', 'Must I…? звучит формально.', 'mv-r8', 'mv_S22'],
     ['had to', 'had to + глагол', 'пришлось', 'We had to cancel the trip.', 'Нам пришлось отменить поездку.', 'Did you have to wait long?', 'Тебе пришлось долго ждать?', 'Last week I [had to|must|have to] go to the dentist.', 'У must нет прошедшего времени.', 'mv-r5', 'mv_S12'],
     ['will have to', 'will have to + глагол', 'придётся', 'You will have to change trains.', 'Вам придётся сделать пересадку.', 'We’ll have to buy a new one.', 'Нам придётся купить новый.', 'The last bus has gone. We’ll [have to|must|had to] walk.', '', 'mv-r5', 'mv_S12'],
-    ['have got to', 'have got to + глагол', '= have to, в разговоре', 'I’ve got to go.', 'Мне пора идти.', 'She’s got to finish it today.', 'Ей надо закончить это сегодня.', 'It’s nine already. I’ve got [to run|run|running]!', 'Вопрос: Have you got to go?', 'mv-r8', 'mv_S22'],
+    ['have got to', 'have got to + глагол', '= have to, в разговоре', 'I’ve got to go.', 'Мне пора идти.', 'She’s got to finish it today.', 'Ей надо закончить это сегодня.', 'It’s nine already. I’ve got [to run|run|running]!', 'Вопрос: Have you got to go?', 'mv-have-got', 'mv_S22'],
     ['must: приглашение', 'you must + глагол', 'очень советую', 'You must try this cake!', 'Обязательно попробуй этот торт!', 'You must come and see us.', 'Обязательно приезжайте в гости.', 'The film is wonderful. You [must see|must to see|must seeing] it!', 'Это не приказ, а горячий совет.'],
     ['must be done', 'must / have to + be + V3', 'это нужно сделать', 'The form must be signed.', 'Анкету нужно подписать.', 'Pets have to be kept on a lead.', 'Животных нужно держать на поводке.', 'All bags must [be checked|checked|to be checked] before the flight.', '', 'mv-r2'],
     ['be obliged to', 'be obliged to + глагол', 'обязан по закону', 'Drivers are obliged to wear seat belts.', 'Водители обязаны пристёгиваться.', 'You are not obliged to answer.', 'Вы не обязаны отвечать.', 'By law, the company is obliged [to pay|pay|paying] for the damage.', 'Официальный стиль.'],
@@ -255,7 +255,7 @@ const MDM_ZONES = [
     ['should have arrived', 'should have + V3', 'уже должен был, ожидали', 'The parcel should have arrived yesterday.', 'Посылка должна была прийти вчера.', 'They should have finished by now.', 'Они уже должны были закончить.', 'It’s eight. The plane [should have landed|should landed|should has landed] an hour ago.', 'Не упрёк, а ожидание.'],
     ['How could you …?', 'how could you + глагол / have + V3', 'как ты мог?', 'How could you forget my birthday?', 'Как ты мог забыть про мой день рождения?', 'How could you have been so careless?', 'Как ты мог быть таким невнимательным?', 'How could you [say|to say|said] such a thing?'],
   ] },
-  { key: 'needless', title: 'Сделали зря', sub: 'needn’t have и didn’t need to', icon: '🧺', lv: 3, row: 4, col: 1, ref: 'mv-r5', target: 'mv_S14', chips: [
+  { key: 'needless', title: 'Сделали зря', sub: 'needn’t have и didn’t need to', icon: '🧺', lv: 3, row: 4, col: 1, ref: 'mv-neednt-have', target: 'mv_S14', chips: [
     ['needn’t have done', 'needn’t have + V3', 'сделали, но было не нужно', 'You needn’t have cooked. We’ve eaten.', 'Зря ты готовила. Мы уже поели.', 'I needn’t have brought my umbrella.', 'Зря я взял зонт.', 'It didn’t rain at all. We needn’t [have taken|took|to have taken] our coats.'],
     ['didn’t need to do', 'didn’t need to + глагол', 'не нужно было; часто и не сделали', 'I didn’t need to cook, so I had a rest.', 'Готовить было не нужно, и я отдохнул.', 'We didn’t need to book. It was half empty.', 'Бронировать было не нужно. Там было полупусто.', 'We had plenty of food, so we didn’t [need to go|need go|needed to go] shopping.', 'Сама форма не говорит, сделали или нет.'],
     ['didn’t have to do', 'didn’t have to + глагол', '= didn’t need to', 'He didn’t have to wait. The bus was there.', 'Ему не пришлось ждать. Автобус уже стоял.', 'We didn’t have to change trains.', 'Нам не пришлось делать пересадку.', 'It was free, so we [didn’t have to|hadn’t to|didn’t had to] pay.', '', '', 'mv_S12'],
@@ -284,7 +284,7 @@ const MDM_ZONES = [
     ['wish … could', 'wish + кто + could', 'жаль, что не могу', 'I wish I could stay.', 'Жаль, что я не могу остаться.', 'I wish we could have met him.', 'Жаль, что мы не смогли с ним встретиться.', 'I wish I [could|can|will] speak Italian.', '', 'mv-r9', 'mv_S29'],
   ] },
 
-  { key: 'better', title: 'Had better', sub: 'совет с предупреждением', icon: '⚠️', lv: 2, row: 5, col: 0, ref: 'mv-r8', target: 'mv_S25', chips: [
+  { key: 'better', title: 'Had better', sub: 'совет с предупреждением', icon: '⚠️', lv: 2, row: 5, col: 0, ref: 'mv-better', target: 'mv_S25', chips: [
     ['had better', 'had better + глагол', 'лучше бы, а то…', 'You’d better take a coat. It’s freezing.', 'Возьми-ка пальто. Очень холодно.', 'We’d better hurry.', 'Нам лучше поторопиться.', 'You’d better [phone|to phone|phoning] her, or she’ll be angry.', 'Had здесь не о прошлом.'],
     ['had better not', 'had better not + глагол', 'лучше не надо', 'You’d better not be late.', 'Лучше не опаздывай.', 'I’d better not eat any more.', 'Мне лучше больше не есть.', 'We had [better not|not better|better don’t] make a noise. Grandma is asleep.', 'Not стоит после better.'],
     ['Hadn’t we better …?', 'hadn’t + кто + better?', 'не лучше ли нам…?', 'Hadn’t we better wait?', 'Не лучше ли подождать?', 'Hadn’t you better lock the door?', 'Может, тебе лучше запереть дверь?', '[Hadn’t we better|Don’t we better|Haven’t we better] ask first?', 'Редко, в основном в британском.'],
@@ -292,7 +292,7 @@ const MDM_ZONES = [
     ['had better ≠ should', 'угроза ≠ общий совет', 'had better — о конкретном случае', 'People should read more.', 'Людям стоит больше читать.', 'You’d better read this letter now.', 'Прочти-ка это письмо сейчас.', 'As a rule, children [should|had better|would rather] sleep nine hours a night.', 'Об общих советах had better не говорят.'],
     ['had better be done', 'had better be + V3', 'пассив', 'This had better be true.', 'Надеюсь, это правда.', 'The fish had better be eaten today.', 'Рыбу лучше съесть сегодня.', 'The medicine had better [be kept|kept|to be kept] in the fridge.'],
   ] },
-  { key: 'rather', title: 'Would rather', sub: 'would rather, would prefer', icon: '⚖️', lv: 2, row: 5, col: 1, ref: 'mv-r8', target: 'mv_S26', chips: [
+  { key: 'rather', title: 'Would rather', sub: 'would rather, would prefer', icon: '⚖️', lv: 2, row: 5, col: 1, ref: 'mv-rather', target: 'mv_S26', chips: [
     ['would rather', 'would rather + глагол', 'лучше я…', 'I’d rather sit by the window.', 'Я лучше сяду у окна.', 'We’d rather eat at home.', 'Мы лучше поедим дома.', 'I’d rather [stay|to stay|staying] in tonight.'],
     ['would rather not', 'would rather not + глагол', 'лучше не буду', 'I’d rather not say.', 'Я предпочёл бы не говорить.', 'She’d rather not come.', 'Она предпочла бы не приходить.', 'I’d [rather not|not rather|rather don’t] talk about it.'],
     ['would rather … than', 'would rather + глагол + than + глагол', 'лучше это, чем то', 'I’d rather walk than wait.', 'Лучше пойду пешком, чем ждать.', 'He’d rather lose than cheat.', 'Он лучше проиграет, чем станет обманывать.', 'I’d rather read [than|that|then] watch TV.'],
@@ -303,7 +303,7 @@ const MDM_ZONES = [
     ['prefer … to', 'prefer + что / -ing + to', 'мне больше нравится (вообще)', 'I prefer tea to coffee.', 'Я люблю чай больше, чем кофе.', 'She prefers walking to driving.', 'Ей больше нравится ходить пешком, чем ездить.', 'He prefers cats [to|than|that] dogs.', 'Prefer A to B, но rather A than B.'],
     ['would sooner', 'would sooner + глагол', '= would rather', 'I’d sooner starve than eat that.', 'Лучше буду голодать, чем есть это.', 'She’d sooner stay here.', 'Она лучше останется здесь.', 'I’d sooner [walk|to walk|walking] than take that bus again.'],
   ] },
-  { key: 'supposed', title: 'Положено: be supposed to', sub: 'так договорились, так говорят', icon: '📋', lv: 2, row: 5, col: 2, ref: 'mv-r8', target: 'mv_S24', chips: [
+  { key: 'supposed', title: 'Положено: be supposed to', sub: 'так договорились, так говорят', icon: '📋', lv: 2, row: 5, col: 2, ref: 'mv-supposed', target: 'mv_S24', chips: [
     ['be supposed to', 'am / is / are supposed to', 'положено, договорились', 'I’m supposed to be at work now.', 'Я вообще-то должен быть на работе.', 'You’re supposed to take your shoes off.', 'Здесь положено снимать обувь.', 'What time are we [supposed to|suppose to|supposed] arrive?'],
     ['was supposed to', 'was / were supposed to', 'должен был, но не вышло', 'We were supposed to meet at six.', 'Мы должны были встретиться в шесть.', 'It was supposed to be a surprise.', 'Это должен был быть сюрприз.', 'You [were supposed to|are supposed to|supposed to] call me yesterday. What happened?'],
     ['is supposed to be', 'be supposed to be', 'говорят, что', 'The food there is supposed to be great.', 'Говорят, там отличная еда.', 'This lake is supposed to be very deep.', 'Говорят, это озеро очень глубокое.', 'I haven’t seen the film, but it’s supposed [to be|being|be] funny.'],
@@ -315,16 +315,16 @@ const MDM_ZONES = [
   ] },
   { key: 'aspect', title: 'Другие заместители', sub: 'be about to, be willing to, tend to', icon: '🧰', lv: 3, row: 5, col: 3, ref: 'mv-r8', target: 'mv_S22', chips: [
     ['be going to', 'be going to + глагол', 'собираюсь; вот-вот случится', 'I’m going to paint this door.', 'Я собираюсь покрасить эту дверь.', 'Careful! It’s going to fall.', 'Осторожно! Сейчас упадёт.', 'Look at that boy! He’s [going to|will|going] jump!', '', 'mv-r9', 'mv_S27'],
-    ['be about to', 'be about to + глагол', 'вот-вот', 'We’re about to leave.', 'Мы как раз уходим.', 'I was about to call you.', 'Я как раз собирался тебе позвонить.', 'Quick! The film is about [to begin|begin|beginning].', '', 'mv-r9', 'mv_S27'],
-    ['be willing to', 'be willing to + глагол', 'готов, согласен', 'Are you willing to travel for work?', 'Вы готовы ездить по работе?', 'He wasn’t willing to share.', 'Он не хотел делиться.', 'I’m willing [to help|help|helping] if you need me.', '', 'mv-r9', 'mv_S28'],
-    ['tend to', 'tend to + глагол', 'обычно, как правило', 'I tend to wake up early.', 'Обычно я просыпаюсь рано.', 'Big dogs tend to be calm.', 'Большие собаки обычно спокойные.', 'People tend [to forget|forget|forgetting] names.', '', 'mv-r3', 'mv_S04'],
-    ['dare', 'daren’t / don’t dare (to)', 'осмелиться', 'I daren’t look down.', 'Я боюсь посмотреть вниз.', 'She didn’t dare to speak.', 'Она не осмелилась заговорить.', 'How dare you [speak|to speak|speaking] to me like that!', 'Ведёт себя и как модальный, и как обычный глагол.', 'mv-r1', 'mv_S01'],
-    ['used to', 'used to + глагол', 'раньше, а теперь нет', 'I used to have long hair.', 'Раньше у меня были длинные волосы.', 'Did you use to live here?', 'Ты раньше здесь жил?', 'There [used to be|used be|use to being] a cinema here, but they closed it.', '', 'mv-r1', 'mv_S11'],
-    ['be used to ≠ used to', 'be used to + -ing', 'привык', 'I’m used to getting up early.', 'Я привык рано вставать.', 'She isn’t used to living alone.', 'Она не привыкла жить одна.', 'He works at night. He’s used to [sleeping|sleep|slept] in the day.', '', 'mv-r1', 'mv_S01'],
-    ['happen to', 'happen to + глагол', 'случайно', 'Do you happen to know his name?', 'Ты случайно не знаешь, как его зовут?', 'I happened to see her in town.', 'Я случайно встретил её в городе.', 'Do you happen [to have|have|having] a pen?', '', 'mv-r3', 'mv_S06'],
+    ['be about to', 'be about to + глагол', 'вот-вот', 'We’re about to leave.', 'Мы как раз уходим.', 'I was about to call you.', 'Я как раз собирался тебе позвонить.', 'Quick! The film is about [to begin|begin|beginning].', '', 'mv-phrases', 'mv_S27'],
+    ['be willing to', 'be willing to + глагол', 'готов, согласен', 'Are you willing to travel for work?', 'Вы готовы ездить по работе?', 'He wasn’t willing to share.', 'Он не хотел делиться.', 'I’m willing [to help|help|helping] if you need me.', '', 'mv-phrases', 'mv_S28'],
+    ['tend to', 'tend to + глагол', 'обычно, как правило', 'I tend to wake up early.', 'Обычно я просыпаюсь рано.', 'Big dogs tend to be calm.', 'Большие собаки обычно спокойные.', 'People tend [to forget|forget|forgetting] names.', '', 'mv-phrases', 'mv_S04'],
+    ['dare', 'daren’t / don’t dare (to)', 'осмелиться', 'I daren’t look down.', 'Я боюсь посмотреть вниз.', 'She didn’t dare to speak.', 'Она не осмелилась заговорить.', 'How dare you [speak|to speak|speaking] to me like that!', 'Ведёт себя и как модальный, и как обычный глагол.', 'mv-dare', 'mv_S01'],
+    ['used to', 'used to + глагол', 'раньше, а теперь нет', 'I used to have long hair.', 'Раньше у меня были длинные волосы.', 'Did you use to live here?', 'Ты раньше здесь жил?', 'There [used to be|used be|use to being] a cinema here, but they closed it.', '', 'mv-used-to', 'mv_S11'],
+    ['be used to ≠ used to', 'be used to + -ing', 'привык', 'I’m used to getting up early.', 'Я привык рано вставать.', 'She isn’t used to living alone.', 'Она не привыкла жить одна.', 'He works at night. He’s used to [sleeping|sleep|slept] in the day.', '', 'mv-would-past', 'mv_S01'],
+    ['happen to', 'happen to + глагол', 'случайно', 'Do you happen to know his name?', 'Ты случайно не знаешь, как его зовут?', 'I happened to see her in town.', 'Я случайно встретил её в городе.', 'Do you happen [to have|have|having] a pen?', '', 'mv-phrases', 'mv_S06'],
   ] },
 
-  { key: 'will', title: 'Will', sub: 'решение, прогноз, обещание', icon: '🔮', lv: 1, row: 6, col: 0, ref: 'mv-r9', target: 'mv_S27', chips: [
+  { key: 'will', title: 'Will', sub: 'решение, прогноз, обещание', icon: '🔮', lv: 1, row: 6, col: 0, ref: 'mv-will', target: 'mv_S27', chips: [
     ['will: решение', 'I’ll + глагол', 'решил только что', 'I’ll have the soup, please.', 'Мне, пожалуйста, суп.', 'It’s hot in here. I’ll open a window.', 'Здесь жарко. Открою окно.', 'The baby is crying. I [’ll go|go|’m go] and see.'],
     ['will: прогноз', 'will + глагол', 'думаю, что так будет', 'I think it’ll be a good year.', 'Думаю, год будет хорошим.', 'You’ll love this place.', 'Тебе здесь понравится.', 'I’m sure she [will pass|passes will|will passes] the exam next week.'],
     ['will: обещание', 'I’ll / I won’t + глагол', 'обещаю', 'I’ll always love you.', 'Я всегда буду тебя любить.', 'I won’t tell anyone.', 'Я никому не скажу.', 'I promise I [won’t|don’t|shan’t to] be late again.'],
@@ -334,7 +334,7 @@ const MDM_ZONES = [
     ['will be done', 'will be + V3', 'пассив', 'The road will be opened soon.', 'Дорогу скоро откроют.', 'You’ll be paid on Friday.', 'Вам заплатят в пятницу.', 'The winners will [be told|tell|told] tomorrow.'],
     ['will в вопросе', 'Will + кто + глагол?', 'вопрос о будущем', 'Will there be enough chairs?', 'Стульев хватит?', 'When will they come back?', 'Когда они вернутся?', '[Will she|Does she will|She will] be at the party on Friday?'],
   ] },
-  { key: 'refuse', title: 'Не хочет и не работает', sub: 'won’t и wouldn’t', icon: '🙅', lv: 2, row: 6, col: 1, ref: 'mv-r9', target: 'mv_S28', chips: [
+  { key: 'refuse', title: 'Не хочет и не работает', sub: 'won’t и wouldn’t', icon: '🙅', lv: 2, row: 6, col: 1, ref: 'mv-wont', target: 'mv_S28', chips: [
     ['won’t: человек', 'won’t + глагол', 'отказывается', 'She won’t listen to anyone.', 'Она никого не хочет слушать.', 'My son won’t eat fish.', 'Мой сын ни в какую не ест рыбу.', 'I’ve asked him twice, but he [won’t help|isn’t help|won’t helps].'],
     ['won’t: предмет', 'won’t + глагол', 'не слушается', 'The car won’t start.', 'Машина не заводится.', 'This window won’t close.', 'Это окно не закрывается.', 'I’ve pushed hard, but the box [won’t|mustn’t|shouldn’t] move.', 'Как будто предмет «не хочет».'],
     ['wouldn’t: прошлое', 'wouldn’t + глагол', 'отказывался тогда', 'The key wouldn’t turn.', 'Ключ не поворачивался.', 'He wouldn’t say why.', 'Он не хотел говорить почему.', 'I was cold this morning because the heater [wouldn’t work|won’t work|wouldn’t worked].'],
@@ -343,7 +343,7 @@ const MDM_ZONES = [
     ['will not: твёрдо', 'will not + глагол', 'твёрдое «нет»', 'I will not sign this.', 'Я не буду это подписывать.', 'We will not give up.', 'Мы не сдадимся.', 'I will [not|don’t|no] go back there. Never!'],
     ['wouldn’t dream of', 'wouldn’t dream of + -ing', 'и в мыслях нет', 'I wouldn’t dream of asking him.', 'Мне бы и в голову не пришло его просить.', 'She wouldn’t dream of lying.', 'Ей бы и в голову не пришло врать.', 'I wouldn’t dream of [selling|sell|to sell] my piano.'],
   ] },
-  { key: 'would', title: 'Would', sub: 'вежливо, раньше, в пересказе', icon: '🎩', lv: 2, row: 6, col: 2, ref: 'mv-r9', target: 'mv_S29', chips: [
+  { key: 'would', title: 'Would', sub: 'вежливо, раньше, в пересказе', icon: '🎩', lv: 2, row: 6, col: 2, ref: 'mv-would', target: 'mv_S29', chips: [
     ['would like', 'would like + что / to + глагол', 'хотел бы', 'I’d like a room with a view.', 'Я хотел бы номер с видом.', 'We’d like to order now.', 'Мы хотели бы заказать.', 'I’d like [to speak|speak|speaking] to the manager, please.'],
     ['would like ≠ like', 'хочу сейчас ≠ люблю', 'разный смысл', 'I like swimming.', 'Я люблю плавать.', 'I’d like to swim now.', 'Я хотел бы сейчас поплавать.', 'I’m thirsty. I[’d like| like|’m like] some water, please.'],
     ['would love / hate to', 'would love / hate to + глагол', 'очень хотел бы / не хотел бы', 'I’d love to see Iceland.', 'Я очень хотел бы увидеть Исландию.', 'I’d hate to live there.', 'Я бы ни за что не хотел там жить.', '“Come to dinner on Sunday!” “I’d love [to|it to|coming]!”'],
@@ -353,7 +353,7 @@ const MDM_ZONES = [
     ['Would it be OK if …?', 'would it be OK / all right if + Past', 'очень вежливо о разрешении', 'Would it be OK if I left early?', 'Ничего, если я уйду пораньше?', 'Would it be all right if we sat here?', 'Ничего, если мы здесь сядем?', 'Would it be OK if I [opened|will open|opening] the window?', 'После if — прошедшая форма.', '', 'mv_S05'],
     ['I would say', 'I would say / think', 'смягчаем мнение', 'I’d say it costs about fifty.', 'Я бы сказал, стоит около пятидесяти.', 'I’d think twice about that.', 'Я бы дважды подумал.', 'I [would say|will to say|would to say] she’s about thirty.'],
   ] },
-  { key: 'shall', title: 'Shall и официальный стиль', sub: 'законы, договоры, письма', icon: '📜', lv: 3, row: 6, col: 3, ref: 'mv-r9', target: 'mv_S30', chips: [
+  { key: 'shall', title: 'Shall и официальный стиль', sub: 'законы, договоры, письма', icon: '📜', lv: 3, row: 6, col: 3, ref: 'mv-shall', target: 'mv_S30', chips: [
     ['I / we shall', 'I / we shall + глагол', '= will, старомодно', 'We shall never forget you.', 'Мы никогда вас не забудем.', 'I shall be brief.', 'Я буду краток.', 'We [shall|shall to|are shall] return to this question later.'],
     ['shall в договоре', 'he / she / it shall', 'обязан по договору', 'The tenant shall pay on the first of each month.', 'Арендатор обязан платить первого числа.', 'All members shall have one vote.', 'Каждый участник имеет один голос.', 'The contract says that the buyer shall [pay|to pay|pays] in full.'],
     ['shan’t', 'shan’t + глагол', '= shall not', 'I shan’t be long.', 'Я ненадолго.', 'We shan’t need the car.', 'Машина нам не понадобится.', 'I [shan’t|don’t shall|shalln’t] forget your kindness.', 'Только британский, сейчас редко.'],
@@ -364,7 +364,7 @@ const MDM_ZONES = [
     ['so that … can / could', 'so that + кто + can / could', 'чтобы', 'Speak up so that we can hear you.', 'Говори громче, чтобы мы тебя слышали.', 'I left a key so that she could get in.', 'Я оставил ключ, чтобы она могла войти.', 'He turned on the light so that he [could|can|could to] read.', '', 'mv-r3', 'mv_S04'],
   ] },
 
-  { key: 'short', title: 'Вопрос и ответ', sub: 'без do; краткие ответы и хвостики', icon: '💬', lv: 1, row: 7, col: 0, ref: 'mv-r2', target: 'mv_S02', chips: [
+  { key: 'short', title: 'Вопрос и ответ', sub: 'без do; краткие ответы и хвостики', icon: '💬', lv: 1, row: 7, col: 0, ref: 'mv-short', target: 'mv_S02', chips: [
     ['вопрос', 'модальный + кто + глагол?', 'модальный выходит вперёд', 'Can your dad drive?', 'Твой папа умеет водить?', 'Where can I pay?', 'Где можно заплатить?', '[Can your sister|Does your sister can|Do your sister can] play chess?'],
     ['отрицание', 'модальный + not + глагол', 'без don’t', 'He can’t cook.', 'Он не умеет готовить.', 'They might not agree.', 'Возможно, они не согласятся.', 'She [can’t|doesn’t can|don’t can] ride a horse.'],
     ['краткий ответ', 'Yes, I can. / No, I can’t.', 'повторяем модальный', '“Can he sing?” “Yes, he can.”', '— Он умеет петь? — Да.', '“Must we go?” “Yes, you must.”', '— Нам обязательно идти? — Да.', '“Could you see the stage?” “No, I [couldn’t|didn’t|don’t].”'],
@@ -393,7 +393,7 @@ const MDM_ZONES = [
     ['shouldn’t · don’t have to', 'не стоит · не обязательно', 'совет и отсутствие обязанности', 'You shouldn’t work so late.', 'Не стоит работать так поздно.', 'You don’t have to work late today.', 'Сегодня не нужно работать допоздна.', 'You [shouldn’t|don’t have to|needn’t] lie to your friends. It’s wrong.', '', 'mv-r6', 'mv_S18'],
     ['I don’t think … must', 'I don’t think + have to', 'отрицаем think', 'I don’t think we have to pay.', 'По-моему, платить не нужно.', 'I don’t suppose you could help?', 'Вы не могли бы помочь?', 'I [don’t think we need|think we don’t need to|think don’t we need] a map.'],
   ] },
-  { key: 'phrases', title: 'Готовые фразы', sub: 'учим целиком', icon: '🎁', lv: 3, row: 7, col: 3, ref: 'mv-r3', target: 'mv_S00', chips: [
+  { key: 'phrases', title: 'Готовые фразы', sub: 'учим целиком', icon: '🎁', lv: 3, row: 7, col: 3, ref: 'mv-phrases', target: 'mv_S00', chips: [
     ['can’t help doing', 'can’t help + -ing', 'не могу удержаться', 'I can’t help laughing.', 'Не могу удержаться от смеха.', 'She couldn’t help crying.', 'Она не могла сдержать слёз.', 'He’s so funny. I can’t help [smiling|smile|to smile].'],
     ['can’t stand', 'can’t stand + что / -ing', 'терпеть не могу', 'I can’t stand the noise.', 'Терпеть не могу этот шум.', 'He can’t stand waiting.', 'Он терпеть не может ждать.', 'I can’t stand [getting|get|got] up early.'],
     ['can’t wait to', 'can’t wait to + глагол', 'жду не дождусь', 'I can’t wait to see you!', 'Жду не дождусь нашей встречи!', 'The kids can’t wait for summer.', 'Дети ждут не дождутся лета.', 'We can’t wait [to move|move|moving] into our new flat.'],
@@ -405,7 +405,7 @@ const MDM_ZONES = [
     ['How can I help?', 'how can / may I help', 'в магазине, по телефону', 'Good morning. How can I help?', 'Доброе утро. Чем могу помочь?', 'That will do, thank you.', 'Этого достаточно, спасибо.', 'Hello, this is City Bank. How [can I|I can|do I can] help you?'],
   ] },
 
-  { key: 'pairs', title: 'Похожие, но разные', sub: 'сравните две фразы', icon: '🪢', lv: 2, row: 8, col: 0, span: 2, ref: 'mv-r11', target: 'mv_S00', chips: [
+  { key: 'pairs', title: 'Похожие, но разные', sub: 'сравните две фразы', icon: '🪢', lv: 2, row: 8, col: 0, span: 2, ref: 'mv-pairs', target: 'mv_S00', chips: [
     ['must be ≠ must do', 'догадка ≠ обязанность', 'один глагол, два смысла', 'You must be tired after the trip.', 'Ты, наверное, устал после поездки.', 'You must be home by ten.', 'Ты должен быть дома к десяти.', 'You’ve worked all day. You [must be|can’t be|needn’t be] hungry.'],
     ['could ≠ was able to', 'умел вообще ≠ один раз удалось', 'сколько раз?', 'As a boy, he could climb any tree.', 'Мальчиком он мог залезть на любое дерево.', 'He was able to climb out of the window.', 'Ему удалось вылезти через окно.', 'The boat sank, but everybody [was able to|could|can] swim to the beach.', '', 'mv-r5', 'mv_S11'],
     ['should ≠ must', 'совет ≠ нет выбора', 'есть ли выбор?', 'You should try yoga.', 'Попробуй йогу.', 'You must pay by Friday, or you’ll lose the flat.', 'Заплатить нужно до пятницы, иначе потеряете квартиру.', 'It’s only my opinion, but I think you [should|must|had to] talk to him.', '', 'mv-r6', 'mv_S18'],
@@ -419,7 +419,7 @@ const MDM_ZONES = [
     ['would ≠ used to', 'действие ≠ действие и состояние', 'раньше', 'We would sing in the car.', 'Мы, бывало, пели в машине.', 'I used to hate onions.', 'Раньше я ненавидел лук.', 'This house [used to|would|was used to] belong to a famous writer.', 'С состоянием — только used to.', 'mv-r9', 'mv_S29'],
     ['have to ≠ have', 'должен ≠ имею', 'смотрим на to', 'I have to write a letter.', 'Мне нужно написать письмо.', 'I have a letter for you.', 'У меня для тебя письмо.', 'We [have to|have|are have] feed the cat before we go.', '', 'mv-r8', 'mv_S22'],
   ] },
-  { key: 'russian', title: 'Русский подводит', sub: 'одно слово — разные глаголы', icon: '🇷🇺', lv: 2, row: 8, col: 2, span: 2, ref: 'mv-r11', target: 'mv_S00', chips: [
+  { key: 'russian', title: 'Русский подводит', sub: 'одно слово — разные глаголы', icon: '🇷🇺', lv: 2, row: 8, col: 2, span: 2, ref: 'mv-ru', target: 'mv_S00', chips: [
     ['«должен» = обязан', 'must / have to', 'обязанность', 'I have to call my boss.', 'Я должен позвонить начальнику.', 'Soldiers must obey orders.', 'Солдаты должны выполнять приказы.', 'He [has to|should have|must have] wear glasses. He can’t see without them.', '', 'mv-r6', 'mv_S17'],
     ['«должен быть» = ожидаю', 'should be', 'по идее', 'The keys should be on the shelf.', 'Ключи должны быть на полке.', 'The shop should be open now.', 'Магазин сейчас должен быть открыт.', 'I put the milk in the fridge, so it should [be|is|to be] there.', '', 'mv-r4', 'mv_S09'],
     ['«должен был» = план', 'was supposed to', 'планировали, но…', 'He was supposed to bring the food.', 'Он должен был принести еду.', 'The film was supposed to start at eight.', 'Фильм должен был начаться в восемь.', 'We were [supposed to|must|should] fly today, but the flight was cancelled.', '', 'mv-r8', 'mv_S24'],

@@ -27,7 +27,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
    }
    await page.goto(base+'/#grammar');await page.waitForSelector('[data-grammar-section="modals"]');
    await page.locator('[data-grammar-section="modals"] a[href="#theory/modals"]').click();await page.waitForSelector('#mv-root');
-   equal(await page.locator('.mv .mv-sec[id^="mv-r"]').count(),11,'Eleven rule sections');equal(await page.locator('.theory-content h1').count(),1,'One title');
+   equal(await page.locator('.mv .mv-sec').evaluateAll(n=>n.filter(x=>/^mv-r\d+$/.test(x.id)).length),11,'Eleven bank-linked rule sections');equal(await page.locator('.theory-content h1').count(),1,'One title');
    for(let n=1;n<=11;n++){
     await page.locator('.mv-nav a[href="#theory/modals/mv-r'+n+'"]').click();
     await page.waitForFunction(n=>location.hash==='#theory/modals/mv-r'+n,n);
@@ -60,7 +60,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
      equal(await page.locator('#answer-form select[data-answer-index]').count(),1,'Gap has one select');
      await page.selectOption('#blank-0',item.blanks[0].answer);
      await page.click('#practice-rule');await page.waitForSelector('#reference-modals-mv-root');equal(await page.locator('#reference-section').inputValue(),'modals','Reference starts in modals');
-     await page.locator('#reference-modals-mv-root [data-modal-anchor="mv-r8"]').click();
+     await page.locator('#reference-modals-mv-root .mv-nav [data-modal-anchor="mv-r8"]').click();
      ok(await page.locator('.reference-reader').evaluate(node=>node.scrollTop>0),'Reference anchor scrolls its reader');equal(new URL(page.url()).hash,'#session','Reference leaves session route intact');
      await scan('reference '+width+' '+theme,'#practice-reference');
      await page.screenshot({path:path.join(output,`modals-reference-${width}-${theme}.png`),animations:'disabled'});
