@@ -153,3 +153,24 @@
   .sv .sv-formula .sv-f-n{grid-column:1/3}
 }
 @media(prefers-reduced-motion:reduce){.sv .sv-lamp{animation:none}}
+/* ---- Правило целиком (.svr): те же блоки, что в Modal Verbs, цвет закреплён за глаголом ---- */
+.svr .svr-four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.svr .svr-four a{display:grid;gap:1px;align-content:start;text-decoration:none;color:var(--mv-ink);border-radius:16px;padding:13px 14px;background:linear-gradient(160deg,var(--cb),color-mix(in srgb,var(--cb) 55%,var(--mv-card)));border:1px solid color-mix(in srgb,var(--c) 40%,transparent);transition:border-color .15s,transform .15s}
+.svr .svr-four a:hover,.svr .svr-four a:focus-visible{border-color:var(--c);transform:translateY(-2px)}
+.svr .svr-four b{font-size:26px;font-weight:900;letter-spacing:-1px;line-height:1.1;color:var(--c)}.svr .svr-four span{font-weight:750;font-size:15px}.svr .svr-four small{font-size:13px}.svr .svr-four em{margin-top:7px;font-size:14.5px}.svr .svr-four em b{font-size:inherit;letter-spacing:0;font-weight:800}
+.svr .svr-scheme{display:grid;grid-template-columns:repeat(auto-fit,minmax(188px,1fr));gap:8px}
+.svr .svr-scheme>div{border-radius:13px;padding:10px 13px;background:var(--cb);display:grid;gap:2px;align-content:start}
+.svr .svr-scheme>div>b{font-size:14px;color:var(--c)}.svr .svr-scheme span{font-size:15.5px}.svr .svr-scheme span b{color:var(--c)}
+.svr .svr-forms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.svr .svr-forms>div{border-radius:14px;padding:12px 14px;background:var(--cb);display:grid;gap:5px}
+.svr .svr-forms p{margin:0;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.svr .svr-forms p b{font-size:18px;color:var(--c)}.svr .svr-forms small{font-size:13.5px}.svr .svr-forms>div>small{border-top:1px dashed color-mix(in srgb,var(--c) 40%,transparent);padding-top:6px}
+.svr .sv-lamp .sv-lamp-e b{color:var(--c)}.svr .cd-bout .sv-sd-h{margin:0 0 6px!important}
+.svr .sv-legend{margin:10px 0 0!important}.svr .md-duo b,.svr .md-duo .cd-wt{color:var(--c)}.svr .md-duo p{margin:2px 0}
+.svr .cd-bout .md-no{color:var(--mv-du);font-size:14.5px;margin-top:4px}
+.svr .cd-axis[aria-label="Дальше идёт"] .cd-ax,.svr .cd-axis[aria-label="Прозвучало"] .cd-ax{font-size:14.5px}
+.svr .svr-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.svr .svr-again{font:inherit;font-weight:700;cursor:pointer;min-height:42px;padding:8px 18px;border-radius:999px;border:1px solid var(--mv-accent);background:var(--mv-card);color:var(--mv-accent)}.svr .svr-again[hidden]{display:none}
+@media(max-width:760px){.svr .svr-four,.svr .svr-forms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.svr .svr-scheme{grid-template-columns:repeat(2,minmax(0,1fr))}.svr .svr-scheme>div{padding:9px 11px}.svr .svr-scheme span{font-size:14.5px}}
+.svr .svr-scheme.sv-tell{grid-template-columns:repeat(3,minmax(0,1fr))}
+.svr h3[id],.svr span[id],.svr .sv-ph{scroll-margin-top:160px}
+@media(max-width:640px){.svr .svr-scheme.sv-tell{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.sv.svr details.sv-ph[hidden]{display:block}}

@@ -376,7 +376,7 @@ const THEORY_SECTION_LINKS = {
   inversion: [["Карта правила","inversion","iv-park"],["Суть и станок","inversion","iv-core"],["Вопросы · где нет","inversion","iv-questions"],["So do I · Here comes","inversion","iv-so"],["Never · Hardly · Only","inversion","iv-never"],["At no time · So … that","inversion","iv-no"],["Без if · Место","inversion","iv-cond"],["Экзамены и проверка","inversion","iv-toefl"]],
   conditionals: [["Карта правила","conditionals","cd-mirror"],["Два мира","conditionals","cd-core"],["Реальные","conditionals","cd-zero"],["Если бы","conditionals","cd-second"],["Смешанные · без if","conditionals","cd-mixed"],["Wish · rather","conditionals","cd-wish"],["Ловушки и проверка","conditionals","cd-traps"]],
   infinitive: [["Карта правила","infinitive","ig-metro"],["Что перед глаголом","infinitive","ig-after"],["to do · doing","infinitive","ig-verb-to"],["Предлог и без to","infinitive","ig-prep"],["Смысл меняется","infinitive","ig-meaning"],["sb, цель, формы","infinitive","ig-object"],["Список и проверка","infinitive","ig-finder"]],
-  speaking: [["Карта правила","speaking","sv-square"],["Что после глагола","speaking","sv-after"],["Say / tell","speaking","sv-say-tell"],["Speak / talk","speaking","sv-speak-talk"],["Выражения","speaking","sv-phrases"],["Формы · с русского","speaking","sv-around"],["Ловушки и проверка","speaking","sv-traps"]],
+  speaking: [["Карта правила","speaking","sv-square"],["Как выбрать · что после","speaking","sv-map"],["Say и tell","speaking","sv-say"],["Speak и talk","speaking","sv-speak"],["Пересказ · формы","speaking","sv-ask"],["Выражения","speaking","sv-phrases"],["Похожие · с русского","speaking","sv-around"],["Экзамены и проверка","speaking","sv-exams"]],
   nouns: [["Карта правила","nouns","nouns-market"],["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"]],
   reported: [["Карта правила","reported","rs-post"],["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Reporting verbs", "reported", "rs14"], ["Сложные случаи", "reported", "rs20"]],
   modals: [['Карта правила','modals','mv-desk'],['Как выбрать · форма','modals','mv-r11'],['Значения · просьбы','modals','mv-r3'],['Нужно · нельзя','modals','mv-r6'],['Догадка · прошлое','modals','mv-r4'],['Will · have to','modals','mv-r9'],['Фразы и проверка','modals','mv-pairs']],
@@ -427,10 +427,10 @@ function theoryRuleSectionIndex(active,anchor,links) {
   return 0;
 }
 function speakingSectionIndex(anchor) {
-  if(!anchor||anchor==='sv-square')return 0;
-  const groups=[['sv-root','sv-map','sv-after'],['sv-say-tell','sv-say','sv-tell','sv-reported','sv-orders','sv-tell-wh','sv-told','sv-direct','sv-tell-fixed','sv-tell-distinguish','sv-say-about','sv-say-wh','sv-say-objects','sv-things-say','sv-hearsay','sv-ask'],['sv-speak-talk','sv-speak','sv-talk','sv-speak-ability','sv-speak-in','sv-prep','sv-phone','sv-speak-public','sv-talk-topic','sv-talk-chat','sv-talk-sense'],['sv-phrases','sv-phrasal'],['sv-around','sv-forms','sv-nouns','sv-near','sv-ru'],['sv-traps','sv-check']];
-  const index=groups.findIndex(group=>group.includes(anchor));
-  return index<0?0:index+1;
+  const id=String(anchor||'');if(!id||id==='sv-square')return 0;
+  const order=['sv-map','sv-after','sv-say','sv-tell','sv-say-tell','sv-speak','sv-talk','sv-speak-talk','sv-ask','sv-forms','sv-phrases','sv-around','sv-ru','sv-exams','sv-traps','sv-check'];
+  const el=document.querySelector(`.svr [data-sv-id="${CSS.escape(id)}"]`),n=order.indexOf(el?.closest('.mv-sec')?.dataset.svId||id);
+  return n<2?1:n<5?2:n<8?3:n<10?4:n<11?5:n<13?6:7;
 }
 function modalsSectionIndex(anchor) {
   const id=String(anchor||'');if(!id||id==='mv-desk')return 0;
@@ -489,6 +489,8 @@ let disposeTenseMap = null;
 async function renderTheory(parts) {
   syncRouteNav();
   const slug = state.theory.some((x) => x.id === parts[1]) ? parts[1] : "foundations";
+  // раздел по вложенному якорю виден только после отрисовки правила, поэтому меню обновляем ещё раз
+  if(parts[2]&&['participles','modals','speaking'].includes(slug))requestAnimationFrame(()=>syncTheoryNavigation(parts));
   const mapAnchor=THEORY_MAP_ANCHORS[slug];
   if(mapAnchor&&parts[2]===mapAnchor)requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById(mapAnchor)?.scrollIntoView({block:'start',behavior:'instant'})));
   const entry = state.theory.find((x) => x.id === slug);
