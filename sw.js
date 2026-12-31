@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v164-map-steady';
+const CACHE = 'grammar-v165-modals-map';
 const FILES = [
   "./",
   "styles.css",
@@ -58,6 +58,9 @@ const FILES = [
   "participles-map-data.js",
   "participles-map.js",
   "participles-map.css",
+  "modals-map-data.js",
+  "modals-map.js",
+  "modals-map.css",
   "reported-map-data.js",
   "reported-map.js",
   "reported-map.css",

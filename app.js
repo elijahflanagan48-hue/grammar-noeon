@@ -475,8 +475,9 @@ async function renderTheory(parts) {
   const slug = state.theory.some((x) => x.id === parts[1]) ? parts[1] : "foundations";
   const entry = state.theory.find((x) => x.id === slug);
   if(slug==='modals') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${modalRuleHtml()}<a class="button primary theory-practice" href="#practice/modals">Перейти к практике →</a></section></div>`;
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof modalsMapHtml==='function'?modalsMapHtml():''}${modalRuleHtml()}<a class="button primary theory-practice" href="#practice/modals">Перейти к практике →</a></section></div>`;
     initialiseModalRule(document.querySelector('.theory-content'));
+    if(typeof initialiseModalsMap==='function')initialiseModalsMap(document.querySelector('.theory-content'));
     document.title='Modal Verbs — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;
