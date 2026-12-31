@@ -3,6 +3,7 @@
 .sv .sv-tell{--c:var(--mv-pr);--cb:var(--mv-pr-bg)}
 .sv .sv-speak{--c:var(--mv-pe);--cb:var(--mv-pe-bg)}
 .sv .sv-talk{--c:var(--mv-of);--cb:var(--mv-of-bg)}
+.sv .sv-ask{--c:var(--mv-du,var(--mv-bad));--cb:var(--mv-du-bg,var(--mv-head))}
 .sv .sv-v{display:inline-block;flex:0 0 auto;min-width:52px;text-align:center;border-radius:8px;padding:2px 9px;font-size:13px;font-weight:800;letter-spacing:.02em;background:var(--cb);color:var(--c)}
 .sv .sv-hero{padding-bottom:12px}
 .sv .sv-hero h1{font-size:clamp(30px,6vw,48px)}
@@ -61,7 +62,7 @@
 .sv .sv-lamp.sv-p .sv-lamp-s{border:2px solid var(--mv-ab);color:var(--mv-ab)}
 .sv .sv-lamp.sv-p .sv-lamp-s::after{content:"✓"}
 .sv .sv-lamp.sv-p .sv-lamp-e{color:var(--mv-ink)}
-.sv .sv-lamp.sv-n{opacity:.6}
+.sv .sv-lamp.sv-n .sv-lamp-e{color:var(--mv-muted)}
 .sv .sv-lamp.sv-n .sv-lamp-v{color:var(--mv-muted);text-decoration:line-through}
 .sv .sv-lamp.sv-n .sv-lamp-s{background:var(--mv-du-bg);color:var(--mv-du)}
 .sv .sv-lamp.sv-n .sv-lamp-s::after{content:"✗"}
@@ -121,7 +122,7 @@
 .sv .sv-trap::after{content:"исправить →";font-size:12px;color:var(--mv-muted)}
 .sv .sv-trap.on{border-color:var(--mv-ab);background:var(--mv-ab-bg)}
 .sv .sv-trap.on::after{display:none}
-.sv .sv-trap.on .sv-tr-bad{text-decoration:line-through;font-weight:500;font-size:13px;opacity:.75}
+.sv .sv-trap.on .sv-tr-bad{text-decoration:line-through;font-weight:500;font-size:13px}
 .sv .sv-trap.on .sv-tr-good{display:block;font-weight:700;color:var(--mv-ab)}
 .sv .sv-trap.on .sv-tr-good::before{content:"✓ "}
 .sv .sv-trap.on small{display:block;font-size:12.5px;color:var(--mv-muted)}
@@ -134,7 +135,7 @@
 .sv .sv-opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .sv .sv-opts button{font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;border-radius:10px;padding:8px 2px;overflow-wrap:normal;word-break:keep-all;min-height:42px;border:1px solid var(--mv-line);background:var(--mv-card);color:var(--c)}
 .sv .sv-opts button:hover:not(:disabled){background:var(--cb);border-color:var(--c)}
-.sv .sv-opts button:disabled{cursor:default;opacity:.5}
+.sv .sv-opts button:disabled:not(.sv-right):not(.sv-wrong){cursor:default;color:var(--mv-muted)}
 .sv .sv-opts button.sv-right{opacity:1;background:var(--mv-ab-bg);border-color:var(--mv-ab);color:var(--mv-ab)}
 .sv .sv-opts button.sv-wrong{opacity:1;background:var(--mv-du-bg);border-color:var(--mv-du);color:var(--mv-du);text-decoration:line-through}
 .sv .sv-q.ok{border-color:var(--mv-ab)}

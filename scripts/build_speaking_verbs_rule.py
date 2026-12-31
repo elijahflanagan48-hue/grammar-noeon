@@ -28,6 +28,7 @@ function revealSpeakingVerbsAnchor(container,anchor) {
   if(!root)return;
   const id=String(anchor||'').replace(/^#?(?:theory\/speaking\/)?/,'');
   if(!id)return;
+  if(id==='sv-square'){document.getElementById('sv-square')?.scrollIntoView({block:'start',behavior:'instant'});return;}
   const target=[root,...root.querySelectorAll('[data-sv-id]')].find(node=>node.dataset.svId===id||node.id===id);
   if(!target)return;
   for(let node=target.closest('details');node;node=node.parentElement?.closest('details'))node.open=true;

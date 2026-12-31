@@ -373,20 +373,22 @@ function renderProfile() {
 
 const THEORY_SECTION_LINKS = {
   participles: [["Карта правила","participles","pt-kitchen"],["Суть и формы","participles","pt-core"],["С существительным","participles","pt-before"],["Обороты","participles","pt-time"],["Чьё действие · with","participles","pt-subject"],["See · have · выражения","participles","pt-object"],["С русского и проверка","participles","pt-ru"]],
-  inversion: [["Суть и станок","inversion","iv-core"],["Вопросы · где нет","inversion","iv-questions"],["So do I · Here comes","inversion","iv-so"],["Never · Hardly · Only","inversion","iv-never"],["At no time · So … that","inversion","iv-no"],["Без if · Место","inversion","iv-cond"],["Экзамены и проверка","inversion","iv-toefl"]],
+  inversion: [["Карта правила","inversion","iv-park"],["Суть и станок","inversion","iv-core"],["Вопросы · где нет","inversion","iv-questions"],["So do I · Here comes","inversion","iv-so"],["Never · Hardly · Only","inversion","iv-never"],["At no time · So … that","inversion","iv-no"],["Без if · Место","inversion","iv-cond"],["Экзамены и проверка","inversion","iv-toefl"]],
   conditionals: [["Карта правила","conditionals","cd-mirror"],["Два мира","conditionals","cd-core"],["Реальные","conditionals","cd-zero"],["Если бы","conditionals","cd-second"],["Смешанные · без if","conditionals","cd-mixed"],["Wish · rather","conditionals","cd-wish"],["Ловушки и проверка","conditionals","cd-traps"]],
   infinitive: [["Карта правила","infinitive","ig-metro"],["Что перед глаголом","infinitive","ig-after"],["to do · doing","infinitive","ig-verb-to"],["Предлог и без to","infinitive","ig-prep"],["Смысл меняется","infinitive","ig-meaning"],["sb, цель, формы","infinitive","ig-object"],["Список и проверка","infinitive","ig-finder"]],
-  speaking: [["Что после глагола","speaking","sv-after"],["Say / tell","speaking","sv-say-tell"],["Speak / talk","speaking","sv-speak-talk"],["Выражения","speaking","sv-phrases"],["Ловушки и проверка","speaking","sv-traps"]],
-  nouns: [["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"]],
-  reported: [["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Reporting verbs", "reported", "rs14"], ["Сложные случаи", "reported", "rs20"]],
+  speaking: [["Карта правила","speaking","sv-square"],["Что после глагола","speaking","sv-after"],["Say / tell","speaking","sv-say-tell"],["Speak / talk","speaking","sv-speak-talk"],["Выражения","speaking","sv-phrases"],["Формы · с русского","speaking","sv-around"],["Ловушки и проверка","speaking","sv-traps"]],
+  nouns: [["Карта правила","nouns","nouns-market"],["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"]],
+  reported: [["Карта правила","reported","rs-post"],["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Reporting verbs", "reported", "rs14"], ["Сложные случаи", "reported", "rs20"]],
   modals: [['Карта правила','modals','mv-desk'],['Как выбрать · форма','modals','mv-r11'],['Значения · просьбы','modals','mv-r3'],['Нужно · нельзя','modals','mv-r6'],['Догадка · прошлое','modals','mv-r4'],['Will · have to','modals','mv-r9'],['Фразы и проверка','modals','mv-pairs']],
   comparison: [
+    ['Карта правила','comparison','comparison-stadium'],
     ['Формы','comparison','формы-и-орфография'],
     ['Группа и артикли','comparison','превосходная-степень-и-группа'],
     ['Конструкции','comparison','равенство-и-неравенство'],
     ['Точность','comparison','точность-сравнения-и-пропуски']
   ],
   passive: [
+    ['Карта правила','passive','pv-theatre'],
     ['Формы','passive','pv-table'],
     ['Зачем пассив','passive','pv-focus'],
     ['Особые конструкции','passive','pv-modals']
@@ -398,7 +400,14 @@ function theorySectionLinks(active) {
   const names={foundations:'Основы',present:'Present',past:'Past',future:'Future',contrasts:'Сопоставления'};
   return state.theory.filter(entry=>grammarSectionForTheory(entry.id)==='tenses').map(entry=>[names[entry.id]||entry.title,entry.id,'']);
 }
+// Карты, для которых пункт «Карта правила» добавлен к готовому списку разделов: нумерация разделов сдвигается на один.
+const THEORY_MAP_ANCHORS={inversion:'iv-park',nouns:'nouns-market',reported:'rs-post',comparison:'comparison-stadium',passive:'pv-theatre'};
 function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
+  const map=THEORY_MAP_ANCHORS[active];
+  if(map)return !anchor||anchor===map?0:1+theoryRuleSectionIndex(active,anchor,links);
+  return theoryRuleSectionIndex(active,anchor,links);
+}
+function theoryRuleSectionIndex(active,anchor,links) {
   if(grammarSectionForTheory(active)==='tenses')return links.findIndex(link=>link[1]===active);
   if(active==='modals')return modalsSectionIndex(anchor);
   if(active==='nouns')return nounsSectionIndex(anchor);
@@ -418,9 +427,10 @@ function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
   return 0;
 }
 function speakingSectionIndex(anchor) {
-  const groups=[['sv-map','sv-after'],['sv-say-tell','sv-say','sv-tell','sv-reported','sv-orders','sv-direct','sv-tell-fixed','sv-tell-distinguish','sv-say-objects','sv-things-say','sv-hearsay'],['sv-speak-talk','sv-speak','sv-talk','sv-speak-ability','sv-phone','sv-speak-public','sv-talk-topic','sv-talk-chat','sv-talk-sense'],['sv-phrases','sv-phrasal'],['sv-traps','sv-check']];
+  if(!anchor||anchor==='sv-square')return 0;
+  const groups=[['sv-root','sv-map','sv-after'],['sv-say-tell','sv-say','sv-tell','sv-reported','sv-orders','sv-tell-wh','sv-told','sv-direct','sv-tell-fixed','sv-tell-distinguish','sv-say-about','sv-say-wh','sv-say-objects','sv-things-say','sv-hearsay','sv-ask'],['sv-speak-talk','sv-speak','sv-talk','sv-speak-ability','sv-speak-in','sv-prep','sv-phone','sv-speak-public','sv-talk-topic','sv-talk-chat','sv-talk-sense'],['sv-phrases','sv-phrasal'],['sv-around','sv-forms','sv-nouns','sv-near','sv-ru'],['sv-traps','sv-check']];
   const index=groups.findIndex(group=>group.includes(anchor));
-  return index<0?0:index;
+  return index<0?0:index+1;
 }
 function modalsSectionIndex(anchor) {
   const id=String(anchor||'');if(!id||id==='mv-desk')return 0;
@@ -479,6 +489,8 @@ let disposeTenseMap = null;
 async function renderTheory(parts) {
   syncRouteNav();
   const slug = state.theory.some((x) => x.id === parts[1]) ? parts[1] : "foundations";
+  const mapAnchor=THEORY_MAP_ANCHORS[slug];
+  if(mapAnchor&&parts[2]===mapAnchor)requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById(mapAnchor)?.scrollIntoView({block:'start',behavior:'instant'})));
   const entry = state.theory.find((x) => x.id === slug);
   if(slug==='modals') {
     app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof modalsMapHtml==='function'?modalsMapHtml():''}${modalRuleHtml()}<a class="button primary theory-practice" href="#practice/modals">Перейти к практике →</a></section></div>`;
@@ -522,8 +534,9 @@ async function renderTheory(parts) {
     return;
   }
   if(slug==='speaking') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${speakingVerbsRuleHtml()}<a class="button primary theory-practice" href="#practice/speaking">Перейти к практике →</a></section></div>`;
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof speakingMapHtml==='function'?speakingMapHtml():''}${speakingVerbsRuleHtml()}<a class="button primary theory-practice" href="#practice/speaking">Перейти к практике →</a></section></div>`;
     initialiseSpeakingVerbsRule(document.querySelector('.theory-content'));
+    if(typeof initialiseSpeakingMap==='function')initialiseSpeakingMap(document.querySelector('.theory-content'));
     document.title='Say · Tell · Speak · Talk — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;
@@ -2329,7 +2342,7 @@ async function route() {
   syncRouteNav();
   if (nextParts[0] === "theory" && nextParts[1] === openedTheory && document.querySelector(".theory-content")) {
     syncTheoryNavigation(nextParts);
-    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='participles')revealParticiplesAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
+    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[2]&&nextParts[2]===THEORY_MAP_ANCHORS[nextParts[1]])document.getElementById(nextParts[2])?.scrollIntoView({block:'start',behavior:'instant'});else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='participles')revealParticiplesAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
     syncScreenChrome();return;
   }
   openedTheory = null;

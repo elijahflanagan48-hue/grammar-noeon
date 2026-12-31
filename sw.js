@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v168-modals-rule';
+const CACHE = 'grammar-v169-speaking-square';
 const FILES = [
   "./",
   "styles.css",
@@ -61,6 +61,9 @@ const FILES = [
   "modals-map-data.js",
   "modals-map.js",
   "modals-map.css",
+  "speaking-map-data.js",
+  "speaking-map.js",
+  "speaking-map.css",
   "reported-map-data.js",
   "reported-map.js",
   "reported-map.css",
