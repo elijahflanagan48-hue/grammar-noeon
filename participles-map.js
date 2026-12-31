@@ -39,13 +39,14 @@ const PTM = ptmLayout();
 
 /* ---------- отрисовка ---------- */
 function ptmEsc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-function ptmFit(text, max, big) { return text.length > max * 1.25 ? Math.round(big * 0.74) : text.length > max ? Math.round(big * 0.86) : big; }
 function ptmClip(text, max) { return text.length > max ? text.slice(0, max - 1).replace(/\s+\S*$/, '') + ' …' : text; }
 function ptmLines(text, max) { const lines = ['']; text.split(' ').forEach(w => { if ((lines.at(-1) + ' ' + w).trim().length > max) lines.push(''); lines[lines.length - 1] = (lines.at(-1) + ' ' + w).trim(); }); return lines; }
+// Кегль по ширине. Надписи одного размера при любом масштабе: ничего не прячем и не подменяем.
+function ptmSize(text, w, max, min = 24) { return Math.max(min, Math.min(max, Math.floor(w / (text.length * 0.57)))); }
 function ptmChip(it) {
-  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 13.2);
+  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 14.6);
   return `<g class="ptm-st ptm-chip ptm-z-${it.zone}${it.trap ? ' ptm-trap' : ''}${it.plain ? ' ptm-has-plain' : ''} ptm-has-${[...it.form].join(' ptm-has-')}" data-st="${it.id}" tabindex="-1"><rect class="ptm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="20"/>${it.form === 'id' ? `<path class="ptm-stripe ptm-s-i" d="M${it.x} ${cy}V${it.y + 7}a7 7 0 0 1 14 0V${cy}z"/><path class="ptm-stripe ptm-s-d" d="M${it.x} ${cy}V${it.y + it.h - 7}a7 7 0 0 0 14 0V${cy}z"/>` : `<rect class="ptm-stripe ptm-s-${it.form}" x="${it.x}" y="${it.y}" width="14" height="${it.h}" rx="7"/>`}<g class="ptm-ok" transform="translate(${it.x + it.w - 8} ${it.y + 8})"><circle r="24"/><path d="M-10 0l7 8l14 -16"/></g>
-    <text class="ptm-tn" x="${it.x + 34}" y="${cy - 6}" font-size="${ptmFit(it.name, 25, 34)}">${ptmEsc(it.name)}</text><text class="ptm-tp ptm-a" x="${it.x + 34}" y="${cy + 31}">${ptmEsc(ptmClip(it.pat, max))}</text>${it.plain ? `<text class="ptm-tp ptm-b" x="${it.x + 34}" y="${cy + 31}">${ptmEsc(ptmClip(it.plain, max))}</text>` : ''}</g>`;
+    <text class="ptm-tn" x="${it.x + 34}" y="${cy + 2}" font-size="${ptmSize(it.name, it.w - 56, 52)}">${ptmEsc(it.name)}</text><text class="ptm-tp ptm-a" x="${it.x + 34}" y="${cy + 38}">${ptmEsc(ptmClip(it.pat, max))}</text>${it.plain ? `<text class="ptm-tp ptm-b" x="${it.x + 34}" y="${cy + 38}">${ptmEsc(ptmClip(it.plain, max))}</text>` : ''}</g>`;
 }
 // Стол с клетчатой скатертью: один стол — одна подтема.
 function ptmZone(z) {
@@ -53,7 +54,7 @@ function ptmZone(z) {
   let d = ''; for (let r = 0; r < 2; r++) for (let i = r; i < n; i += 2) d += `M${(z.x + i * s).toFixed(1)} ${y + r * 30}h${s.toFixed(1)}v30h${(-s).toFixed(1)}z`;
   const id = 'ptm-cl-' + z.key;
   return `<g class="ptm-zone ptm-z-${z.key}" data-st="${z.id}"><clipPath id="${id}"><rect x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/></clipPath><rect class="ptm-zr" x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="36"/><g clip-path="url(#${id})"><rect class="ptm-ck1" x="${z.x}" y="${y}" width="${z.w}" height="60"/><path class="ptm-ck2" d="${d}"/></g>
-    <g class="ptm-vapour">${[0, 1, 2].map(i => `<path class="ptm-steam" style="animation-delay:${i * -0.8}s" d="M${z.x + 56 + i * 30} ${y + 92}c-14 -18 14 -30 0 -50s14 -30 0 -50"/>`).join('')}</g><text class="ptm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ptm-zn" x="${z.x + z.w - 34}" y="${y + 150}" text-anchor="end"></text><text class="ptm-zt${z.title.length > 19 && !(z.span > 1) ? ' ptm-long' : ''}" x="${z.x + 156}" y="${y + 154}" font-size="${z.title.length > 24 && !(z.span > 1) ? 60 : 72}">${ptmEsc(z.title)}</text>
+    <g class="ptm-vapour">${[0, 1, 2].map(i => `<path class="ptm-steam" style="animation-delay:${i * -0.8}s" d="M${z.x + 56 + i * 30} ${y + 92}c-14 -18 14 -30 0 -50s14 -30 0 -50"/>`).join('')}</g><text class="ptm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ptm-zn" x="${z.x + z.w - 34}" y="${y + 150}" text-anchor="end"></text><text class="ptm-zt" x="${z.x + 156}" y="${y + 154}" font-size="${ptmSize(z.title, z.w - 346, 92)}">${ptmEsc(z.title)}</text>
     <text class="ptm-zs" x="${z.x + 158}" y="${y + 198}">${ptmEsc(ptmClip(`${z.sub} · «${z.park}»`, z.span > 1 ? 130 : 66))}</text>${[1, 2, 3].map(i => `<circle class="ptm-lv${i <= z.lv ? ' on' : ''}" cx="${z.x + z.w - 130 + i * 30}" cy="${y + 96}" r="10"/>`).join('')}</g>`;
 }
 function ptmJar({ id, j, x, y, w, h }) {
@@ -328,7 +329,7 @@ function initialiseParticiplesMap(root) {
   tab('dish'); drawPot(true); drawDone();
   api = initialiseNoeonCanvas(box, {
     W: PTM.W, H: PTM.H, signal, minK: 0.05, maxK: 1.6,
-    onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { box.classList.toggle('lod-low', k < 0.22); box.classList.toggle('lod-tiny', k < 0.12); }, lodT0 ? 220 : 0); lodT0 = 1; },
+    onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { box.classList.toggle('lod-low', k < 0.22); }, lodT0 ? 220 : 0); lodT0 = 1; },
     onTap: e => {
       const s = e.target?.closest?.('[data-st]');
       if (!s) { if (!panel.hidden) close(); return; }

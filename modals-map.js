@@ -37,20 +37,21 @@ const MDM = mdmLayout();
 
 /* ---------- отрисовка ---------- */
 function mdmEsc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-function mdmFit(text, max, big) { return text.length > max * 1.25 ? Math.round(big * 0.74) : text.length > max ? Math.round(big * 0.86) : big; }
 function mdmClip(text, max) { return text.length > max ? text.slice(0, max - 1).replace(/\s+\S*$/, '') + ' …' : text; }
 const mdmQuote = s => `“${s}”`;
+// Кегль по ширине. Надписи одного размера при любом масштабе: ничего не прячем и не подменяем.
+function mdmSize(text, w, max, min = 24) { return Math.max(min, Math.min(max, Math.floor(w / (text.length * 0.57)))); }
 function mdmChip(it) {
-  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 13.2);
+  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 14.6);
   return `<g class="mdm-st mdm-chip mdm-z-${it.zone}${it.trap ? ' mdm-trap' : ''}${it.direct ? ' mdm-has-direct' : ''}" data-st="${it.id}" tabindex="-1"><rect class="mdm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="20"/><rect class="mdm-stripe" x="${it.x}" y="${it.y}" width="12" height="${it.h}" rx="6"/>
-    <text class="mdm-tn${it.name.length > 21 ? ' mdm-long' : ''}" x="${it.x + 34}" y="${cy - 6}" font-size="${mdmFit(it.name, 25, 34)}">${mdmEsc(it.name)}</text><text class="mdm-tp mdm-a" x="${it.x + 34}" y="${cy + 31}">${mdmEsc(mdmClip(it.trap ? it.pat : it.mean, max))}</text>${it.direct ? `<text class="mdm-tp mdm-b" x="${it.x + 34}" y="${cy + 31}">${mdmEsc(mdmClip(it.direct, max))}</text>` : ''}</g>`;
+    <text class="mdm-tn" x="${it.x + 34}" y="${cy + 2}" font-size="${mdmSize(it.name, it.w - 56, 52)}">${mdmEsc(it.name)}</text><text class="mdm-tp mdm-a" x="${it.x + 34}" y="${cy + 38}">${mdmEsc(mdmClip(it.trap ? it.pat : it.mean, max))}</text>${it.direct ? `<text class="mdm-tp mdm-b" x="${it.x + 34}" y="${cy + 38}">${mdmEsc(mdmClip(it.direct, max))}</text>` : ''}</g>`;
 }
 // Индикаторы: полоса ламп, разгорается слева направо.
 function mdmLeds(x, y, w, n, h = 22) { const s = w / n; return Array.from({ length: n }, (_, i) => `<rect x="${(x + i * s).toFixed(1)}" y="${y}" width="${(s - 8).toFixed(1)}" height="${h}" rx="6" opacity="${(0.15 + 0.85 * i / (n - 1)).toFixed(2)}"/>`).join(''); }
 function mdmZone(z) {
   const y = z.y;
   return `<g class="mdm-zone mdm-z-${z.key}"><rect class="mdm-zr" x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="26"/><g class="mdm-leds">${mdmLeds(z.x + 34, y + 20, z.w - 68, Math.round(z.w / 90))}</g>
-    <text class="mdm-zi" x="${z.x + 34}" y="${y + 160}">${z.icon}</text><text class="mdm-zt" x="${z.x + 156}" y="${y + 136}">${mdmEsc(z.title)}</text>
+    <text class="mdm-zi" x="${z.x + 34}" y="${y + 160}">${z.icon}</text><text class="mdm-zt" x="${z.x + 156}" y="${y + 136}" font-size="${mdmSize(z.title, z.w - 306, 92)}">${mdmEsc(z.title)}</text>
     <text class="mdm-zs" x="${z.x + 158}" y="${y + 182}">${mdmEsc(z.sub)}</text>${[1, 2, 3].map(i => `<circle class="mdm-lv${i <= z.lv ? ' on' : ''}" cx="${z.x + z.w - 130 + i * 30}" cy="${y + 76}" r="10"/>`).join('')}</g>`;
 }
 // Положение рычага: глагол крупно, под ним — факт на экране.
@@ -252,10 +253,8 @@ function initialiseModalsMap(root) {
   let autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen = new IntersectionObserver(list => { if (list.some(x => x.isIntersecting)) { seen.disconnect(); setTimeout(() => { if (autoplay && !signal.aborted && box.isConnected && panel.hidden && !game$.on) ride(0); }, 700); } }, { threshold: 0.9 });
   seen.observe(guide); signal.addEventListener('abort', () => seen.disconnect());
-  let lodT = 0, lodT0 = 0;
   api = initialiseNoeonCanvas(box, {
     W: MDM.W, H: MDM.H, signal, minK: 0.05, maxK: 1.6,
-    onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { const lo = k < 0.22, ti = k < 0.12; if (box.classList.contains('lod-low') !== lo) box.classList.toggle('lod-low', lo); if (box.classList.contains('lod-tiny') !== ti) box.classList.toggle('lod-tiny', ti); }, lodT0 ? 220 : 0); lodT0 = 1; },
     onTap: e => { const st = e.target?.closest?.('[data-st]'); if (st) { if (game$.on) { if (!game$.kind || game$.answered) { if (/^[cf]/.test(st.dataset.st)) open(st.dataset.st); } return; } const id = st.dataset.st; if (id === 'ride') ride(rideNo); else if (id[0] === 'r') ride(+id.slice(1)); else if (id[0] === 's') step(+id.slice(1)); else open(id); } else if (!panel.hidden) close(); },
     start: ({ v, apply }) => { showGuide(true); const c = sceneView(MDM.stops[0]); v.k = c.k; v.x = c.x; v.y = c.y; apply(); },
   });

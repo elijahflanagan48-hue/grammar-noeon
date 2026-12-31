@@ -52,19 +52,20 @@ const IVM = ivmLayout();
 
 /* ---------- отрисовка ---------- */
 function ivmEsc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-function ivmFit(text, max, big) { return text.length > max * 1.25 ? Math.round(big * 0.74) : text.length > max ? Math.round(big * 0.86) : big; }
 function ivmClip(text, max) { return text.length > max ? text.slice(0, max - 1).replace(/\s+\S*$/, '') + ' …' : text; }
 const ivmClean = s => s.replace(/^→\s*/, '');
+// Кегль по ширине. Надписи одного размера при любом масштабе: ничего не прячем и не подменяем.
+function ivmSize(text, w, max, min = 24) { return Math.max(min, Math.min(max, Math.floor(w / (text.length * 0.57)))); }
 function ivmChip(it) {
-  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 13.2);
+  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 14.6);
   return `<g class="ivm-st ivm-chip ivm-z-${it.zone}${it.trap ? ' ivm-trap' : it.line ? ' ivm-line' : ''}${it.plain ? ' ivm-has-plain' : ''}" data-st="${it.id}" tabindex="-1"><rect class="ivm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="20"/><rect class="ivm-stripe" x="${it.x}" y="${it.y}" width="12" height="${it.h}" rx="6"/>
-    <text class="ivm-tn" x="${it.x + 34}" y="${cy - 6}" font-size="${ivmFit(it.name, 25, 34)}">${ivmEsc(it.name)}</text><text class="ivm-tp ivm-a" x="${it.x + 34}" y="${cy + 31}">${ivmEsc(ivmClip(it.pat, max))}</text>${it.plain ? `<text class="ivm-tp ivm-b" x="${it.x + 34}" y="${cy + 31}">${ivmEsc(ivmClip(it.plain, max))}</text>` : ''}</g>`;
+    <text class="ivm-tn" x="${it.x + 34}" y="${cy + 2}" font-size="${ivmSize(it.name, it.w - 56, 52)}">${ivmEsc(it.name)}</text><text class="ivm-tp ivm-a" x="${it.x + 34}" y="${cy + 38}">${ivmEsc(ivmClip(it.pat, max))}</text>${it.plain ? `<text class="ivm-tp ivm-b" x="${it.x + 34}" y="${cy + 38}">${ivmEsc(ivmClip(it.plain, max))}</text>` : ''}</g>`;
 }
 function ivmZone(z) {
   const n = Math.round(z.w / 105), s = z.w / n, y = z.y, h = 46;
   const scallop = from => Array.from({ length: n }, (_, i) => i % 2 === from ? `M${z.x + i * s} ${y}h${s}v${h}a${s / 2} ${s / 2.6} 0 0 1 ${-s} 0z` : '').join('');
   return `<g class="ivm-zone ivm-z-${z.key}"><rect class="ivm-zr" x="${z.x}" y="${y + 10}" width="${z.w}" height="${z.h - 10}" rx="36"/><path class="ivm-aw1" d="${scallop(0)}"/><path class="ivm-aw2" d="${scallop(1)}"/>
-    <text class="ivm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ivm-zt" x="${z.x + 156}" y="${y + 154}">${ivmEsc(z.title)}</text>
+    <text class="ivm-zi" x="${z.x + 34}" y="${y + 178}">${z.icon}</text><text class="ivm-zt" x="${z.x + 156}" y="${y + 154}" font-size="${ivmSize(z.title, z.w - 306, 92)}">${ivmEsc(z.title)}</text>
     <text class="ivm-zs" x="${z.x + 158}" y="${y + 196}">${ivmEsc(z.sub)} · «${ivmEsc(z.park)}»</text>${[1, 2, 3].map(i => `<circle class="ivm-lv${i <= z.lv ? ' on' : ''}" cx="${z.x + z.w - 130 + i * 30}" cy="${y + 138}" r="10"/>`).join('')}</g>`;
 }
 // Рельсы: прямая, петля, прямая. Поезд едет по этой же кривой.
@@ -292,10 +293,8 @@ function initialiseInversionMap(root) {
   let autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen = new IntersectionObserver(list => { if (list.some(x => x.isIntersecting)) { seen.disconnect(); setTimeout(() => { if (autoplay && !signal.aborted && box.isConnected && panel.hidden && !game$.on) ride(0); }, 700); } }, { threshold: 0.9 });
   seen.observe(guide); signal.addEventListener('abort', () => seen.disconnect());
-  let lodT = 0, lodT0 = 0;
   api = initialiseNoeonCanvas(box, {
     W: IVM.W, H: IVM.H, signal, minK: 0.05, maxK: 1.6,
-    onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { const lo = k < 0.22, ti = k < 0.12; if (box.classList.contains('lod-low') !== lo) box.classList.toggle('lod-low', lo); if (box.classList.contains('lod-tiny') !== ti) box.classList.toggle('lod-tiny', ti); }, lodT0 ? 220 : 0); lodT0 = 1; },
     onTap: e => { const st = e.target?.closest?.('[data-st]'); if (st) { if (game$.on) { if (!game$.kind || game$.answered) { if (/^[cft]/.test(st.dataset.st)) open(st.dataset.st); } return; } const id = st.dataset.st; if (id === 'ride') ride(rideNo); else if (id[0] === 'r') ride(+id.slice(1)); else open(id); } else if (!panel.hidden) close(); },
     start: ({ v, apply }) => { showGuide(true); const c = sceneView(IVM.x0 + 740); v.k = c.k; v.x = c.x; v.y = c.y; apply(); },
   });

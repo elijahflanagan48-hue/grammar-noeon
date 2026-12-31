@@ -49,4 +49,6 @@ for (const id of [...IVM.items, ...IVM.cabins, ...IVM.boards].map(x => x.id)) as
 for (const f of ['inversion-map.js', 'inversion-map-data.js', 'inversion-map.css']) {
   assert(read('index.html').includes(f), 'index.html: ' + f); assert(read('sw.js').includes('"' + f + '"'), 'sw.js: ' + f); assert(read('scripts/build_cloudflare.py').includes("'" + f + "'"), 'build_cloudflare.py: ' + f);
 }
+// надписи карты видны при любом масштабе (решение владельца 31.12.2026)
+assert(!/\.lod-[a-z]+ [^{}]*(?:text|-tn|-tp|-zs|-zt)[^{}]*\{/.test(fs.readFileSync(new URL('../inversion-map.css', import.meta.url), 'utf8')), 'надписи зависят от масштаба');
 console.log(`Inversion map: ${chips} constructions, ${C.length} cabins, ${IVM_RIDES.length} rides, games ${L.length}/${B.length}/${A.length}.`);

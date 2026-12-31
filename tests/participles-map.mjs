@@ -56,4 +56,6 @@ for (const p of [rects, PTM.items, PTM.tickets, PTM.jars]) for (let i = 0; i < p
 assert(!/undefined|NaN/.test(svg), 'служебные значения в SVG');
 for (const id of [...PTM.items, ...PTM.jars, ...PTM.boards].map(x => x.id)) assert(!/undefined|NaN/.test(panel(id)), id);
 for (const f of ['participles.js', 'participles.css', 'participles-map.js', 'participles-map-data.js', 'participles-map.css']) { assert(read('index.html').includes(f), 'index.html: ' + f); assert(read('sw.js').includes('"' + f + '"'), 'sw.js: ' + f); assert(read('scripts/build_cloudflare.py').includes("'" + f + "'"), 'build_cloudflare.py: ' + f); }
+// надписи карты видны при любом масштабе (решение владельца 31.12.2026)
+assert(!/\.lod-[a-z]+ [^{}]*(?:text|-tn|-tp|-zs|-zt)[^{}]*\{/.test(fs.readFileSync(new URL('../participles-map.css', import.meta.url), 'utf8')), 'надписи зависят от масштаба');
 console.log(`Participles: rule ${ids.size} anchors, map ${chips} constructions, games ${[ctx.d.pick, ctx.d.who, ctx.d.short, ctx.d.form, ctx.d.end, ctx.d.ru].map(x => x.length).join('/')}.`);

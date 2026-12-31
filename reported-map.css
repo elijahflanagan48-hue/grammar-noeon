@@ -39,20 +39,18 @@
 .rpm-legend rect{fill:var(--surf);stroke:var(--rpm-c-stay);stroke-width:6}.rpm-la{font-size:44px;font-weight:850;fill:var(--tx)}.rpm-lb{font-size:33px;font-weight:600;fill:var(--mut)}.rpm-lsep{fill:none;stroke:var(--line2);stroke-width:4}
 .rpm-hl{font-size:50px;font-weight:900;fill:var(--mut);letter-spacing:1px;opacity:.8}
 .rpm-zr{fill:var(--surf);stroke:var(--c);stroke-opacity:.45;stroke-width:4}
-.rpm-zi{font-size:80px}.rpm-zt{font-size:72px;font-weight:900;letter-spacing:-1.5px;fill:var(--c)}.rpm-zs{font-size:30px;font-weight:650;fill:var(--mut)}
+.rpm-zi{font-size:80px}.rpm-zt{font-weight:900;letter-spacing:-1.5px;fill:var(--c)}.rpm-zs{font-size:32px;font-weight:650;fill:var(--mut)}
 .rpm-lv{fill:none;stroke:var(--c);stroke-width:4}.rpm-lv.on{fill:var(--c)}
 .rpm-st{cursor:pointer;outline:0;transform-box:fill-box;transform-origin:50% 50%}
 .rpm-tag{fill:var(--surf);stroke:var(--line2);stroke-width:2}
 .rpm-stripe{fill:var(--c)}
 .rpm-stamp .rpm-tag{fill:var(--cb);stroke:none}.rpm-perf{fill:none;stroke:var(--surf);stroke-width:13;stroke-linecap:round;stroke-dasharray:0 22}.rpm-stamp .rpm-tn{fill:var(--c)}
-.rpm-tn{font-weight:800;fill:var(--tx)}.rpm-tp{font-size:24px;font-weight:600;fill:var(--mut)}
+.rpm-tn{font-weight:800;fill:var(--tx)}.rpm-tp{font-size:27px;font-weight:600;fill:var(--mut)}
 .rpm-b{display:none}
 .rpm-chip:hover .rpm-tag,.rpm-chip.is-on .rpm-tag{stroke:var(--c);stroke-width:5;fill:var(--cb)}
 .rpm-trap .rpm-tn{fill:var(--rpm-c-traps)}
 .rpm-mini{fill:var(--surf2);stroke:var(--c,var(--line2));stroke-width:16}.rpm-mini-wall{fill:var(--rpm-railc);stroke:none}
 #rpm-canvas .nc-mini{width:112px}
-.nc.lod-low .rpm-tp,.nc.lod-low .rpm-zs{visibility:hidden}.nc.lod-low .rpm-tn{font-size:40px}.nc.lod-low .rpm-tn.rpm-long{font-size:30px}.nc.lod-low .rpm-zt{font-size:88px}.nc.lod-low .rpm-perf{visibility:hidden}
-.nc.lod-tiny .rpm-chip text{visibility:hidden}.nc.lod-tiny .rpm-zt{font-size:112px}.nc.lod-tiny .rpm-lv{visibility:hidden}
 /* режим «Перескажи сам» */
 .nc.rpm-mode-self .rpm-has-direct .rpm-a{display:none}.nc.rpm-mode-self .rpm-has-direct .rpm-b{display:inline;fill:var(--rpm-blue)}
 .nc.rpm-mode-self .rpm-chip:not(.rpm-has-direct){opacity:.35}.nc.rpm-mode-self .rpm-ct{visibility:hidden}

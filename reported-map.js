@@ -38,13 +38,14 @@ const RPM = rpmLayout();
 
 /* ---------- отрисовка ---------- */
 function rpmEsc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]); }
-function rpmFit(text, max, big) { return text.length > max * 1.25 ? Math.round(big * 0.74) : text.length > max ? Math.round(big * 0.86) : big; }
 function rpmClip(text, max) { return text.length > max ? text.slice(0, max - 1).replace(/\s+\S*$/, '') + ' …' : text; }
 const rpmQuote = s => `“${s}”`;
+// Кегль по ширине. Надписи одного размера при любом масштабе: ничего не прячем и не подменяем.
+function rpmSize(text, w, max, min = 24) { return Math.max(min, Math.min(max, Math.floor(w / (text.length * 0.57)))); }
 function rpmChip(it) {
-  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 13.2);
+  const cy = it.y + it.h / 2, max = Math.floor((it.w - 60) / 14.6);
   return `<g class="rpm-st rpm-chip rpm-z-${it.zone}${it.trap ? ' rpm-trap' : ''}${it.stamp ? ' rpm-stamp' : ''}${it.direct ? ' rpm-has-direct' : ''}" data-st="${it.id}" tabindex="-1"><rect class="rpm-tag" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}" rx="${it.stamp ? 4 : 20}"/>${it.stamp ? `<rect class="rpm-perf" x="${it.x}" y="${it.y}" width="${it.w}" height="${it.h}"/>` : `<rect class="rpm-stripe" x="${it.x}" y="${it.y}" width="12" height="${it.h}" rx="6"/>`}
-    <text class="rpm-tn${it.name.length > 21 ? ' rpm-long' : ''}" x="${it.x + 34}" y="${cy - 6}" font-size="${rpmFit(it.name, 25, 34)}">${rpmEsc(it.name)}</text><text class="rpm-tp rpm-a" x="${it.x + 34}" y="${cy + 31}">${rpmEsc(rpmClip(it.pat, max))}</text>${it.direct ? `<text class="rpm-tp rpm-b" x="${it.x + 34}" y="${cy + 31}">${rpmEsc(rpmClip(rpmQuote(it.direct), max))}</text>` : ''}</g>`;
+    <text class="rpm-tn" x="${it.x + 34}" y="${cy + 2}" font-size="${rpmSize(it.name, it.w - 56, 52)}">${rpmEsc(it.name)}</text><text class="rpm-tp rpm-a" x="${it.x + 34}" y="${cy + 38}">${rpmEsc(rpmClip(it.pat, max))}</text>${it.direct ? `<text class="rpm-tp rpm-b" x="${it.x + 34}" y="${cy + 38}">${rpmEsc(rpmClip(rpmQuote(it.direct), max))}</text>` : ''}</g>`;
 }
 // Кромка авиаконверта: чередование косых полос.
 function rpmAirmail(x, y, w, h, from) {
@@ -54,7 +55,7 @@ function rpmAirmail(x, y, w, h, from) {
 function rpmZone(z) {
   const y = z.y;
   return `<g class="rpm-zone rpm-z-${z.key}"><rect class="rpm-zr" x="${z.x}" y="${y}" width="${z.w}" height="${z.h}" rx="26"/><path class="rpm-air1" d="${rpmAirmail(z.x + 26, y + 16, z.w - 52, 26, 0)}"/><path class="rpm-air2" d="${rpmAirmail(z.x + 26, y + 16, z.w - 52, 26, 2)}"/>
-    <text class="rpm-zi" x="${z.x + 34}" y="${y + 160}">${z.icon}</text><text class="rpm-zt" x="${z.x + 156}" y="${y + 136}">${rpmEsc(z.title)}</text>
+    <text class="rpm-zi" x="${z.x + 34}" y="${y + 160}">${z.icon}</text><text class="rpm-zt" x="${z.x + 156}" y="${y + 136}" font-size="${rpmSize(z.title, z.w - 306, 92)}">${rpmEsc(z.title)}</text>
     <text class="rpm-zs" x="${z.x + 158}" y="${y + 182}">${rpmEsc(z.sub)} · «${rpmEsc(z.park)}»</text>${[1, 2, 3].map(i => `<circle class="rpm-lv${i <= z.lv ? ' on' : ''}" cx="${z.x + z.w - 130 + i * 30}" cy="${y + 76}" r="10"/>`).join('')}</g>`;
 }
 function rpmStation(i) {
@@ -248,10 +249,8 @@ function initialiseReportedMap(root) {
   let autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen = new IntersectionObserver(list => { if (list.some(x => x.isIntersecting)) { seen.disconnect(); setTimeout(() => { if (autoplay && !signal.aborted && box.isConnected && panel.hidden && !game$.on) ride(0); }, 700); } }, { threshold: 0.9 });
   seen.observe(guide); signal.addEventListener('abort', () => seen.disconnect());
-  let lodT = 0, lodT0 = 0;
   api = initialiseNoeonCanvas(box, {
     W: RPM.W, H: RPM.H, signal, minK: 0.05, maxK: 1.6,
-    onZoom: k => { clearTimeout(lodT); lodT = setTimeout(() => { const lo = k < 0.22, ti = k < 0.12; if (box.classList.contains('lod-low') !== lo) box.classList.toggle('lod-low', lo); if (box.classList.contains('lod-tiny') !== ti) box.classList.toggle('lod-tiny', ti); }, lodT0 ? 220 : 0); lodT0 = 1; },
     onTap: e => { const st = e.target?.closest?.('[data-st]'); if (st) { if (game$.on) { if (!game$.kind || game$.answered) { if (/^[cf]/.test(st.dataset.st)) open(st.dataset.st); } return; } const id = st.dataset.st; if (id === 'ride') ride(rideNo); else if (id[0] === 'r') ride(+id.slice(1)); else if (id[0] === 's') step(+id.slice(1)); else open(id); } else if (!panel.hidden) close(); },
     start: ({ v, apply }) => { showGuide(true); const c = sceneView(RPM.stops[0]); v.k = c.k; v.x = c.x; v.y = c.y; apply(); },
   });

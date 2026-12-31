@@ -43,4 +43,6 @@ for (const p of [[...RPM.zones, RPM.legend], RPM.items, RPM.cells, RPM.tickets])
 assert(!/undefined|NaN/.test(svg), 'служебные значения в SVG');
 for (const { id } of [...RPM.items, ...RPM.cells]) assert(!/undefined|NaN/.test(panel(id)), id);
 for (const f of ['reported-map.js', 'reported-map-data.js', 'reported-map.css']) { assert(read('index.html').includes(f)); assert(read('sw.js').includes('"' + f + '"')); assert(read('scripts/build_cloudflare.py').includes("'" + f + "'")); }
+// надписи карты видны при любом масштабе (решение владельца 31.12.2026)
+assert(!/\.lod-[a-z]+ [^{}]*(?:text|-tn|-tp|-zs|-zt)[^{}]*\{/.test(fs.readFileSync(new URL('../reported-map.css', import.meta.url), 'utf8')), 'надписи зависят от масштаба');
 console.log(`Reported map: ${chips} constructions, ${S.length} shifts, ${R.length} letters, games ${Q.length}/${B.length}/${V.length}/${W.length}.`);

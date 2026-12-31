@@ -43,4 +43,6 @@ for (const p of [[...MDM.zones, MDM.legend], MDM.items, MDM.cells, MDM.tickets])
 assert(!/undefined|NaN/.test(svg), 'служебные значения в SVG');
 for (const { id } of [...MDM.items, ...MDM.cells]) for (const self of [false, true]) assert(!/undefined|NaN/.test(panel(id, self)), id);
 for (const f of ['modals-map.js', 'modals-map-data.js', 'modals-map.css']) { assert(read('index.html').includes(f)); assert(read('sw.js').includes('"' + f + '"')); assert(read('scripts/build_cloudflare.py').includes("'" + f + "'")); }
+// надписи карты видны при любом масштабе (решение владельца 31.12.2026)
+assert(!/\.lod-[a-z]+ [^{}]*(?:text|-tn|-tp|-zs|-zt)[^{}]*\{/.test(fs.readFileSync(new URL('../modals-map.css', import.meta.url), 'utf8')), 'надписи зависят от масштаба');
 console.log(`Modals map: ${chips} constructions, ${S.length} forms, ${R.length} scales, games ${flat.length}/${M.length}/${B.length}.`);

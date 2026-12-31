@@ -49,19 +49,17 @@
 .ivm-hl{font-size:50px;font-weight:900;fill:var(--mut);letter-spacing:6px;text-transform:uppercase;opacity:.65}
 .ivm-zr{fill:var(--surf);stroke:var(--c);stroke-opacity:.45;stroke-width:4}
 .ivm-aw1{fill:var(--c)}.ivm-aw2{fill:var(--cb);stroke:var(--c);stroke-opacity:.4;stroke-width:3}
-.ivm-zi{font-size:80px}.ivm-zt{font-size:72px;font-weight:900;letter-spacing:-1.5px;fill:var(--c)}.ivm-zs{font-size:30px;font-weight:650;fill:var(--mut)}
+.ivm-zi{font-size:80px}.ivm-zt{font-weight:900;letter-spacing:-1.5px;fill:var(--c)}.ivm-zs{font-size:32px;font-weight:650;fill:var(--mut)}
 .ivm-lv{fill:none;stroke:var(--c);stroke-width:4}.ivm-lv.on{fill:var(--c)}
 .ivm-st{cursor:pointer;outline:0;transform-box:fill-box;transform-origin:50% 50%}
 .ivm-tag{fill:var(--surf);stroke:var(--line2);stroke-width:2}
 .ivm-stripe{fill:var(--c)}
-.ivm-tn{font-weight:800;fill:var(--tx)}.ivm-tp{font-size:24px;font-weight:600;fill:var(--mut)}
+.ivm-tn{font-weight:800;fill:var(--tx)}.ivm-tp{font-size:27px;font-weight:600;fill:var(--mut)}
 .ivm-line .ivm-stripe{fill:var(--ivm-c-none)}
 .ivm-b{display:none}
 .ivm-chip:hover .ivm-tag,.ivm-chip.is-on .ivm-tag{stroke:var(--c);stroke-width:5;fill:var(--cb)}
 .ivm-trap .ivm-tn{fill:var(--ivm-c-traps)}
 .ivm-mini{fill:var(--surf2);stroke:var(--c,var(--line2));stroke-width:16}.ivm-mini-sky{fill:var(--ivm-sky0);stroke:none}
-.nc.lod-low .ivm-tp,.nc.lod-low .ivm-zs{visibility:hidden}.nc.lod-low .ivm-tn{font-size:40px}.nc.lod-low .ivm-zt{font-size:88px}
-.nc.lod-tiny .ivm-chip text{visibility:hidden}.nc.lod-tiny .ivm-zt{font-size:120px}.nc.lod-tiny .ivm-lv{visibility:hidden}
 /* режим «Выпрямить» */
 .nc.ivm-mode-plain .ivm-has-plain .ivm-a{display:none}.nc.ivm-mode-plain .ivm-has-plain .ivm-b{display:inline;fill:var(--ivm-blue)}
 .nc.ivm-mode-plain .ivm-chip:not(.ivm-has-plain){opacity:.35}
