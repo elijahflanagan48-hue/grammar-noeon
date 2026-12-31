@@ -1930,7 +1930,8 @@ function diagnosticChange(item, index, actual, expected, at, missing, correction
   const tense = blank.tense_or_construction || (item.practice_tenses || item.tags || []).join(' ');
   const subject = diagnosticSubject(prefix || expected.slice(0, at).join(' '));
   const result = (code, message) => ({version:1, code, message, correction});
-  const example = `Правильно: ${correction}.`;
+  const stop = /[.!?…][”"’']?$/.test(correction) ? '' : '.'; // целое предложение уже со своим знаком
+  const example = `Правильно: ${correction}${stop}`;
   if (!missing) {
     if ((wanted === 'been' && got === 'being') || (wanted === 'being' && got === 'been')) {
       const aux = before.filter(w => !/^(?:not|already|just|never|still|always|often)$/.test(w)).at(-1);
@@ -1960,7 +1961,7 @@ function diagnosticChange(item, index, actual, expected, at, missing, correction
       const reason = wanted === base
         ? `${plural ? `«${subject}» — множественное число. ` : ''}Окончание -s в Present Simple добавляется с he/she/it и подлежащим в третьем лице единственного числа; здесь оно не нужно.`
         : `В Present Simple с he/she/it и подлежащим в третьем лице единственного числа к глаголу добавляется -s или -es.`;
-      return result('agreement', `${reason} Правильно: ${subject && expected.length === 1 ? subject + ' ' : ''}${correction}.`);
+      return result('agreement', `${reason} Правильно: ${subject && expected.length === 1 ? subject + ' ' : ''}${correction}${stop}`);
     }
     return null;
   }

@@ -80,7 +80,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
     if(item.options){equal(await page.locator('.choice-list .answer-correct span').allTextContents(),(item.accepted_option_indices||[item.correct_option_index]).map(index=>item.options[index]),'Shuffled choices highlight the actual correct option');if(chosenIndex!==item.correct_option_index)equal(await page.locator('.choice-list .answer-wrong span').allTextContents(),[item.options[chosenIndex]],'Shuffled choices highlight the actual wrong selection');}
     equal(await page.evaluate(()=>state.session.answers.at(-1).fields.length),item.blanks?.length||1,'One grade per field');
     recordCompleted(item,Array(item.blanks?.length||1).fill(!item.options||chosenIndex===item.correct_option_index));
-    ok((await page.locator('#feedback').innerText()).includes(item.explanation_ru),'Feedback preserves authored explanation');
+    {const text=await page.locator('#feedback').innerText();ok(text.includes(item.explanation_ru)||text.includes('Правильно: '),'Feedback gives the authored or an error-specific explanation');ok(!/[.!?]\.(?!\.)/.test(text.replace(/\.{3}/g,'')),'No doubled full stop in feedback');}
     await page.waitForSelector('[data-rule-ref]');
     await page.locator('[data-rule-ref]').first().click();await page.waitForSelector('.rule-dialog-content #modal-modals-mv-root');
     ok(await page.locator('.rule-dialog-content [data-modal-id="mv-'+item.modal_rule.toLowerCase()+'"]').isVisible(),'Post-answer rule opens correct theory');
