@@ -7,7 +7,7 @@ const ctx = { window: {} }; vm.createContext(ctx);
 vm.runInContext(read('reported-map-data.js') + ';globalThis.d = { Z: RPM_ZONES, S: RPM_SHIFT, R: RPM_RIDES, Q: RPM_SORT, B: RPM_BUILD, V: [...RPM_STAMP, ...RPM_TENSE, ...RPM_WORDS], W: RPM_WHO, start: rpmStart };', ctx);
 vm.runInContext(read('reported-map.js') + ';globalThis.m = { RPM, svg: reportedMapSvg(), panel: rpmPanelHtml, lines: rpmLines };', ctx);
 const { Z, S, R, Q, B, V, W, start } = ctx.d, { RPM, svg, panel, lines } = ctx.m;
-const ids = new Set([...read('reported-speech.js').matchAll(/id=\\"([^"\\]+)\\"/g)].map(x => x[1])), full = read('content/theory/reported-full.html');
+const ids = new Set([...read('content/theory/08-reported.md').matchAll(/ id="([^"]+)"/g)].map(x => x[1])), full = read('content/theory/reported-full.html');
 const targets = new Set(JSON.parse(read('app.js').match(/const REPORTED_TARGETS = (\[.*?\]);/)[1]).map(t => t.id));
 const gap = (t, who) => { const m = t.match(/\[([^\]]+)\]/); assert(m, 'нет пропуска: ' + who); const o = m[1].split('|'); assert(o.length >= 3 && new Set(o).size === o.length, 'варианты: ' + who); };
 const css = read('reported-map.css'); for (const z of Z) assert(css.includes(`.rpm-z-${z.key}{`), 'нет цвета района ' + z.key);

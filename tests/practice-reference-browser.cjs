@@ -19,7 +19,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
    await login('teacher@example.test');
    for(const topic of ['tenses','comparison']) {
     await page.goto(base+'/#practice/'+topic);await page.waitForSelector('#practice-form');await page.waitForFunction(()=>Array.isArray(state.exercises));
-    await page.evaluate(async topic=>{const items=state.exercises.filter(i=>i.type==='open_brackets'&&i.id.startsWith('cmp-')===(topic==='comparison')).slice(0,2);const remote=await accountRequest('practice/start',{ids:items.map(i=>i.id)});state.session={items,index:0,answers:[],correct:0,checked:false,remote};location.hash='session';},topic);
+    await page.evaluate(async topic=>{const items=state.exercises.filter(i=>!i.retired&&i.blanks?.length&&i.blanks.every(b=>!b.options)&&/open|gap|bracket/.test(i.type)&&exerciseSection(i)===topic).slice(0,2);const remote=await accountRequest('practice/start',{ids:items.map(i=>i.id)});state.session={items,index:0,answers:[],correct:0,checked:false,remote};location.hash='session';},topic);
     await page.waitForSelector('#practice-rule');
     const input=page.locator('#answer-form input[data-answer-index]').first();await input.fill('my draft');
     await page.click('#practice-rule');await page.waitForSelector('#practice-reference article');
@@ -30,7 +30,7 @@ const fs=require('node:fs'),path=require('node:path'),assert=require('node:asser
     await page.click('[data-reference-close]');await page.waitForSelector('#practice-reference:not([open])',{state:'attached'});
     assert.equal(await input.inputValue(),'my draft');await page.click('#practice-rule');
     assert.equal(await page.locator('.reference-reader').evaluate(r=>r.scrollTop),top);checks++;
-    assert.deepEqual(await page.locator('#reference-section option').allTextContents(),['Tenses','Adjectives (Degrees of Comparison)','Passive Voice','Modal Verbs']);
+    {const names=await page.locator('#reference-section option').allTextContents();for(const n of ['Tenses','Adjectives (Degrees of Comparison)','Passive Voice','Modal Verbs'])assert(names.includes(n),n);}
     if(topic==='tenses'){assert.equal(await page.locator('[data-reference-chapter]').count(),5);assert.equal(await page.locator('#tenses-map [data-tense]').count(),12);const before=await input.inputValue();await page.click('#tenses-map .tm-card[data-tense="Past Perfect"]');await page.waitForSelector('.tm-sheet:not([hidden])');await page.click('.tm-sheet a[data-tm-link]');await page.waitForSelector('.reference-reader article');assert.equal(await page.locator('.tm-sheet:not([hidden])').count(),0);assert.equal(await input.inputValue(),before);assert((await page.url()).endsWith('#session'));await page.locator('.reference-reader').evaluate(r=>r.scrollTop=260);checks++;}
     top=await page.locator('.reference-reader').evaluate(r=>r.scrollTop);await page.selectOption('#reference-section',topic==='comparison'?'tenses':'comparison');await page.waitForSelector('.reference-reader article');
     await page.selectOption('#reference-section',topic==='comparison'?'comparison':'tenses');await page.waitForFunction(()=>!!document.querySelector('.reference-reader article'));

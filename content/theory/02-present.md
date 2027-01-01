@@ -1,315 +1,34 @@
-# Present: четыре формы и их смысл
-
-## Карта Present
-
-| Форма | Центральный взгляд | Пример |
-| --- | --- | --- |
-| Present Simple | факт, состояние, привычная или целостная ситуация | I work from home. |
-| Present Continuous | процесс сейчас или временная ситуация вокруг настоящего | I am working from home this week. |
-| Present Perfect | прошлое событие или состояние, рассматриваемое из настоящего | I have finished the report. |
-| Present Perfect Continuous | деятельность и длительность до настоящего | I have been working since eight. |
-
-## Present Simple
-
-### Смысл в одном предложении
-
-Present Simple показывает ситуацию как факт, состояние, закономерность, привычку или регулярно повторяющееся целое, а не как процесс в конкретную секунду.
-
-### Форма
-
-С обычными глаголами:
-
-- I/you/we/they work;
-- he/she/it works;
-- do/does not + V1;
-- Do/Does + subject + V1?
-
-С be:
-
-- I am; he/she/it is; you/we/they are;
-- am/is/are not;
-- Am/Is/Are + subject?
-
-После does смысловой глагол теряет -s: Does she work?, не Does she works?
-
-### Основные употребления
-
-#### 1. Привычки и повторяющиеся действия
-
-We usually eat at home. The library closes early on Fridays.
-
-Частотность может быть выражена always, usually, often, sometimes, rarely, never, every day, twice a month. Наречия частотности обычно стоят перед смысловым глаголом, но после be: She often travels. She is often late.
-
-#### 2. Состояния и относительно устойчивые ситуации
-
-Mina lives near the river. I prefer tea. This key belongs to Sam.
-
-«Устойчивый» не означает вечный. Present Simple показывает ситуацию как обычный факт в выбранном контексте.
-
-#### 3. Общие истины, свойства и закономерности
-
-Water expands when it freezes. Good insulation reduces heat loss.
-
-#### 4. Инструкции, демонстрации и последовательность действий
-
-First you add the flour, then you mix in the eggs. I click this button and the chart appears.
-
-В инструкциях также распространён императив. Present Simple удобен, когда говорящий комментирует последовательность.
-
-#### 5. Комментарий, краткий пересказ и «историческое настоящее»
-
-The striker passes, turns and scores. In the final chapter, the detective discovers the letter.
-
-В живом рассказе Present Simple может переносить слушателя внутрь прошлых событий: So I open the door, and there he is. Это стилистический выбор, а не ошибка во времени.
-
-#### 6. Расписание и официально установленное будущее
-
-The train leaves at 6:40 tomorrow. The course starts next Monday.
-
-Речь идёт не просто о любом будущем событии, а о расписании, программе или фиксированной последовательности.
-
-#### 7. Будущее в придаточных времени и условия
-
-I’ll call you when I arrive. We’ll wait until the rain stops. If she comes, we’ll start.
-
-После when, as soon as, before, after, until, once и в реальном условии после if для будущего обычно используется present-форма, а не will.
-
-#### 8. Перформативные глаголы
-
-I promise I’ll help. I apologise for the delay. We recommend the earlier train.
-
-Произнесение глагола само выполняет действие.
-
-### Типичные ошибки
-
-- пропуск -s: She work → She works;
-- лишнее -s после does: Does he knows? → Does he know?;
-- смешение be и do: Are you agree? → Do you agree?;
-- Present Simple для действия прямо сейчас: Look! It rains → Look! It’s raining;
-- will после when в значении будущего: when she will arrive → when she arrives.
-
-## Present Continuous
-
-### Смысл в одном предложении
-
-Present Continuous показывает действие, событие или временное состояние в развитии около настоящего момента.
-
-### Форма
-
-am/is/are + V-ing
-
-- She is working.
-- She is not working.
-- Is she working?
-
-### Основные употребления
-
-#### 1. Действие в момент речи
-
-Please be quiet. The baby is sleeping.
-
-Ситуация может происходить буквально сейчас, даже если говорящий её не видит: I’m reading a fascinating article.
-
-#### 2. Деятельность вокруг настоящего момента
-
-I’m learning Turkish this year. We’re redesigning the course.
-
-Действие не обязано происходить в секунду речи. Важен текущий незавершённый период.
-
-#### 3. Временная ситуация
-
-Leo is staying with friends while his flat is being repaired.
-
-Контраст: Leo lives in Ankara — обычный факт; Leo is living in Ankara for the summer — временный этап.
-
-#### 4. Изменение и развитие
-
-The nights are getting colder. More students are choosing online courses.
-
-#### 5. Временная повторяемость
-
-I’m taking the bus this week because my car is in the garage.
-
-Повторяемость не делает Simple обязательным, если серия воспринимается как временная.
-
-#### 6. Повторяемое нежелательное или неожиданное поведение
-
-You’re always interrupting me. The printer is constantly jamming.
-
-Always здесь передаёт оценку говорящего. Обычный нейтральный факт был бы You always interrupt me.
-
-#### 7. Личная договорённость о будущем
-
-We’re meeting the designer at three. I’m flying to Rome on Friday.
-
-Обычно уже существуют конкретные детали или договорённость. Это отличается от намерения без договорённости: I’m going to contact her.
-
-### Stative verbs и смысловые переключения
-
-Нейтральные состояния чаще стоят в Simple: I know, I believe, I own, I need. Continuous возможен, если глагол получает деятельностное, временное или оценочное значение:
-
-- I think it’s useful. / I’m thinking about your proposal.
-- You are patient. / You are being patient today.
-- I have two sisters. / I’m having a difficult day.
-
-### Типичные ошибки
-
-- отсутствие be: She working → She is working;
-- лишний do: Does she working? → Is she working?;
-- Continuous с нейтральным состоянием: I’m knowing → I know;
-- Present Continuous вместо доказательного прогноза: Look at those clouds. It is raining soon → It is going to rain;
-- использование формы только из-за now: I’m understanding now → I understand now.
-
-## Present Perfect Simple
-
-### Смысл в одном предложении
-
-Present Perfect Simple помещает более раннее событие или состояние в рамку «до настоящего» и показывает его связь с текущей точкой отсчёта.
-
-### Форма
-
-have/has + V3
-
-- I have finished.
-- She has not finished.
-- Have they finished?
-
-### Основные употребления
-
-#### 1. Текущий результат прошлого действия
-
-I’ve lost my pass, so I can’t enter the building. The rain has stopped; we can leave.
-
-Важна текущая ситуация, а не дата действия.
-
-#### 2. Опыт до настоящего
-
-Have you ever driven an electric car? I’ve never visited Canada.
-
-Если указывается законченный момент, нужен Past Simple: I drove one last year.
-
-#### 3. Количество достижений или завершённых действий
-
-She has written four chapters. We have answered all the messages.
-
-Perfect Simple хорошо отвечает на how many/how much/how often, когда считаются результаты.
-
-#### 4. Состояние, начавшееся в прошлом и продолжающееся сейчас
-
-I’ve known Eva for years. They have owned the house since 2018.
-
-Со stative verbs это основной вариант. С некоторыми глаголами длительной деятельности возможны обе формы: I’ve lived / I’ve been living here for ten years.
-
-#### 5. Открытый период времени
-
-We’ve had three meetings this week. I haven’t seen him today.
-
-Week и today должны восприниматься как ещё продолжающиеся. Если период закончен, используется Past Simple.
-
-#### 6. Недавнее событие без законченного времени
-
-The company has announced a new policy. Someone has left a package for you.
-
-В новостном стиле Present Perfect может вводить событие, а дальнейшие подробности переходят в Past Simple.
-
-#### 7. Первый раз, превосходная степень, уникальный опыт
-
-This is the first time I’ve used this software. It’s the most useful guide I’ve read.
-
-### Наречия
-
-- ever/never — опыт;
-- just/recently/lately — недавность;
-- already — раньше ожидаемого или к настоящему уже;
-- yet — ожидаемое действие до настоящего, обычно в вопросах и отрицаниях;
-- still haven’t — ожидание затянулось;
-- so far/up to now — до текущего момента;
-- since + начальная точка;
-- for + длительность.
-
-Позиция зависит от наречия: I’ve already finished; I haven’t finished yet; I still haven’t finished.
-
-### Been и gone
-
-- Sam has gone to Madrid — Сэм уехал и сейчас не здесь.
-- Sam has been to Madrid — Сэм побывал там и вернулся либо речь об опыте.
-
-### Present Perfect и законченное прошлое
-
-Present Perfect обычно не сочетается с yesterday, last year, two hours ago, in 2019, when I was a child, если они называют завершённое время события.
-
-Сравнение:
-
-- I finished the report yesterday.
-- I’ve finished the report, so you can send it now.
-
-В американском английском Past Simple чаще, чем в британском, употребляется с already, just и yet в разговорной речи. Это вариативность, а не повод считать один вариант универсально неправильным.
-
-## Present Perfect Continuous
-
-### Смысл в одном предложении
-
-Present Perfect Continuous показывает деятельность, начавшуюся раньше и рассматриваемую через её ход, повторяемость, длительность или заметный результат сейчас.
-
-### Форма
-
-have/has + been + V-ing
-
-- She has been working.
-- She has not been working.
-- Has she been working?
-
-### Основные употребления
-
-#### 1. Продолжающаяся деятельность
-
-I’ve been waiting since nine. She has been studying all morning.
-
-#### 2. Повторяющаяся деятельность до настоящего
-
-We’ve been meeting every Friday. He has been calling me all week.
-
-#### 3. Недавно закончившаяся деятельность с видимым результатом
-
-Your hands are covered in paint. Have you been decorating? The road is wet because it has been raining.
-
-Не утверждается автоматически, что действие продолжается. Контекст решает, продолжается оно или только что завершилось.
-
-#### 4. Временная тенденция
-
-I’ve been working from the library while the office is closed.
-
-### Perfect Simple или Perfect Continuous
-
-| Фокус | Simple | Continuous |
-| --- | --- | --- |
-| результат | I’ve repaired the bike. It works. | I’ve been repairing the bike. My hands are dirty. |
-| количество | She’s read five articles. | She’s been reading all afternoon. |
-| завершённость | The task is complete. | Деятельность могла не завершиться. |
-| длительность | возможна со состояниями и некоторыми длительными глаголами | типичный выбор для деятельности |
-| постоянство | чаще нейтральное или устойчивое | может подчёркивать временность |
-
-### Ограничения
-
-- stative verbs обычно требуют Perfect Simple: I’ve known her, не I’ve been knowing her;
-- точечные завершения вроде start, stop, finish обычно не описываются как продолжающийся процесс в этом значении;
-- число завершённых объектов чаще требует Simple: I’ve written three emails;
-- Continuous не гарантирует незавершённость: I’ve been cleaning — уборка могла только что закончиться.
-
-### Типичные ошибки
-
-- пропуск been: I have working → I have been working;
-- V3 вместо V-ing: has been worked в активном значении → has been working;
-- since с длительностью: since three hours → for three hours;
-- for с точкой начала: for Monday → since Monday;
-- механический Continuous со всеми глаголами длительности.
-
-## Быстрый выбор внутри Present
-
-1. Это общий факт, состояние или привычка? → Present Simple.
-2. Это процесс/временная ситуация вокруг сейчас? → Present Continuous.
-3. Важен результат, опыт или количество до сейчас? → Present Perfect Simple.
-4. Важны деятельность, повторяемость или длительность до сейчас? → Present Perfect Continuous.
-5. Глагол состояния? Сначала проверить Simple/Perfect Simple.
-6. Указано законченное прошлое? Вероятно, нужен Past, а не Present Perfect.
-
+<div class="mv sv ig cd md rk" id="rk-present" data-rk="present" lang="ru">
+<header class="mv-hero sv-hero"><h1>Present</h1><p>Четыре формы настоящего: бывает вообще, происходит сейчас, уже сделано, длится до сих пор.</p><p class="md-legend" aria-label="Цвета"><span class="md-ab">Simple</span><span class="md-ad">Continuous</span><span class="md-pr">Perfect</span><span class="md-of">Perfect Continuous</span></p></header>
+<nav class="mv-nav" aria-label="Разделы правила"><a href="#pr-say">0 Как выбрать</a><a href="#present-simple">1 Simple</a><a href="#present-continuous">2 Continuous</a><a href="#pr-simple-cont">3 Simple / Continuous</a><a href="#present-perfect-simple">4 Perfect</a><a href="#pr-perfect-past">5 Perfect / Past</a><a href="#present-perfect-continuous">6 Perfect Continuous</a><a href="#perfect-simple-или-perfect-continuous">7 Сделал / делал</a><a href="#pr-ru">8 С русского</a><a href="#pr-exams">9 Экзамены</a><a href="#pr-traps">10 Ловушки</a><a href="#pr-check">11 Проверка</a></nav>
+<section class="mv-sec" id="pr-say"><span class="rk-a" id="карта-present"></span><span class="rk-a" id="быстрый-выбор-внутри-present"></span><h2><span class="mv-num">0</span>Что вы хотите сказать?</h2><p class="mv-lead">Выберите смысл и увидите форму.</p>
+      <div class="cd-builder md-picker" data-w="pr-say" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Сейчас и вообще"><span>Сейчас и вообще</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">делаю регулярно</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">так всегда бывает</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">происходит сейчас</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">временно</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">меняется</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">вечно раздражает</button></div><div class="cd-axis" role="group" aria-label="От прошлого к сейчас"><span>От прошлого к сейчас</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false">результат сейчас</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false">опыт</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="8" aria-pressed="false">началось и длится: состояние</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="9" aria-pressed="false">началось и длится: действие</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="10" aria-pressed="false">следы недавнего дела</button></div><div class="cd-axis" role="group" aria-label="Будущее формой Present"><span>Будущее формой Present</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="11" aria-pressed="false">по расписанию</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="12" aria-pressed="false">договорились</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="13" aria-pressed="false">после when и if</button></div><div class="cd-bout" aria-live="polite"><p class="md-line"><span class="md-p md-ab" lang="en">Present Simple</span></p><p class="md-big md-ab" lang="en">I <b>cycle</b> to work.</p><small>Я езжу на работу на велосипеде.</small></div></div>
+      <p class="cd-key"><b>Главная граница.</b> Simple и Continuous смотрят на то, что сейчас (иногда и на будущее). Оба Perfect <b>тянут нить из прошлого</b> к настоящему.</p></section>
+<section class="mv-sec" id="present-simple"><h2><span class="mv-num">1</span>Present Simple<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Факт, привычка, состояние: так бывает вообще.</p>
+      <div class="rk-forms"><div class="md-ab"><span>да</span><b lang="en">V1 · V-s</b><small lang="en">He <b>lives</b> here.</small></div><div class="md-ab"><span>нет</span><b lang="en">don’t / doesn’t + V1</b><small lang="en">He <b>doesn’t live</b> here.</small></div><div class="md-ab"><span>вопрос</span><b lang="en">do / does … V1?</b><small lang="en"><b>Does</b> he <b>live</b> here?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ab" id="pr-s-habit"><summary><span class="sv-v md-ab">usually</span><span class="sv-rt">Привычка и режим<small>сколько раз и как часто</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>have</b> lunch at one.</li><li>How often <b>do</b> you <b>go</b> swimming?</li><li>She <b>never gets</b> up before ten.</li></ul><p class="sv-rn">Always, usually, often, never стоят <b>перед</b> глаголом, но <b>после</b> be: <i>He often comes late. He is often late.</i></p></div></details><details class="sv-row md-ab" id="pr-s-fact"><summary><span class="sv-v md-ab">факт</span><span class="sv-rt">Факты и то, что верно всегда<small>природа, свойства, правила</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Ice <b>floats</b> on water.</li><li>The Nile <b>flows</b> through Egypt.</li><li>This shop <b>closes</b> at nine.</li></ul></div></details><details class="sv-row md-ab" id="pr-s-state"><summary><span class="sv-v md-ab">know</span><span class="sv-rt">Состояния<small>мысли, чувства, владение</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>need</b> a break.</li><li>This bag <b>belongs</b> to Kate.</li><li>It <b>depends</b> on the weather.</li><li class="sv-no"><s>I am needing a break.</s></li></ul></div></details><details class="sv-row md-ab" id="pr-s-timetable"><summary><span class="sv-v md-ab">6:40</span><span class="sv-rt">Расписание в будущем<small>транспорт, кино, занятия</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>The film <b>starts</b> at eight tonight.</li><li>What time <b>does</b> your bus <b>leave</b> tomorrow?</li></ul><p class="sv-rn">О личных планах так не говорят: не <s>I meet Ann tonight</s>, а <i>I’m meeting Ann tonight</i>.</p></div></details><details class="sv-row md-ab" id="pr-s-clauses"><summary><span class="sv-v md-ab">when I get</span><span class="sv-rt">После when, if, until — о будущем<small>русское «приду» → Present</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Text me when you <b>arrive</b>.</li><li>We’ll wait until the rain <b>stops</b>.</li><li>If it <b>snows</b>, we’ll stay in.</li><li class="sv-no"><s>when you will arrive</s></li></ul><p class="sv-rn">Подробнее — в правиле <a href="#theory/future/future-time-clauses">Future</a>.</p></div></details><details class="sv-row md-ad" id="pr-s-steps"><summary><span class="sv-v md-ad">First</span><span class="sv-rt">Инструкции и рецепты<small>шаг за шагом</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>First you <b>peel</b> the potatoes, then you <b>boil</b> them.</li><li>You <b>press</b> this button and it <b>opens</b>.</li></ul></div></details><details class="sv-row md-of" id="pr-s-story"><summary><span class="sv-v md-of">goal!</span><span class="sv-rt">Репортаж, пересказ, живой рассказ<small>события как на экране</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Silva <b>shoots</b>… and <b>scores</b>!</li><li>In chapter one, a boy <b>finds</b> an old map. — сюжет</li><li>So I <b>open</b> the door and there’s a cow! — байка</li></ul><p class="sv-rn">Сюжет книги или фильма обычно пересказывают в Present Simple.</p></div></details><details class="sv-row md-pr" id="pr-s-speech"><summary><span class="sv-v md-pr">I promise</span><span class="sv-rt">Слова, которые сами и есть действие<small>обещаю, соглашаюсь, извиняюсь</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>promise</b> I’ll write.</li><li>I <b>agree</b>.</li><li>I <b>apologise</b> for the noise.</li><li class="sv-no"><s>I’m promising I’ll write.</s></li></ul></div></details><details class="sv-row md-pe" id="pr-s-hear"><summary><span class="sv-v md-pe">I hear</span><span class="sv-rt">Говорят, что…<small>новость дошла до вас</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>hear</b> you’re moving.</li><li>Liz <b>says</b> you need help.</li><li>The sign <b>says</b> “No dogs”.</li></ul></div></details><details class="sv-row md-rs" id="pr-s-here"><summary><span class="sv-v md-rs">Here comes</span><span class="sv-rt">Here и there<small>восклицание, без Continuous</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Here <b>comes</b> the bus!</li><li>There <b>goes</b> my hat!</li></ul></div></details></div></section>
+<section class="mv-sec" id="present-continuous"><h2><span class="mv-num">2</span>Present Continuous<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Действие в разгаре: сейчас или в эти дни.</p>
+      <div class="rk-forms"><div class="md-ad"><span>да</span><b lang="en">am / is / are + V-ing</b><small lang="en">It<b>’s raining</b>.</small></div><div class="md-ad"><span>нет</span><b lang="en">am / is / are not + V-ing</b><small lang="en">It <b>isn’t raining</b>.</small></div><div class="md-ad"><span>вопрос</span><b lang="en">am / is / are … V-ing?</b><small lang="en"><b>Is</b> it <b>raining</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ad" id="pr-c-now"><summary><span class="sv-v md-ad">now</span><span class="sv-rt">Прямо сейчас<small>застали в процессе</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Hurry up! Everybody <b>is waiting</b>.</li><li>Why <b>are</b> you <b>laughing</b>?</li><li>I can’t talk, I<b>’m driving</b>.</li></ul></div></details><details class="sv-row md-ad" id="pr-c-around"><summary><span class="sv-v md-ad">these days</span><span class="sv-rt">В эти дни, но не обязательно в эту минуту<small>дело начато и не закончено</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’m reading</b> a great book about bees.</li><li>They<b>’re building</b> a new school in our street.</li></ul></div></details><details class="sv-row md-ad" id="pr-c-temp"><summary><span class="sv-v md-ad">for now</span><span class="sv-rt">Временно<small>обычно не так</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>My car is at the garage, so I<b>’m taking</b> the bus this week.</li><li>He usually teaches maths, but today he<b>’s teaching</b> art.</li></ul></div></details><details class="sv-row md-ad" id="pr-c-change"><summary><span class="sv-v md-ad">getting</span><span class="sv-rt">Меняется<small>get, grow, rise, become, improve</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>It<b>’s getting</b> dark.</li><li>House prices <b>are rising</b>.</li><li>Children <b>are growing</b> up faster.</li></ul></div></details><details class="sv-row md-du" id="pr-c-always"><summary><span class="sv-v md-du">always</span><span class="sv-rt">Вечно!<small>always, constantly, forever + Continuous</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>You<b>’re always leaving</b> the lights on!</li><li>She<b>’s forever losing</b> her gloves.</li><li>He<b>’s always helping</b> people. — можно и с восхищением</li></ul><p class="sv-rn">Без эмоций: <i>He always helps people</i>.</p></div></details><details class="sv-row md-pe" id="pr-c-future"><summary><span class="sv-v md-pe">tonight</span><span class="sv-rt">Договорились<small>есть время, место, люди</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We<b>’re having</b> dinner with Sue tonight.</li><li>What <b>are</b> you <b>doing</b> on Saturday?</li></ul><p class="sv-rn">Сравнение с will и going to — в правиле <a href="#theory/future/ft-say">Future</a>.</p></div></details><details class="sv-row md-of" id="pr-c-being"><summary><span class="sv-v md-of">being</span><span class="sv-rt">He is being rude<small>ведёт себя так сейчас</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>He <b>is being</b> rude. — сейчас, обычно он не такой</li><li>He <b>is</b> rude. — такой человек</li><li>You<b>’re being</b> silly!</li></ul><p class="sv-rn">Так говорят о поведении, но не о состоянии: не <s>I’m being tired</s>.</p></div></details><details class="sv-row md-rs" id="pr-c-moment"><summary><span class="sv-v md-rs">when I’m</span><span class="sv-rt">Каждый раз в этот момент<small>обрамляет привычку</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I like listening to music when I<b>’m cooking</b>.</li><li>At eight I<b>’m</b> usually <b>having</b> breakfast.</li></ul></div></details></div></section>
+<section class="mv-sec" id="pr-simple-cont"><h2><span class="mv-num">3</span>Simple или Continuous<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Переключайте и смотрите, как меняется смысл.</p>
+      <div class="ig-pairs"><div class="ig-pair"><div class="ig-ph"><b lang="en">work</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">вообще</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">сейчас</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">He <b>works</b> in a hospital.</p><p class="ig-ru">Он работает в больнице.</p><p class="md-small">Его работа.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">He<b>’s working</b> in the garden.</p><p class="ig-ru">Он работает в саду.</p><p class="md-small">Занят в эту минуту.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">live</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">постоянно</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">пока</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">They <b>live</b> in a flat.</p><p class="ig-ru">Они живут в квартире.</p><p class="md-small">Их дом.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">They<b>’re living</b> in a tent while the house is being repaired.</p><p class="ig-ru">Они живут в палатке, пока дом ремонтируют.</p><p class="md-small">Временно.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">think</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">считаю</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">обдумываю</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">I <b>think</b> it’s a good plan.</p><p class="ig-ru">Я считаю, что план хороший.</p><p class="md-small">Мнение: состояние.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">I<b>’m thinking</b> about your plan.</p><p class="ig-ru">Я думаю над твоим планом.</p><p class="md-small">Занят мыслями.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">have</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">есть</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">занят</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">We <b>have</b> a big kitchen.</p><p class="ig-ru">У нас большая кухня.</p><p class="md-small">Владение.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">We<b>’re having</b> breakfast.</p><p class="ig-ru">Мы завтракаем.</p><p class="md-small">Have breakfast, a shower, a party, fun.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">always</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">факт</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">эмоция</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">She <b>always sings</b> in the shower.</p><p class="ig-ru">Она всегда поёт в душе.</p><p class="md-small">Просто привычка.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">She<b>’s always singing</b>!</p><p class="ig-ru">Она вечно поёт!</p><p class="md-small">Меня это раздражает или умиляет.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">see</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">вижу, понимаю</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">встречаюсь</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">I <b>see</b> what you mean.</p><p class="ig-ru">Я понимаю, о чём ты.</p><p class="md-small">Не <s>I’m seeing</s>.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">I<b>’m seeing</b> my lawyer at two.</p><p class="ig-ru">В два у меня встреча с юристом.</p><p class="md-small">Договорённость.</p></div></div></div>
+      <p>О глаголах, которые меняют значение, — <a href="#theory/contrasts/11-stative-verbs-категории-и-исключения">полный список</a>.</p></section>
+<section class="mv-sec" id="present-perfect-simple"><span class="rk-a" id="been-и-gone"></span><h2><span class="mv-num">4</span>Present Perfect<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Случилось раньше, а важно сейчас. Когда именно случилось, не говорим.</p>
+      <div class="rk-forms"><div class="md-pr"><span>да</span><b lang="en">have / has + V3</b><small lang="en">She <b>has left</b>.</small></div><div class="md-pr"><span>нет</span><b lang="en">haven’t / hasn’t + V3</b><small lang="en">She <b>hasn’t left</b>.</small></div><div class="md-pr"><span>вопрос</span><b lang="en">have / has … V3?</b><small lang="en"><b>Has</b> she <b>left</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-pr" id="pr-p-result"><summary><span class="sv-v md-pr">result</span><span class="sv-rt">Виден результат<small>«и поэтому сейчас…»</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ve forgotten</b> my password. — не могу войти</li><li>Someone <b>has eaten</b> my lunch!</li><li>He<b>’s broken</b> his arm. — рука в гипсе</li></ul></div></details><details class="sv-row md-pr" id="pr-p-exp"><summary><span class="sv-v md-pr">ever</span><span class="sv-rt">Опыт<small>было хоть раз за жизнь</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Have</b> you <b>ever tried</b> snails?</li><li>I<b>’ve never flown</b> in a helicopter.</li><li>She<b>’s read</b> that book three times.</li></ul><p class="sv-rn">Начали с Perfect, а детали — в Past Simple: <i>“Have you ever been to Peru?” “Yes, I <b>went</b> there in May.”</i></p></div></details><details class="sv-row md-pr" id="pr-p-state"><summary><span class="sv-v md-pr">since</span><span class="sv-rt">Началось и продолжается<small>be, have, know, want, live, work</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We<b>’ve been</b> friends since school.</li><li>How long <b>have</b> you <b>had</b> this car?</li><li>I<b>’ve wanted</b> to meet you for ages.</li><li class="sv-no"><s>I know her since 2018.</s></li></ul><p class="sv-rn">По-русски здесь настоящее время: «Мы дружим со школы».</p></div></details><details class="sv-row md-pr" id="pr-p-open"><summary><span class="sv-v md-pr">this week</span><span class="sv-rt">Период ещё не кончился<small>today, this week, this year, so far</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ve drunk</b> three coffees today.</li><li>It<b>’s rained</b> a lot this month.</li><li>I <b>haven’t seen</b> Tom this morning. — ещё утро</li><li>I <b>didn’t see</b> Tom this morning. — уже день</li></ul></div></details><details class="sv-row md-pr" id="pr-p-news"><summary><span class="sv-v md-pr">news</span><span class="sv-rt">Новость<small>сначала Perfect, подробности — Past Simple</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Scientists <b>have found</b> a new kind of frog. They <b>saw</b> it last spring.</li><li>Guess what! Meg <b>has won</b> a prize!</li></ul></div></details><details class="sv-row md-pr" id="pr-p-first"><summary><span class="sv-v md-pr">first time</span><span class="sv-rt">Впервые и самый<small>the first time, the best … ever, the only</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>It’s the first time I<b>’ve eaten</b> sushi.</li><li>This is the best soup I<b>’ve ever had</b>.</li><li class="sv-no"><s>It’s the first time I eat sushi.</s></li></ul></div></details><details class="sv-row md-pe" id="pr-p-been"><summary><span class="sv-v md-pe">been · gone</span><span class="sv-rt">Been или gone<small>вернулся или ещё там</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Dad <b>has gone</b> to the shop. — ушёл, его нет</li><li>Dad <b>has been</b> to the shop. — сходил, еда на столе</li><li>I<b>’ve been</b> to Greece twice.</li></ul></div></details><details class="sv-row md-ab" id="pr-p-future"><summary><span class="sv-v md-ab">when …</span><span class="sv-rt">После when и until — о будущем<small>когда одно закончится, начнётся другое</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I’ll call you when I<b>’ve finished</b>.</li><li>Don’t leave until you<b>’ve spoken</b> to Ann.</li></ul></div></details><details class="sv-row md-of" id="pr-p-ago"><summary><span class="sv-v md-of">a year</span><span class="sv-rt">Давно не…<small>четыре способа сказать одно</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>haven’t seen</b> him for a year.</li><li>It<b>’s a year</b> since I <b>saw</b> him.</li><li>I last <b>saw</b> him a year ago.</li><li>The last time I <b>saw</b> him <b>was</b> a year ago.</li></ul><p class="sv-rn">Любимое преобразование на экзаменах.</p></div></details></div>
+      <h3 class="cd-h3" id="наречия">Слова при Perfect</h3><p class="cd-sub">Нажмите: что значит и куда поставить.</p>
+      <div class="cd-builder md-picker" data-w="pr-words" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Слово"><span>Слово</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true" lang="en">just</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false" lang="en">already</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false" lang="en">yet</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false" lang="en">still</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false" lang="en">ever</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false" lang="en">never</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false" lang="en">before</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false" lang="en">recently · lately</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="8" aria-pressed="false" lang="en">so far</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="9" aria-pressed="false" lang="en">since</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="10" aria-pressed="false" lang="en">for</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="11" aria-pressed="false" lang="en">today · this week</button></div><div class="cd-bout" aria-live="polite"><p class="md-line"><span class="md-p md-pr" lang="en">just</span></p><p class="md-big md-pr" lang="en">They’ve <b>just</b> landed.</p><small>«только что» — между have и V3.</small><p class="md-tip">В США часто: They just landed.</p></div></div></section>
+<section class="mv-sec" id="pr-perfect-past"><h2><span class="mv-num">5</span>Perfect или Past Simple<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Один вопрос решает почти всё: вы говорите, <b>когда</b> это было, или нет?</p>
+      <div class="cd-worlds md-worlds"><div class="cd-world md-pr"><p class="cd-wt">Present Perfect</p><p>Время не названо или ещё идёт.</p><p class="md-line" lang="en"><span class="md-p md-x">I’ve seen it</span> <span class="md-p md-n">видел</span></p><p class="md-line" lang="en"><span class="md-p md-x">I’ve seen it twice</span> <span class="md-p md-n">опыт</span></p><p class="md-line" lang="en"><span class="md-p md-x">I’ve seen him today</span> <span class="md-p md-n">день идёт</span></p><small>just · already · yet · ever · never · since · so far</small></div><div class="cd-world md-ab"><p class="cd-wt">Past Simple</p><p>Время названо и закончилось.</p><p class="md-line" lang="en"><span class="md-p md-x">I saw it on Monday</span> <span class="md-p md-n">когда</span></p><p class="md-line" lang="en"><span class="md-p md-x">I saw it in Paris</span> <span class="md-p md-n">где, в той поездке</span></p><p class="md-line" lang="en"><span class="md-p md-x">I saw it years ago</span> <span class="md-p md-n">давно</span></p><small>yesterday · last … · ago · in 2019 · when I was ten</small></div></div>
+      <div class="cd-ru-tip"><b>When…? просит Past Simple:</b> <i>When did you arrive?</i>, а не <s>When have you arrived?</s></div>
+      <div class="ig-pairs"><div class="ig-pair"><div class="ig-ph"><b lang="en">for two years</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">и до сих пор</button><button type="button" class="ig-pb md-ab" data-i="1" aria-pressed="false">закончилось</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">She<b>’s worked</b> here for two years.</p><p class="ig-ru">Она работает здесь два года.</p><p class="md-small">Работает и сейчас.</p></div><div class="ig-pp md-ab" hidden><p class="ig-sample" lang="en">She <b>worked</b> here for two years.</p><p class="ig-ru">Она проработала здесь два года.</p><p class="md-small">Больше не работает.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">ever</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">жизнь продолжается</button><button type="button" class="ig-pb md-ab" data-i="1" aria-pressed="false">жизнь закончилась</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">Has he <b>ever won</b> a race?</p><p class="ig-ru">Он когда-нибудь выигрывал гонку?</p><p class="md-small">Он ещё гоняет.</p></div><div class="ig-pp md-ab" hidden><p class="ig-sample" lang="en">Did Mozart <b>ever visit</b> Paris?</p><p class="ig-ru">Моцарт бывал в Париже?</p><p class="md-small">О том, кого нет, — Past Simple.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">lose</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">ключей нет</button><button type="button" class="ig-pb md-ab" data-i="1" aria-pressed="false">просто случай</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">I<b>’ve lost</b> my keys.</p><p class="ig-ru">Я потерял ключи.</p><p class="md-small">Ищу до сих пор.</p></div><div class="ig-pp md-ab" hidden><p class="ig-sample" lang="en">I <b>lost</b> my keys, but Mum found them.</p><p class="ig-ru">Я потерял ключи, но мама их нашла.</p><p class="md-small">Дело прошлое.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">BrE · AmE</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">Британия</button><button type="button" class="ig-pb md-ab" data-i="1" aria-pressed="false">США</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">I<b>’ve just had</b> lunch.</p><p class="ig-ru">Я только что пообедал.</p><p class="md-small">С just, already, yet — Perfect.</p></div><div class="ig-pp md-ab" hidden><p class="ig-sample" lang="en">I <b>just had</b> lunch.</p><p class="ig-ru">Я только что пообедал.</p><p class="md-small">В разговоре часто Past Simple. Это не ошибка.</p></div></div></div></section>
+<section class="mv-sec" id="present-perfect-continuous"><h2><span class="mv-num">6</span>Present Perfect Continuous<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Занимаюсь этим уже какое-то время. Или только что занимался, и это видно.</p>
+      <div class="rk-forms"><div class="md-of"><span>да</span><b lang="en">have / has been + V-ing</b><small lang="en">He<b>’s been cooking</b>.</small></div><div class="md-of"><span>нет</span><b lang="en">haven’t / hasn’t been + V-ing</b><small lang="en">He <b>hasn’t been cooking</b>.</small></div><div class="md-of"><span>вопрос</span><b lang="en">have / has … been + V-ing?</b><small lang="en"><b>Has</b> he <b>been cooking</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-of" id="pr-pc-long"><summary><span class="sv-v md-of">how long</span><span class="sv-rt">Как долго<small>и до сих пор</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>How long <b>have</b> you <b>been waiting</b>?</li><li>I<b>’ve been learning</b> Greek for a year.</li><li class="sv-no"><s>I am learning Greek for a year.</s></li></ul><p class="sv-rn">Русское «учу уже год» — настоящее время. Английское — Perfect.</p></div></details><details class="sv-row md-of" id="pr-pc-trace"><summary><span class="sv-v md-of">wet hair</span><span class="sv-rt">Только что делал, и это видно<small>следы на лицо</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>My hair is wet because I<b>’ve been swimming</b>.</li><li>You look tired. <b>Have</b> you <b>been working</b> late?</li><li>Who<b>’s been using</b> my laptop? It’s warm.</li></ul><p class="sv-rn">Действие могло уже закончиться.</p></div></details><details class="sv-row md-of" id="pr-pc-lately"><summary><span class="sv-v md-of">lately</span><span class="sv-rt">В последнее время<small>снова и снова</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>She<b>’s been going</b> to bed early lately.</li><li>I<b>’ve been thinking</b> about you a lot.</li><li>He<b>’s been calling</b> me all week.</li></ul></div></details><details class="sv-row md-pr" id="pr-pc-both"><summary><span class="sv-v md-pr">live, work</span><span class="sv-rt">Когда подходят обе формы<small>live, work, teach, study + for / since</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ve lived</b> here for ten years.</li><li>I<b>’ve been living</b> here for ten years.</li></ul><p class="sv-rn">Continuous чаще звучит о временном: <i>I’ve been living in a hotel for a week</i>.</p></div></details><details class="sv-row md-du" id="pr-pc-state"><summary><span class="sv-v md-du">know</span><span class="sv-rt">Состояния — только Perfect Simple<small>know, be, have, like, own</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ve known</b> her all my life.</li><li>We<b>’ve had</b> this dog for six years.</li><li class="sv-no"><s>I’ve been knowing her all my life.</s></li></ul><p class="sv-rn">Исключения: want и mean. <i>I’ve been wanting to ask you… I’ve been meaning to call.</i></p></div></details><details class="sv-row md-of" id="pr-pc-neg"><summary><span class="sv-v md-of">not</span><span class="sv-rt">Отрицание с for<small>два разных смысла</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>haven’t been sleeping</b> well lately. — плохо сплю</li><li>I <b>haven’t slept</b> for two days. — не спал совсем</li></ul><p class="sv-rn">Если чего-то не было весь период, нужен Perfect Simple.</p></div></details></div></section>
+<section class="mv-sec" id="perfect-simple-или-perfect-continuous"><h2><span class="mv-num">7</span>Сделал или делал<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Perfect отвечает на вопрос <b>«сколько сделано?»</b>, Perfect Continuous — <b>«чем занят и как долго?»</b></p><div class="ig-pairs"><div class="ig-pair"><div class="ig-ph"><b lang="en">paint</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">готово</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">был занят</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">I<b>’ve painted</b> the door. Look!</p><p class="ig-ru">Я покрасил дверь. Смотри!</p><p class="md-small">Дверь закончена.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">I<b>’ve been painting</b> the door. Don’t touch me!</p><p class="ig-ru">Я красил дверь. Не трогай меня!</p><p class="md-small">Я в краске. Закончил ли — неизвестно.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">write</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">сколько</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">как долго</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">She<b>’s written</b> six emails.</p><p class="ig-ru">Она написала шесть писем.</p><p class="md-small">Считаем штуки — Simple.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">She<b>’s been writing</b> emails all morning.</p><p class="ig-ru">Она всё утро пишет письма.</p><p class="md-small">Считаем время — Continuous.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">read</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">до конца</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">ещё читаю</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">I<b>’ve read</b> your article.</p><p class="ig-ru">Я прочитал твою статью.</p><p class="md-small">Всю.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">I<b>’ve been reading</b> your article.</p><p class="ig-ru">Я читаю твою статью.</p><p class="md-small">Возможно, не до конца.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">call</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">итог</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">занятие</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">I<b>’ve called</b> him five times.</p><p class="ig-ru">Я звонил ему пять раз.</p><p class="md-small">Число раз.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">I<b>’ve been calling</b> him since noon.</p><p class="ig-ru">Я звоню ему с полудня.</p><p class="md-small">Снова и снова.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">run</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">расстояние</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">вид</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">He<b>’s run</b> ten kilometres.</p><p class="ig-ru">Он пробежал десять километров.</p><p class="md-small">Результат в цифрах.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">He’s out of breath. He<b>’s been running</b>.</p><p class="ig-ru">Он запыхался: он бегал.</p><p class="md-small">Причина того, что видим.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">eat</b><span class="ig-pbs"><button type="button" class="ig-pb md-pr on" data-i="0" aria-pressed="true">кончилось</button><button type="button" class="ig-pb md-of" data-i="1" aria-pressed="false">стало меньше</button></span></div><div class="ig-pp md-pr"><p class="ig-sample" lang="en">Who<b>’s eaten</b> my biscuits?</p><p class="ig-ru">Кто съел моё печенье?</p><p class="md-small">Печенья нет.</p></div><div class="ig-pp md-of" hidden><p class="ig-sample" lang="en">Who<b>’s been eating</b> my biscuits?</p><p class="ig-ru">Кто ел моё печенье?</p><p class="md-small">Немного ещё осталось.</p></div></div></div></section>
+<section class="mv-sec" id="pr-ru"><h2><span class="mv-num">8</span>С русского<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">По-русски время одно, по-английски их несколько. Выберите фразу.</p><div class="cd-builder md-picker" data-w="pr-ru" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="По-русски"><span>По-русски</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">Я читаю</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">Я живу здесь</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">Я прочитал книгу</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">Она пришла</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">Он уехал в Рим</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">Я работаю с утра</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false">Что ты делаешь?</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false">Ты куда-то идёшь?</button></div><div class="cd-bout" aria-live="polite"><div class="rk-vs"><div class="md-ab"><span class="md-tag">вообще, по вечерам</span><p lang="en">I <b>read</b> before bed.</p><small>Привычка.</small></div><div class="md-ad"><span class="md-tag">сейчас</span><p lang="en">Don’t talk to me, I<b>’m reading</b>.</p><small>Процесс.</small></div><div class="md-of"><span class="md-tag">уже два часа</span><p lang="en">I<b>’ve been reading</b> for two hours.</p><small>Длится до сих пор.</small></div></div></div></div></section>
+<section class="mv-sec" id="pr-exams"><h2><span class="mv-num">9</span>На экзамене<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Где Present приносит баллы.</p><div class="sv-rows"><details class="sv-row md-pr" id="pr-ex-re"><summary><span class="sv-v md-pr">Rephrase</span><span class="sv-rt">Cambridge: преобразование<small>одна мысль, другая форма</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I last saw Ann a month ago. → I <b>haven’t seen</b> Ann <b>for a month</b>.</li><li>She started teaching in 2015. → She <b>has been teaching</b> <b>since 2015</b>.</li><li>I’ve never eaten here before. → It’s the <b>first time I’ve eaten</b> here.</li><li>When did you buy that bike? → How long <b>have you had</b> that bike?</li></ul><p class="sv-rn">Buy — разовое действие, поэтому с how long берём have.</p></div></details><details class="sv-row md-ab" id="pr-ex-ielts"><summary><span class="sv-v md-ab">Task 1</span><span class="sv-rt">IELTS Writing<small>график без дат в прошлом или с since</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>The chart <b>shows</b> how people travel to work.</li><li>The number of visitors <b>has doubled</b> since 2010.</li><li>The population <b>is growing</b> steadily.</li></ul><p class="sv-rn">Названы прошедшие годы (<i>in 1990, from 2000 to 2010</i>) — Past Simple.</p></div></details><details class="sv-row md-ad" id="pr-ex-speak"><summary><span class="sv-v md-ad">Speaking</span><span class="sv-rt">IELTS и TOEFL: рассказ о себе<small>смешиваем формы</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>work</b> as a nurse, and at the moment I<b>’m training</b> new staff.</li><li>I<b>’ve lived</b> in the same town all my life.</li><li>I<b>’ve been playing</b> chess since I was six.</li></ul></div></details><details class="sv-row md-du" id="pr-ex-ege"><summary><span class="sv-v md-du">ЕГЭ</span><span class="sv-rt">ЕГЭ: поставьте глагол в нужную форму<small>ищите сигнал в соседних предложениях</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Look! The children (play) in the snow. → <b>are playing</b></li><li>We (know) each other since 2012. → <b>have known</b></li><li>She (not / eat) meat. → <b>doesn’t eat</b></li></ul><p class="sv-rn">Проверьте -s после he, she, it и правописание -ing.</p></div></details></div></section>
+<section class="mv-sec" id="pr-traps"><h2><span class="mv-num">10</span>Ловушки</h2><p class="mv-lead">Попробуйте исправить сами, потом нажмите.</p><div class="cd-traps"><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Look! It rains.</s></span><span class="cd-tg" hidden><span lang="en">✓ Look! It<b>’s raining</b>.</span><small>Происходит сейчас.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I am knowing him well.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>know</b> him well.</span><small>Know — состояние.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I live here since 2018.</s></span><span class="cd-tg" hidden><span lang="en">✓ I<b>’ve lived</b> here since 2018.</span><small>Since + до сих пор → Perfect.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I have seen him yesterday.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>saw</b> him yesterday.</span><small>Названо прошедшее время.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>We are married for ten years.</s></span><span class="cd-tg" hidden><span lang="en">✓ We<b>’ve been</b> married for ten years.</span><small>«Женаты десять лет» → Perfect.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I’m waiting here for an hour.</s></span><span class="cd-tg" hidden><span lang="en">✓ I<b>’ve been waiting</b> here for an hour.</span><small>Как долго → Perfect Continuous.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>She has been here since three days.</s></span><span class="cd-tg" hidden><span lang="en">✓ She has been here <b>for</b> three days.</span><small>For — отрезок, since — точка.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>When have you bought it?</s></span><span class="cd-tg" hidden><span lang="en">✓ When <b>did</b> you <b>buy</b> it?</span><small>После when нужен Past Simple.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I’ll phone you when I’ll arrive.</s></span><span class="cd-tg" hidden><span lang="en">✓ I’ll phone you when I <b>arrive</b>.</span><small>После when о будущем — Present.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I have been written three letters today.</s></span><span class="cd-tg" hidden><span lang="en">✓ I<b>’ve written</b> three letters today.</span><small>Сколько сделано — Perfect Simple.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I’m usually getting up at seven.</s></span><span class="cd-tg" hidden><span lang="en">✓ I usually <b>get</b> up at seven.</span><small>Привычка — Simple.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Did you ever been to London?</s></span><span class="cd-tg" hidden><span lang="en">✓ <b>Have</b> you ever been to London?</span><small>Опыт: have + been.</small></span></button></div></section>
+<section class="mv-sec" id="pr-check"><h2><span class="mv-num">11</span>Проверьте себя</h2><p class="mv-lead">Шестнадцать вопросов по всей странице.</p><ol class="cd-quiz"><li class="cd-q" data-ok="is sleeping"><p lang="en">Be quiet, please. The baby <span class="cd-gap">___</span>.</p><div class="cd-qo"><button type="button" lang="en">is sleeping</button><button type="button" lang="en">sleeps</button><button type="button" lang="en">has slept</button></div><p class="cd-qw" hidden>Просим о тишине, потому что это происходит сейчас. <a href="#pr-c-now">Правило ↑</a></p></li><li class="cd-q" data-ok="plays"><p lang="en">My uncle <span class="cd-gap">___</span> chess every Friday.</p><div class="cd-qo"><button type="button" lang="en">is playing</button><button type="button" lang="en">has played</button><button type="button" lang="en">plays</button></div><p class="cd-qw" hidden>Every Friday — привычка. <a href="#pr-s-habit">Правило ↑</a></p></li><li class="cd-q" data-ok="have lived"><p lang="en">We <span class="cd-gap">___</span> in this house since I was born.</p><div class="cd-qo"><button type="button" lang="en">are living</button><button type="button" lang="en">have lived</button><button type="button" lang="en">live</button></div><p class="cd-qw" hidden>Since и до сих пор — Present Perfect. <a href="#pr-p-state">Правило ↑</a></p></li><li class="cd-q" data-ok="saw"><p lang="en">I <span class="cd-gap">___</span> this film last Sunday.</p><div class="cd-qo"><button type="button" lang="en">saw</button><button type="button" lang="en">have seen</button><button type="button" lang="en">see</button></div><p class="cd-qw" hidden>Last Sunday закончилось — Past Simple. <a href="#pr-perfect-past">Правило ↑</a></p></li><li class="cd-q" data-ok="have you been waiting"><p lang="en">How long <span class="cd-gap">___</span> for me?</p><div class="cd-qo"><button type="button" lang="en">are you waiting</button><button type="button" lang="en">do you wait</button><button type="button" lang="en">have you been waiting</button></div><p class="cd-qw" hidden>Как долго до этого момента — Present Perfect Continuous. <a href="#pr-pc-long">Правило ↑</a></p></li><li class="cd-q" data-ok="has read"><p lang="en">Anna <span class="cd-gap">___</span> three books this month, and she wants a fourth.</p><div class="cd-qo"><button type="button" lang="en">reads</button><button type="button" lang="en">has read</button><button type="button" lang="en">has been reading</button></div><p class="cd-qw" hidden>Считаем книги — Present Perfect Simple. <a href="#perfect-simple-или-perfect-continuous">Правило ↑</a></p></li><li class="cd-q" data-ok="have you been doing"><p lang="en">Your hands are dirty! What <span class="cd-gap">___</span>?</p><div class="cd-qo"><button type="button" lang="en">have you been doing</button><button type="button" lang="en">do you do</button><button type="button" lang="en">have you been done</button></div><p class="cd-qw" hidden>Видим следы недавнего занятия. <a href="#pr-pc-trace">Правило ↑</a></p></li><li class="cd-q" data-ok="understand"><p lang="en">I <span class="cd-gap">___</span> what you mean. You don’t need to explain.</p><div class="cd-qo"><button type="button" lang="en">am understanding</button><button type="button" lang="en">have been understanding</button><button type="button" lang="en">understand</button></div><p class="cd-qw" hidden>Understand — состояние. <a href="#pr-s-state">Правило ↑</a></p></li><li class="cd-q" data-ok="has gone"><p lang="en">Dad isn’t here. He <span class="cd-gap">___</span> to the shop.</p><div class="cd-qo"><button type="button" lang="en">goes</button><button type="button" lang="en">has gone</button><button type="button" lang="en">has been</button></div><p class="cd-qw" hidden>Ушёл и ещё не вернулся — gone. <a href="#pr-p-been">Правило ↑</a></p></li><li class="cd-q" data-ok="have seen"><p lang="en">It’s the first time I <span class="cd-gap">___</span> snow.</p><div class="cd-qo"><button type="button" lang="en">have seen</button><button type="button" lang="en">see</button><button type="button" lang="en">am seeing</button></div><p class="cd-qw" hidden>После the first time — Present Perfect. <a href="#pr-p-first">Правило ↑</a></p></li><li class="cd-q" data-ok="leaves"><p lang="en">The train <span class="cd-gap">___</span> at 7:15 tomorrow morning.</p><div class="cd-qo"><button type="button" lang="en">has left</button><button type="button" lang="en">was leaving</button><button type="button" lang="en">leaves</button></div><p class="cd-qw" hidden>Расписание — Present Simple. <a href="#pr-s-timetable">Правило ↑</a></p></li><li class="cd-q" data-ok="get"><p lang="en">Call me when you <span class="cd-gap">___</span> home.</p><div class="cd-qo"><button type="button" lang="en">are getting</button><button type="button" lang="en">get</button><button type="button" lang="en">will get</button></div><p class="cd-qw" hidden>После when о будущем — Present Simple. <a href="#pr-s-clauses">Правило ↑</a></p></li><li class="cd-q" data-ok="yet"><p lang="en">Have you finished your homework <span class="cd-gap">___</span>?</p><div class="cd-qo"><button type="button" lang="en">yet</button><button type="button" lang="en">still</button><button type="button" lang="en">since</button></div><p class="cd-qw" hidden>Вопрос «уже?» — yet в конце. <a href="#наречия">Правило ↑</a></p></li><li class="cd-q" data-ok="is being"><p lang="en">He is usually kind, but today he <span class="cd-gap">___</span> really rude.</p><div class="cd-qo"><button type="button" lang="en">is been</button><button type="button" lang="en">has being</button><button type="button" lang="en">is being</button></div><p class="cd-qw" hidden>Ведёт себя так только сейчас. <a href="#pr-c-being">Правило ↑</a></p></li><li class="cd-q" data-ok="have known"><p lang="en">We <span class="cd-gap">___</span> each other for ages.</p><div class="cd-qo"><button type="button" lang="en">know</button><button type="button" lang="en">have known</button><button type="button" lang="en">have been knowing</button></div><p class="cd-qw" hidden>Know не ставят в Continuous, а for ages требует Perfect. <a href="#pr-pc-state">Правило ↑</a></p></li><li class="cd-q" data-ok="live"><p lang="en">I’m staying with my cousin this week, but I usually <span class="cd-gap">___</span> alone.</p><div class="cd-qo"><button type="button" lang="en">live</button><button type="button" lang="en">am living</button><button type="button" lang="en">have lived</button></div><p class="cd-qw" hidden>Usually — так бывает обычно. <a href="#pr-simple-cont">Правило ↑</a></p></li></ol><p class="cd-score" aria-live="polite"></p></section>
+<details class="mv-sec md-src"><summary>Источники</summary><ul class="mv-sources"><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect" rel="noopener">British Council LearnEnglish: Present perfect</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-just-yet-still-already" rel="noopener">Present perfect: just, yet, still, already</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous" rel="noopener">Present perfect simple and continuous</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/stative-verbs" rel="noopener">Stative verbs</a></li><li>Cambridge, English Grammar Today: Present perfect simple or present perfect continuous?</li><li>M. Swan, Practical English Usage; R. Murphy, English Grammar in Use</li></ul></details>
+</div>

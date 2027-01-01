@@ -377,15 +377,16 @@ const THEORY_SECTION_LINKS = {
   conditionals: [["Карта правила","conditionals","cd-mirror"],["Два мира","conditionals","cd-core"],["Реальные","conditionals","cd-zero"],["Если бы","conditionals","cd-second"],["Смешанные · без if","conditionals","cd-mixed"],["Wish · rather","conditionals","cd-wish"],["Ловушки и проверка","conditionals","cd-traps"]],
   infinitive: [["Карта правила","infinitive","ig-metro"],["Что перед глаголом","infinitive","ig-after"],["to do · doing","infinitive","ig-verb-to"],["Предлог и без to","infinitive","ig-prep"],["Смысл меняется","infinitive","ig-meaning"],["sb, цель, формы","infinitive","ig-object"],["Список и проверка","infinitive","ig-finder"]],
   speaking: [["Карта правила","speaking","sv-square"],["Как выбрать · что после","speaking","sv-map"],["Say и tell","speaking","sv-say"],["Speak и talk","speaking","sv-speak"],["Пересказ · формы","speaking","sv-ask"],["Выражения","speaking","sv-phrases"],["Похожие · с русского","speaking","sv-around"],["Экзамены и проверка","speaking","sv-exams"]],
-  nouns: [["Карта правила","nouns","nouns-market"],["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"]],
-  reported: [["Карта правила","reported","rs-post"],["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Reporting verbs", "reported", "rs14"], ["Сложные случаи", "reported", "rs20"]],
+  nouns: [["Карта правила","nouns","nouns-market"],["Счёт и число","nouns","исчисляемые-и-неисчисляемые-существительные"],["Партитивы и значения","nouns","как-посчитать-неисчисляемое-партитивы"],["Притяжательный","nouns","притяжательный-падеж-s-и-of"],["Составные и группы","nouns","составные-существительные-compound-nouns"],["Артикли и определители","nouns","артикли-и-определители-с-существительными"],["С русского и проверка","nouns","nr-12"]],
+  reported: [["Карта правила","reported","rs-post"],["Основа", "reported", "rs01"], ["Вопросы", "reported", "rs09"], ["Просьбы и команды", "reported", "rs11"], ["Глаголы пересказа", "reported", "rs-verbs"], ["Сложные случаи", "reported", "rs20"], ["С русского и проверка", "reported", "rs-ru"]],
   modals: [['Карта правила','modals','mv-desk'],['Как выбрать · форма','modals','mv-r11'],['Значения · просьбы','modals','mv-r3'],['Нужно · нельзя','modals','mv-r6'],['Догадка · прошлое','modals','mv-r4'],['Will · have to','modals','mv-r9'],['Фразы и проверка','modals','mv-pairs']],
   comparison: [
     ['Карта правила','comparison','comparison-stadium'],
     ['Формы','comparison','формы-и-орфография'],
     ['Группа и артикли','comparison','превосходная-степень-и-группа'],
     ['Конструкции','comparison','равенство-и-неравенство'],
-    ['Точность','comparison','точность-сравнения-и-пропуски']
+    ['Точность','comparison','точность-сравнения-и-пропуски'],
+    ['С русского и проверка','comparison','cp-ru']
   ],
   passive: [
     ['Карта правила','passive','pv-theatre'],
@@ -398,7 +399,7 @@ function theorySectionLinks(active) {
   const section=grammarSectionForTheory(active);
   if(THEORY_SECTION_LINKS[section])return THEORY_SECTION_LINKS[section];
   const names={foundations:'Основы',present:'Present',past:'Past',future:'Future',contrasts:'Сопоставления'};
-  return state.theory.filter(entry=>grammarSectionForTheory(entry.id)==='tenses').map(entry=>[names[entry.id]||entry.title,entry.id,'']);
+  return [['Карта правила','foundations','tenses-river'],...state.theory.filter(entry=>grammarSectionForTheory(entry.id)==='tenses').map(entry=>[names[entry.id]||entry.title,entry.id,''])];
 }
 // Карты, для которых пункт «Карта правила» добавлен к готовому списку разделов: нумерация разделов сдвигается на один.
 const THEORY_MAP_ANCHORS={inversion:'iv-park',nouns:'nouns-market',reported:'rs-post',comparison:'comparison-stadium',passive:'pv-theatre'};
@@ -407,8 +408,10 @@ function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
   if(map)return !anchor||anchor===map?0:1+theoryRuleSectionIndex(active,anchor,links);
   return theoryRuleSectionIndex(active,anchor,links);
 }
+// с какого раздела страницы начинается каждый пункт меню (после «Карты правила»)
+const RULE_MENU_STARTS={reported:['rs-say','rs09','rs11','rs-verbs','rs-passive','rs-ru'],comparison:['cp-say','превосходная-степень-и-группа','равенство-и-неравенство','точность-сравнения-и-пропуски','cp-ru']};
 function theoryRuleSectionIndex(active,anchor,links) {
-  if(grammarSectionForTheory(active)==='tenses')return links.findIndex(link=>link[1]===active);
+  if(grammarSectionForTheory(active)==='tenses')return anchor==='tenses-river'?0:links.findIndex(link=>link[1]===active&&!link[2]);
   if(active==='modals')return modalsSectionIndex(anchor);
   if(active==='nouns')return nounsSectionIndex(anchor);
   if(active==='speaking')return speakingSectionIndex(anchor);
@@ -416,6 +419,7 @@ function theoryRuleSectionIndex(active,anchor,links) {
   if(active==='conditionals')return conditionalsSectionIndex(anchor);
   if(active==='inversion')return inversionSectionIndex(anchor);
   if(active==='participles')return participlesSectionIndex(anchor);
+  if(['reported','comparison'].includes(active)&&typeof RK!=='undefined'&&RK.has(active)){const n=RK.sectionOf(active,anchor),from=RULE_MENU_STARTS[active];return Math.max(0,from.findLastIndex(x=>RK.sectionOf(active,x)<=n));}
   if(active==='reported'){const n=Number(anchor.slice(2));return !n||n<9?0:n<11?1:n<14?2:n<20?3:4;}
   if(active==='passive'){
     if(['pv-focus','pv-flow','pv-agent','pv-russian'].includes(anchor))return 1;
@@ -467,7 +471,8 @@ function nounsSectionIndex(anchor) {
     ['как-посчитать-неисчисляемое-партитивы','слова-с-двумя-значениями-исчисляемое-неисчисляемое'],
     ['притяжательный-падеж-s-и-of','двойной-родительный','совместное-владение'],
     ['составные-существительные-compound-nouns','существительное-в-роли-определения-noun-noun','собирательные-существительные-collective-nouns'],
-    ['артикли-и-определители-с-существительными','a-an','the','нулевой-артикль','количественные-определители-quantifiers','род-и-нейтральность','частые-ошибки','проверка-перед-ответом']
+    ['артикли-и-определители-с-существительными','a-an','the','нулевой-артикль','количественные-определители-quantifiers'],
+    ['nr-12','nr-13','nr-11','род-и-нейтральность','частые-ошибки','проверка-перед-ответом']
   ];
   const index=groups.findIndex(group=>group.includes(anchor));
   return index<0?0:index;
@@ -486,6 +491,16 @@ function syncTheoryNavigation(parts) {
 let disposeTenseMap = null;
 
 
+// Страницы на rule-kit.js: карта над правилом и прокрутка к разделу (или к самой карте)
+const RULE_PAGE_MAPS={
+  foundations:()=>typeof tensesRiverHtml==='function'?[tensesRiverHtml(),initialiseTensesRiver]:null,
+  comparison:()=>typeof comparisonMapHtml==='function'?[comparisonMapHtml(),initialiseComparisonMap]:null,
+  reported:()=>typeof reportedMapHtml==='function'?[reportedMapHtml(),initialiseReportedMap]:null,
+};
+function revealRulePage(slug,anchor) {
+  const content=document.querySelector('.theory-content');
+  if(!anchor||!RK.reveal(content,slug,anchor))document.getElementById(anchor)?.scrollIntoView({block:'start',behavior:'instant'});
+}
 async function renderTheory(parts) {
   syncRouteNav();
   const slug = state.theory.some((x) => x.id === parts[1]) ? parts[1] : "foundations";
@@ -551,20 +566,22 @@ async function renderTheory(parts) {
     if(parts[2])requestAnimationFrame(()=>revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
     return;
   }
-  if(slug==='reported') {
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof reportedMapHtml==='function'?reportedMapHtml():''}${reportedRuleHtml()}<a class="button primary theory-practice" href="#practice/reported">Перейти к практике →</a></section></div>`;
-    initialiseReportedRule(document.querySelector('.theory-content'));
-    if(typeof initialiseReportedMap==='function')initialiseReportedMap(document.querySelector('.theory-content'));
-    document.title='Reported Speech — Grammar NOEON';openedTheory=slug;
-    if(parts[2])requestAnimationFrame(()=>revealReportedAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
-    return;
-  }
   if(slug==='passive') {
     app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${typeof passiveMapHtml==='function'?passiveMapHtml():''}${passiveRuleHtml()}<a class="button primary theory-practice" href="#practice/passive/${['pv_D1','pv_D2','special'][theorySectionIndex('passive',decodeAnchor(parts.slice(2).join('/')))]}">Перейти к практике →</a></section></div>`;
     initialisePassiveRule(document.querySelector('.theory-content'));
     if(typeof initialisePassiveMap==='function')initialisePassiveMap(document.querySelector('.theory-content'));
     document.title='Passive Voice — Grammar NOEON';openedTheory=slug;
     if(parts[2])requestAnimationFrame(()=>revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(parts.slice(2).join('/'))));
+    return;
+  }
+
+  if(typeof RK!=='undefined'&&RK.has(slug)) {
+    const map=RULE_PAGE_MAPS[slug]?.();
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${map?map[0]:''}${RK.html(slug)}<a class="button primary theory-practice" href="#practice/${grammarSectionForTheory(slug)}">Перейти к практике →</a></section></div>`;
+    const content=document.querySelector('.theory-content');
+    RK.init(content);map?.[1]?.(content);
+    document.title=`${entry.title} — Grammar NOEON`;openedTheory=slug;
+    if(parts[2])requestAnimationFrame(()=>revealRulePage(slug,decodeAnchor(parts.slice(2).join('/'))));
     return;
   }
 
@@ -644,6 +661,10 @@ async function openRule(ref) {
       ruleMarkdownCache.set(entry.file, markdown);
     }
     if (controller.signal.aborted || !modal.dialog.open) return;
+    if(typeof RK!=='undefined'&&RK.has(entry.id)) {
+      content.innerHTML=RK.html(entry.id,'modal-'+entry.id+'-');RK.init(content);content.scrollTop=0;
+      RK.reveal(content,entry.id,decodeAnchor(parts.slice(2).join('/')));return;
+    }
     if(entry.id==='modals') {
       content.innerHTML=modalRuleHtml('modal-modals-');initialiseModalRule(content);content.scrollTop=0;
       revealModalAnchor(content,decodeAnchor(parts.slice(2).join('/')));return;
@@ -667,10 +688,6 @@ async function openRule(ref) {
     if(entry.id==='nouns') {
       content.innerHTML=nounsRuleHtml('modal-nouns-');initialiseNounsRule(content);content.scrollTop=0;
       revealNounsAnchor(content,decodeAnchor(parts.slice(2).join('/')));return;
-    }
-    if(entry.id==='reported') {
-      content.innerHTML=reportedRuleHtml('modal-reported-');initialiseReportedRule(content);content.scrollTop=0;
-      revealReportedAnchor(content,decodeAnchor(parts.slice(2).join('/')));return;
     }
     if(entry.id==='passive') {
       content.innerHTML=passiveRuleHtml('modal-passive-');initialisePassiveRule(content);content.scrollTop=0;
@@ -806,7 +823,9 @@ function mountPracticeReference(session) {
     };
     const scrollToAnchor = anchor => {
       const target = [...reader.querySelectorAll('[id]')].find(node => node.id === decodeAnchor(anchor));
-      if (target) reader.scrollTop += target.getBoundingClientRect().top - reader.getBoundingClientRect().top - 12;
+      for (let node = target?.closest('details'); node; node = node.parentElement?.closest('details')) node.open = true;
+      const pinned = target?.closest('.rk')?.querySelector('.mv-nav')?.getBoundingClientRect().height || 0;
+      if (target) reader.scrollTop += target.getBoundingClientRect().top - reader.getBoundingClientRect().top - pinned - 12;
     };
     const load = async (id, anchor = '') => {
       if (!GRAMMAR_SECTIONS[id]) return;
@@ -820,6 +839,14 @@ function mountPracticeReference(session) {
       if (mapShell) { disposeTenseMap?.(); mapShell = null; }
       const request = new AbortController(); controller = request;
       reader.innerHTML = '<p role="status">Загружаем правило…</p>';
+      const pages=typeof RK==='undefined'?[]:state.theory.filter(entry=>grammarSectionForTheory(entry.id)===id&&RK.has(entry.id));
+      if(pages.length) {
+        const many=pages.length>1;
+        reader.innerHTML=(many?`<details class="reference-contents"><summary>Содержание темы</summary><nav aria-label="Содержание правила"><a href="#reference-map" data-reference-anchor="reference-map">Карта 12 времён</a>${pages.map(entry=>`<strong>${escapeHtml(entry.title)}</strong>${RK.pages[entry.id].secs.map(s=>`<a href="#reference-${entry.id}-${s.id}" data-reference-anchor="reference-${entry.id}-${s.id}">${s.title}</a>`).join('')}`).join('')}</nav></details><div id="reference-map">${tenseMapHtml()}</div>`:'')+pages.map(entry=>`<article data-reference-chapter="${entry.id}">${RK.html(entry.id,'reference-'+entry.id+'-')}</article>`).join('');
+        RK.init(reader);mapShell=reader.querySelector('#tenses-map');if(mapShell)initialiseTenseMap();
+        reader.scrollTop=positions.get(id)||0;
+        if(anchor)scrollToAnchor(anchor);return;
+      }
       if(id==='modals') {
         reader.innerHTML='<article data-reference-chapter="modals">'+modalRuleHtml('reference-modals-')+'</article>';
         initialiseModalRule(reader);reader.scrollTop=positions.get(id)||0;
@@ -842,11 +869,6 @@ function mountPracticeReference(session) {
         reader.innerHTML='<article data-reference-chapter="nouns">'+nounsRuleHtml('reference-nouns-')+'</article>';
         initialiseNounsRule(reader);reader.scrollTop=positions.get(id)||0;
         if(anchor)revealNounsAnchor(reader,anchor);return;
-      }
-      if(id==='reported') {
-        reader.innerHTML='<article data-reference-chapter="reported">'+reportedRuleHtml('reference-reported-')+'</article>';
-        initialiseReportedRule(reader);reader.scrollTop=positions.get(id)||0;
-        if(anchor)revealReportedAnchor(reader,anchor);return;
       }
       if(id==='passive') {
         reader.innerHTML='<article data-reference-chapter="passive">'+passiveRuleHtml('reference-passive-')+'</article>';
@@ -2345,7 +2367,7 @@ async function route() {
   syncRouteNav();
   if (nextParts[0] === "theory" && nextParts[1] === openedTheory && document.querySelector(".theory-content")) {
     syncTheoryNavigation(nextParts);
-    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[2]&&nextParts[2]===THEORY_MAP_ANCHORS[nextParts[1]])document.getElementById(nextParts[2])?.scrollIntoView({block:'start',behavior:'instant'});else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='participles')revealParticiplesAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
+    if(restoreTop!==null)window.scrollTo({top:restoreTop,behavior:"instant"});else if(nextParts[2]&&nextParts[2]===THEORY_MAP_ANCHORS[nextParts[1]])document.getElementById(nextParts[2])?.scrollIntoView({block:'start',behavior:'instant'});else if(nextParts[2]&&typeof RK!=='undefined'&&RK.has(nextParts[1]))revealRulePage(nextParts[1],decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='conditionals'){const a=decodeAnchor(nextParts.slice(2).join('/'));if(a==='cd-mirror'||!a)(a?document.getElementById('cd-mirror'):document.querySelector('.theory-content'))?.scrollIntoView({block:'start'});else revealConditionalsAnchor(document.querySelector('.theory-content'),a);}else if(nextParts[1]==='participles')revealParticiplesAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='inversion')revealInversionAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='infinitive')revealInfinitiveGerundAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='speaking')revealSpeakingVerbsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='nouns')revealNounsAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='modals')revealModalAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else if(nextParts[1]==='passive')revealPassiveAnchor(document.querySelector('.theory-content'),decodeAnchor(nextParts.slice(2).join('/')));else scrollTheory(nextParts);
     syncScreenChrome();return;
   }
   openedTheory = null;

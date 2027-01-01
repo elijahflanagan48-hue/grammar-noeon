@@ -1,3 +1,7 @@
+# 1 января 2027. Правила всех тем в одном формате
+
+Tenses (пять страниц), Reported Speech и Degrees of Comparison переписаны на общих блоках: подборы по смыслу, пары, карточки-ситуации, «С русского», экзамены, ловушки и проверка. Nouns дополнены разделами «С русского», «На экзамене» и общей проверкой. В меню Tenses появился пункт «Карта правила», в Reported, Comparison и Nouns — «С русского и проверка». Все якоря, на которые ссылаются банк, тесты и карты, сохранены. Общий код — `rule-kit.js` и `rule-kit.css`; тексты — `tenses-rule.js`, `comparison-rule.js`, `reported-speech.js`; файлы `content/theory/01…06`, `08-reported.md` собирает `node scripts/build_rule_pages.mjs`. Тест `tests/rule-pages.mjs`. Старые `08-reported-rule.html` и `build_reported_rule.py` удалены. PWA: grammar-v172-rules-format.
+
 # 31 декабря 2026. Say · Tell · Speak · Talk: правило в общем стиле
 
 Страница правила переписана на тех же блоках, что Modal Verbs: 16 разделов (0–15), шесть подборов, пары «say / tell», карточки-ситуации, пересказ said / told / asked, формы, 48 выражений с фильтром, похожие глаголы, «С русского», экзамены, 22 ловушки, 20 вопросов. Якоря `sv-…` сохранены. Правится в `speaking-verbs.js`, html собирает `node scripts/build_speaking_rule.mjs` (старые скрипты на Python удалены). Меню темы верно подсвечивает раздел при прямой ссылке на вложенный якорь. Тест `tests/speaking-rule.mjs`. В подсказке после ошибки убрана двойная точка в конце. PWA: grammar-v171-speaking-rule.

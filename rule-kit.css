@@ -1,0 +1,27 @@
+/* Общий набор для страниц правил (rule-kit.js). Базовые блоки — в modal-verbs.css, speaking-verbs.css, infinitive-gerund.css, conditionals.css. */
+.rk .rk-a{display:block;height:0;overflow:hidden}
+.rk .mv-sec{scroll-margin-top:150px}.rk h3[id]{scroll-margin-top:160px}
+.rk .rk-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:8px 0 12px}
+.rk .rk-cards>div{display:grid;gap:3px;align-content:start;border-radius:14px;padding:12px 14px;background:var(--cb);border:1px solid color-mix(in srgb,var(--c) 28%,transparent)}
+.rk .rk-cards>div>b{color:var(--c);font-size:16.5px;line-height:1.25}.rk .rk-cards span{font-size:14px}.rk .rk-cards p{margin:2px 0 0;font-size:15.5px;font-weight:600}.rk .rk-cards p b{color:var(--c)}.rk .rk-cards small{font-size:13.5px}
+.rk .rk-forms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 12px}
+.rk .rk-forms>div{display:grid;gap:2px;align-content:start;border-radius:14px;padding:11px 14px;background:var(--cb);border-top:4px solid var(--c)}
+.rk .rk-forms span{font-size:12.5px;font-weight:700;color:var(--mv-ink);opacity:.82}.rk .rk-forms>div>b{font-size:16.5px;color:var(--c);line-height:1.3}.rk .rk-forms small{font-size:14.5px;color:var(--mv-ink)}.rk .rk-forms small b{color:var(--c)}
+.rk .rk-steps{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:8px;counter-reset:rk}
+.rk .rk-steps li{counter-increment:rk;position:relative;padding:10px 14px 10px 52px;border-radius:14px;background:var(--mv-head);border:1px solid var(--mv-line);display:grid;gap:1px;font-size:15px}
+.rk .rk-steps li::before{content:counter(rk);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:var(--mv-accent);color:var(--mv-card)}
+.rk .rk-again{font:inherit;font-size:14px;font-weight:700;cursor:pointer;min-height:42px;margin-left:10px;padding:8px 18px;border-radius:999px;border:1px solid var(--mv-accent);background:var(--mv-card);color:var(--mv-accent)}
+.rk .rk-out{display:grid;gap:6px}.rk .rk-out p{margin:0!important;display:flex;gap:10px;align-items:baseline;font-size:17px;font-weight:650;line-height:1.35}.rk .rk-out i{flex:0 0 84px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--mv-muted)}.rk .rk-out b{color:var(--c)}
+.rk .rk-vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}.rk .rk-vs>div{border-radius:13px;padding:10px 13px;background:var(--cb);display:grid;gap:2px;align-content:start}
+.rk .rk-vs b{color:var(--c)}.rk .rk-vs p{margin:0;font-size:16px;font-weight:600}.rk .rk-vs small{font-size:13.5px;color:var(--mv-ink);opacity:.86}.rk .rk-vs .md-tag{color:var(--mv-card)}
+.rk .rk-time{position:relative;height:44px;margin:4px 6px 2px}.rk .rk-time::before{content:"";position:absolute;left:0;right:0;top:20px;height:3px;border-radius:3px;background:var(--mv-line)}
+.rk .rk-time i{position:absolute;top:13px;height:17px;border-radius:9px;background:var(--c)}.rk .rk-time i.dot{width:17px;margin-left:-8px;border-radius:50%}.rk .rk-time i.wave{background:repeating-linear-gradient(115deg,var(--c) 0 6px,color-mix(in srgb,var(--c) 45%,var(--mv-card)) 6px 12px)}
+.rk .rk-time u{position:absolute;top:6px;width:2px;height:30px;background:var(--mv-ink);text-decoration:none}.rk .rk-time em{position:absolute;top:31px;font-style:normal;font-size:11.5px;color:var(--mv-muted);transform:translateX(-50%);white-space:nowrap}
+.rk .cd-bout .rk-time{width:calc(100% - 12px)}
+.rk .rk-hero-link{margin:10px 0 0!important}
+@media(max-width:640px){.rk .rk-forms{grid-template-columns:1fr}.rk .rk-cards{grid-template-columns:1fr}.rk .rk-out p{font-size:16px}.rk .rk-out i{flex-basis:70px}}
+@media print{.rk .ig-pp[hidden],.rk .cd-tg[hidden],.rk .md-sa[hidden]{display:grid}}
+.rk .rk-forms>div>b b{font-weight:900;text-decoration:underline;text-underline-offset:3px}
+/* узкая панель «Правило» рядом с заданием: ширину задаёт панель, а не экран */
+.reference-reader .rk :is(.rk-forms,.rk-cards,.md-duo,.cd-worlds,.cd-traps,.ig-pairs,.rk-vs){grid-template-columns:minmax(0,1fr)}.reference-reader .rk .md-signs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reference-reader .rk .mv-sec{padding:16px}.reference-reader .rk .rk-out i{flex-basis:70px}

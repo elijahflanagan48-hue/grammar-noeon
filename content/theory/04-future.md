@@ -1,325 +1,40 @@
-# Future: формы с will и другие способы говорить о будущем
-
-## Важное уточнение
-
-Традиционная учебная таблица называет четыре конструкции Future Simple, Future Continuous, Future Perfect и Future Perfect Continuous. Эти названия удобны для навигации. В современном грамматическом описании will рассматривается как модальный глагол, а будущая отнесённость выражается целой системой средств: will, be going to, Present Continuous, Present Simple и другими конструкциями.
-
-Поэтому правильный вопрос — не только «какое Future поставить?», но и «что говорящий делает: прогнозирует, решает, обещает, сообщает план, ссылается на расписание или смотрит назад из будущей точки?».
-
-## Карта форм с will
-
-| Учебное название | Центральный взгляд | Пример |
-| --- | --- | --- |
-| Future Simple | прогноз, решение, обещание, готовность или факт о будущем | I will call you. |
-| Future Continuous | процесс или ожидаемый ход событий в будущий момент | I will be working at six. |
-| Future Perfect | результат, завершённый к будущему пределу | I will have finished by six. |
-| Future Perfect Continuous | длительность деятельности до будущего предела | I will have been working for ten hours by six. |
-
-## Future Simple: will + V1
-
-### Форма
-
-- subject + will + V1;
-- subject + will not / won’t + V1;
-- Will + subject + V1?
-
-Will не меняется по лицам. После него нет to и окончания -s.
-
-### Основные употребления
-
-#### 1. Прогноз или мнение
-
-I think the plan will work. Prices will probably rise.
-
-Часто встречаются think, expect, probably, perhaps, I’m sure, I doubt. Но маркер не обязателен.
-
-#### 2. Факт о будущем
-
-The building will be fifty years old next year.
-
-#### 3. Решение в момент речи
-
-The phone is ringing. I’ll answer it.
-
-Если решение было принято раньше, обычно уместнее going to или Present Continuous в зависимости от степени организованности.
-
-#### 4. Предложение помощи
-
-I’ll carry that bag for you.
-
-#### 5. Обещание и заверение
-
-I’ll send the revised version tonight. I won’t tell anyone.
-
-#### 6. Готовность, согласие или отказ
-
-I’ll help if I can. The printer won’t connect.
-
-Won’t с неодушевлённым предметом может означать «не хочет/не удаётся»: The door won’t open.
-
-#### 7. Просьба, приглашение, распоряжение
-
-Will you open the window? Will you join us for dinner? You will submit the form by Friday.
-
-Тон зависит от контекста и интонации. Последний вариант может звучать жёстко.
-
-#### 8. Характерное или повторяемое поведение
-
-He’ll sit for hours without saying a word. She will leave her mug on my desk.
-
-Под ударением will может выражать раздражение по поводу типичного поведения.
-
-#### 9. Главное предложение реального условия
-
-If the weather improves, we’ll go for a walk.
-
-В придаточном после if обычно present-форма, в главном — will.
-
-### Shall
-
-Shall с I/we встречается в формальном стиле и в некоторых вариантах британского английского. В вопросах Shall I...? и Shall we...? обычно выражает предложение или запрос решения:
-
-- Shall I open the window?
-- Shall we begin?
-
-В обычных утверждениях will намного распространённее.
-
-### Типичные ошибки
-
-- will to go → will go;
-- he will goes → he will go;
-- doesn’t will → won’t;
-- will в придаточном времени: when I will arrive → when I arrive;
-- will для уже согласованной личной встречи без специального смысла: чаще We’re meeting at six;
-- представление will как единственного «будущего времени».
-
-## Future Continuous: will be + V-ing
-
-### Форма
-
-- will be working;
-- will not be working;
-- Will ... be working?
-
-### Основные употребления
-
-#### 1. Процесс в будущий момент
-
-This time tomorrow, I’ll be flying over the Black Sea.
-
-#### 2. Действие в течение будущего периода
-
-We’ll be testing the new system all week.
-
-#### 3. Ожидаемый или естественный ход событий
-
-I’ll be seeing Marta at the meeting, so I can give her the documents.
-
-Форма может показывать, что встреча произойдёт в рамках обычного плана, а не является специальным решением ради передачи документов.
-
-#### 4. Нейтральный вопрос о планах
-
-Will you be using the car tonight?
-
-Такой вопрос часто звучит менее давящим, чем Will you use the car?, потому что спрашивающий интересуется уже существующим ходом событий.
-
-#### 5. Пересечение будущих событий
-
-When you arrive, we’ll be having dinner.
-
-### Future Simple или Future Continuous
-
-- I’ll talk to Leo. — решение, обещание или намерение.
-- I’ll be talking to Leo tomorrow. — разговор уже входит в ожидаемый план.
-- Will you come to the meeting? — приглашение/вопрос о решении.
-- Will you be coming to the meeting? — нейтральная проверка планов.
-
-### Ограничения
-
-Stative verbs обычно не ставятся в Continuous: At six I’ll know the result, не I’ll be knowing. При изменении значения возможны обычные исключения.
-
-## Future Perfect Simple: will have + V3
-
-### Смысл в одном предложении
-
-Future Perfect показывает, что событие, результат или состояние будет рассматриваться как уже достигнутое к будущей точке.
-
-### Форма
-
-- will have finished;
-- will not have finished;
-- Will ... have finished?
-
-### Основные употребления
-
-#### 1. Завершение к будущему сроку
-
-We’ll have completed the migration by Friday.
-
-By задаёт крайний предел. Действие может завершиться раньше.
-
-#### 2. Количество к будущей точке
-
-By the end of the course, you’ll have written twelve essays.
-
-#### 3. Опыт к будущей точке
-
-After this trip, she’ll have visited every region in the country.
-
-#### 4. Длительность состояния к будущей точке
-
-Next month, they’ll have known each other for twenty years.
-
-Со stative verbs Simple естественнее Continuous.
-
-#### 5. Предположение о вероятно уже завершившемся событии
-
-Don’t call now; they’ll have gone to bed.
-
-Это продвинутое модальное употребление: говорящий делает вывод, а не просто указывает будущее.
-
-### By и until
-
-- by Friday — не позднее пятницы, фокус на завершении;
-- until Friday — действие/состояние продолжается вплоть до пятницы.
-
-I’ll have finished by Friday. I’ll be working until Friday.
-
-### Типичные ошибки
-
-- will have + V2 вместо V3;
-- until вместо by при значении дедлайна;
-- Future Perfect без понятной будущей точки отсчёта;
-- попытка использовать форму только потому, что в предложении есть by.
-
-## Future Perfect Continuous: will have been + V-ing
-
-### Смысл в одном предложении
-
-Future Perfect Continuous смотрит назад из будущей точки и подчёркивает, сколько времени к ней будет идти деятельность.
-
-### Форма
-
-- will have been working;
-- will not have been working;
-- Will ... have been working?
-
-### Основные употребления
-
-#### 1. Длительность деятельности к будущей точке
-
-In June, I’ll have been teaching here for five years.
-
-#### 2. Процесс как причина будущего результата
-
-When we stop, we’ll have been driving for ten hours, so we’ll need a proper rest.
-
-#### 3. Ожидаемая продолжающаяся серия
-
-By December, the team will have been meeting weekly for a full year.
-
-### Future Perfect Simple или Continuous
-
-- By noon, I’ll have answered all the messages. — результат/количество.
-- By noon, I’ll have been answering messages for four hours. — длительность деятельности.
-
-### Ограничения и частотность
-
-Форма корректна, но сравнительно редка и тяжеловесна, особенно в отрицаниях и длинных вопросах. Нельзя включать её в предложение только для демонстрации сложности. Со stative verbs обычно нужен Future Perfect Simple: will have known, will have owned.
-
-## Be going to
-
-### Форма
-
-am/is/are going to + V1
-
-### Употребления
-
-#### 1. Намерение или решение, принятое заранее
-
-I’m going to apply for the course.
-
-#### 2. Прогноз на основе текущих признаков
-
-Look at the sky. It’s going to snow.
-
-#### 3. Сильное указание или приказ
-
-You’re going to apologise.
-
-### Going to или will
-
-- I’ll make some tea. — решение сейчас.
-- I’m going to make soup tonight. — план существовал раньше.
-- I think it will rain. — прогноз/мнение.
-- Look at those clouds. It’s going to rain. — видимые признаки сейчас.
-
-Различие не всегда жёсткое. Контекст, степень подготовленности и позиция говорящего важнее школьной формулы.
-
-## Present Continuous для будущего
-
-Используется для личной договорённости или организованного плана:
-
-I’m meeting Jo at 11. We’re staying at the Riverside Hotel.
-
-Обычно есть конкретные детали: участники, время, место, бронь. Going to сильнее подчёркивает намерение, которое ещё может не быть организовано.
-
-## Present Simple для будущего
-
-### Расписания и программы
-
-The exhibition opens on Saturday. Our flight lands at 18:10.
-
-### Придаточные времени и условия
-
-I’ll message you as soon as I arrive. If the shop is open, we’ll buy it today.
-
-Present Perfect возможен, если важно завершение перед следующим событием:
-
-We’ll start when everyone has arrived.
-
-## Другие полезные конструкции
-
-- be about to — действие вот-вот начнётся: The show is about to start.
-- be due to — ожидается по расписанию: The train is due to arrive at 9:15.
-- be to — официальная договорённость или распоряжение: The minister is to visit Rome.
-- be likely/unlikely to — вероятность: Prices are likely to rise.
-- be on the point of — на грани начала: I was on the point of leaving.
-
-Эти конструкции расширяют справочник, но не входят в учебную матрицу 12 форм.
-
-## Future in the past
-
-Из прошлой точки будущее может выражаться через:
-
-- would: She knew the decision would be difficult.
-- was/were going to: I was going to call, but I forgot.
-- Past Continuous для договорённости: They were meeting the next day.
-- was/were to: The conference was to begin in May.
-- was/were about to: I was about to leave when the phone rang.
-
-Would здесь не является отдельной из 12 форм; оно сохраняет будущую перспективу относительно прошлого.
-
-## Future time clauses
-
-После when, before, after, as soon as, until, once и в реальном условии после if обычно не ставится will, когда придаточное само задаёт время/условие:
-
-- I’ll call when I get home.
-- We’ll leave after she has finished.
-- If it rains, we’ll stay inside.
-
-Will возможен, если имеет собственное модальное значение готовности или настойчивости, но это продвинутая тонкость:
-
-If you will wait here, the manager will see you. — если вы согласитесь подождать.
-
-## Быстрый выбор будущей конструкции
-
-1. Решение сейчас, обещание, предложение, прогноз-мнение? → will.
-2. План/намерение принято заранее? → going to.
-3. Есть личная договорённость и детали? → Present Continuous.
-4. Это расписание или программа? → Present Simple.
-5. Действие будет в процессе в конкретный момент? → Future Continuous.
-6. Результат будет достигнут к моменту? → Future Perfect.
-7. Важна длительность деятельности к моменту? → Future Perfect Continuous.
-8. Это придаточное после when/if? Обычно нужна present-форма.
-
+<div class="mv sv ig cd md rk" id="rk-future" data-rk="future" lang="ru">
+<header class="mv-hero sv-hero"><h1>Future</h1><p>У будущего нет одной формы. Английский спрашивает: это решение, план, договорённость, расписание или прогноз?</p><p class="md-legend" aria-label="Цвета"><span class="md-ab">Simple</span><span class="md-ad">Continuous</span><span class="md-pr">Perfect</span><span class="md-of">Perfect Continuous</span><span class="md-pe">going to</span></p></header>
+<nav class="mv-nav" aria-label="Разделы правила"><a href="#ft-say">0 Как выбрать</a><a href="#future-simple-will-v1">1 Will</a><a href="#be-going-to">2 Going to</a><a href="#ft-present">3 Present</a><a href="#future-time-clauses">4 When, if</a><a href="#future-continuous-will-be-v-ing">5 Continuous</a><a href="#future-perfect-simple-will-have-v3">6 Perfect</a><a href="#future-perfect-continuous-will-have-been-v-ing">7 Perfect Continuous</a><a href="#ft-other">8 Другие</a><a href="#future-in-the-past">9 Из прошлого</a><a href="#ft-ru">10 С русского</a><a href="#ft-exams">11 Экзамены</a><a href="#ft-traps">12 Ловушки</a><a href="#ft-check">13 Проверка</a></nav>
+<section class="mv-sec" id="ft-say"><span class="rk-a" id="быстрый-выбор-будущей-конструкции"></span><h2><span class="mv-num">0</span>Откуда вы знаете, что так будет?</h2><p class="mv-lead">Слово <i>tomorrow</i> ничего не решает. Решает смысл.</p>
+      <div class="cd-builder md-picker" data-w="ft-say" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Я решаю"><span>Я решаю</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">решил прямо сейчас</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">решил раньше</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">договорился</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">обещаю</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">предлагаю помощь</button></div><div class="cd-axis" role="group" aria-label="Так будет"><span>Так будет</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">по расписанию</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false">я так думаю</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false">вижу признаки</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="8" aria-pressed="false">вот-вот</button></div><div class="cd-axis" role="group" aria-label="В будущий момент"><span>В будущий момент</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="9" aria-pressed="false">буду в процессе</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="10" aria-pressed="false">само так выйдет</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="11" aria-pressed="false">уже сделаю</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="12" aria-pressed="false">накопится столько-то</button></div><div class="cd-bout" aria-live="polite"><p class="md-line"><span class="md-p md-ab" lang="en">will + V1</span></p><p class="md-big md-ab" lang="en">The phone! I<b>’ll get</b> it.</p><small>Телефон! Я возьму.</small></div></div>
+      <p class="cd-key"><b>Границы мягкие.</b> Часто подходят две формы: <i>I’m having / I’m going to have a party on Friday</i>. Разница — в том, что вы подчёркиваете.</p></section>
+<section class="mv-sec" id="future-simple-will-v1"><h2><span class="mv-num">1</span>Will + глагол<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Решение на месте, прогноз, обещание.</p>
+      <div class="rk-forms"><div class="md-ab"><span>да</span><b lang="en">will + V1</b><small lang="en">She<b>’ll win</b>.</small></div><div class="md-ab"><span>нет</span><b lang="en">won’t + V1</b><small lang="en">She <b>won’t win</b>.</small></div><div class="md-ab"><span>вопрос</span><b lang="en">will … V1?</b><small lang="en"><b>Will</b> she <b>win</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ab" id="ft-w-now"><summary><span class="sv-v md-ab">OK, I’ll</span><span class="sv-rt">Решил прямо сейчас<small>в ответ на ситуацию</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>“There’s no milk.” “I<b>’ll go</b> and get some.”</li><li>I<b>’ll have</b> the soup, please.</li></ul></div></details><details class="sv-row md-ab" id="ft-w-think"><summary><span class="sv-v md-ab">I think</span><span class="sv-rt">Прогноз: я так думаю<small>think, hope, expect, sure, probably</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I’m sure they<b>’ll agree</b>.</li><li>It probably <b>won’t take</b> long.</li><li>I don’t think it<b>’ll work</b>.</li></ul><p class="sv-rn">Probably стоит <b>после will</b>, но <b>перед won’t</b>. Отрицание обычно у think: <i>I don’t think he’ll come</i>.</p></div></details><details class="sv-row md-ab" id="ft-w-promise"><summary><span class="sv-v md-ab">promise</span><span class="sv-rt">Обещание, угроза, предложение<small>говорю — и беру на себя</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>won’t tell</b> anyone.</li><li>Give it back or I<b>’ll call</b> the police!</li><li>I<b>’ll carry</b> that for you.</li></ul></div></details><details class="sv-row md-ab" id="ft-w-fact"><summary><span class="sv-v md-ab">fact</span><span class="sv-rt">Просто будущее<small>то, на что мы не влияем</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ll be</b> thirty next month.</li><li>The sun <b>will rise</b> at 5:42.</li></ul></div></details><details class="sv-row md-pe" id="ft-w-ask"><summary><span class="sv-v md-pe">Will you?</span><span class="sv-rt">Просьба и приглашение<small>вежливо и просто</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Will</b> you <b>hold</b> this for a second?</li><li><b>Will</b> you <b>have</b> some more cake?</li></ul></div></details><details class="sv-row md-du" id="ft-w-wont"><summary><span class="sv-v md-du">won’t</span><span class="sv-rt">Не хочет, не слушается<small>о людях и вещах</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>He <b>won’t listen</b> to me.</li><li>The window <b>won’t open</b>.</li></ul></div></details><details class="sv-row md-rs" id="ft-w-shall"><summary><span class="sv-v md-rs">shall</span><span class="sv-rt">Shall I? Shall we?<small>предлагаю, спрашиваю совета</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Shall</b> I <b>turn</b> the light on?</li><li>Where <b>shall</b> we <b>meet</b>?</li></ul><p class="sv-rn">В утверждениях shall звучит официально. Подробно — в правиле <a href="#theory/modals/mv-r9">Modal Verbs</a>.</p></div></details></div></section>
+<section class="mv-sec" id="be-going-to"><h2><span class="mv-num">2</span>Be going to<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Уже решил. Или уже видно, что так будет.</p>
+      <div class="rk-forms"><div class="md-pe"><span>да</span><b lang="en">am / is / are going to + V1</b><small lang="en">We<b>’re going to move</b>.</small></div><div class="md-pe"><span>нет</span><b lang="en">… not going to + V1</b><small lang="en">We<b>’re not going to move</b>.</small></div><div class="md-pe"><span>вопрос</span><b lang="en">am / is / are … going to?</b><small lang="en"><b>Are</b> you <b>going to move</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-pe" id="ft-g-plan"><summary><span class="sv-v md-pe">план</span><span class="sv-rt">Намерение<small>решил до разговора</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’m going to ask</b> for more money.</li><li>What <b>are</b> you <b>going to wear</b>?</li></ul></div></details><details class="sv-row md-pe" id="ft-g-sign"><summary><span class="sv-v md-pe">признаки</span><span class="sv-rt">Прогноз по признакам<small>вижу, слышу, чувствую уже сейчас</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Look at that driver! He<b>’s going to crash</b>.</li><li>I feel awful. I<b>’m going to be</b> sick.</li></ul></div></details><details class="sv-row md-ad" id="ft-g-go"><summary><span class="sv-v md-ad">going</span><span class="sv-rt">Going to go<small>обычно сокращают</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’m going to go</b> to Paris. = I<b>’m going</b> to Paris.</li></ul><p class="sv-rn">В речи going to часто звучит как <i>gonna</i>. В письме так не пишут.</p></div></details><details class="sv-row md-rs" id="ft-g-past"><summary><span class="sv-v md-rs">were going to</span><span class="sv-rt">Собирался, но…<small>план не сбылся</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>was going to</b> write, but I lost your address.</li></ul></div></details></div>
+      <h3 class="cd-h3">Will, going to или Continuous</h3>
+      <div class="ig-pairs"><div class="ig-pair"><div class="ig-ph"><b lang="en">dinner</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">решил сейчас</button><button type="button" class="ig-pb md-pe" data-i="1" aria-pressed="false">планировал</button><button type="button" class="ig-pb md-ad" data-i="2" aria-pressed="false">договорились</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">You’re tired. I<b>’ll cook</b>.</p><p class="ig-ru">Ты устал. Я приготовлю.</p><p class="md-small">Решение в ответ.</p></div><div class="ig-pp md-pe" hidden><p class="ig-sample" lang="en">I bought fish. I<b>’m going to cook</b> it tonight.</p><p class="ig-ru">Я купил рыбу. Вечером приготовлю.</p><p class="md-small">Решил ещё в магазине.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">Mum<b>’s cooking</b> for us tonight.</p><p class="ig-ru">Сегодня нам готовит мама.</p><p class="md-small">Всё условлено.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">rain</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">по-моему</button><button type="button" class="ig-pb md-pe" data-i="1" aria-pressed="false">вижу тучи</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">I think it<b>’ll rain</b> at the weekend.</p><p class="ig-ru">Думаю, в выходные будет дождь.</p><p class="md-small">Мнение.</p></div><div class="ig-pp md-pe" hidden><p class="ig-sample" lang="en">It<b>’s going to rain</b>. Look at that sky!</p><p class="ig-ru">Сейчас пойдёт дождь. Посмотри на небо!</p><p class="md-small">Признаки.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">tomorrow</b><span class="ig-pbs"><button type="button" class="ig-pb md-ad on" data-i="0" aria-pressed="true">личный план</button><button type="button" class="ig-pb md-ab" data-i="1" aria-pressed="false">расписание</button></span></div><div class="ig-pp md-ad"><p class="ig-sample" lang="en">I<b>’m flying</b> to Milan tomorrow.</p><p class="ig-ru">Завтра я лечу в Милан.</p><p class="md-small">Билет куплен.</p></div><div class="ig-pp md-ab" hidden><p class="ig-sample" lang="en">My flight <b>leaves</b> at nine.</p><p class="ig-ru">Мой рейс в девять.</p><p class="md-small">Это решил не я.</p></div></div></div></section>
+<section class="mv-sec" id="ft-present"><span class="rk-a" id="present-simple-для-будущего"></span><span class="rk-a" id="present-continuous-для-будущего"></span><h2><span class="mv-num">3</span>Present о будущем<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Договорились — Continuous. Стоит в расписании — Simple.</p>
+      <div class="cd-worlds md-worlds"><div class="cd-world md-ad"><p class="cd-wt">Present Continuous</p><p>Личная договорённость.</p><p class="md-line" lang="en"><span class="md-p md-x">I’m seeing Kate at six</span> <span class="md-p md-n">ждёт</span></p><p class="md-line" lang="en"><span class="md-p md-x">We’re getting married in June</span> <span class="md-p md-n">зал заказан</span></p><small>Нужно указание на будущее: <i>at six, in June</i> — или оно ясно из разговора.</small></div><div class="cd-world md-ab"><p class="cd-wt">Present Simple</p><p>Расписание, программа, календарь.</p><p class="md-line" lang="en"><span class="md-p md-x">The show starts at eight</span> <span class="md-p md-n">афиша</span></p><p class="md-line" lang="en"><span class="md-p md-x">Tomorrow is Monday</span> <span class="md-p md-n">календарь</span></p><small>Автобусы, уроки, фильмы, поезда.</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-du" id="ft-pr-rain"><summary><span class="sv-v md-du">rain</span><span class="sv-rt">О чём нельзя договориться<small>погода, случай, чувства</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>It<b>’s going to snow</b> tomorrow.</li><li class="sv-no"><s>It’s snowing tomorrow.</s></li></ul></div></details><details class="sv-row md-ab" id="ft-pr-sched"><summary><span class="sv-v md-ab">schedule</span><span class="sv-rt">Человек тоже может быть в расписании<small>официальная программа</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>The president <b>arrives</b> at noon.</li><li>I <b>start</b> my new job on Monday.</li></ul></div></details></div></section>
+<section class="mv-sec" id="future-time-clauses"><h2><span class="mv-num">4</span>После when, if, until<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">По-русски «когда приду», по-английски «когда прихожу».</p>
+      <p class="md-line" lang="en"><span class="md-p md-ab">I’ll call you</span> <span class="md-p md-n">when</span> <span class="md-p md-ad">I get home</span></p>
+      <div class="sv-rows"><details class="sv-row md-ab" id="ft-t-when"><summary><span class="sv-v md-ab">when</span><span class="sv-rt">После союза времени will не ставим<small>when, as soon as, before, after, until, once, while</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I’ll tell him as soon as he <b>comes</b>.</li><li>Finish your soup before it <b>gets</b> cold.</li><li>Once you <b>try</b> it, you’ll love it.</li><li class="sv-no"><s>When I will see her, I’ll ask.</s></li></ul></div></details><details class="sv-row md-pr" id="ft-t-perfect"><summary><span class="sv-v md-pr">have done</span><span class="sv-rt">Закончу — и тогда<small>Present Perfect после when, until, after</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>You can go when you<b>’ve finished</b>.</li><li>I won’t sign until I<b>’ve read</b> every page.</li></ul></div></details><details class="sv-row md-ad" id="ft-t-if"><summary><span class="sv-v md-ad">if</span><span class="sv-rt">То же после if и unless<small>реальное условие</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>If it <b>rains</b>, we’ll eat inside.</li><li>We’ll be late unless we <b>leave</b> now.</li></ul><p class="sv-rn">Подробно — в правиле <a href="#theory/conditionals/cd-first">Conditionals</a>.</p></div></details><details class="sv-row md-pe" id="ft-t-question"><summary><span class="sv-v md-pe">ask when</span><span class="sv-rt">А здесь will нужен<small>when и if внутри вопроса</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I don’t know when he<b>’ll come</b>. — вопрос «когда?»</li><li>I wonder if she<b>’ll agree</b>. — «согласится ли»</li><li>I’ll ask him when he <b>comes</b>. — время</li></ul><p class="sv-rn">Проверка: можно спросить «что?» (не знаю <b>что</b>?) — will нужен. «Когда?» — не нужен.</p></div></details><details class="sv-row md-rs" id="ft-t-will"><summary><span class="sv-v md-rs">if you will</span><span class="sv-rt">If … will — «если согласитесь»<small>вежливая просьба</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>If you<b>’ll wait</b> a moment, I’ll find the manager.</li></ul></div></details></div></section>
+<section class="mv-sec" id="future-continuous-will-be-v-ing"><h2><span class="mv-num">5</span>Future Continuous<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Буду в разгаре дела. Или так само сложится.</p>
+      <div class="rk-forms"><div class="md-ad"><span>да</span><b lang="en">will be + V-ing</b><small lang="en">I<b>’ll be working</b>.</small></div><div class="md-ad"><span>нет</span><b lang="en">won’t be + V-ing</b><small lang="en">I <b>won’t be working</b>.</small></div><div class="md-ad"><span>вопрос</span><b lang="en">will … be + V-ing?</b><small lang="en"><b>Will</b> you <b>be working</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ad" id="ft-c-moment"><summary><span class="sv-v md-ad">at ten</span><span class="sv-rt">В тот момент<small>this time tomorrow, at ten, when…</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>This time next week I<b>’ll be swimming</b> in the sea.</li><li>Don’t ring at seven. We<b>’ll be having</b> dinner.</li></ul></div></details><details class="sv-row md-ad" id="ft-c-course"><summary><span class="sv-v md-ad">anyway</span><span class="sv-rt">Так сложится само<small>обычный ход дел, не особое решение</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’ll be seeing</b> Mike at work, so I can tell him.</li><li>We<b>’ll be landing</b> in ten minutes. — голос пилота</li></ul></div></details><details class="sv-row md-pe" id="ft-c-ask"><summary><span class="sv-v md-pe">Will you be</span><span class="sv-rt">Тактичный вопрос о планах<small>не просьба, а «как у вас получится»</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Will</b> you <b>be using</b> the car tonight?</li><li>How long <b>will</b> you <b>be staying</b> with us?</li></ul></div></details><details class="sv-row md-of" id="ft-c-new"><summary><span class="sv-v md-of">instead</span><span class="sv-rt">Не так, как обычно<small>на время, по-новому</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>My car is being repaired, so I<b>’ll be taking</b> the bus next week.</li></ul></div></details><details class="sv-row md-pr" id="ft-c-guess"><summary><span class="sv-v md-pr">now</span><span class="sv-rt">Догадка о настоящем<small>«наверное, сейчас…»</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Don’t call her now. She<b>’ll be putting</b> the kids to bed.</li></ul></div></details></div></section>
+<section class="mv-sec" id="future-perfect-simple-will-have-v3"><h2><span class="mv-num">6</span>Future Perfect<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Встаньте в будущий момент и оглянитесь: что уже готово?</p>
+      <div class="rk-forms"><div class="md-pr"><span>да</span><b lang="en">will have + V3</b><small lang="en">I<b>’ll have left</b>.</small></div><div class="md-pr"><span>нет</span><b lang="en">won’t have + V3</b><small lang="en">I <b>won’t have left</b>.</small></div><div class="md-pr"><span>вопрос</span><b lang="en">will … have + V3?</b><small lang="en"><b>Will</b> you <b>have left</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-pr" id="ft-p-by"><summary><span class="sv-v md-pr">by</span><span class="sv-rt">К сроку уже<small>by Friday, by then, by the time, in a year’s time</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By the end of the week, I<b>’ll have painted</b> the whole flat.</li><li>By the time you <b>get</b> up, I<b>’ll have gone</b>.</li></ul><p class="sv-rn">После by the time — Present, не will.</p></div></details><details class="sv-row md-pr" id="ft-p-count"><summary><span class="sv-v md-pr">how many</span><span class="sv-rt">Сколько накопится<small>итог к моменту</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By June, she<b>’ll have taken</b> eight exams.</li></ul></div></details><details class="sv-row md-pr" id="ft-p-state"><summary><span class="sv-v md-pr">be, know</span><span class="sv-rt">Сколько лет будет состоянию<small>be, know, have</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Next year we<b>’ll have been</b> married for ten years.</li><li>In May I<b>’ll have known</b> Kate for a year.</li></ul></div></details><details class="sv-row md-of" id="ft-p-guess"><summary><span class="sv-v md-of">they’ll have</span><span class="sv-rt">Догадка: наверное, уже<small>о настоящем</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>It’s six. They<b>’ll have landed</b> by now.</li></ul></div></details><details class="sv-row md-du" id="ft-p-until"><summary><span class="sv-v md-du">until</span><span class="sv-rt">By или until<small>к сроку или до срока</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I’ll have finished <b>by</b> six. — в шесть уже готово</li><li>I’ll be working <b>until</b> six. — до шести занят</li><li class="sv-no"><s>I’ll finish it until six.</s></li></ul></div></details></div></section>
+<section class="mv-sec" id="future-perfect-continuous-will-have-been-v-ing"><h2><span class="mv-num">7</span>Future Perfect Continuous<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Сколько времени к тому моменту это уже будет длиться. Форма редкая: обычно о годах и часах.</p>
+      <div class="rk-forms"><div class="md-of"><span>да</span><b lang="en">will have been + V-ing</b><small lang="en">I<b>’ll have been driving</b> for ten hours.</small></div><div class="md-of"><span>нет</span><b lang="en">won’t have been + V-ing</b><small lang="en">I <b>won’t have been waiting</b> long.</small></div><div class="md-of"><span>вопрос</span><b lang="en">will … have been + V-ing?</b><small lang="en">How long <b>will</b> you <b>have been living</b> here?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-of" id="ft-pc-long"><summary><span class="sv-v md-of">for a year</span><span class="sv-rt">Круглая дата занятия<small>к моменту + for</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>In March he<b>’ll have been teaching</b> for thirty years.</li><li>By the time we arrive, we<b>’ll have been travelling</b> all night.</li></ul></div></details><details class="sv-row md-pr" id="ft-pc-count"><summary><span class="sv-v md-pr">count</span><span class="sv-rt">Считаем дела или время<small>та же граница, что и в Present Perfect</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By noon, I<b>’ll have read</b> fifty pages. — дела</li><li>By noon, I<b>’ll have been reading</b> for three hours. — время</li></ul></div></details></div></section>
+<section class="mv-sec" id="ft-other"><h2><span class="mv-num">8</span>Другие способы<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Они точнее, чем will: вот-вот, по плану, наверняка.</p>
+      <div class="md-chipset" lang="en"><span class="md-pr"><b>The shop <b>is about to</b> close.</b><small lang="ru">вот-вот закроется</small></span><span class="md-pr"><b>She’s <b>on the point of</b> leaving.</b><small lang="ru">уже почти уходит</small></span><span class="md-pr"><b>The bus <b>is due to</b> arrive at 5:10.</b><small lang="ru">по расписанию</small></span><span class="md-pr"><b>The mayor <b>is to</b> open the new bridge.</b><small lang="ru">официально назначено</small></span><span class="md-pr"><b>Prices <b>are likely to</b> rise.</b><small lang="ru">скорее всего</small></span><span class="md-pr"><b>He’s <b>unlikely to</b> agree.</b><small lang="ru">вряд ли</small></span><span class="md-pr"><b>You’re <b>bound to</b> win.</b><small lang="ru">наверняка</small></span><span class="md-pr"><b>We’re <b>planning to</b> move.</b><small lang="ru">планируем</small></span><span class="md-pr"><b>I’m <b>hoping to</b> study abroad.</b><small lang="ru">надеюсь</small></span><span class="md-pr"><b>She <b>might</b> be late.</b><small lang="ru">возможно</small></span></div>
+      <p>После <b>hope</b> годятся и настоящее, и will: <i>I hope you <b>feel</b> better soon. = I hope you’ll feel better soon.</i></p></section>
+<section class="mv-sec" id="future-in-the-past"><h2><span class="mv-num">9</span>Будущее из прошлого<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Рассказываем о прошлом, а событие тогда было ещё впереди. Всё сдвигается на шаг.</p>
+      <div class="rk-cards"><div class="md-ab"><b>will → would</b><p lang="en">I knew it <b>would be</b> hard.</p><small>Я знал, что будет трудно.</small></div><div class="md-pe"><b>is going to → was going to</b><p lang="en">She <b>was going to</b> be a doctor.</p><small>Она собиралась стать врачом. Часто — но не стала.</small></div><div class="md-ad"><b>is leaving → was leaving</b><p lang="en">I packed my bag. I <b>was leaving</b> at dawn.</p><small>Я собрал сумку. На рассвете я уезжал.</small></div><div class="md-pr"><b>is about to → was about to</b><p lang="en">I <b>was about to</b> call you when you rang.</p><small>Я как раз собирался тебе позвонить.</small></div><div class="md-of"><b>is to → was to</b><p lang="en">He met the girl who <b>was to</b> become his wife.</p><small>Он встретил девушку, которой суждено было стать его женой.</small></div><div class="md-rs"><b>will have → would have</b><p lang="en">He said he <b>would have finished</b> by noon.</p><small>Он сказал, что к полудню закончит.</small></div></div></section>
+<section class="mv-sec" id="ft-ru"><h2><span class="mv-num">10</span>С русского<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Одно русское будущее — несколько английских.</p><div class="cd-builder md-picker" data-w="ft-ru" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="По-русски"><span>По-русски</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">Я позвоню Ане</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">Что ты будешь делать?</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">Будет дождь</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">Я закончу к пяти</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">Поезд отходит в шесть</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">Давай я открою</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false">Он сказал, что придёт</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false">Если придёшь, скажи</button></div><div class="cd-bout" aria-live="polite"><div class="rk-vs"><div class="md-ab"><span class="md-tag">решил сейчас</span><p lang="en">OK, I<b>’ll call</b> Anna.</p><small>Хорошая мысль, сделаю.</small></div><div class="md-pe"><span class="md-tag">давно собираюсь</span><p lang="en">I<b>’m going to call</b> Anna tonight.</p><small>План был.</small></div><div class="md-ab"><span class="md-tag">когда приду</span><p lang="en">I’ll call Anna when I <b>get</b> home.</p><small>«Приду» — Present.</small></div></div></div></div></section>
+<section class="mv-sec" id="ft-exams"><h2><span class="mv-num">11</span>На экзамене<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Где Future приносит баллы.</p><div class="sv-rows"><details class="sv-row md-pr" id="ft-ex-re"><summary><span class="sv-v md-pr">Rephrase</span><span class="sv-rt">Cambridge: преобразование<small>одна мысль, другая форма</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I plan to leave tomorrow. → I <b>am going to leave</b> tomorrow.</li><li>The concert starts in a minute. → The concert <b>is about to start</b>.</li><li>I’m sure he’ll pass. → He <b>is bound to</b> pass.</li><li>I started work here nearly a year ago. → Next month I<b>’ll have been working</b> here for a year.</li></ul></div></details><details class="sv-row md-ab" id="ft-ex-ielts"><summary><span class="sv-v md-ab">Task 1</span><span class="sv-rt">IELTS Writing: прогнозы на графике<small>пишем осторожно</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>The population <b>is expected to reach</b> ten million by 2040.</li><li>The figure <b>is likely to fall</b>.</li><li>By 2050, the number of cars <b>will have doubled</b>.</li></ul></div></details><details class="sv-row md-ad" id="ft-ex-letter"><summary><span class="sv-v md-ad">Письмо</span><span class="sv-rt">Личное письмо<small>планы звучат живее с going to и Continuous</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’m going to</b> spend July at my gran’s.</li><li>We<b>’re flying</b> on the 5th.</li><li>I<b>’ll write</b> when I <b>get</b> there.</li></ul></div></details><details class="sv-row md-du" id="ft-ex-ege"><summary><span class="sv-v md-du">ЕГЭ</span><span class="sv-rt">ЕГЭ: ловушка с when и if<small>после них — Present</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I’ll phone you as soon as I (arrive). → <b>arrive</b></li><li>If it (not / rain), we’ll go. → <b>doesn’t rain</b></li><li>He said he (come) later. → <b>would come</b></li></ul></div></details></div></section>
+<section class="mv-sec" id="ft-traps"><h2><span class="mv-num">12</span>Ловушки</h2><p class="mv-lead">Попробуйте исправить сами, потом нажмите.</p><div class="cd-traps"><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I will to help you.</s></span><span class="cd-tg" hidden><span lang="en">✓ I will <b>help</b> you.</span><small>После will глагол без to.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>When I will be rich, I’ll buy a boat.</s></span><span class="cd-tg" hidden><span lang="en">✓ When I <b>am</b> rich, I’ll buy a boat.</span><small>После when — Present.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Look at those clouds! It will rain.</s></span><span class="cd-tg" hidden><span lang="en">✓ Look at those clouds! It<b>’s going to</b> rain.</span><small>Видны признаки.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I going to buy a bike.</s></span><span class="cd-tg" hidden><span lang="en">✓ I<b>’m</b> going to buy a bike.</span><small>Не теряйте be.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>What do you do tonight?</s></span><span class="cd-tg" hidden><span lang="en">✓ What <b>are</b> you <b>doing</b> tonight?</span><small>Спрашиваем о планах.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>This bag is heavy. — I’m going to help you.</s></span><span class="cd-tg" hidden><span lang="en">✓ This bag is heavy. — I<b>’ll</b> help you.</span><small>Решил только что.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I’ll finish it until Monday.</s></span><span class="cd-tg" hidden><span lang="en">✓ I’ll finish it <b>by</b> Monday.</span><small>Срок — by.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>By six I will finished.</s></span><span class="cd-tg" hidden><span lang="en">✓ By six I will <b>have</b> finished.</span><small>После will have нужна V3.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>This time tomorrow I will fly to Cairo.</s></span><span class="cd-tg" hidden><span lang="en">✓ This time tomorrow I<b>’ll be flying</b> to Cairo.</span><small>Процесс в момент.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>She said she will call me, but she didn’t.</s></span><span class="cd-tg" hidden><span lang="en">✓ She said she <b>would</b> call me, but she didn’t.</span><small>Will становится would.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I don’t know when does he arrive.</s></span><span class="cd-tg" hidden><span lang="en">✓ I don’t know when <b>he’ll arrive</b>.</span><small>Внутри вопроса — прямой порядок, и will здесь можно.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>In June I will be married for a year.</s></span><span class="cd-tg" hidden><span lang="en">✓ In June I<b>’ll have been</b> married for a year.</span><small>Срок накопится к июню.</small></span></button></div></section>
+<section class="mv-sec" id="ft-check"><h2><span class="mv-num">13</span>Проверьте себя</h2><p class="mv-lead">Шестнадцать вопросов по всей странице.</p><ol class="cd-quiz"><li class="cd-q" data-ok="’ll answer"><p lang="en">“The doorbell is ringing.” “OK, I <span class="cd-gap">___</span> it.”</p><div class="cd-qo"><button type="button" lang="en">’ll answer</button><button type="button" lang="en">’m going to answer</button><button type="button" lang="en">answer</button></div><p class="cd-qw" hidden>Решение в ответ на ситуацию — will. <a href="#ft-w-now">Правило ↑</a></p></li><li class="cd-q" data-ok="’re going to drop"><p lang="en">Watch out! You <span class="cd-gap">___</span> that glass!</p><div class="cd-qo"><button type="button" lang="en">drop</button><button type="button" lang="en">will have dropped</button><button type="button" lang="en">’re going to drop</button></div><p class="cd-qw" hidden>Видно уже сейчас — going to. <a href="#ft-g-sign">Правило ↑</a></p></li><li class="cd-q" data-ok="lands"><p lang="en">I’ll text you as soon as the plane <span class="cd-gap">___</span>.</p><div class="cd-qo"><button type="button" lang="en">would land</button><button type="button" lang="en">lands</button><button type="button" lang="en">will land</button></div><p class="cd-qw" hidden>После as soon as — Present Simple. <a href="#ft-t-when">Правило ↑</a></p></li><li class="cd-q" data-ok="’ll be lying"><p lang="en">This time tomorrow we <span class="cd-gap">___</span> on the beach.</p><div class="cd-qo"><button type="button" lang="en">’ll be lying</button><button type="button" lang="en">lie</button><button type="button" lang="en">’ll have lain</button></div><p class="cd-qw" hidden>Процесс в будущий момент. <a href="#ft-c-moment">Правило ↑</a></p></li><li class="cd-q" data-ok="’ll have taken"><p lang="en">By the end of June, I <span class="cd-gap">___</span> all my exams.</p><div class="cd-qo"><button type="button" lang="en">take</button><button type="button" lang="en">’ll be taken</button><button type="button" lang="en">’ll have taken</button></div><p class="cd-qw" hidden>К сроку уже сделано — Future Perfect. <a href="#ft-p-by">Правило ↑</a></p></li><li class="cd-q" data-ok="opens"><p lang="en">The library <span class="cd-gap">___</span> at nine tomorrow, so don’t come earlier.</p><div class="cd-qo"><button type="button" lang="en">will have opened</button><button type="button" lang="en">opens</button><button type="button" lang="en">is going to opening</button></div><p class="cd-qw" hidden>Часы работы — Present Simple. <a href="#ft-present">Правило ↑</a></p></li><li class="cd-q" data-ok="’re getting"><p lang="en">We <span class="cd-gap">___</span> married in May. The invitations are ready.</p><div class="cd-qo"><button type="button" lang="en">’re getting</button><button type="button" lang="en">get</button><button type="button" lang="en">’ll have got</button></div><p class="cd-qw" hidden>Всё условлено — Present Continuous. <a href="#ft-present">Правило ↑</a></p></li><li class="cd-q" data-ok="by"><p lang="en">You must return the book <span class="cd-gap">___</span> Friday at the latest.</p><div class="cd-qo"><button type="button" lang="en">until</button><button type="button" lang="en">since</button><button type="button" lang="en">by</button></div><p class="cd-qw" hidden>Крайний срок — by. <a href="#ft-p-until">Правило ↑</a></p></li><li class="cd-q" data-ok="’ll come"><p lang="en">I don’t know if she <span class="cd-gap">___</span> to my party next week.</p><div class="cd-qo"><button type="button" lang="en">would came</button><button type="button" lang="en">’ll come</button><button type="button" lang="en">come</button></div><p class="cd-qw" hidden>If здесь значит «ли», поэтому will возможно. <a href="#ft-t-question">Правило ↑</a></p></li><li class="cd-q" data-ok="’ll have been working"><p lang="en">In October he <span class="cd-gap">___</span> here for ten years.</p><div class="cd-qo"><button type="button" lang="en">’ll have been working</button><button type="button" lang="en">will work</button><button type="button" lang="en">is working</button></div><p class="cd-qw" hidden>Сколько накопится к октябрю. <a href="#ft-pc-long">Правило ↑</a></p></li><li class="cd-q" data-ok="was going"><p lang="en">I <span class="cd-gap">___</span> to call you last night, but my battery died.</p><div class="cd-qo"><button type="button" lang="en">am going</button><button type="button" lang="en">will go</button><button type="button" lang="en">was going</button></div><p class="cd-qw" hidden>План в прошлом не сбылся. <a href="#future-in-the-past">Правило ↑</a></p></li><li class="cd-q" data-ok="would help"><p lang="en">She promised that she <span class="cd-gap">___</span> me the next day.</p><div class="cd-qo"><button type="button" lang="en">helps</button><button type="button" lang="en">would help</button><button type="button" lang="en">will have helped</button></div><p class="cd-qw" hidden>Will в пересказе о прошлом становится would. <a href="#future-in-the-past">Правило ↑</a></p></li><li class="cd-q" data-ok="Shall"><p lang="en"><span class="cd-gap">___</span> I close the window? It’s cold in here.</p><div class="cd-qo"><button type="button" lang="en">Shall</button><button type="button" lang="en">Will</button><button type="button" lang="en">Would</button></div><p class="cd-qw" hidden>Предлагаю сделать — Shall I. <a href="#ft-w-shall">Правило ↑</a></p></li><li class="cd-q" data-ok="about"><p lang="en">Quick, get on! The train is <span class="cd-gap">___</span> to leave.</p><div class="cd-qo"><button type="button" lang="en">near</button><button type="button" lang="en">ready for</button><button type="button" lang="en">about</button></div><p class="cd-qw" hidden>«Вот-вот» — be about to. <a href="#ft-other">Правило ↑</a></p></li><li class="cd-q" data-ok="come"><p lang="en">Wait here until I <span class="cd-gap">___</span> back.</p><div class="cd-qo"><button type="button" lang="en">am coming</button><button type="button" lang="en">come</button><button type="button" lang="en">will come</button></div><p class="cd-qw" hidden>После until о будущем — Present Simple. <a href="#ft-t-when">Правило ↑</a></p></li><li class="cd-q" data-ok="bound"><p lang="en">He’s studied so hard. He’s <span class="cd-gap">___</span> to pass.</p><div class="cd-qo"><button type="button" lang="en">bound</button><button type="button" lang="en">sure that</button><button type="button" lang="en">probably</button></div><p class="cd-qw" hidden>Be bound to — наверняка. <a href="#ft-other">Правило ↑</a></p></li></ol><p class="cd-score" aria-live="polite"></p></section>
+<details class="mv-sec md-src"><summary>Источники</summary><ul class="mv-sources"><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous" rel="noopener">British Council LearnEnglish: Future forms: will, be going to and present continuous</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-continuous-future-perfect" rel="noopener">Future continuous and future perfect</a></li><li>Cambridge, English Grammar Today: Future: will and shall; be going to</li><li>M. Swan, Practical English Usage; R. Murphy, English Grammar in Use</li></ul></details>
+</div>

@@ -1,262 +1,39 @@
-# Основы системы Tenses
-
-## 1. Время на часах и грамматическая форма — не одно и то же
-
-Грамматическая форма не является фотографией календаря. Present может описывать расписание будущего, Past — вежливую дистанцию или нереальную ситуацию, а present perfect связывает прошлое с настоящей точкой отсчёта.
-
-Полезно различать три понятия:
-
-1. Время ситуации: когда событие действительно происходит.
-2. Точка отсчёта: «сейчас», некоторый момент в прошлом или будущий момент, относительно которого мы смотрим.
-3. Аспект: как говорящий представляет ситуацию — целиком, в процессе, через результат или через длительность.
-
-### Четыре учебных «объектива»
-
-- Simple: факт, состояние, привычка или событие целиком.
-- Continuous: ситуация в развитии, временная рамка или взгляд «изнутри процесса».
-- Perfect: более ранняя ситуация, важная к точке отсчёта; часто акцент на результате, опыте или количестве.
-- Perfect Continuous: деятельность и её длительность до точки отсчёта; процесс мог продолжаться или только что закончиться.
-
-Это не механические определения. Например, I have lived here for ten years и I have been living here for ten years могут описывать одну реальность, но второй вариант сильнее направляет внимание на продолжающийся характер ситуации.
-
-## 2. Базовые формы глагола
-
-Для построения времён нужны следующие формы:
-
-| Обозначение | Название | work | write | be |
-| --- | --- | --- | --- | --- |
-| V1 | base form | work | write | be |
-| V-s | third-person singular present | works | writes | is |
-| V2 | past form | worked | wrote | was/were |
-| V3 | past participle | worked | written | been |
-| V-ing | ing-form | working | writing | being |
-
-V2 и V3 совпадают у правильных глаголов, но часто различаются у неправильных: write–wrote–written, go–went–gone, see–saw–seen. После did всегда используется V1: Did she go?, а не Did she went? После have используется V3: She has gone, а не She has went.
-
-## 3. Вспомогательные глаголы как каркас
-
-### be
-
-Be строит Continuous:
-
-- am/is/are + V-ing;
-- was/were + V-ing;
-- will be + V-ing.
-
-Если be — смысловой глагол, он сам образует вопрос и отрицание: Is he ready? He is not ready. Do здесь не требуется.
-
-### have
-
-Have строит Perfect:
-
-- have/has + V3;
-- had + V3;
-- will have + V3.
-
-В Perfect Continuous после have появляется been, затем V-ing: has been working, had been working, will have been working.
-
-### do
-
-Do/does/did нужны в Present Simple и Past Simple, когда нет другого вспомогательного или модального глагола:
-
-- Do you work here?
-- She does not work here.
-- Did they leave?
-- They did not leave.
-
-В утвердительном предложении do обычно отсутствует, но может добавлять эмоциональное или контрастное ударение: I do understand. Форма смыслового глагола после do/does/did — V1.
-
-### will
-
-Will — модальный глагол. После него используется V1 без to:
-
-- will work;
-- will be working;
-- will have worked;
-- will have been working.
-
-В вопросе will переносится перед подлежащим. Отрицание — will not / won’t. Нельзя добавлять do: Will she come?, не Does she will come?
-
-## 4. Общая архитектура утверждения, отрицания и вопроса
-
-| Тип | Утверждение | Отрицание | Общий вопрос |
-| --- | --- | --- | --- |
-| Simple без be | S + verb | S + do-form + not + V1 | do-form + S + V1? |
-| Simple с be | S + be | S + be + not | be + S? |
-| Continuous | S + be + V-ing | S + be + not + V-ing | be + S + V-ing? |
-| Perfect | S + have + V3 | S + have + not + V3 | have + S + V3? |
-| Perfect Continuous | S + have + been + V-ing | S + have + not + been + V-ing | have + S + been + V-ing? |
-| Future с will | S + will + ... | S + will not + ... | will + S + ...? |
-
-S означает subject, то есть подлежащее. В конкретном времени be, have и do принимают нужную форму.
-
-## 5. Специальные вопросы
-
-Обычный информационный вопрос строится так:
-
-question word + первый вспомогательный/модальный глагол + subject + остальная часть?
-
-- Where do you work?
-- What was she reading?
-- Why have they left?
-- How long will you have been studying?
-
-Если вопросительное слово само является подлежащим, do не добавляется и инверсия не нужна:
-
-- Who called?
-- What happened?
-- Which student has finished?
-
-Сравнение:
-
-- Who saw Alex? — кто увидел Алекса; who является подлежащим.
-- Who did Alex see? — кого увидел Алекс; Alex является подлежащим.
-
-Если в сказуемом несколько вспомогательных глаголов, перед подлежащим переносится только первый:
-
-- Has she been working?
-- Will they have finished?
-- Will he have been waiting?
-
-## 6. Краткие формы и естественная речь
-
-В нейтральной разговорной речи сокращения обычны:
-
-- I’m, you’re, he’s;
-- don’t, doesn’t, didn’t;
-- haven’t, hasn’t, hadn’t;
-- won’t;
-- I’ll, she’ll, they’ll.
-
-Форма ’s неоднозначна: she’s может означать she is или she has. Смысл раскрывает следующая форма: She’s working = she is working; She’s finished = she has finished.
-
-Полные формы могут звучать формальнее или передавать контрастное ударение: I have finished. He will not agree.
-
-## 7. Орфография окончаний
-
-### Третье лицо единственного числа: -s/-es
-
-- work → works;
-- pass → passes;
-- watch → watches;
-- study → studies;
-- play → plays;
-- have → has;
-- do → does;
-- go → goes.
-
-После согласной + y буква y меняется на i: study → studies. После гласной + y изменения нет: play → plays.
-
-### Форма -ing
-
-- work → working;
-- make → making;
-- lie → lying;
-- run → running;
-- begin → beginning;
-- travel → travelling в типичном британском написании, traveling в американском.
-
-Конечная немая e обычно исчезает. Конечная согласная удваивается в коротких ударных моделях типа run и в многосложных глаголах с ударением на последнем слоге типа begin. Удвоение нельзя определять только по длине слова: open → opening.
-
-### Форма -ed
-
-- work → worked;
-- live → lived;
-- study → studied;
-- stop → stopped;
-- prefer → preferred;
-- open → opened.
-
-Неправильные глаголы нужно проверять по словарю; нельзя автоматически прибавлять -ed.
-
-## 8. Произношение окончаний
-
-Окончание -ed имеет три основных произношения:
-
-- /t/ после глухого согласного, кроме /t/: worked, watched;
-- /d/ после гласного или звонкого согласного, кроме /d/: played, cleaned;
-- /ɪd/ после /t/ и /d/: wanted, needed.
-
-Окончание -s/-es также произносится по-разному:
-
-- /s/ после глухого звука: works;
-- /z/ после гласного или звонкого звука: plays, runs;
-- /ɪz/ после шипящих и сходных звуков: watches, changes.
-
-Это правило связано со звуком, а не с последней буквой.
-
-## 9. Состояние и действие
-
-Continuous обычно показывает разворачивающуюся деятельность. Многие глаголы состояния чаще употребляются в Simple: know, believe, understand, own, belong, need, prefer, love, hate, contain, seem.
-
-Запрет не абсолютен. Значение глагола может меняться:
-
-| Состояние | Действие или временное поведение |
-| --- | --- |
-| I think you’re right. — мнение | I’m thinking about the problem. — обдумываю |
-| She has a car. — владеет | She’s having lunch. — обедает |
-| The soup tastes good. — имеет вкус | The chef is tasting the soup. — пробует |
-| He is rude. — характеристика | He is being rude. — ведёт себя грубо сейчас |
-| I see your point. — понимаю | I’m seeing the dentist tomorrow. — встречаюсь |
-
-Современная разговорная речь допускает некоторые маркированные Continuous-формы для временного опыта или усиления, но учащемуся важно сначала освоить нейтральный вариант.
-
-## 10. Маркеры времени: подсказки, а не формулы
-
-Now часто сопровождает Continuous, yesterday — Past Simple, since — Perfect. Но ни одно слово само по себе не «выбирает» форму.
-
-- I now understand the problem. Здесь now не требует Continuous, потому что understand выражает состояние.
-- She was always kind. Always не требует Present Simple.
-- I’m always losing my keys. Always сочетается с Continuous и передаёт повторяемость, часто с эмоциональной оценкой.
-- I lived there for five years. For не требует Perfect: период полностью закончился.
-- I’ve lived here for five years. Тот же for относится к периоду до настоящего.
-
-Сначала определяется смысл временной рамки, затем форма.
-
-## 11. Четыре диагностических теста
-
-### Тест точки отсчёта
-
-К какому моменту относится результат или процесс?
-
-- now → present perfect / present perfect continuous;
-- then → past perfect / past perfect continuous;
-- by then in the future → future perfect / future perfect continuous.
-
-### Тест границ
-
-Период закончен?
-
-- last week — обычно законченный прошлый период;
-- this week — может быть открытым периодом до настоящего;
-- by Friday — предел, к которому ожидается результат;
-- until Friday — продолжение вплоть до пятницы.
-
-### Тест фокуса
-
-Что важнее?
-
-- результат или количество → чаще Perfect Simple;
-- деятельность или длительность → чаще Perfect Continuous;
-- событие целиком → Simple;
-- процесс в определённый момент → Continuous.
-
-### Тест типа глагола
-
-Может ли глагол нейтрально описывать процесс?
-
-- know, own, belong обычно не подходят для Continuous;
-- think, have, see, taste меняют модель вместе со значением.
-
-## 12. Что остаётся за границей первого этапа
-
-Справочник упоминает, но не обучает полноценно:
-
-- пассивному залогу;
-- согласованию времён и косвенной речи как отдельной теме;
-- условным предложениям;
-- модальным значениям помимо тех, которые необходимы для will;
-- инфинитиву, герундию и причастиям как самостоятельным темам.
-
-Связанные конструкции будут отмечаться ссылками «изучить позже», чтобы не смешивать несколько больших тем.
-
+<div class="mv sv ig cd md rk" id="rk-foundations" data-rk="foundations" lang="ru">
+<header class="mv-hero sv-hero"><h1>Основы времён</h1><p>Двенадцать форм кажутся страшными, пока не видно системы. А в ней всего два вопроса: когда и как мы на это смотрим.</p><p class="md-legend" aria-label="Цвета"><span class="md-ab">Simple</span><span class="md-ad">Continuous</span><span class="md-pr">Perfect</span><span class="md-of">Perfect Continuous</span></p></header>
+<nav class="mv-nav" aria-label="Разделы правила"><a href="#fd-core">0 Система</a><a href="#fd-views">1 Четыре вида</a><a href="#fd-build">2 Конструктор</a><a href="#fd-questions">3 Вопросы</a><a href="#fd-forms">4 Формы глагола</a><a href="#fd-state">5 Состояние</a><a href="#fd-clues">6 Подсказки</a><a href="#fd-traps">7 Ловушки</a><a href="#fd-check">8 Проверка</a></nav>
+<section class="mv-sec" id="fd-core"><h2><span class="mv-num">0</span>Два вопроса вместо двенадцати правил</h2><p class="mv-lead">Первый вопрос: <b>когда?</b> Второй: <b>что важно в действии?</b> Меняйте ответы, история останется той же.</p>
+      <div class="cd-builder md-picker" data-w="fd-grid" data-n="2" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Когда"><span>Когда</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">сейчас</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">в прошлом</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">в будущем</button></div><div class="cd-axis" role="group" aria-label="Что важно"><span>Что важно</span><button type="button" class="cd-ax md-ax on" data-ax="b" data-i="0" aria-pressed="true">факт</button><button type="button" class="cd-ax md-ax" data-ax="b" data-i="1" aria-pressed="false">процесс</button><button type="button" class="cd-ax md-ax" data-ax="b" data-i="2" aria-pressed="false">уже сделано к моменту</button><button type="button" class="cd-ax md-ax" data-ax="b" data-i="3" aria-pressed="false">как долго к моменту</button></div><div class="cd-bout" aria-live="polite"><p class="md-line"><span class="md-p md-ab" lang="en">Present Simple</span></p><p class="md-big md-ab" lang="en">Ivy <b>bakes</b> bread every Sunday.</p><small>Айви печёт хлеб каждое воскресенье.</small><p class="md-tip">Привычка. Печёт ли она прямо сейчас, неизвестно.</p><div class="md-ab"><div class="rk-time" aria-hidden="true"><i class="dot" style="left:14%"></i><i class="dot" style="left:32%"></i><i class="dot" style="left:50%"></i><i class="dot" style="left:68%"></i><i class="dot" style="left:86%"></i><u style="left:50%"></u><em style="left:50%">сейчас</em></div></div></div></div>
+      <p class="cd-key"><b>Время глагола — это не календарь.</b> <i>The train leaves at six tomorrow</i> — форма Present, а поезд уйдёт завтра. <i>I wanted to ask you…</i> — форма Past, а спрашиваем сейчас.</p></section>
+<section class="mv-sec" id="fd-views"><h2><span class="mv-num">1</span>Четыре вида<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Вид показывает, как мы смотрим на действие. Во всех трёх временах он означает одно и то же.</p>
+      <div class="rk-cards"><div class="md-ab"><b>Simple</b><span>Факт целиком: бывает, было, будет.</span><p lang="en">He <b>plays</b> the drums.</p><small>Он играет на барабанах: умеет, это его занятие.</small></div><div class="md-ad"><b>Continuous</b><span>Застали посреди действия.</span><p lang="en">He <b>is playing</b> the drums.</p><small>Он играет прямо сейчас. Слышите?</small></div><div class="md-pr"><b>Perfect</b><span>Сделано раньше, но важно к этому моменту.</span><p lang="en">He <b>has played</b> in three bands.</p><small>Он играл в трёх группах. Это его опыт.</small></div><div class="md-of"><b>Perfect Continuous</b><span>Занимался до этого момента: как долго, чем.</span><p lang="en">He <b>has been playing</b> since lunch.</p><small>Он играет с обеда. Соседи стучат в стену.</small></div></div>
+      <h3 class="cd-h3">Из чего собраны</h3>
+      <div class="rk-forms"><div class="md-ad"><span>Continuous</span><b lang="en">be + V-ing</b><small lang="en">She <b>is reading</b>.</small></div><div class="md-pr"><span>Perfect</span><b lang="en">have + V3</b><small lang="en">She <b>has read</b> it.</small></div><div class="md-of"><span>Perfect Continuous</span><b lang="en">have been + V-ing</b><small lang="en">She <b>has been reading</b>.</small></div></div>
+      <p>Perfect Continuous просто складывает оба вида: <b>have</b> от Perfect и <b>be + V-ing</b> от Continuous. Время меняет только первое слово: <i>is → was → will be; has → had → will have</i>.</p></section>
+<section class="mv-sec" id="fd-build"><h2><span class="mv-num">2</span>Конструктор форм<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Выберите глагол, лицо и форму. Сразу появятся утверждение, отрицание, вопрос и краткий ответ.</p>
+      <div class="cd-builder md-picker" data-w="fd-build" data-n="3" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Глагол"><span>Глагол</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true" lang="en">write</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false" lang="en">work</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false" lang="en">study</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false" lang="en">run</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false" lang="en">make</button></div><div class="cd-axis" role="group" aria-label="Кто"><span>Кто</span><button type="button" class="cd-ax md-ax on" data-ax="b" data-i="0" aria-pressed="true" lang="en">I</button><button type="button" class="cd-ax md-ax" data-ax="b" data-i="1" aria-pressed="false" lang="en">she</button><button type="button" class="cd-ax md-ax" data-ax="b" data-i="2" aria-pressed="false" lang="en">they</button></div><div class="cd-axis" role="group" aria-label="Форма"><span>Форма</span><button type="button" class="cd-ax md-ax on" data-ax="c" data-i="0" aria-pressed="true" lang="en">Present Simple</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="1" aria-pressed="false" lang="en">Present Continuous</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="2" aria-pressed="false" lang="en">Present Perfect</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="3" aria-pressed="false" lang="en">Present Perfect Continuous</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="4" aria-pressed="false" lang="en">Past Simple</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="5" aria-pressed="false" lang="en">Past Continuous</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="6" aria-pressed="false" lang="en">Past Perfect</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="7" aria-pressed="false" lang="en">Past Perfect Continuous</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="8" aria-pressed="false" lang="en">Future Simple</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="9" aria-pressed="false" lang="en">Future Continuous</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="10" aria-pressed="false" lang="en">Future Perfect</button><button type="button" class="cd-ax md-ax" data-ax="c" data-i="11" aria-pressed="false" lang="en">Future Perfect Continuous</button></div><div class="cd-bout" aria-live="polite"><div class="rk-out md-ab" lang="en"><p><i lang="ru">да</i><span>I <b>write</b> emails.</span></p><p><i lang="ru">нет</i><span>I <b>don’t write</b> emails.</span></p><p><i lang="ru">вопрос</i><span><b>Do</b> you <b>write</b> emails?</span></p><p><i lang="ru">ответ</i><span>Yes, I do. / No, I don’t.</span></p></div></div></div>
+      <p class="cd-key"><b>Правило одно на все формы.</b> Вопрос: первое вспомогательное слово выходит вперёд. Отрицание: <b>not</b> стоит сразу после него. Если вспомогательного слова нет, берём <b>do, does, did</b>, а глагол возвращается в первую форму.</p>
+      <div class="sv-rows"><details class="sv-row md-ab" id="fd-do"><summary><span class="sv-v md-ab">do</span><span class="sv-rt">Когда нужен do<small>только в Present Simple и Past Simple</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Do</b> you work here?</li><li>She <b>doesn’t</b> eat meat.</li><li><b>Did</b> they win?</li><li class="sv-no"><s>Does she works here?</s></li><li class="sv-no"><s>Did you went there?</s></li></ul><p class="sv-rn">Окончание или прошедшее время уже есть в do. Второй раз его не ставят.</p></div></details><details class="sv-row md-ad" id="fd-be"><summary><span class="sv-v md-ad">be</span><span class="sv-rt">Когда do не нужен<small>be, have в Perfect, will и модальные справляются сами</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Is</b> he ready?</li><li><b>Have</b> you eaten?</li><li><b>Will</b> it rain?</li><li class="sv-no"><s>Do you are ready?</s></li></ul></div></details><details class="sv-row md-pr" id="fd-emph"><summary><span class="sv-v md-pr">I do!</span><span class="sv-rt">Do для усиления<small>«всё-таки», «правда»</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>do</b> like your hat!</li><li>He <b>did</b> call, I promise.</li><li>You’re wrong, she <b>does</b> know him.</li></ul><p class="sv-rn">Глагол после do снова без окончаний.</p></div></details><details class="sv-row md-of" id="fd-short"><summary><span class="sv-v md-of">’s ’d</span><span class="sv-rt">Что прячется за ’s и ’d<small>смотрите на следующее слово</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>She<b>’s</b> leaving. = is</li><li>She<b>’s</b> left. = has</li><li>I<b>’d</b> left before you came. = had</li><li>I<b>’d</b> leave if I could. = would</li></ul><p class="sv-rn">После ’d: V3 — значит had, V1 — значит would.</p></div></details></div></section>
+<section class="mv-sec" id="fd-questions"><h2><span class="mv-num">3</span>Вопросы<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Порядок всегда один: вопросительное слово — вспомогательное — кто — глагол.</p>
+      <p class="md-line" lang="en"><span class="md-p md-ad">Where</span> <span class="md-p md-pr">have</span> <span class="md-p md-n">you</span> <span class="md-p md-ab">put</span> <span class="md-p md-n">my keys?</span></p>
+      <div class="md-duo"><div><p class="cd-wt">Кто? — про подлежащее</p><p class="md-ex" lang="en">Who <b>called</b> you?</p><small>Кто тебе звонил? Подлежащее и есть who, поэтому do не нужен.</small></div><div><p class="cd-wt">Кому? — про дополнение</p><p class="md-ex" lang="en">Who <b>did</b> you <b>call</b>?</p><small>Кому ты звонил? Подлежащее you, нужен did.</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ab" id="fd-subject"><summary><span class="sv-v md-ab">What</span><span class="sv-rt">Вопросы к подлежащему<small>порядок слов как в утверждении</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>What <b>happened</b>?</li><li>Who <b>lives</b> here?</li><li>Which bus <b>goes</b> to the beach?</li><li>How many people <b>came</b>?</li><li class="sv-no"><s>What did happen?</s></li></ul><p class="sv-rn">Глагол после who и what — как после he: who <b>lives</b>.</p></div></details><details class="sv-row md-ad" id="fd-prep"><summary><span class="sv-v md-ad">… for?</span><span class="sv-rt">Предлог в конце<small>в живой речи он остаётся на своём месте</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Who are you waiting <b>for</b>?</li><li>What are you looking <b>at</b>?</li><li>Where is she <b>from</b>?</li></ul><p class="sv-rn">По-русски предлог впереди: «Кого ты ждёшь?», «На что смотришь?»</p></div></details><details class="sv-row md-of" id="fd-howlong"><summary><span class="sv-v md-of">How long</span><span class="sv-rt">How long, when, since when<small>три вопроса о времени</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>How long</b> have you lived here? — и сейчас живёшь</li><li><b>How long</b> did you live there? — уже не живёшь</li><li><b>When</b> did you move? — когда</li><li class="sv-no"><s>When have you moved?</s></li></ul></div></details><details class="sv-row md-pr" id="fd-negq"><summary><span class="sv-v md-pr">Aren’t</span><span class="sv-rt">Вопрос с not<small>удивление или «ведь правда?»</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li><b>Don’t</b> you like it?</li><li><b>Haven’t</b> we met before?</li><li><b>Isn’t</b> she your sister?</li></ul><p class="sv-rn">Ответ <b>Yes</b> здесь значит «да, нравится», <b>No</b> — «нет, не нравится».</p></div></details><details class="sv-row md-of" id="fd-tags"><summary><span class="sv-v md-of">, … ?</span><span class="sv-rt">Хвостики «не так ли»<small>плюс → минус, минус → плюс</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>You live here, <b>don’t you</b>?</li><li>She hasn’t left, <b>has she</b>?</li><li>They won, <b>didn’t they</b>?</li><li>I’m late, <b>aren’t I</b>?</li></ul></div></details></div></section>
+<section class="mv-sec" id="fd-forms"><h2><span class="mv-num">4</span>Формы глагола<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Времена собирают из пяти форм: work, works, worked, worked, working.</p>
+      <h3 class="cd-h3">Как написать окончание</h3><p class="cd-sub">Выберите глагол.</p>
+      <div class="cd-builder md-picker" data-w="fd-spell" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Глагол"><span>Глагол</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true" lang="en">work</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false" lang="en">watch</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false" lang="en">go</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false" lang="en">study</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false" lang="en">play</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false" lang="en">dance</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false" lang="en">agree</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false" lang="en">stop</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="8" aria-pressed="false" lang="en">prefer</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="9" aria-pressed="false" lang="en">open</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="10" aria-pressed="false" lang="en">travel</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="11" aria-pressed="false" lang="en">lie</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="12" aria-pressed="false" lang="en">fix</button></div><div class="cd-bout" aria-live="polite"><div class="rk-out md-ab" lang="en"><p><i>he / she</i><span><b>works</b></span></p><p><i>-ing</i><span><b>working</b></span></p><p><i lang="ru">прошлое</i><span><b>worked</b></span></p></div><p class="md-tip">Ничего особенного: просто добавляем окончание.</p></div></div>
+      <h3 class="cd-h3">Неправильные глаголы</h3><p class="cd-sub">Их легче учить не по алфавиту, а по узору.</p>
+      <div class="rk-cards"><div class="md-ab"><b>cut — cut — cut</b><span>все три одинаковые</span><p lang="en">put, hit, let, cost, hurt, shut</p></div><div class="md-ad"><b>bring — brought — brought</b><span>вторая и третья одинаковые</span><p lang="en">buy, catch, teach, think, find, keep, leave, meet, win</p></div><div class="md-pr"><b>come — came — come</b><span>первая и третья одинаковые</span><p lang="en">become, run</p></div><div class="md-of"><b>drive — drove — driven</b><span>все три разные</span><p lang="en">write, speak, break, choose, take, give, see, go</p></div><div class="md-pe"><b>sing — sang — sung</b><span>i — a — u</span><p lang="en">drink, swim, ring, begin</p></div></div>
+      <h3 class="cd-h3">Как это звучит</h3>
+      <div class="rk-cards"><div class="md-ad"><b>-ed = /t/</b><span>после глухих звуков</span><p lang="en">work<b>ed</b> · watch<b>ed</b> · laugh<b>ed</b></p></div><div class="md-ab"><b>-ed = /d/</b><span>после звонких и гласных</span><p lang="en">play<b>ed</b> · clean<b>ed</b> · call<b>ed</b></p></div><div class="md-pr"><b>-ed = /ɪd/</b><span>только после t и d</span><p lang="en">want<b>ed</b> · need<b>ed</b> · start<b>ed</b></p><small>Лишний слог есть только здесь.</small></div><div class="md-of"><b>-s = /ɪz/</b><span>после шипящих и свистящих</span><p lang="en">watch<b>es</b> · chang<b>es</b> · kiss<b>es</b></p><small>Иначе /s/: work<b>s</b>, или /z/: play<b>s</b>.</small></div></div></section>
+<section class="mv-sec" id="fd-state"><h2><span class="mv-num">5</span>Состояние или действие<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Глаголы состояния не любят -ing: знать, хотеть или владеть нельзя «в процессе».</p>
+      <div class="md-duo"><div><p class="cd-wt">состояние → Simple</p><p class="md-ex" lang="en">I <b>know</b> the answer.</p><p class="md-ex" lang="en">She <b>wants</b> a dog.</p><small>Не <s>I’m knowing</s>, не <s>She is wanting</s>.</small></div><div><p class="cd-wt">действие → любой вид</p><p class="md-ex" lang="en">I<b>’m learning</b> the answers.</p><p class="md-ex" lang="en">She<b>’s walking</b> her dog.</p><small>Здесь есть процесс.</small></div></div>
+      <p class="cd-key">То же в Perfect: <i>I <b>have known</b> him for years</i>, а не <s>have been knowing</s>.</p>
+      <p>У некоторых глаголов два значения, и тогда возможны обе формы: <i>I think so</i> — «я так считаю», <i>I’m thinking</i> — «я размышляю». Полный разбор — в <a href="#theory/contrasts/11-stative-verbs-категории-и-исключения">сопоставлениях</a>.</p></section>
+<section class="mv-sec" id="fd-clues"><h2><span class="mv-num">6</span>Слова-подсказки<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Yesterday, now, since помогают, но не приказывают. Решает смысл.</p>
+      <h3 class="cd-h3">Почему слово-подсказка обманывает</h3><p class="cd-sub">Прочитайте ситуацию, скажите сами и нажмите.</p>
+      <div class="md-signs"><button type="button" class="md-sign md-ab" aria-expanded="false"><span class="md-si" aria-hidden="true">💡</span><span class="md-ss">Now, но смысл «понимаю»</span><span class="md-sa" hidden><span lang="en">I <b>understand</b> now.</span><small>Состояние: -ing не нужен.</small></span></button><button type="button" class="md-sign md-ad" aria-expanded="false"><span class="md-si" aria-hidden="true">🔑</span><span class="md-ss">Always, но это раздражает</span><span class="md-sa" hidden><span lang="en">You<b>’re always losing</b> your keys!</span><small>Always + Continuous = «вечно».</small></span></button><button type="button" class="md-sign md-ab" aria-expanded="false"><span class="md-si" aria-hidden="true">🏠</span><span class="md-ss">For five years, но уехал</span><span class="md-sa" hidden><span lang="en">I <b>lived</b> there for five years.</span><small>Период закончился — Past Simple.</small></span></button><button type="button" class="md-sign md-pr" aria-expanded="false"><span class="md-si" aria-hidden="true">🏡</span><span class="md-ss">For five years, и живу</span><span class="md-sa" hidden><span lang="en">I<b>’ve lived</b> here for five years.</span><small>Период идёт до сих пор — Perfect.</small></span></button><button type="button" class="md-sign md-ab" aria-expanded="false"><span class="md-si" aria-hidden="true">📅</span><span class="md-ss">Tomorrow, но это расписание</span><span class="md-sa" hidden><span lang="en">The course <b>starts</b> tomorrow.</span><small>Расписание — Present Simple.</small></span></button><button type="button" class="md-sign md-ab" aria-expanded="false"><span class="md-si" aria-hidden="true">🥣</span><span class="md-ss">This morning, но уже вечер</span><span class="md-sa" hidden><span lang="en">I <b>had</b> porridge this morning.</span><small>Утро прошло — Past Simple.</small></span></button><button type="button" class="md-sign md-pr" aria-expanded="false"><span class="md-si" aria-hidden="true">⏰</span><span class="md-ss">By six, но речь о прошлом</span><span class="md-sa" hidden><span lang="en">By six, everyone <b>had left</b>.</span><small>К шести вчера — Past Perfect.</small></span></button><button type="button" class="md-sign md-ad" aria-expanded="false"><span class="md-si" aria-hidden="true">🤔</span><span class="md-ss">When, но это процесс</span><span class="md-sa" hidden><span lang="en">When I <b>was living</b> in Rome, I walked a lot.</span><small>When подходит и к процессу.</small></span></button></div>
+      <h3 class="cd-h3">Как рассуждать</h3>
+      <ol class="rk-steps"><li><b>Когда?</b><span>Прошлое, настоящее или будущее.</span></li><li><b>Период закончен?</b><span>Last week — да, this week — скорее нет.</span></li><li><b>Что важно?</b><span>Факт, процесс, результат или длительность.</span></li><li><b>Это состояние?</b><span>Know, want, own — без -ing.</span></li><li><b>Теперь подсказки</b><span>Проверьте, что since, yet, by не спорят с выбором.</span></li></ol></section>
+<section class="mv-sec" id="fd-traps"><h2><span class="mv-num">7</span>Ловушки</h2><p class="mv-lead">Попробуйте исправить сами, потом нажмите.</p><div class="cd-traps"><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>My father work in a bank.</s></span><span class="cd-tg" hidden><span lang="en">✓ My father <b>works</b> in a bank.</span><small>После he, she, it нужна -s.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Does your sister likes tea?</s></span><span class="cd-tg" hidden><span lang="en">✓ Does your sister <b>like</b> tea?</span><small>Окончание уже в does.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Did you saw the sign?</s></span><span class="cd-tg" hidden><span lang="en">✓ Did you <b>see</b> the sign?</span><small>После did — первая форма.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>She reading a book.</s></span><span class="cd-tg" hidden><span lang="en">✓ She <b>is</b> reading a book.</span><small>Без be Continuous не бывает.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>They have went home.</s></span><span class="cd-tg" hidden><span lang="en">✓ They have <b>gone</b> home.</span><small>После have — V3, а не V2.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I am agree with you.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>agree</b> with you.</span><small>Agree — сам глагол, be не нужен.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Where you live?</s></span><span class="cd-tg" hidden><span lang="en">✓ Where <b>do</b> you live?</span><small>В вопросе нужен do.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Who did break the cup?</s></span><span class="cd-tg" hidden><span lang="en">✓ Who <b>broke</b> the cup?</span><small>Вопрос к подлежащему: без did.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>He will goes with us.</s></span><span class="cd-tg" hidden><span lang="en">✓ He will <b>go</b> with us.</span><small>После will глагол без -s.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I am not understand.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>don’t</b> understand.</span><small>Отрицание в Present Simple — с do.</small></span></button></div></section>
+<section class="mv-sec" id="fd-check"><h2><span class="mv-num">8</span>Проверьте себя</h2><p class="mv-lead">Двенадцать вопросов об устройстве времён.</p><ol class="cd-quiz"><li class="cd-q" data-ok="Does"><p lang="en"><span class="cd-gap">___</span> your brother like jazz?</p><div class="cd-qo"><button type="button" lang="en">Does</button><button type="button" lang="en">Do</button><button type="button" lang="en">Is</button></div><p class="cd-qw" hidden>После he, she, it в вопросе нужен does. <a href="#fd-do">Правило ↑</a></p></li><li class="cd-q" data-ok="didn’t"><p lang="en">They <span class="cd-gap">___</span> come to school yesterday.</p><div class="cd-qo"><button type="button" lang="en">don’t</button><button type="button" lang="en">weren’t</button><button type="button" lang="en">didn’t</button></div><p class="cd-qw" hidden>Отрицание в прошлом: didn’t и глагол в первой форме. <a href="#fd-do">Правило ↑</a></p></li><li class="cd-q" data-ok="made"><p lang="en">Who <span class="cd-gap">___</span> this cake? It’s delicious!</p><div class="cd-qo"><button type="button" lang="en">was make</button><button type="button" lang="en">made</button><button type="button" lang="en">did make</button></div><p class="cd-qw" hidden>Вопрос к подлежащему строится без did. <a href="#fd-subject">Правило ↑</a></p></li><li class="cd-q" data-ok="taken"><p lang="en">Someone has just <span class="cd-gap">___</span> my umbrella.</p><div class="cd-qo"><button type="button" lang="en">taken</button><button type="button" lang="en">took</button><button type="button" lang="en">take</button></div><p class="cd-qw" hidden>После has нужна третья форма. <a href="#fd-views">Правило ↑</a></p></li><li class="cd-q" data-ok="knocking"><p lang="en">Listen! Somebody is <span class="cd-gap">___</span> at the door.</p><div class="cd-qo"><button type="button" lang="en">knocks</button><button type="button" lang="en">knocked</button><button type="button" lang="en">knocking</button></div><p class="cd-qw" hidden>После is нужен глагол с -ing. <a href="#fd-views">Правило ↑</a></p></li><li class="cd-q" data-ok="tries"><p lang="en">He always <span class="cd-gap">___</span> to win every game.</p><div class="cd-qo"><button type="button" lang="en">try</button><button type="button" lang="en">tries</button><button type="button" lang="en">trys</button></div><p class="cd-qw" hidden>Согласная + y: y меняется на i. <a href="#fd-forms">Правило ↑</a></p></li><li class="cd-q" data-ok="planning"><p lang="en">We were <span class="cd-gap">___</span> for a cheap hotel.</p><div class="cd-qo"><button type="button" lang="en">planning</button><button type="button" lang="en">planing</button><button type="button" lang="en">plan</button></div><p class="cd-qw" hidden>Короткий ударный слог: n удваивается. <a href="#fd-forms">Правило ↑</a></p></li><li class="cd-q" data-ok="for"><p lang="en">Who are you waiting <span class="cd-gap">___</span>?</p><div class="cd-qo"><button type="button" lang="en">to</button><button type="button" lang="en">at</button><button type="button" lang="en">for</button></div><p class="cd-qw" hidden>Предлог остаётся в конце вопроса: wait for. <a href="#fd-prep">Правило ↑</a></p></li><li class="cd-q" data-ok="do"><p lang="en">You don’t eat fish, <span class="cd-gap">___</span> you?</p><div class="cd-qo"><button type="button" lang="en">are</button><button type="button" lang="en">do</button><button type="button" lang="en">don’t</button></div><p class="cd-qw" hidden>После отрицания хвостик без not. <a href="#fd-tags">Правило ↑</a></p></li><li class="cd-q" data-ok="don’t know"><p lang="en">I <span class="cd-gap">___</span> what this word means.</p><div class="cd-qo"><button type="button" lang="en">don’t know</button><button type="button" lang="en">am not knowing</button><button type="button" lang="en">not know</button></div><p class="cd-qw" hidden>Know — состояние, поэтому Simple и отрицание с do. <a href="#fd-state">Правило ↑</a></p></li><li class="cd-q" data-ok="lost"><p lang="en">She’s <span class="cd-gap">___</span> her phone again, so she can’t call us.</p><div class="cd-qo"><button type="button" lang="en">lose</button><button type="button" lang="en">losing</button><button type="button" lang="en">lost</button></div><p class="cd-qw" hidden>Здесь ’s — это has: после него третья форма. <a href="#fd-short">Правило ↑</a></p></li><li class="cd-q" data-ok="have finished"><p lang="en">Will you <span class="cd-gap">___</span> dinner by eight?</p><div class="cd-qo"><button type="button" lang="en">has finished</button><button type="button" lang="en">have finished</button><button type="button" lang="en">finished</button></div><p class="cd-qw" hidden>После will глагол не меняется: have + третья форма. <a href="#fd-views">Правило ↑</a></p></li></ol><p class="cd-score" aria-live="polite"></p></section>
+<details class="mv-sec md-src"><summary>Источники</summary><ul class="mv-sources"><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2" rel="noopener">British Council LearnEnglish: A1–A2 grammar</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/question-tags" rel="noopener">British Council: Question tags</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past" rel="noopener">British Council: Talking about the past</a></li><li>M. Swan, Practical English Usage; R. Murphy, English Grammar in Use</li></ul></details>
+</div>

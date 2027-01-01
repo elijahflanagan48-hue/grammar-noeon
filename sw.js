@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v171-speaking-rule';
+const CACHE = 'grammar-v172-rules-format';
 const FILES = [
   "./",
   "styles.css",
@@ -21,6 +21,10 @@ const FILES = [
   "reported-speech.js",
   "nouns-rule.js",
   "nouns-rule.css",
+  "rule-kit.js",
+  "rule-kit.css",
+  "tenses-rule.js",
+  "comparison-rule.js",
   "speaking-verbs.js",
   "speaking-verbs.css",
   "infinitive-gerund.js",

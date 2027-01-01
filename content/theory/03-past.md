@@ -1,301 +1,38 @@
-# Past: четыре формы и повествовательная перспектива
-
-## Карта Past
-
-| Форма | Центральный взгляд | Пример |
-| --- | --- | --- |
-| Past Simple | законченное событие, состояние или привычка в прошлом | I worked there in 2020. |
-| Past Continuous | процесс или фон вокруг момента в прошлом | I was working when you called. |
-| Past Perfect | более раннее событие к прошлой точке отсчёта | I had finished before noon. |
-| Past Perfect Continuous | деятельность и длительность до прошлой точки | I had been working for hours. |
-
-## Past Simple
-
-### Смысл в одном предложении
-
-Past Simple показывает событие, состояние или повторяющуюся ситуацию как часть законченной прошлой временной рамки.
-
-### Форма
-
-С обычными глаголами:
-
-- правильный V2: worked;
-- неправильный V2: went, wrote, saw;
-- did not + V1;
-- Did + subject + V1?
-
-С be:
-
-- I/he/she/it was;
-- you/we/they were;
-- was/were not;
-- Was/Were + subject?
-
-### Основные употребления
-
-#### 1. Одиночное законченное событие
-
-The meeting ended at four. I saw Maya yesterday.
-
-#### 2. Последовательность событий
-
-He unlocked the door, switched on the light and walked inside.
-
-Порядок Past Simple обычно передаёт порядок событий. Past Perfect не нужен только ради того, чтобы «сделать прошлое ещё более прошлым».
-
-#### 3. Повторяющиеся действия и привычки в прошлом
-
-We visited our grandparents every summer. She often walked to school.
-
-Used to подчёркивает контраст с настоящим: She used to walk to school. Would может описывать повторяющиеся действия в повествовании, но не все состояния.
-
-#### 4. Состояния в прошлом
-
-I knew the answer. The room felt cold. They owned a small shop.
-
-#### 5. Исторические факты и биографии
-
-The scientist published the paper in 1998.
-
-Жив человек или нет, само по себе не выбирает форму. Важна временная рамка утверждения.
-
-#### 6. Завершённая длительность
-
-I lived there for six years, then I moved.
-
-For не делает Perfect обязательным: весь период закончился.
-
-#### 7. Временная дистанция: гипотеза и вежливость
-
-If I knew the answer, I would tell you. I wanted to ask about the invoice.
-
-Форма Past может создавать дистанцию от реальности или делать просьбу мягче. Это расширенное употребление связано с условными конструкциями и прагматикой.
-
-### Произношение -ed
-
-Worked /t/, played /d/, wanted /ɪd/. Произношение определяется последним звуком основы.
-
-### Типичные ошибки
-
-- Did you went? → Did you go?;
-- She didn’t knew → She didn’t know;
-- I have seen him yesterday → I saw him yesterday;
-- I was going there every summer как нейтральная привычка → I went / used to go;
-- отождествление Past Simple с «действием, которое не может повториться». Критерий — законченная прошлая рамка, а не возможность повторения.
-
-## Past Continuous
-
-### Смысл в одном предложении
-
-Past Continuous показывает ситуацию в процессе вокруг выбранного момента в прошлом или создаёт фон для другого события.
-
-### Форма
-
-was/were + V-ing
-
-- She was working.
-- They were not working.
-- Was he working?
-
-### Основные употребления
-
-#### 1. Процесс в конкретный момент
-
-At nine last night, I was driving home.
-
-Форма сообщает, что действие было в ходе, но сама не говорит, чем оно закончилось.
-
-#### 2. Фон и главное событие
-
-I was crossing the street when I heard the alarm.
-
-Continuous рисует фон, Past Simple продвигает сюжет.
-
-#### 3. Одновременные процессы
-
-While I was cooking, Sam was setting the table.
-
-Возможны другие сочетания. While подчёркивает протяжённость, when может вводить как процесс, так и короткое событие.
-
-#### 4. Временная ситуация или повторяющийся фон
-
-That month, I was staying with my aunt. She was feeding the neighbour’s cat while they were away.
-
-#### 5. Эмоционально окрашенная повторяемость
-
-He was always borrowing my charger. They were constantly changing the schedule.
-
-#### 6. Причина или контекст
-
-I missed your message because I was teaching.
-
-#### 7. Мягкая формулировка
-
-I was wondering if you could help. I was hoping to speak to the manager.
-
-Continuous и Past вместе увеличивают дистанцию и смягчают просьбу.
-
-### Past Simple или Past Continuous
-
-- At 8:00 I wrote the final paragraph — событие представлено целиком или как завершение.
-- At 8:00 I was writing the final paragraph — в 8:00 процесс шёл.
-- I called her three times — три завершённых попытки.
-- I was calling her when the battery died — звонок является фоном и был в процессе.
-
-### Типичные ошибки
-
-- отсутствие was/were;
-- использование V2 после was: was wrote → was writing;
-- Continuous для количества завершённых событий;
-- попытка выразить бывшую привычку только через Continuous;
-- предположение, что when всегда требует Past Simple, а while всегда Continuous. Выбор зависит от смысла ситуации.
-
-## Past Perfect Simple
-
-### Смысл в одном предложении
-
-Past Perfect Simple переносит точку отсчёта в прошлое и показывает событие, состояние или результат, существовавшие уже до неё.
-
-### Форма
-
-had + V3 для всех лиц:
-
-- She had left.
-- She had not left.
-- Had she left?
-
-### Основные употребления
-
-#### 1. Более раннее из двух прошлых событий
-
-When I arrived, the film had started.
-
-Фокус: к моменту моего прихода начало уже произошло.
-
-#### 2. Результат к прошлому моменту
-
-By noon, we had completed the first stage.
-
-#### 3. Опыт или количество до прошлого момента
-
-It was the first time I had flown alone. By 2018, she had published three novels.
-
-#### 4. Состояние до прошлого момента
-
-They had known each other for years before they worked together.
-
-#### 5. Причина прошлого состояния
-
-He was nervous because he had never presented to such a large audience.
-
-#### 6. Передача более ранней информации
-
-Mara said that she had sent the file. I realised that I had left my keys at work.
-
-Это точка соприкосновения с косвенной речью; полная система backshift изучается отдельно.
-
-#### 7. Изменившийся план или желание
-
-I had intended to call, but the day became too busy.
-
-#### 8. Нереальное прошлое
-
-If we had left earlier, we would have caught the train.
-
-Это уже третье условное предложение. Здесь важно лишь увидеть форму had + V3.
-
-### Когда Past Perfect не нужен
-
-Если порядок очевиден из before, after или последовательности и дополнительный акцент не требуется, Past Simple часто достаточно:
-
-- After she finished the call, she left.
-- After she had finished the call, she left.
-
-Второй вариант сильнее подчёркивает завершённость первого события. Нельзя поддерживать Past Perfect бесконечно во всём рассказе: после установки временной рамки повествование обычно возвращается к Past Simple.
-
-### Past Perfect или Past Simple
-
-- When the guests arrived, we served dinner — подача началась при их прибытии.
-- When the guests arrived, we had served dinner — ужин уже был подан до их прибытия.
-
-### Типичные ошибки
-
-- had + V2 вместо V3: had went → had gone;
-- Past Perfect без реальной прошлой точки отсчёта;
-- убеждение, что любое раннее событие обязано стоять в Past Perfect;
-- неправильный порядок в условном: if + had + V3, а результат обычно would have + V3.
-
-## Past Perfect Continuous
-
-### Смысл в одном предложении
-
-Past Perfect Continuous показывает деятельность, которая шла в течение некоторого времени до прошлой точки отсчёта, либо только что закончилась и объясняет прошлый результат.
-
-### Форма
-
-had + been + V-ing
-
-- They had been waiting.
-- They had not been waiting.
-- Had they been waiting?
-
-### Основные употребления
-
-#### 1. Процесс, продолжавшийся до прошлого момента
-
-By the time the bus came, we had been waiting for forty minutes.
-
-#### 2. Длительность до прошлого момента
-
-She had been teaching there for ten years when the school closed.
-
-#### 3. Недавно завершившаяся причина видимого результата
-
-The pavement was wet because it had been raining. He was exhausted because he had been travelling all night.
-
-#### 4. Повторяющаяся деятельность до прошлого момента
-
-They had been meeting regularly before the project was cancelled.
-
-### Past Perfect Simple или Continuous
-
-| Фокус | Past Perfect Simple | Past Perfect Continuous |
-| --- | --- | --- |
-| завершённый результат | She had written the report. | She had been writing the report. |
-| количество | He had repaired three bikes. | He had been repairing bikes all morning. |
-| длительность процесса | возможна со состояниями | основной фокус |
-| причина прошлого результата | результат действия | следы или последствия деятельности |
-
-Со stative verbs обычно используется Simple: They had known each other for years.
-
-### Типичные ошибки
-
-- пропуск been;
-- V3 вместо V-ing в активном значении;
-- форма без второй прошлой точки или контекста;
-- использование Continuous с точечным завершением;
-- предположение, что деятельность обязательно продолжалась после точки отсчёта.
-
-## Повествовательная схема
-
-В типичном рассказе формы распределяют роли:
-
-- Past Simple — главная цепочка событий;
-- Past Continuous — фон и разворачивающиеся процессы;
-- Past Perfect — то, что уже завершилось до текущей точки рассказа;
-- Past Perfect Continuous — длительный предшествующий процесс или причина.
-
-Пример:
-
-The streets were shining because it had been raining. Lena had left the office late, and she was walking towards the station when her phone rang.
-
-Здесь каждая форма выполняет отдельную функцию, а не просто обозначает «прошлое».
-
-## Быстрый выбор внутри Past
-
-1. Законченное событие или состояние в прошлой рамке? → Past Simple.
-2. Процесс или фон вокруг момента? → Past Continuous.
-3. Результат или более раннее событие к прошлой точке? → Past Perfect.
-4. Длительность или деятельность до прошлой точки? → Past Perfect Continuous.
-5. Порядок и так ясен? Проверить, нужен ли Past Perfect для смыслового акцента.
-
+<div class="mv sv ig cd md rk" id="rk-past" data-rk="past" lang="ru">
+<header class="mv-hero sv-hero"><h1>Past</h1><p>Любой рассказ о прошлом строится из четырёх форм: событие, фон, то, что было раньше, и то, что долго к этому вело.</p><p class="md-legend" aria-label="Цвета"><span class="md-ab">Simple</span><span class="md-ad">Continuous</span><span class="md-pr">Perfect</span><span class="md-of">Perfect Continuous</span><span class="md-pe">used to · would</span></p></header>
+<nav class="mv-nav" aria-label="Разделы правила"><a href="#повествовательная-схема">0 Рассказ</a><a href="#past-simple">1 Simple</a><a href="#3-повторяющиеся-действия-и-привычки-в-прошлом">2 Used to</a><a href="#past-continuous">3 Continuous</a><a href="#past-perfect-simple">4 Perfect</a><a href="#past-perfect-continuous">5 Perfect Continuous</a><a href="#ps-words">6 Союзы</a><a href="#ps-ru">7 С русского</a><a href="#ps-exams">8 Экзамены</a><a href="#ps-traps">9 Ловушки</a><a href="#ps-check">10 Проверка</a></nav>
+<section class="mv-sec" id="повествовательная-схема"><span class="rk-a" id="карта-past"></span><span class="rk-a" id="быстрый-выбор-внутри-past"></span><h2><span class="mv-num">0</span>Как устроен рассказ</h2><p class="mv-lead">Каждая форма играет свою роль. Нажимайте и слушайте, что она делает в истории.</p>
+      <div class="cd-builder md-picker" data-w="ps-say" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="Рассказ"><span>Рассказ</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">что произошло</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">одно за другим</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">что было вокруг</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">в разгар чего</button></div><div class="cd-axis" role="group" aria-label="Ещё раньше"><span>Ещё раньше</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">к тому моменту уже</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">до того ни разу</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="6" aria-pressed="false">к тому моменту уже долго</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="7" aria-pressed="false">поэтому и был такой вид</button></div><div class="cd-axis" role="group" aria-label="Раньше, а теперь нет"><span>Раньше, а теперь нет</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="8" aria-pressed="false">привычка</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="9" aria-pressed="false">бывало</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="10" aria-pressed="false">состояние</button></div><div class="cd-axis" role="group" aria-label="Не о прошлом"><span>Не о прошлом</span><button type="button" class="cd-ax md-ax" data-ax="a" data-i="11" aria-pressed="false">вежливо</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="12" aria-pressed="false">если бы</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="13" aria-pressed="false">жаль, что</button></div><div class="cd-bout" aria-live="polite"><p class="md-line"><span class="md-p md-ab" lang="en">Past Simple</span></p><p class="md-big md-ab" lang="en">The lights <b>went</b> out.</p><small>Погас свет.</small></div></div>
+      <h3 class="cd-h3">Вместе</h3>
+      <p class="md-big" lang="en">It <span class="md-of"><b>had been raining</b></span> all day. Nina <span class="md-pr"><b>had lost</b></span> her umbrella, so she <span class="md-ad"><b>was running</b></span> home when a taxi <span class="md-ab"><b>stopped</b></span> beside her.</p>
+      <small>Дождь шёл весь день — предыстория. Зонт она потеряла ещё раньше. Бежала — фон. Остановилось такси — событие.</small></section>
+<section class="mv-sec" id="past-simple"><h2><span class="mv-num">1</span>Past Simple<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Было и закончилось. Главная форма любого рассказа.</p>
+      <div class="rk-forms"><div class="md-ab"><span>да</span><b lang="en">V2</b><small lang="en">She <b>called</b>.</small></div><div class="md-ab"><span>нет</span><b lang="en">didn’t + V1</b><small lang="en">She <b>didn’t call</b>.</small></div><div class="md-ab"><span>вопрос</span><b lang="en">did … V1?</b><small lang="en"><b>Did</b> she <b>call</b>?</small></div></div>
+      <p class="cd-key">У <b>be</b> свои формы, и did ему не нужен: <i>I <b>was</b> late. <b>Were</b> you there? They <b>weren’t</b> ready.</i></p>
+      <div class="sv-rows"><details class="sv-row md-ab" id="ps-s-when"><summary><span class="sv-v md-ab">when</span><span class="sv-rt">Событие в прошлом<small>yesterday, last week, in 2010, ago</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>met</b> at a wedding.</li><li>The match <b>finished</b> an hour ago.</li><li>When <b>did</b> you <b>move</b> here?</li></ul><p class="sv-rn">Время можно и не называть, если понятно, о каком случае речь: <i>I liked the film</i> — тот, что мы смотрели.</p></div></details><details class="sv-row md-ab" id="ps-s-chain"><summary><span class="sv-v md-ab">and then</span><span class="sv-rt">Цепочка событий<small>одно за другим</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>He <b>opened</b> the box, <b>looked</b> inside and <b>laughed</b>.</li><li>When the phone <b>rang</b>, I <b>answered</b> it.</li></ul><p class="sv-rn">Порядок понятен и так, поэтому Past Perfect не нужен.</p></div></details><details class="sv-row md-ab" id="ps-s-long"><summary><span class="sv-v md-ab">for a year</span><span class="sv-rt">Долго, но закончилось<small>длительность сама по себе ничего не решает</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Shakespeare <b>lived</b> in London for many years.</li><li>I <b>waited</b> for an hour and then <b>went</b> home.</li></ul></div></details><details class="sv-row md-ab" id="ps-s-habit"><summary><span class="sv-v md-ab">every day</span><span class="sv-rt">Привычка в прошлом<small>сколько угодно раз</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>walked</b> to school every day.</li><li>I <b>played</b> the violin when I was a child.</li></ul></div></details><details class="sv-row md-ab" id="ps-s-state"><summary><span class="sv-v md-ab">knew</span><span class="sv-rt">Состояние<small>без -ing</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>knew</b> the song, but I <b>didn’t remember</b> the title.</li><li>The house <b>belonged</b> to my great-aunt.</li><li class="sv-no"><s>I was knowing the song.</s></li></ul></div></details><details class="sv-row md-rs" id="ps-s-unreal"><summary><span class="sv-v md-rs">If I knew</span><span class="sv-rt">Не о прошлом: «бы»<small>if, wish, it’s time, would rather</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>If I <b>knew</b>, I’d tell you.</li><li>I wish I <b>had</b> a garden.</li><li>It’s time we <b>went</b> home.</li></ul><p class="sv-rn">Подробно — в правиле <a href="#theory/conditionals">Conditionals</a>.</p></div></details><details class="sv-row md-rs" id="ps-s-polite"><summary><span class="sv-v md-rs">I wanted</span><span class="sv-rt">Не о прошлом: вежливость<small>want, wonder, think, hope</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>wanted</b> to ask you something.</li><li><b>Did</b> you <b>want</b> to see me?</li><li>I <b>thought</b> you might like some tea.</li></ul></div></details></div></section>
+<section class="mv-sec" id="3-повторяющиеся-действия-и-привычки-в-прошлом"><h2><span class="mv-num">2</span>Used to и would<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Раньше было так, а теперь иначе.</p>
+      <div class="rk-forms"><div class="md-pe"><span>да</span><b lang="en">used to + V1</b><small lang="en">I <b>used to have</b> long hair.</small></div><div class="md-pe"><span>нет</span><b lang="en">didn’t use to + V1</b><small lang="en">I <b>didn’t use to like</b> olives.</small></div><div class="md-pe"><span>вопрос</span><b lang="en">did … use to + V1?</b><small lang="en"><b>Did</b> you <b>use to live</b> here?</small></div></div>
+      <div class="md-duo"><div><p class="cd-wt">used to: действия и состояния</p><p class="md-ex" lang="en">We <b>used to play</b> in this yard.</p><p class="md-ex" lang="en">There <b>used to be</b> a tree here.</p><small>Подходит всегда, когда «раньше, а теперь нет».</small></div><div><p class="cd-wt">would: только действия</p><p class="md-ex" lang="en">On Sundays we <b>would play</b> cards.</p><p class="md-ex" lang="en"><s>There would be a tree here.</s></p><small>Бывало. Обычно сначала ясно, о каком времени речь.</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ab" id="ps-u-count"><summary><span class="sv-v md-ab">twice</span><span class="sv-rt">Сосчитали — значит Past Simple<small>сколько раз, сколько лет</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>went</b> to Spain three times.</li><li>I <b>lived</b> there for two years.</li><li class="sv-no"><s>I used to live there for two years.</s></li></ul></div></details><details class="sv-row md-ad" id="ps-u-be"><summary><span class="sv-v md-ad">be used to</span><span class="sv-rt">Be used to — «привык»<small>совсем другое выражение</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I<b>’m used to getting</b> up early. — мне привычно</li><li>You’ll <b>get used to</b> the noise. — привыкнешь</li><li>I <b>used to get</b> up early. — раньше вставал</li></ul><p class="sv-rn">После be used to — существительное или -ing.</p></div></details><details class="sv-row md-du" id="ps-u-now"><summary><span class="sv-v md-du">usually</span><span class="sv-rt">О настоящем used to не говорят<small>сейчас — usually</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>usually</b> drink tea.</li><li class="sv-no"><s>I use to drink tea.</s></li></ul></div></details></div></section>
+<section class="mv-sec" id="past-continuous"><h2><span class="mv-num">3</span>Past Continuous<span class="md-lv md-lb">Базовый</span></h2><p class="mv-lead">Действие в разгаре в какой-то момент прошлого. Чем оно кончилось, форма не говорит.</p>
+      <div class="rk-forms"><div class="md-ad"><span>да</span><b lang="en">was / were + V-ing</b><small lang="en">We <b>were dancing</b>.</small></div><div class="md-ad"><span>нет</span><b lang="en">wasn’t / weren’t + V-ing</b><small lang="en">We <b>weren’t dancing</b>.</small></div><div class="md-ad"><span>вопрос</span><b lang="en">was / were … V-ing?</b><small lang="en"><b>Were</b> you <b>dancing</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-ad" id="ps-c-moment"><summary><span class="sv-v md-ad">at nine</span><span class="sv-rt">В тот момент<small>at nine, this time last year</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>What <b>were</b> you <b>doing</b> at nine last night?</li><li>This time last week we <b>were lying</b> on a beach.</li></ul></div></details><details class="sv-row md-ad" id="ps-c-cut"><summary><span class="sv-v md-ad">when</span><span class="sv-rt">Фон, а на нём событие<small>длинное прервано коротким</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>was walking</b> home when it <b>started</b> to snow.</li><li>She <b>cut</b> her finger while she <b>was chopping</b> onions.</li></ul><p class="sv-rn">While — перед фоном. When — перед событием, но можно и перед фоном.</p></div></details><details class="sv-row md-ad" id="ps-c-both"><summary><span class="sv-v md-ad">while</span><span class="sv-rt">Два дела одновременно<small>пока один… другой…</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>While Dad <b>was cooking</b>, we <b>were setting</b> the table.</li></ul></div></details><details class="sv-row md-ad" id="ps-c-temp"><summary><span class="sv-v md-ad">that week</span><span class="sv-rt">Временно<small>в те дни</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>was working</b> nights that month.</li><li>We <b>were staying</b> with friends at the time.</li></ul></div></details><details class="sv-row md-du" id="ps-c-always"><summary><span class="sv-v md-du">always</span><span class="sv-rt">Вечно он…<small>always, constantly + раздражение</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>My brother <b>was always taking</b> my bike.</li><li>They <b>were constantly arguing</b>.</li></ul></div></details><details class="sv-row md-pe" id="ps-c-plan"><summary><span class="sv-v md-pe">the next day</span><span class="sv-rt">План, который был тогда<small>будущее из прошлого</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I went to bed early because I <b>was flying</b> the next day.</li></ul></div></details><details class="sv-row md-rs" id="ps-c-polite"><summary><span class="sv-v md-rs">wondering</span><span class="sv-rt">Мягкая просьба<small>не о прошлом</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>was wondering</b> if you were free on Friday.</li><li>I <b>was hoping</b> you could help.</li></ul></div></details></div>
+      <h3 class="cd-h3">Simple или Continuous</h3>
+      <div class="ig-pairs"><div class="ig-pair"><div class="ig-ph"><b lang="en">write</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">дописал</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">писал</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">I <b>wrote</b> a letter last night.</p><p class="ig-ru">Вчера вечером я написал письмо.</p><p class="md-small">Письмо готово.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">I <b>was writing</b> a letter last night.</p><p class="ig-ru">Вчера вечером я писал письмо.</p><p class="md-small">Закончил ли — неизвестно.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">when I arrived</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">после</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">во время</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">When I arrived, Tom <b>made</b> coffee.</p><p class="ig-ru">Когда я пришёл, Том сварил кофе.</p><p class="md-small">Сначала я пришёл, потом кофе.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">When I arrived, Tom <b>was making</b> coffee.</p><p class="ig-ru">Когда я пришёл, Том варил кофе.</p><p class="md-small">Он начал раньше меня.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">sink</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">утонула</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">тонула</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">The boat <b>sank</b>.</p><p class="ig-ru">Лодка утонула.</p><p class="md-small">Её больше нет.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">The boat <b>was sinking</b>, but we saved it.</p><p class="ig-ru">Лодка тонула, но мы её спасли.</p><p class="md-small">Процесс мог не дойти до конца.</p></div></div><div class="ig-pair"><div class="ig-ph"><b lang="en">all day</b><span class="ig-pbs"><button type="button" class="ig-pb md-ab on" data-i="0" aria-pressed="true">итог дня</button><button type="button" class="ig-pb md-ad" data-i="1" aria-pressed="false">фон</button></span></div><div class="ig-pp md-ab"><p class="ig-sample" lang="en">It <b>rained</b> all day.</p><p class="ig-ru">Весь день шёл дождь.</p><p class="md-small">Просто факт.</p></div><div class="ig-pp md-ad" hidden><p class="ig-sample" lang="en">It <b>was raining</b> all day, so we got bored.</p><p class="ig-ru">Весь день лил дождь, и нам стало скучно.</p><p class="md-small">Обе формы верны, Continuous подчёркивает, как долго.</p></div></div></div></section>
+<section class="mv-sec" id="past-perfect-simple"><h2><span class="mv-num">4</span>Past Perfect<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Раньше другого момента в прошлом. Без этого второго момента форма не нужна.</p>
+      <div class="rk-forms"><div class="md-pr"><span>да</span><b lang="en">had + V3</b><small lang="en">They <b>had left</b>.</small></div><div class="md-pr"><span>нет</span><b lang="en">hadn’t + V3</b><small lang="en">They <b>hadn’t left</b>.</small></div><div class="md-pr"><span>вопрос</span><b lang="en">had … V3?</b><small lang="en"><b>Had</b> they <b>left</b>?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-pr" id="ps-p-before"><summary><span class="sv-v md-pr">already</span><span class="sv-rt">К тому моменту уже<small>by, by the time, when … already</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By midnight, everyone <b>had gone</b> home.</li><li>By the time the ambulance came, he <b>had woken</b> up.</li></ul></div></details><details class="sv-row md-pr" id="ps-p-why"><summary><span class="sv-v md-pr">because</span><span class="sv-rt">Объясняем прошлое<small>почему было так</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I was hungry because I <b>hadn’t eaten</b> all day.</li><li>She didn’t recognise me: I <b>had cut</b> my hair.</li></ul></div></details><details class="sv-row md-pr" id="ps-p-first"><summary><span class="sv-v md-pr">first time</span><span class="sv-rt">Опыт к тому моменту<small>the first time, never … before</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>It was the first time I <b>had spoken</b> in public.</li><li>We <b>had never met</b> before that evening.</li></ul></div></details><details class="sv-row md-pr" id="ps-p-state"><summary><span class="sv-v md-pr">known</span><span class="sv-rt">Состояние с for и since<small>уже столько лет</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>They <b>had known</b> each other for ten years when they got married.</li><li class="sv-no"><s>They knew each other for ten years when they got married.</s></li></ul></div></details><details class="sv-row md-pr" id="ps-p-said"><summary><span class="sv-v md-pr">realised</span><span class="sv-rt">После said, thought, realised<small>сказал, что уже…</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I realised that I <b>had left</b> my bag on the bus.</li><li>He said he <b>had seen</b> a fox.</li></ul><p class="sv-rn">Подробно — в правиле <a href="#theory/reported">Reported Speech</a>.</p></div></details><details class="sv-row md-of" id="ps-p-hoped"><summary><span class="sv-v md-of">hoped</span><span class="sv-rt">Планы, которые сорвались<small>had hoped, planned, meant, wanted</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>had hoped</b> to see you, but the flight was cancelled.</li><li>I <b>had meant</b> to tell you earlier.</li></ul></div></details><details class="sv-row md-du" id="ps-p-hardly"><summary><span class="sv-v md-du">Hardly</span><span class="sv-rt">Едва…, как…<small>hardly … when, no sooner … than</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>had hardly sat</b> down <b>when</b> the bell rang.</li><li><b>No sooner had</b> we <b>left</b> <b>than</b> it began to rain.</li></ul><p class="sv-rn">No sooner требует <b>than</b>, hardly — <b>when</b>. О порядке слов — в правиле <a href="#theory/inversion/iv-never">Inversion</a>.</p></div></details><details class="sv-row md-rs" id="ps-p-unreal"><summary><span class="sv-v md-rs">If I had</span><span class="sv-rt">Если бы тогда…<small>if, wish, as if</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>If you <b>had asked</b>, I would have helped.</li><li>I wish I <b>hadn’t said</b> that.</li></ul></div></details></div>
+      <h3 class="cd-h3">Нужен ли здесь Past Perfect</h3>
+      <div class="md-duo"><div><p class="cd-wt">можно обойтись</p><p class="md-ex" lang="en">After we <b>ate</b>, we <b>went</b> for a walk.</p><p class="md-ex" lang="en">He <b>locked</b> the door before he <b>left</b>.</p><small>After и before уже показали порядок. <i>After we had eaten</i> тоже верно.</small></div><div><p class="cd-wt">не обойтись</p><p class="md-ex" lang="en">When we <b>arrived</b>, they <b>had eaten</b>.</p><p class="md-ex" lang="en">When we <b>arrived</b>, they <b>ate</b>.</p><small>Смысл разный: «уже поели» и «сели есть».</small></div></div>
+      <div class="cd-ru-tip"><b>«Давно» — ещё не Past Perfect.</b> <i>Dinosaurs <b>lived</b> millions of years ago</i>: второго момента нет, поэтому Past Simple.</div></section>
+<section class="mv-sec" id="past-perfect-continuous"><h2><span class="mv-num">5</span>Past Perfect Continuous<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Сколько времени это уже длилось к тому моменту.</p>
+      <div class="rk-forms"><div class="md-of"><span>да</span><b lang="en">had been + V-ing</b><small lang="en">He <b>had been waiting</b>.</small></div><div class="md-of"><span>нет</span><b lang="en">hadn’t been + V-ing</b><small lang="en">He <b>hadn’t been waiting</b> long.</small></div><div class="md-of"><span>вопрос</span><b lang="en">had … been + V-ing?</b><small lang="en"><b>Had</b> he <b>been waiting</b> long?</small></div></div>
+      <div class="sv-rows"><details class="sv-row md-of" id="ps-pc-long"><summary><span class="sv-v md-of">for hours</span><span class="sv-rt">Длилось до момента<small>for, since, how long</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>We <b>had been walking</b> for an hour before we found a café.</li><li>How long <b>had</b> they <b>been living</b> there when the fire started?</li></ul></div></details><details class="sv-row md-of" id="ps-pc-trace"><summary><span class="sv-v md-of">tired</span><span class="sv-rt">Причина того, что видели<small>следы в прошлом</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>His clothes were covered in paint. He <b>had been decorating</b>.</li><li>The grass was wet. It <b>had been raining</b> in the night.</li></ul></div></details><details class="sv-row md-pr" id="ps-pc-count"><summary><span class="sv-v md-pr">count</span><span class="sv-rt">Сколько сделал или как долго делал<small>та же граница, что и в Present Perfect</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By lunch, she <b>had written</b> ten pages. — итог</li><li>By lunch, she <b>had been writing</b> for four hours. — длительность</li></ul></div></details><details class="sv-row md-du" id="ps-pc-state"><summary><span class="sv-v md-du">know</span><span class="sv-rt">Состояния — без -ing<small>had known, had had, had been</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>had had</b> that car for years before it broke down.</li><li class="sv-no"><s>I had been having that car for years.</s></li></ul></div></details></div></section>
+<section class="mv-sec" id="ps-words"><h2><span class="mv-num">6</span>When, while, as, by the time<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Союз подсказывает, как события связаны во времени.</p><div class="sv-rows"><details class="sv-row md-ab" id="ps-w-when"><summary><span class="sv-v md-ab">when</span><span class="sv-rt">When<small>самый свободный: после него любая форма</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>When the music <b>stopped</b>, everyone <b>clapped</b>. — одно за другим</li><li>When I <b>was living</b> in Oslo, I <b>learned</b> to ski. — в то время как</li></ul></div></details><details class="sv-row md-ad" id="ps-w-while"><summary><span class="sv-v md-ad">while</span><span class="sv-rt">While<small>пока: после него обычно процесс</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Someone stole my bag while I <b>was sleeping</b>.</li><li>I fell asleep <b>during</b> the film. — с существительным не while, а during</li></ul></div></details><details class="sv-row md-ad" id="ps-w-as"><summary><span class="sv-v md-ad">as</span><span class="sv-rt">As, just as<small>как раз когда; по мере того как</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>Just as I <b>was leaving</b>, the phone rang.</li><li>As it <b>got</b> darker, we <b>walked</b> faster.</li></ul></div></details><details class="sv-row md-pr" id="ps-w-by"><summary><span class="sv-v md-pr">by the time</span><span class="sv-rt">By the time<small>к тому времени как</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>By the time we <b>got</b> there, the best seats <b>had gone</b>.</li></ul><p class="sv-rn">После by the time — Past Simple, в другой части — Past Perfect.</p></div></details><details class="sv-row md-pr" id="ps-w-until"><summary><span class="sv-v md-pr">until</span><span class="sv-rt">Until, as soon as, once<small>пока не; как только</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I didn’t move until he <b>had gone</b>.</li><li>As soon as she <b>saw</b> me, she <b>smiled</b>.</li></ul></div></details><details class="sv-row md-of" id="ps-w-ago"><summary><span class="sv-v md-of">ago · before</span><span class="sv-rt">Ago или before<small>от сейчас или от того момента</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I saw him two days <b>ago</b>. — два дня назад от сегодня</li><li>I remembered I <b>had seen</b> him two days <b>before</b>. — за два дня до того</li></ul></div></details></div></section>
+<section class="mv-sec" id="ps-ru"><h2><span class="mv-num">7</span>С русского<span class="md-lv md-lm">Средний</span></h2><p class="mv-lead">Русское прошедшее одно. Смысл подскажет, какое нужно по-английски.</p><div class="cd-builder md-picker" data-w="ps-ru" data-n="1" data-a="0" data-b="0" data-c="0"><div class="cd-axis" role="group" aria-label="По-русски"><span>По-русски</span><button type="button" class="cd-ax md-ax on" data-ax="a" data-i="0" aria-pressed="true">Я читал</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="1" aria-pressed="false">Когда я пришёл, он ушёл</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="2" aria-pressed="false">Мы ходили на рыбалку</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="3" aria-pressed="false">Она жила в Риме</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="4" aria-pressed="false">Я собирался позвонить</button><button type="button" class="cd-ax md-ax" data-ax="a" data-i="5" aria-pressed="false">Было мокро: шёл дождь</button></div><div class="cd-bout" aria-live="polite"><div class="rk-vs"><div class="md-ad"><span class="md-tag">в девять</span><p lang="en">At nine I <b>was reading</b>.</p><small>Процесс в момент.</small></div><div class="md-ab"><span class="md-tag">весь вечер, и всё</span><p lang="en">I <b>read</b> all evening and then went to bed.</p><small>Дело целиком.</small></div><div class="md-pr"><span class="md-tag">эту книгу раньше</span><p lang="en">I<b>’ve read</b> this book.</p><small>Опыт к настоящему.</small></div><div class="md-of"><span class="md-tag">уже час, когда…</span><p lang="en">I <b>had been reading</b> for an hour when you called.</p><small>Длилось до момента.</small></div></div></div></div>
+      <p class="cd-key"><b>Делал или сделал?</b> Это подсказка, но не правило. «Я читал эту книгу» — <i>I’ve read this book</i>, а «Я вчера читал, пока не уснул» — <i>I read until I fell asleep</i>.</p></section>
+<section class="mv-sec" id="ps-exams"><h2><span class="mv-num">8</span>На экзамене<span class="md-lv md-la">Продвинутый</span></h2><p class="mv-lead">Где Past приносит баллы.</p><div class="sv-rows"><details class="sv-row md-pr" id="ps-ex-re"><summary><span class="sv-v md-pr">Rephrase</span><span class="sv-rt">Cambridge: преобразование<small>одна мысль, другая форма</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I had never eaten oysters before. → It was the <b>first time I had eaten</b> oysters.</li><li>The film started before we arrived. → By the time we arrived, the film <b>had started</b>.</li><li>He lived here, but now he doesn’t. → He <b>used to live</b> here.</li><li>I planned to call, but I forgot. → I <b>was going to call</b>, but I forgot.</li></ul></div></details><details class="sv-row md-ab" id="ps-ex-ielts"><summary><span class="sv-v md-ab">Task 1</span><span class="sv-rt">IELTS Writing: график с датами<small>годы названы — Past</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>In 1990, sales <b>stood</b> at two million.</li><li>The figure <b>rose</b> sharply between 2000 and 2005.</li><li>By 2010, the number <b>had doubled</b>.</li></ul><p class="sv-rn">Связка «By + год → had + V3» звучит точно и к месту.</p></div></details><details class="sv-row md-ad" id="ps-ex-speak"><summary><span class="sv-v md-ad">Speaking</span><span class="sv-rt">IELTS Speaking, Part 2: история<small>покажите все роли</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>I <b>was travelling</b> to work when I <b>noticed</b>…</li><li>I <b>had never done</b> anything like that before.</li><li>In those days we <b>used to</b>…</li></ul></div></details><details class="sv-row md-du" id="ps-ex-ege"><summary><span class="sv-v md-du">ЕГЭ</span><span class="sv-rt">ЕГЭ: глагол в нужной форме<small>смотрите на соседние глаголы</small></span></summary><div class="sv-rb"><ul class="sv-exs"><li>When I (enter) the room, they (talk). → <b>entered</b>, <b>were talking</b></li><li>He said he (never / see) snow. → <b>had never seen</b></li><li>We (be) tired after the walk. → <b>were</b></li></ul><p class="sv-rn">Учите неправильные глаголы тройками: в пробел нужна форма без единой ошибки.</p></div></details></div></section>
+<section class="mv-sec" id="ps-traps"><h2><span class="mv-num">9</span>Ловушки</h2><p class="mv-lead">Попробуйте исправить сами, потом нажмите.</p><div class="cd-traps"><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I didn’t knew about it.</s></span><span class="cd-tg" hidden><span lang="en">✓ I didn’t <b>know</b> about it.</span><small>После did — первая форма.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Where you were yesterday?</s></span><span class="cd-tg" hidden><span lang="en">✓ Where <b>were you</b> yesterday?</span><small>Were выходит перед you.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Did you were at home?</s></span><span class="cd-tg" hidden><span lang="en">✓ <b>Were</b> you at home?</span><small>У be нет did.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>When I was a child, I was playing football every day.</s></span><span class="cd-tg" hidden><span lang="en">✓ When I was a child, I <b>played</b> football every day.</span><small>Привычка — Simple или used to.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I use to live in Kazan.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>used to</b> live in Kazan.</span><small>О прошлом: used с -d.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>There would be a cinema here.</s></span><span class="cd-tg" hidden><span lang="en">✓ There <b>used to</b> be a cinema here.</span><small>Состояние: would нельзя.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>While I cooked, the phone was ringing once.</s></span><span class="cd-tg" hidden><span lang="en">✓ While I <b>was cooking</b>, the phone <b>rang</b> once.</span><small>Фон — Continuous, событие — Simple.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>She had went to bed.</s></span><span class="cd-tg" hidden><span lang="en">✓ She had <b>gone</b> to bed.</span><small>После had — V3.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>Yesterday I had met Kate.</s></span><span class="cd-tg" hidden><span lang="en">✓ Yesterday I <b>met</b> Kate.</span><small>Второго момента нет.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>By the time we had arrived, the show started.</s></span><span class="cd-tg" hidden><span lang="en">✓ By the time we <b>arrived</b>, the show <b>had started</b>.</span><small>Раньше случилось начало шоу.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>I waited since two hours when he came.</s></span><span class="cd-tg" hidden><span lang="en">✓ I <b>had been waiting for</b> two hours when he came.</span><small>Как долго к моменту.</small></span></button><button type="button" class="cd-trap" aria-expanded="false"><span class="cd-tb" lang="en"><s>No sooner had I sat down when he called.</s></span><span class="cd-tg" hidden><span lang="en">✓ No sooner had I sat down <b>than</b> he called.</span><small>No sooner работает в паре с than.</small></span></button></div></section>
+<section class="mv-sec" id="ps-check"><h2><span class="mv-num">10</span>Проверьте себя</h2><p class="mv-lead">Шестнадцать вопросов по всей странице.</p><ol class="cd-quiz"><li class="cd-q" data-ok="was listening"><p lang="en">I <span class="cd-gap">___</span> to music when you rang the bell, so I didn’t hear it.</p><div class="cd-qo"><button type="button" lang="en">was listening</button><button type="button" lang="en">listened</button><button type="button" lang="en">have listened</button></div><p class="cd-qw" hidden>Фон, на котором раздался звонок. <a href="#ps-c-cut">Правило ↑</a></p></li><li class="cd-q" data-ok="stayed"><p lang="en">We <span class="cd-gap">___</span> in a small hotel last summer.</p><div class="cd-qo"><button type="button" lang="en">have stayed</button><button type="button" lang="en">had stayed</button><button type="button" lang="en">stayed</button></div><p class="cd-qw" hidden>Last summer — законченный период. <a href="#ps-s-when">Правило ↑</a></p></li><li class="cd-q" data-ok="had left"><p lang="en">When I got to the station, I saw that I <span class="cd-gap">___</span> my ticket at home.</p><div class="cd-qo"><button type="button" lang="en">was leaving</button><button type="button" lang="en">had left</button><button type="button" lang="en">have left</button></div><p class="cd-qw" hidden>Билет остался дома раньше, чем я приехал. <a href="#ps-p-before">Правило ↑</a></p></li><li class="cd-q" data-ok="had been running"><p lang="en">She was out of breath because she <span class="cd-gap">___</span>.</p><div class="cd-qo"><button type="button" lang="en">had been running</button><button type="button" lang="en">has been running</button><button type="button" lang="en">had been run</button></div><p class="cd-qw" hidden>Занятие до того момента объясняет её вид. <a href="#ps-pc-trace">Правило ↑</a></p></li><li class="cd-q" data-ok="used to be"><p lang="en">There <span class="cd-gap">___</span> a cinema here, but it closed.</p><div class="cd-qo"><button type="button" lang="en">would be</button><button type="button" lang="en">used to being</button><button type="button" lang="en">used to be</button></div><p class="cd-qw" hidden>Состояние в прошлом: used to, а не would. <a href="#3-повторяющиеся-действия-и-привычки-в-прошлом">Правило ↑</a></p></li><li class="cd-q" data-ok="use"><p lang="en">Did you <span class="cd-gap">___</span> to wear glasses?</p><div class="cd-qo"><button type="button" lang="en">using</button><button type="button" lang="en">use</button><button type="button" lang="en">used</button></div><p class="cd-qw" hidden>После did глагол в первой форме: use to. <a href="#3-повторяющиеся-действия-и-привычки-в-прошлом">Правило ↑</a></p></li><li class="cd-q" data-ok="opened"><p lang="en">He sat down, <span class="cd-gap">___</span> the letter and began to read.</p><div class="cd-qo"><button type="button" lang="en">opened</button><button type="button" lang="en">was opening</button><button type="button" lang="en">had opened</button></div><p class="cd-qw" hidden>Цепочка событий — Past Simple. <a href="#ps-s-chain">Правило ↑</a></p></li><li class="cd-q" data-ok="had ridden"><p lang="en">It was the first time I <span class="cd-gap">___</span> a horse.</p><div class="cd-qo"><button type="button" lang="en">have ridden</button><button type="button" lang="en">was riding</button><button type="button" lang="en">had ridden</button></div><p class="cd-qw" hidden>После it was the first time — Past Perfect. <a href="#ps-p-first">Правило ↑</a></p></li><li class="cd-q" data-ok="had escaped"><p lang="en">By the time the police came, the thief <span class="cd-gap">___</span>.</p><div class="cd-qo"><button type="button" lang="en">was escaped</button><button type="button" lang="en">had escaped</button><button type="button" lang="en">has escaped</button></div><p class="cd-qw" hidden>К тому моменту уже — Past Perfect. <a href="#ps-w-by">Правило ↑</a></p></li><li class="cd-q" data-ok="during"><p lang="en">I lost my watch <span class="cd-gap">___</span> the concert.</p><div class="cd-qo"><button type="button" lang="en">during</button><button type="button" lang="en">while</button><button type="button" lang="en">when</button></div><p class="cd-qw" hidden>Перед существительным нужно during. <a href="#ps-w-while">Правило ↑</a></p></li><li class="cd-q" data-ok="had been"><p lang="en">They <span class="cd-gap">___</span> married for a year when their son was born.</p><div class="cd-qo"><button type="button" lang="en">have been</button><button type="button" lang="en">are</button><button type="button" lang="en">had been</button></div><p class="cd-qw" hidden>Состояние к моменту в прошлом. <a href="#ps-p-state">Правило ↑</a></p></li><li class="cd-q" data-ok="than"><p lang="en">No sooner had we gone out <span class="cd-gap">___</span> it started to rain.</p><div class="cd-qo"><button type="button" lang="en">that</button><button type="button" lang="en">than</button><button type="button" lang="en">when</button></div><p class="cd-qw" hidden>No sooner работает в паре с than. <a href="#ps-p-hardly">Правило ↑</a></p></li><li class="cd-q" data-ok="were you doing"><p lang="en">What <span class="cd-gap">___</span> at ten last night?</p><div class="cd-qo"><button type="button" lang="en">were you doing</button><button type="button" lang="en">did you doing</button><button type="button" lang="en">have you done</button></div><p class="cd-qw" hidden>Процесс в названный момент. <a href="#ps-c-moment">Правило ↑</a></p></li><li class="cd-q" data-ok="had worked"><p lang="en">My grandfather <span class="cd-gap">___</span> for the railway for forty years before he retired.</p><div class="cd-qo"><button type="button" lang="en">has worked</button><button type="button" lang="en">is working</button><button type="button" lang="en">had worked</button></div><p class="cd-qw" hidden>До другого события в прошлом. <a href="#ps-pc-long">Правило ↑</a></p></li><li class="cd-q" data-ok="was going"><p lang="en">I <span class="cd-gap">___</span> to phone you yesterday, but I had no time.</p><div class="cd-qo"><button type="button" lang="en">have gone</button><button type="button" lang="en">was going</button><button type="button" lang="en">am going</button></div><p class="cd-qw" hidden>План, который не сбылся. <a href="#ps-ru">Правило ↑</a></p></li><li class="cd-q" data-ok="driving"><p lang="en">I’m still not used to <span class="cd-gap">___</span> on the left.</p><div class="cd-qo"><button type="button" lang="en">driving</button><button type="button" lang="en">drive</button><button type="button" lang="en">drove</button></div><p class="cd-qw" hidden>После be used to — глагол с -ing. <a href="#ps-u-be">Правило ↑</a></p></li></ol><p class="cd-score" aria-live="polite"></p></section>
+<details class="mv-sec md-src"><summary>Источники</summary><ul class="mv-sources"><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-past" rel="noopener">British Council LearnEnglish: Talking about the past</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple" rel="noopener">Past habits: used to, would and the past simple</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/different-uses-of-used-to" rel="noopener">Different uses of used to</a></li><li><a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect" rel="noopener">Past perfect</a></li><li>Cambridge, English Grammar Today: Past perfect simple or past perfect continuous?</li><li>M. Swan, Practical English Usage; R. Murphy, English Grammar in Use</li></ul></details>
+</div>

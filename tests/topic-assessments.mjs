@@ -16,7 +16,7 @@ for(const topic of ['modals','reported','nouns','speaking','infinitive','conditi
   assert.equal(createHash('sha256').update(raw).digest('hex'),lock.sha256,topic+': sealed forms changed');
   assert.equal(forms.length,5);assert.deepEqual(forms.map(f=>f.id),[1,2,3,4,5].map(n=>`${topic}-${n}`));
   const cfg=ASSESSMENT_SECTIONS[topic];assert(cfg,topic+' is listed on the site');
-  const THEORY={modals:'08-modals.html',reported:'08-reported-rule.html',nouns:'09-nouns-rule.html',speaking:'10-speaking-verbs-rule.html',infinitive:'11-infinitive-gerund-rule.html',conditionals:'12-conditionals-rule.html',participles:'14-participles-rule.html',inversion:'13-inversion-rule.html'};
+  const THEORY={modals:'08-modals.html',reported:'08-reported.md',nouns:'09-nouns-rule.html',speaking:'10-speaking-verbs-rule.html',infinitive:'11-infinitive-gerund-rule.html',conditionals:'12-conditionals-rule.html',participles:'14-participles-rule.html',inversion:'13-inversion-rule.html'};
   const theory=fs.readFileSync('content/theory/'+THEORY[topic],'utf8');
   const shape=forms[0].items.map(i=>[i.type,i.level,i.practice_tenses[0]].join('|'));
   for(const form of forms){

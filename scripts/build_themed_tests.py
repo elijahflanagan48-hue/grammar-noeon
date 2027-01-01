@@ -21,7 +21,7 @@ from build_topic_tests import norm, variants
 TENSE_FILE = {'going': '04-future.md', 'present': '02-present.md', 'past': '03-past.md', 'future': '04-future.md'}
 FORM = {'pv_D3': 'pv_modal', 'pv_D5': 'pv_reporting_inf', 'pv_D4': 'pv_nonfinite', 'pv_D7': 'pv_causative'}
 RULES = {'cp': ('comparison', 'content/theory/06-comparison.md', None),
-         'rp': ('reported', 'content/theory/08-reported.md', 'content/theory/08-reported-rule.html'),
+         'rp': ('reported', 'content/theory/08-reported.md', 'content/theory/08-reported.md'),
          'cd': ('conditionals', 'content/conditionals/12-conditionals-rule.html', 'content/theory/12-conditionals-rule.html'),
          'mv': ('modals', 'content/modals/08-modals.html', 'content/theory/08-modals.html'),
          'sp': ('speaking', 'content/theory/10-speaking-verbs-rule.html', 'content/theory/10-speaking-verbs-rule.html'),

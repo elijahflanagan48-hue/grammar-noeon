@@ -6,7 +6,7 @@ const slug=s=>s.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu,'').trim().replace(/\
 let variants=0;
 for(const test of tests)for(const item of test.items){
  assert(!/\bshall\b/i.test(JSON.stringify(item)));
- for(const ref of item.rule_refs){const[file,anchor]=ref.split('#');const md=fs.readFileSync('content/theory/'+file.split('/').at(-1),'utf8');assert(md.split('\n').filter(l=>/^#+ /.test(l)).some(l=>slug(l.replace(/^#+ /,''))===anchor),ref);}
+ for(const ref of item.rule_refs){const[file,anchor]=ref.split('#');const md=fs.readFileSync('content/theory/'+file.split('/').at(-1),'utf8');assert(md.includes(' id="'+anchor+'"')||md.split('\n').filter(l=>/^#+ /.test(l)).some(l=>slug(l.replace(/^#+ /,''))===anchor),ref);}
  if(item.blanks){
   assert.equal(item.blanks.length,1);assert(item.blanks[0].accepted_answers.length<=2);
   for(const a of item.blanks[0].accepted_answers){assert(grade(item,[a]).correct,item.id);variants++;}

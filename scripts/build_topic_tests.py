@@ -14,7 +14,7 @@ R=Path(__file__).resolve().parents[1]
 DAY='2026-12-02'
 TOPICS={
  'modals':dict(prefix='mv',rule='content/modals/08-modals.html',theory='08-modals.html',ob=14,mc=11),
- 'reported':dict(prefix='rp',rule='content/theory/08-reported.md',theory='08-reported-rule.html',ob=16,mc=9),
+ 'reported':dict(prefix='rp',rule='content/theory/08-reported.md',theory='08-reported.md',ob=16,mc=9),
  'nouns':dict(prefix='nn',rule='content/theory/09-nouns.md',theory='09-nouns-rule.html',ob=15,mc=10),
  'speaking':dict(prefix='sp',rule='content/theory/10-speaking-verbs-rule.html',theory='10-speaking-verbs-rule.html',ob=16,mc=9),
  'infinitive':dict(prefix='ig',rule='content/infinitive/11-infinitive-gerund-rule.html',theory='11-infinitive-gerund-rule.html',ob=20,mc=5),

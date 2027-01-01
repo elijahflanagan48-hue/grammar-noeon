@@ -78,10 +78,10 @@ def quiz(title, qs):
     return '<h3 class="nr-h3">%s</h3><div class="nr-quiz">%s</div>' % (E(title), ''.join(out))
 
 
-def sec(n, anchors, title, lead, body, summary=''):
+def sec(n, anchors, title, lead, body, summary='', num=None):
     spans = ''.join('<span id="%s"></span>' % a for a in anchors)
     return ('<section class="mv-sec" id="nr-%d">%s<h2><span class="mv-num">%d</span>%s</h2><p class="mv-lead">%s</p>%s%s</section>\n'
-            % (n, spans, n, E(title), E(lead), ('<div class="nr-sum">%s</div>' % summary) if summary else '', body))
+            % (n, spans, num or n, E(title), E(lead), ('<div class="nr-sum">%s</div>' % summary) if summary else '', body))
 
 
 def h3(title, hid=None, anchors=()):
@@ -129,7 +129,7 @@ def build_html():
 </header>
 
 <nav class="mv-nav" aria-label="Разделы правила">
-  <a href="#nr-1">1 Типы</a><a href="#nr-2">2 Партитивы</a><a href="#nr-3">3 Два значения</a><a href="#nr-4">4 Мн. число</a><a href="#nr-5">5 Особые формы</a><a href="#nr-6">6 ’s и of</a><a href="#nr-7">7 Составные</a><a href="#nr-8">8 Группы</a><a href="#nr-9">9 Артикли</a><a href="#nr-10">10 many / much</a><a href="#nr-11">11 Проверка</a>
+  <a href="#nr-1">1 Типы</a><a href="#nr-2">2 Партитивы</a><a href="#nr-3">3 Два значения</a><a href="#nr-4">4 Мн. число</a><a href="#nr-5">5 Особые формы</a><a href="#nr-6">6 ’s и of</a><a href="#nr-7">7 Составные</a><a href="#nr-8">8 Группы</a><a href="#nr-9">9 Артикли</a><a href="#nr-10">10 many / much</a><a href="#nr-12">11 С русского</a><a href="#nr-13">12 Экзамены</a><a href="#nr-11">13 Проверка</a>
 </nav>
 ''')
 
@@ -366,6 +366,31 @@ def build_html():
                                          ('We made … mistakes this time.', ['fewer', 'less', 'little'], 0), ('There is … noise in the street.', ['fewer', 'less', 'many'], 1)]),
                  '<b>many, few, fewer</b> — с исчисляемыми. <b>much, little, less</b> — с неисчисляемыми.'))
 
+    # С русского (на странице 11), экзамены (12): якоря nr-12 и nr-13, потому что nr-11 закреплён за проверкой
+    ru = tiles_cases([
+        ('ad', 'money', 'деньги', [('их много', 'The money is on the table.'), ('вместо «они»', 'Where’s my money? It was here!')], 'По-русски «деньги лежат», по-английски money is.'),
+        ('ad', 'hair', 'волосы', [('вся причёска', 'Her hair is long.'), ('один волос', 'There’s a hair in my soup.')], 'Не hairs, если речь о причёске.'),
+        ('ad', 'advice', 'советы', [('совет', 'Can I give you some advice?'), ('два совета', 'two pieces of advice')], ''),
+        ('ad', 'news', 'новости', [('новости хорошие', 'The news is good.'), ('одна новость', 'a piece of news')], 'На -s, но единственное число.'),
+        ('ad', 'knowledge', 'знания, успехи', [('знания', 'His knowledge of history is great.'), ('успехи', 'You’re making good progress.')], 'Не knowledges, не progresses.'),
+        ('ad', 'work', 'работа', [('труд, занятие', 'I have a lot of work today.'), ('место, должность', 'She has a new job.')], 'A work — только произведение: a work of art.'),
+        ('ab', 'clothes', 'одежда', [('вся', 'My clothes are wet.'), ('одна вещь', 'a piece of clothing')], 'По-русски единственное, по-английски множественное.'),
+        ('ab', 'a watch', 'часы', [('на руке', 'My watch is slow.'), ('на стене', 'The clock is fast.'), ('два часа', 'two hours')], 'Одни часы — a watch is, а не are.'),
+        ('ab', 'trousers', 'брюки, очки, ножницы', [('одни', 'a pair of glasses'), ('глагол', 'These trousers are too long.')], 'Здесь языки совпали: множественное.'),
+        ('ab', 'people', 'люди', [('люди', 'People are kind here.'), ('народы', 'the peoples of Africa')], 'Не the people is.'),
+        ('of', 'fruit', 'фрукты, рыба', [('еда вообще', 'Eat more fruit and fish.'), ('разные виды', 'tropical fruits')], ''),
+        ('of', 'a trip', 'поездка', [('поездка туда и обратно', 'a business trip'), ('дорога', 'The journey took six hours.'), ('путешествия вообще', 'Travel is fun.')], 'Travel не бывает с a.'),
+    ])
+    P.append(sec(12, [], 'С русского', 'В русском и английском число часто не совпадает. Нажмите на слово.', ru, num=11))
+    ex = rows(
+        row('pr', 'ЕГЭ', 'Слово в нужной форме', 'число и притяжательный падеж', ['(CHILD) → children', '(WOMAN) → women', 'my (PARENT) house → parents’', '(THIS) → these'], 'Посмотрите на глагол и соседние слова: are, many, two требуют множественного числа.'),
+        row('ad', 'ЕГЭ', 'Словообразование: существительное от другого слова', 'суффиксы', ['(KIND) → kindness', '(ACT) → action', '(IMPORTANT) → importance', '(FRIEND) → friendship', '(HAPPY) → happiness', '(TEACH) → teacher'], 'После a, the, my, of и прилагательного почти всегда нужно существительное. Проверьте, не нужно ли ему -s.'),
+        row('ab', 'Cambridge', 'Пропуск одного слова', 'артикли и определители', ['a few of them', 'plenty of time', 'each of the rooms', 'a great deal of money'], 'Слово рядом подскажет: исчисляемое — few, many, each; неисчисляемое — little, much.'),
+        row('of', 'IELTS', 'Writing Task 1', 'number или amount', ['the number of students', 'the amount of water', 'the percentage of people', '✗ the amount of students'], 'Number — с исчисляемыми, amount — с неисчисляемыми. <i>The number of cars <b>has</b> grown</i>, но <i>a number of cars <b>have</b> stopped</i>.'),
+        row('of', 'IELTS', 'Эссе: говорим вообще', 'без the', ['Children need sleep.', 'Technology changes our lives.', 'Crime is a serious problem.', '✗ The children need the sleep.'], 'Общее утверждение — множественное число или неисчисляемое без артикля.'),
+        row('du', 'Письмо', 'Слова, в которых чаще всего ошибаются', '', ['information', 'advice', 'equipment', 'research', 'homework', 'accommodation', 'traffic', 'luggage'], 'Все восемь — без -s и без a.'))
+    P.append(sec(13, [], 'На экзамене', 'Где существительные приносят баллы.', ex, num=12))
+
     # 11
     fixes = [('an advice', 'a piece of advice', 'неисчисляемое'), ('two informations', 'two pieces of information', 'неисчисляемое'), ('the news are', 'the news is', 'ед. число'),
              ('childs, mans', 'children, men', 'особая форма'), ('a scissor', 'a pair of scissors', 'только мн. ч.'), ('the police is', 'the police are', 'всегда мн. ч.'),
@@ -384,6 +409,12 @@ def build_html():
         row('sp', 'животные', 'Животные', '', ['a bull / a cow', 'a cock / a hen', 'an animal'], 'Грамматического рода у существительных нет: он проявляется только в местоимениях he, she, it.'))
     P.append(sec(11, ['частые-ошибки'], 'Частые ошибки и проверка',
                  'Типичные промахи и вопросы перед ответом.', fx +
-                 more('Проверка перед ответом', steps, rid='проверка-перед-ответом', open_=True) + more('Род и нейтральность', gender, rid='род-и-нейтральность')))
+                 more('Проверка перед ответом', steps, rid='проверка-перед-ответом', open_=True) + more('Род и нейтральность', gender, rid='род-и-нейтральность') +
+                 quiz('Проверьте себя', [('The news … very good today.', ['are', 'is', 'were'], 1), ('I need … about trains to York.', ['an information', 'some information', 'informations'], 1),
+                                         ('There are three … in the garden.', ['children', 'childs', 'childrens'], 0), ('This is my … room. They share it.', ['sister’s', 'sisters’', 'sisters'], 1),
+                                         ('Can you give me … advice?', ['a', 'an', 'some'], 2), ('The police … looking for the driver.', ['are', 'is', 'was'], 0),
+                                         ('She has long dark ….', ['hairs', 'hair', 'a hair'], 1), ('We took a … walk along the river.', ['two-hour', 'two-hours', 'two hour’s'], 0),
+                                         ('We don’t have … furniture in this room yet.', ['many', 'much', 'few'], 1), ('He is … honest man.', ['a', 'an', '—'], 1),
+                                         ('These … too small for me.', ['jeans is', 'jean are', 'jeans are'], 2), ('A friend of … lives in Rome.', ['mine', 'my', 'me'], 0)]), num=13))
     P.append('</div>')
     return '\n'.join(P)
