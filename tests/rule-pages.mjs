@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 // Страницы правил на rule-kit.js: якоря, ссылки, ответы под кнопками, ловушки, проверка, собранные файлы.
 const root = new URL('../', import.meta.url), read = f => fs.readFileSync(new URL(f, root), 'utf8'), cyr = /[а-яё]/i;
-const sources = ['tenses-rule.js', 'comparison-rule.js', 'reported-speech.js'].filter(f => fs.existsSync(new URL(f, root)) && read(f).includes('RK.page('));
+const sources = ['tenses-rule.js', 'comparison-rule.js', 'reported-speech.js', 'relative-rule.js'].filter(f => fs.existsSync(new URL(f, root)) && read(f).includes('RK.page('));
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(read('rule-kit.js') + `;const __q=[],__t=[],__q0=RK.quiz,__t0=RK.traps;RK.quiz=l=>(__q.push(l),__q0(l));RK.traps=l=>(__t.push(l),__t0(l));` + sources.map(read).join('\n') + ';globalThis.d={RK,q:__q,t:__t};', ctx);
 const { RK, q, t } = ctx.d, theory = JSON.parse(read('data/theory.json')), app = read('app.js'), html = read('index.html'), sw = read('sw.js'), build = read('scripts/build_cloudflare.py');

@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 const root = new URL('../', import.meta.url), read = f => fs.readFileSync(new URL(f, root), 'utf8');
-export const RULE_PAGE_SOURCES = ['rule-kit.js', 'tenses-rule.js', 'comparison-rule.js', 'reported-speech.js'].filter(f => fs.existsSync(new URL(f, root)));
+export const RULE_PAGE_SOURCES = ['rule-kit.js', 'tenses-rule.js', 'comparison-rule.js', 'reported-speech.js', 'relative-rule.js'].filter(f => fs.existsSync(new URL(f, root)));
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(RULE_PAGE_SOURCES.map(read).join('\n') + ';globalThis.__rk = RK;', ctx);
 const files = Object.fromEntries(JSON.parse(read('data/theory.json')).map(t => [t.id, t.file]));

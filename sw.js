@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = 'grammar-v173-rules-facts';
+const CACHE = 'grammar-v174-relative';
 const FILES = [
   "./",
   "styles.css",
@@ -56,6 +56,11 @@ const FILES = [
   "inversion-map-data.js",
   "inversion-map.js",
   "inversion-map.css",
+  "relative-rule.js",
+  "content/theory/15-relative-clauses-rule.html",
+  "relative-map-data.js",
+  "relative-map.js",
+  "relative-map.css",
   "participles.js",
   "participles.css",
   "content/theory/14-participles-rule.html",

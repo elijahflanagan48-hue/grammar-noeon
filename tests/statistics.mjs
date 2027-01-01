@@ -74,5 +74,7 @@ try {
  vm.runInContext('initialiseResultTopics([],false)',ctx);const late=resolve;
  vm.runInContext("account.user={id:'boris',role:'student'}",ctx);late(stats);await new Promise(r=>setImmediate(r));
  assert(!container.innerHTML.includes('Проверено ответов: 33'),'Late owner response ignored');
+ for(const id of ['conditionals','inversion','participles'])assert(empty.kinds.practice.sections.some(s=>s.id===id),'нет раздела '+id);
+ {const src=fs.readFileSync(new URL('../cloudflare/statistics.mjs',import.meta.url),'utf8');assert(src.includes("startsWith('cd_')?'conditionals'")&&src.includes("THEN 'conditionals'")&&src.includes('|rp_)'),'ответы раздела попадут в Tenses');}
  console.log('Statistics: full history, exact field denominators, separate assessments, pending/manual decisions, legacy repair, mixed sections, four compact empty groups, pagination independence and owner guards passed.');
 } finally {fs.rmSync(folder,{recursive:true,force:true});}

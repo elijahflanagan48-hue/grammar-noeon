@@ -33,6 +33,7 @@ const THEORY_ROUTE_BY_FILE = {
   "12-conditionals-rule.html": "conditionals",
   "13-inversion-rule.html": "inversion",
   "14-participles-rule.html": "participles",
+  "15-relative-clauses-rule.html": "relative",
   "08-modals.html": "modals",
   "01-foundations.md": "foundations",
   "02-present.md": "present",
@@ -264,6 +265,7 @@ function scrollTheory(parts) {
 }
 
 const GRAMMAR_SECTIONS = {
+  relative: { title: "Relative Clauses", subtitle: "Придаточные с «который»", description: "Придаточные со словом «который»: who, which, that, whose, where. Когда слово можно убрать, где нужны запятые, куда ставить предлог и чем what отличается от that.", theory: "relative", theoryReady: true, soon: true },
   participles: { title: "Participles", subtitle: "Причастия", description: "Participle I и II: boring и bored, boiling и boiled, the man standing there, Having finished, with her eyes closed, have it done. И как не ошибиться с подлежащим.", theory: "participles", theoryReady: true },
   inversion: { title: "Inversion", subtitle: "Инверсия", description: "Обратный порядок слов: вопросы, So do I, Here comes, Never have I, Not only, Only then, Had I known, On the hill stood. И где инверсия не нужна.", theory: "inversion" },
   conditionals: { title: "Conditionals", subtitle: "Условные предложения", description: "Реальные и «если бы»: zero, first, second, third, смешанные, unless и in case, wish, would rather, условия без if и инверсия.", theory: "conditionals", theoryReady: true },
@@ -276,7 +278,7 @@ const GRAMMAR_SECTIONS = {
   comparison: { title: "Degrees of Comparison", subtitle: "Степени сравнения прилагательных", description: "Образование форм, сравнение, равенство и точные смысловые различия.", theory: "comparison" },
   passive: { title: "Passive Voice", subtitle: "Пассивный залог", description: "Формы пассива, выбор фокуса и особые конструкции. Предложения, мини-тексты и преобразования.", theory: "passive" },
 };
-function grammarSectionForTheory(id) { return ["comparison","passive","modals","reported","nouns","speaking","infinitive","conditionals","inversion","participles"].includes(id) ? id : "tenses"; }
+function grammarSectionForTheory(id) { return ["comparison","passive","modals","reported","nouns","speaking","infinitive","conditionals","inversion","participles","relative"].includes(id) ? id : "tenses"; }
 function renderGrammar(topic = "", practice = false, student = null) {
   syncRouteNav();
   const sections = GRAMMAR_SECTIONS[topic] ? [[topic, GRAMMAR_SECTIONS[topic]]] : Object.entries(GRAMMAR_SECTIONS);
@@ -372,6 +374,7 @@ function renderProfile() {
 }
 
 const THEORY_SECTION_LINKS = {
+  relative: [["Карта правила","relative","rc-case"],["Выбор слова","relative","rc-core"],["Whose · where","relative","rc-whose"],["Запятые · предлоги","relative","rc-comma"],["What · all that","relative","rc-what"],["Место · короче","relative","rc-place"],["С русского и проверка","relative","rc-ru"]],
   participles: [["Карта правила","participles","pt-kitchen"],["Суть и формы","participles","pt-core"],["С существительным","participles","pt-before"],["Обороты","participles","pt-time"],["Чьё действие · with","participles","pt-subject"],["See · have · выражения","participles","pt-object"],["С русского и проверка","participles","pt-ru"]],
   inversion: [["Карта правила","inversion","iv-park"],["Суть и станок","inversion","iv-core"],["Вопросы · где нет","inversion","iv-questions"],["So do I · Here comes","inversion","iv-so"],["Never · Hardly · Only","inversion","iv-never"],["At no time · So … that","inversion","iv-no"],["Без if · Место","inversion","iv-cond"],["Экзамены и проверка","inversion","iv-toefl"]],
   conditionals: [["Карта правила","conditionals","cd-mirror"],["Два мира","conditionals","cd-core"],["Реальные","conditionals","cd-zero"],["Если бы","conditionals","cd-second"],["Смешанные · без if","conditionals","cd-mixed"],["Wish · rather","conditionals","cd-wish"],["Ловушки и проверка","conditionals","cd-traps"]],
@@ -402,14 +405,14 @@ function theorySectionLinks(active) {
   return [['Карта правила','foundations','tenses-river'],...state.theory.filter(entry=>grammarSectionForTheory(entry.id)==='tenses').map(entry=>[names[entry.id]||entry.title,entry.id,''])];
 }
 // Карты, для которых пункт «Карта правила» добавлен к готовому списку разделов: нумерация разделов сдвигается на один.
-const THEORY_MAP_ANCHORS={inversion:'iv-park',nouns:'nouns-market',reported:'rs-post',comparison:'comparison-stadium',passive:'pv-theatre'};
+const THEORY_MAP_ANCHORS={relative:'rc-case',inversion:'iv-park',nouns:'nouns-market',reported:'rs-post',comparison:'comparison-stadium',passive:'pv-theatre'};
 function theorySectionIndex(active,anchor,links=theorySectionLinks(active)) {
   const map=THEORY_MAP_ANCHORS[active];
   if(map)return !anchor||anchor===map?0:1+theoryRuleSectionIndex(active,anchor,links);
   return theoryRuleSectionIndex(active,anchor,links);
 }
 // с какого раздела страницы начинается каждый пункт меню (после «Карты правила»)
-const RULE_MENU_STARTS={reported:['rs-say','rs09','rs11','rs-verbs','rs-passive','rs-ru'],comparison:['cp-say','превосходная-степень-и-группа','равенство-и-неравенство','точность-сравнения-и-пропуски','cp-ru']};
+const RULE_MENU_STARTS={relative:['rc-core','rc-whose','rc-comma','rc-what','rc-place','rc-ru'],reported:['rs-say','rs09','rs11','rs-verbs','rs-passive','rs-ru'],comparison:['cp-say','превосходная-степень-и-группа','равенство-и-неравенство','точность-сравнения-и-пропуски','cp-ru']};
 function theoryRuleSectionIndex(active,anchor,links) {
   if(grammarSectionForTheory(active)==='tenses')return anchor==='tenses-river'?0:links.findIndex(link=>link[1]===active&&!link[2]);
   if(active==='modals')return modalsSectionIndex(anchor);
@@ -419,7 +422,7 @@ function theoryRuleSectionIndex(active,anchor,links) {
   if(active==='conditionals')return conditionalsSectionIndex(anchor);
   if(active==='inversion')return inversionSectionIndex(anchor);
   if(active==='participles')return participlesSectionIndex(anchor);
-  if(['reported','comparison'].includes(active)&&typeof RK!=='undefined'&&RK.has(active)){const n=RK.sectionOf(active,anchor),from=RULE_MENU_STARTS[active];return Math.max(0,from.findLastIndex(x=>RK.sectionOf(active,x)<=n));}
+  if(['reported','comparison','relative'].includes(active)&&typeof RK!=='undefined'&&RK.has(active)){const n=RK.sectionOf(active,anchor),from=RULE_MENU_STARTS[active];return Math.max(0,from.findLastIndex(x=>RK.sectionOf(active,x)<=n));}
   if(active==='reported'){const n=Number(anchor.slice(2));return !n||n<9?0:n<11?1:n<14?2:n<20?3:4;}
   if(active==='passive'){
     if(['pv-focus','pv-flow','pv-agent','pv-russian'].includes(anchor))return 1;
@@ -496,6 +499,7 @@ const RULE_PAGE_MAPS={
   foundations:()=>typeof tensesRiverHtml==='function'?[tensesRiverHtml(),initialiseTensesRiver]:null,
   comparison:()=>typeof comparisonMapHtml==='function'?[comparisonMapHtml(),initialiseComparisonMap]:null,
   reported:()=>typeof reportedMapHtml==='function'?[reportedMapHtml(),initialiseReportedMap]:null,
+  relative:()=>typeof relativeMapHtml==='function'?[relativeMapHtml(),initialiseRelativeMap]:null,
 };
 function revealRulePage(slug,anchor) {
   const content=document.querySelector('.theory-content');
@@ -577,7 +581,7 @@ async function renderTheory(parts) {
 
   if(typeof RK!=='undefined'&&RK.has(slug)) {
     const map=RULE_PAGE_MAPS[slug]?.();
-    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${map?map[0]:''}${RK.html(slug)}<a class="button primary theory-practice" href="#practice/${grammarSectionForTheory(slug)}">Перейти к практике →</a></section></div>`;
+    app.innerHTML=`<div class="theory-layout">${theoryNav(slug,decodeAnchor(parts.slice(2).join('/')))}<section class="theory-content">${map?map[0]:''}${RK.html(slug)}${GRAMMAR_SECTIONS[grammarSectionForTheory(slug)].soon?'<p class="subtle">Упражнения по этой теме скоро появятся. Пока тренируйтесь в играх на карте.</p>':`<a class="button primary theory-practice" href="#practice/${grammarSectionForTheory(slug)}">Перейти к практике →</a>`}</section></div>`;
     const content=document.querySelector('.theory-content');
     RK.init(content);map?.[1]?.(content);
     document.title=`${entry.title} — Grammar NOEON`;openedTheory=slug;
