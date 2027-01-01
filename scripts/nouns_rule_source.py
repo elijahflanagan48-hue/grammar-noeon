@@ -110,7 +110,7 @@ WORDS = [
     ('u', 'news', 'some news · a piece of news · The news is good.', 'a news · The news are good.'),
     ('u', 'information', 'some information · two pieces of information', 'informations · two informations'),
     ('u', 'furniture', 'some furniture · a piece of furniture', 'furnitures · a furniture'),
-    ('u', 'luggage', 'luggage · a suitcase · two bags of luggage', 'luggages · a luggage'),
+    ('u', 'luggage', 'luggage · a suitcase · two pieces of luggage', 'luggages · a luggage'),
     ('u', 'money', 'money · little money · a coin / a note', 'moneys · a money'),
     ('u', 'homework', 'homework · a piece of homework', 'homeworks · a homework'),
     ('u', 'weather', 'weather · nice weather · What awful weather!', 'a weather · weathers'),
@@ -174,7 +174,7 @@ def build_html():
         twosum('time', 'время · раз', 'no time — время', 'a time — раз; times — эпоха'),
         twosum('experience', 'опыт · случай', 'a lot of experience — опыт', 'an experience — случай, событие'),
         twosum('coffee, tea', 'напиток · порция', 'I drink coffee. — напиток', 'Two coffees, please. — порции'),
-        twosum('chicken', 'мясо · курица', 'We had chicken. — мясо', 'a chicken — живая курица'))
+        twosum('chicken', 'мясо · курица', 'We had chicken. — мясо', 'a chicken — курица целиком, живая или тушка'))
     p3m = rows(
         twosum('iron', 'металл · утюг', 'металл', 'an iron — утюг'),
         twosum('wood', 'древесина · лес', 'древесина', 'a wood / woods — лес'),
@@ -297,7 +297,7 @@ def build_html():
         row('sp', 'verb-ing', 'Глагол с -ing + существительное', '', ['washing machine', 'swimming pool', 'driving licence']),
         row('sp', 'другое', 'Другие модели', '', ['sunrise', 'rainfall', 'hairdryer', 'underwear', 'input', 'bystander', 'mother-in-law']))
     attr = rows(
-        row('ab', 'ед. ч.', 'Определение стоит в ед. числе', 'a shoe shop', ['✓ a shoe shop', '✗ a shoes shop', '✓ a book shelf']),
+        row('ab', 'ед. ч.', 'Определение стоит в ед. числе', 'a shoe shop', ['✓ a shoe shop', '✗ a shoes shop', '✓ a toy shop']),
         row('ab', 'дефис', 'Число + единица измерения', 'a two-hour delay', ['✓ a two-hour delay', '✗ a two-hours delay', '✓ a ten-minute walk', '✓ a five-pound note', '✓ a six-year-old girl']),
         row('du', 'без ’s', 'Неодушевлённое — без ’s', 'a car door', ['✓ a car door', '✗ a car’s door', '✓ a table leg']),
         row('pr', '’s', 'Для групп людей — ’s', 'a children’s book', ['a children’s book', 'a men’s shop', 'a women’s magazine', 'a girls’ school', 'a ladies’ room']))
@@ -342,7 +342,7 @@ def build_html():
     first = rows(
         row('ab', 'первый раз', 'Первое упоминание', '', ['a book', 'some books / books', 'some water / water']),
         row('ad', 'известное', 'Известное, конкретное', '', ['the book', 'the books', 'the water']),
-        row('of', 'в общем', 'Обобщение', '', ['A dog is friendly.', 'Dogs are friendly.', 'Water is essential.']))
+        row('of', 'в общем', 'Обобщение', '', ['A dog needs exercise.', 'Dogs need exercise.', 'Water is essential.']))
     P.append(sec(9, ['артикли-и-определители-с-существительными', 'a-an', 'the', 'нулевой-артикль'], 'Артикли: a, the или ничего',
                  'Сначала тип слова, потом ситуация. Нажмите на плитку.', first + '<h3 class="nr-h3">Когда какой</h3>' + art +
                  quiz('Выберите артикль', [('She is … honest teacher.', ['a', 'an', 'the'], 1), ('I bought a book. … book was boring.', ['A', 'The', '—'], 1),
@@ -383,12 +383,12 @@ def build_html():
     ])
     P.append(sec(12, [], 'С русского', 'В русском и английском число часто не совпадает. Нажмите на слово.', ru, num=11))
     ex = rows(
-        row('pr', 'ЕГЭ', 'Слово в нужной форме', 'число и притяжательный падеж', ['(CHILD) → children', '(WOMAN) → women', 'my (PARENT) house → parents’', '(THIS) → these'], 'Посмотрите на глагол и соседние слова: are, many, two требуют множественного числа.'),
+        row('pr', 'ЕГЭ', 'Слово в нужной форме', 'множественное число', ['(CHILD) → children', '(WOMAN) → women', '(MOUSE) → mice', '(STUDY) → studies'], 'Посмотрите на глагол и соседние слова: are, many, two требуют множественного числа.'),
         row('ad', 'ЕГЭ', 'Словообразование: существительное от другого слова', 'суффиксы', ['(KIND) → kindness', '(ACT) → action', '(IMPORTANT) → importance', '(FRIEND) → friendship', '(HAPPY) → happiness', '(TEACH) → teacher'], 'После a, the, my, of и прилагательного почти всегда нужно существительное. Проверьте, не нужно ли ему -s.'),
         row('ab', 'Cambridge', 'Пропуск одного слова', 'артикли и определители', ['a few of them', 'plenty of time', 'each of the rooms', 'a great deal of money'], 'Слово рядом подскажет: исчисляемое — few, many, each; неисчисляемое — little, much.'),
         row('of', 'IELTS', 'Writing Task 1', 'number или amount', ['the number of students', 'the amount of water', 'the percentage of people', '✗ the amount of students'], 'Number — с исчисляемыми, amount — с неисчисляемыми. <i>The number of cars <b>has</b> grown</i>, но <i>a number of cars <b>have</b> stopped</i>.'),
         row('of', 'IELTS', 'Эссе: говорим вообще', 'без the', ['Children need sleep.', 'Technology changes our lives.', 'Crime is a serious problem.', '✗ The children need the sleep.'], 'Общее утверждение — множественное число или неисчисляемое без артикля.'),
-        row('du', 'Письмо', 'Слова, в которых чаще всего ошибаются', '', ['information', 'advice', 'equipment', 'research', 'homework', 'accommodation', 'traffic', 'luggage'], 'Все восемь — без -s и без a.'))
+        row('du', 'Письмо', 'Слова, в которых чаще всего ошибаются', '', ['information', 'advice', 'equipment', 'research', 'homework', 'accommodation', 'traffic', 'luggage'], 'В британском английском все восемь — без -s и без a.'))
     P.append(sec(13, [], 'На экзамене', 'Где существительные приносят баллы.', ex, num=12))
 
     # 11

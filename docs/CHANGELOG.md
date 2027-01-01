@@ -1,3 +1,7 @@
+# 1 января 2027. Правила: проверка фактов
+
+Страницы Tenses, Reported Speech, Comparison и Nouns перечитаны построчно вместе с ответами под кнопками и сверены с British Council, Oxford и материалами ФИПИ. Исправлено более 50 формулировок: исключения к «всегда» и «только» ('d better, by the time, hardly … before, elder), переводы, примеры, разделы ЕГЭ. В Nouns окно «Подберите форму» раньше строило ошибочные формы (informations, caves от cafe, crisises); теперь знает неисчисляемые, заимствованные и неизменяемые слова, проверка в `tests/nouns-rule-format.mjs`. PWA: grammar-v173-rules-facts.
+
 # 1 января 2027. Правила всех тем в одном формате
 
 Tenses (пять страниц), Reported Speech и Degrees of Comparison переписаны на общих блоках: подборы по смыслу, пары, карточки-ситуации, «С русского», экзамены, ловушки и проверка. Nouns дополнены разделами «С русского», «На экзамене» и общей проверкой. В меню Tenses появился пункт «Карта правила», в Reported, Comparison и Nouns — «С русского и проверка». Все якоря, на которые ссылаются банк, тесты и карты, сохранены. Общий код — `rule-kit.js` и `rule-kit.css`; тексты — `tenses-rule.js`, `comparison-rule.js`, `reported-speech.js`; файлы `content/theory/01…06`, `08-reported.md` собирает `node scripts/build_rule_pages.mjs`. Тест `tests/rule-pages.mjs`. Старые `08-reported-rule.html` и `build_reported_rule.py` удалены. PWA: grammar-v172-rules-format.

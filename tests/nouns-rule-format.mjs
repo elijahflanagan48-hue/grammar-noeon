@@ -19,3 +19,6 @@ for(const h of headings)assert(html.includes('id="ref-'+h+'" data-nouns-id="'+h+
 for(let n=1;n<=13;n++)assert(html.includes('data-nouns-anchor="nr-'+n+'"'),'nav '+n);
 const sw=fs.readFileSync(R+'sw.js','utf8');for(const f of ['nouns-rule.js','nouns-rule.css'])assert(sw.includes('"'+f+'"'),f);
 console.log('OK nouns rule format checks');
+// «Подберите форму»: исключения, заимствования, неисчисляемые
+const plural=w=>vm.runInContext(`nounsPlural(${JSON.stringify(w)})`,ctx);
+for(const [w,f] of Object.entries({book:'books',bus:'buses',box:'boxes',city:'cities',day:'days',knife:'knives',life:'lives',roof:'roofs',cafe:'cafes',giraffe:'giraffes',brief:'briefs',reef:'reefs',stomach:'stomachs',watch:'watches',quiz:'quizzes',tomato:'tomatoes',photo:'photos',radio:'radios',zoo:'zoos',crisis:'crises',phenomenon:'phenomena',museum:'museums',virus:'viruses',policeman:'policemen',postwoman:'postwomen',german:'germans',human:'humans',sheep:'sheep',species:'species',information:'—',advice:'—',scissors:'scissors',child:'children',topaz:'topazes',house:'houses'}))assert.equal(plural(w).f,f,w);

@@ -38,20 +38,33 @@ function showTile(box,tile){
   const src=box.querySelector('.nr-tp[data-i="'+tile.dataset.i+'"]');
   box.querySelector('.nr-panel').innerHTML=src?src.innerHTML:'';
 }
-const NOUNS_IRREGULAR={man:'men',woman:'women',child:'children',foot:'feet',tooth:'teeth',mouse:'mice',goose:'geese',person:'people',ox:'oxen',sheep:'sheep',fish:'fish',deer:'deer'};
+const NOUNS_IRREGULAR={man:'men',woman:'women',child:'children',foot:'feet',tooth:'teeth',mouse:'mice',louse:'lice',goose:'geese',person:'people',ox:'oxen',penny:'pennies / pence',die:'dice'};
+const NOUNS_SAME=['sheep','fish','deer','moose','bison','salmon','trout','cod','series','species','means','aircraft','spacecraft','crossroads','headquarters','offspring'];
+const NOUNS_MASS=['advice','information','news','furniture','luggage','baggage','homework','housework','money','weather','traffic','knowledge','progress','research','equipment','jewellery','jewelry','machinery','clothing','scenery','cutlery','luck','music','health','fun','electricity','pollution','rubbish','garbage','bread','rice','sugar','salt','butter','sand','air','accommodation','behaviour','mathematics','maths','physics','economics','politics','athletics','gymnastics','linguistics','measles','mumps'];
+const NOUNS_PLURAL_ONLY=['scissors','trousers','jeans','shorts','glasses','binoculars','pyjamas','tights','pliers','tweezers','clothes','goods','belongings','surroundings','stairs','outskirts','premises','savings','earnings','thanks','congratulations','contents','remains','customs','police','cattle','clergy'];
+const NOUNS_LOAN={analysis:'analyses',crisis:'crises',thesis:'theses',basis:'bases',hypothesis:'hypotheses',diagnosis:'diagnoses',oasis:'oases',axis:'axes',emphasis:'emphases',synthesis:'syntheses',criterion:'criteria',phenomenon:'phenomena',bacterium:'bacteria',curriculum:'curricula / curriculums',medium:'media / mediums',stimulus:'stimuli',nucleus:'nuclei',alumnus:'alumni',cactus:'cacti / cactuses',radius:'radii / radiuses',fungus:'fungi / funguses',syllabus:'syllabuses / syllabi',appendix:'appendices / appendixes',matrix:'matrices / matrixes',vertex:'vertices',index:'indexes / indices',larva:'larvae',alga:'algae',formula:'formulas / formulae',bureau:'bureaus / bureaux',plateau:'plateaus / plateaux'};
+const NOUNS_TWO={scarf:'scarves / scarfs',dwarf:'dwarfs / dwarves',hoof:'hooves / hoofs',wharf:'wharves / wharfs',handkerchief:'handkerchiefs / handkerchieves',mosquito:'mosquitoes / mosquitos',volcano:'volcanoes / volcanos',tornado:'tornadoes / tornados',mango:'mangoes / mangos',buffalo:'buffaloes / buffalos / buffalo',zero:'zeros / zeroes'};
+const NOUNS_VES=['knife','wife','life','leaf','half','calf','shelf','bookshelf','wolf','werewolf','thief','loaf','elf','self','housewife','midwife'];
 function nounsPlural(raw){
   const w=String(raw||'').trim().toLowerCase();
   if(!/^[a-z]+$/.test(w))return null;
-  if(NOUNS_IRREGULAR[w])return {f:NOUNS_IRREGULAR[w],c:'pr',how:'особая форма',n:'Неправильное существительное: форма запоминается как слово.'};
-  if(['tomato','potato','hero','echo'].includes(w))return {f:w+'es',c:'ad',how:'+ es',n:'Согласная + o в частом слове.'};
-  if(/[^aeiou]y$/.test(w))return {f:w.slice(0,-1)+'ies',c:'of',how:'y → ies',n:'Согласная + y: y меняется на ies.'};
-  if(/[aeiou]y$/.test(w))return {f:w+'s',c:'ab',how:'+ s',n:'Гласная + y: y остаётся.'};
-  if(/[aeiou]z$/.test(w))return {f:w+'zes',c:'du',how:'zz + es',n:'После одной гласной z удваивается.'};
-  if(/(s|ss|sh|ch|x|z)$/.test(w))return {f:w+'es',c:'ad',how:'+ es',n:'Шипящее окончание: нужен лишний слог.'};
-  if(['roof','chief','cliff','belief','safe','chef','proof','reef'].includes(w))return {f:w+'s',c:'ab',how:'+ s',n:'Исключение: f не меняется на v.'};
-  if(/fe$/.test(w))return {f:w.slice(0,-2)+'ves',c:'pr',how:'f → ves',n:'Окончание -fe меняется на -ves.'};
-  if(/f$/.test(w))return {f:w.slice(0,-1)+'ves',c:'pr',how:'f → ves',n:'Окончание -f обычно меняется на -ves. Проверьте исключения по словарю.'};
-  return {f:w+'s',c:'ab',how:'+ s',n:'Обычное слово: добавляем -s.'};
+  const r=(f,c,how,n)=>({f,c,how,n});
+  if(NOUNS_IRREGULAR[w])return r(NOUNS_IRREGULAR[w],'pr','особая форма','Неправильное существительное: форма запоминается как слово.');
+  if(NOUNS_SAME.includes(w))return r(w,'pr','без изменений','Одна форма для обоих чисел.');
+  if(NOUNS_MASS.includes(w))return r('—','du','не считаем','Множественного числа в обычном значении нет: слово неисчисляемое.');
+  if(NOUNS_PLURAL_ONLY.includes(w))return r(w,'ad','уже множественное','Это слово уже стоит во множественном числе.');
+  if(NOUNS_LOAN[w])return r(NOUNS_LOAN[w],'pr','заимствованное','Форма пришла из латыни, греческого или французского.');
+  if(NOUNS_TWO[w])return r(NOUNS_TWO[w],'of','оба варианта','Допустимы все указанные формы.');
+  if(/(police|fire|post|business|sales|sports|chair|crafts|fisher|fresh|gentle|grand|states|milk|snow|super|spokes|camera|door|work)(wo)?man$/.test(w))return r(w.slice(0,-2)+'en','pr','-man → -men','Слова, составленные с man и woman.');
+  if(['stomach','monarch','epoch','patriarch','matriarch','eunuch','loch'].includes(w))return r(w+'s','ab','+ s','Ch читается как /k/, поэтому просто -s.');
+  if(['tomato','potato','hero','echo','torpedo','veto'].includes(w))return r(w+'es','ad','+ es','Согласная + o в частом слове.');
+  if(/[^aeiou]y$/.test(w)||/quy$/.test(w))return r(w.slice(0,-1)+'ies','of','y → ies','Согласная + y: y меняется на ies.');
+  if(/[aeiou]y$/.test(w))return r(w+'s','ab','+ s','Гласная + y: y остаётся.');
+  if(['quiz','whiz','fez'].includes(w))return r(w+'zes','du','zz + es','После одной гласной z удваивается.');
+  if(/(s|sh|ch|x|z)$/.test(w))return r(w+'es','ad','+ es','Шипящее или свистящее окончание: нужен лишний слог.');
+  if(NOUNS_VES.includes(w))return r(w.replace(/fe?$/,'ves'),'pr','f → ves','У этого слова -f или -fe меняется на -ves.');
+  if(/fe?$/.test(w))return r(w+'s','ab','+ s','F здесь не меняется на v.');
+  return r(w+'s','ab','+ s','Обычное слово: добавляем -s. Если слово редкое, проверьте его по словарю.');
 }
 function nounsFind(finder){
   const out=finder.querySelector('.nr-res'),input=finder.querySelector('input');
